@@ -1,0 +1,453 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sportsikt</title>
+<meta name="description" content="Tabeller, resultat, spelscheman och artiklar från fotboll, hockey, basket, handboll och fler sporter.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231c30d8'/%3E%3Cpath d='M8 9h16v4H8zM8 19h10v4H8z' fill='%23ffe11a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@500;700;800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday, dense and quick to scan
+   IDEA the text-TV results pages, rebuilt as a modern board
+   PICTURE the board itself: a day strip over the day's matches
+   COLOUR+TYPE cobalt, yellow for what is chosen, white or black ground; Sofia Sans Condensed + Sofia Sans
+   LAYOUT league strip on top; matches and tables side by side, stacked on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07070a);--ink:light-dark(#0c1030,#f1f2fa);--dim:light-dark(#535a7d,#a6acc9);--line:light-dark(#d9dcee,#272a3c);--soft:light-dark(#eff1fd,#13141f);--blue:light-dark(#1c30d8,#1a2bc4);--link:light-dark(#1c30d8,#7fdcff);--yel:#ffe11a;--up:light-dark(#0a7f43,#3fd68a);--mid:light-dark(#1c30d8,#7fa0ff);--warn:light-dark(#b06a00,#ffb547);--down:light-dark(#cf1f35,#ff6b7b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.c{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif}
+h1,h2,h3,p{margin:0}h2{font-size:clamp(30px,4vw,40px);line-height:1.05;font-weight:800;letter-spacing:-.01em}h3{font-size:22px;line-height:1.15;font-weight:700}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0;text-align:start}
+:focus-visible{outline:3px solid var(--yel);outline-offset:1px;box-shadow:0 0 0 5px #0c1030}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+.scroll{overflow-x:auto}[hidden]{display:none!important}.dim{color:var(--dim)}.n{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--blue);color:#fff}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-block:16px 12px}
+h1{font-size:40px;line-height:1;font-weight:800;letter-spacing:-.01em}
+.find{flex:0 1 300px;height:44px;border:2px solid #fff;border-radius:4px;background:#fff;color:#0c1030;padding:0 12px;font-size:16px}
+.find::placeholder{color:#535a7d}
+nav{display:flex;flex-wrap:wrap;gap:0 2px}
+nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 11px;text-decoration:none;font:700 18px/1 "Sofia Sans Condensed","Arial Narrow",sans-serif;white-space:nowrap}
+#sports a{color:#fff;border-radius:4px 4px 0 0}#sports a:hover{background:#ffffff26}#sports a[aria-current]{background:var(--yel);color:#0c1030}
+.sub{background:var(--soft);border-bottom:1px solid var(--line)}#leagues{gap:4px;padding-block:8px}
+#leagues a{color:var(--ink);border-radius:4px;min-height:40px}#leagues a:hover{background:var(--line)}#leagues a[aria-current]{background:var(--blue);color:#fff}
+@media(max-width:900px){nav{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}#leagues{min-height:60px}}
+@media(max-width:600px){.top{padding-block:14px 8px}h1{font-size:34px}.find{flex:1 1 170px}}
+.seg{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 18px}.seg button{min-height:40px;padding:0 14px;border-radius:4px;background:var(--soft);font-weight:600}.seg button:hover{background:var(--line)}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hrow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 16px;margin-bottom:18px}.hrow .hd,.hrow .seg{margin:0}
+.bh h3 small{font:400 14px/1 "Sofia Sans",sans-serif;color:var(--dim);margin-left:8px}
+main{padding-block:20px 48px;min-height:60vh}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px 40px;align-items:start}
+.lg{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+@media(max-width:780px){.two,.lg{grid-template-columns:minmax(0,1fr)}}
+.days{display:flex;gap:4px;overflow-x:auto;margin-bottom:20px;scrollbar-width:thin}
+.days button{flex:1 0 82px;background:var(--soft);border-radius:4px;padding:8px 4px;text-align:center;line-height:1.2;min-height:64px}
+.days b{display:block;font:800 22px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif}.days small{font-size:13px;color:var(--dim);display:block}
+.days button:hover{background:var(--line)}.days button[aria-pressed=true]{background:var(--yel);color:#0c1030}.days [aria-pressed=true] small{color:#0c1030}
+.blk{margin-bottom:24px}.bh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:3px solid var(--blue);padding-bottom:5px}
+.bh button,.lk{color:var(--link);font-weight:600;min-height:32px}.bh button:hover,.lk:hover{text-decoration:underline}
+.m{display:grid;grid-template-columns:52px minmax(0,1fr) 78px minmax(0,1fr);gap:8px;align-items:center;min-height:42px;padding:5px 0;border-bottom:1px solid var(--line)}
+.m time{font-size:15px;color:var(--dim)}.m .h{text-align:right}.m .c{font-size:18px;line-height:1.15;font-weight:500;overflow-wrap:anywhere}
+.m .w{font-weight:800}.m .s{text-align:center;font:800 21px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif;white-space:nowrap}
+.m .s small{display:block;font:400 13px/1.2 "Sofia Sans",sans-serif;color:var(--dim)}
+.m .nt{grid-column:2/-1;text-align:center;font-size:13px;color:var(--dim);margin-top:-6px}
+.dt{font-weight:700;font-size:15px;padding:14px 0 4px;border-bottom:1px solid var(--line)}
+.dt::first-letter{text-transform:uppercase}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:14px;font-weight:600;color:var(--dim);text-align:right;padding:6px 5px;border-bottom:3px solid var(--blue)}th:nth-child(2),td:nth-child(2){text-align:left}
+td{text-align:right;padding:0 5px;height:38px;border-bottom:1px solid var(--line);white-space:nowrap}
+td:first-child,th:first-child{width:38px;text-align:center}td:nth-child(2){width:99%;white-space:normal}
+td button{width:100%;min-height:37px;font:700 18px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif}
+td:last-child,th:last-child{font-weight:700;padding-right:8px}td:last-child{font-size:17px}
+tr[data-z] td:first-child{box-shadow:inset 5px 0 var(--z);font-weight:700}
+tbody tr:hover td{background:var(--soft)}tr.on td,tbody tr.on:hover td{background:var(--yel);color:#0c1030}
+.cap{font-size:19px;margin:22px 0 0}.cap:first-child{margin-top:0}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;margin:12px 0 0;font-size:14px;color:var(--dim)}.key i{display:inline-block;width:12px;height:12px;background:var(--z);margin-right:6px;vertical-align:-1px}
+.lead{margin:6px 0 20px;max-width:70ch}.hd{margin-bottom:18px}
+.btn{min-height:44px;padding:0 14px;border-radius:4px;background:#0c1030;color:#fff;font-weight:600}.btn:hover{background:#26306f}
+.ld{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;width:100%;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.25}
+.ld:hover{background:var(--soft)}.ld .c{font-size:19px;font-weight:700}.ld small{font-size:14px;color:var(--dim)}.ld .v{grid-row:span 2;align-self:center;font-weight:800;font-size:21px;white-space:nowrap}
+.bar{display:grid;grid-template-columns:112px minmax(0,1fr) 44px;gap:10px;align-items:center;min-height:32px}.bar i{display:block;height:16px;background:var(--blue);min-width:2px}.bar:first-of-type i{background:var(--yel)}.bar b{text-align:right}
+.ev{display:grid;grid-template-columns:118px minmax(0,1fr) auto;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);align-items:baseline}.ev .c{font-size:18px;font-weight:700}
+#bell{position:relative;flex:none;height:44px;padding:0 14px;border:2px solid #fff;border-radius:4px;color:#fff;font-weight:700}#bell:hover,#bell[aria-expanded=true]{background:#fff;color:#1c30d8}
+#bell b{display:inline-block;min-width:24px;margin-left:8px;padding:0 6px;border-radius:12px;background:var(--yel);color:#0c1030;text-align:center;line-height:24px;font-size:14px}
+.tools{display:flex;gap:10px;flex:0 1 400px}.tools .find{flex:1 1 150px}
+#panel{background:var(--soft);border-bottom:1px solid var(--line)}#panel .in{padding-block:16px 20px}#panel .ld small b{color:var(--ink)}#panel .new .c::after{content:"Ny";margin-left:8px;padding:1px 7px;border-radius:3px;background:var(--yel);color:#0c1030;font-size:14px;vertical-align:2px}
+.cols{columns:2 340px;column-gap:40px}.cols .ld{break-inside:avoid}
+.art{display:flex;flex-direction:column;justify-content:flex-start;width:100%;text-align:start}.art h3,.art h2{text-wrap:balance}.art:hover h3,.art:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.art p{margin-top:6px;color:var(--dim)}.art .k{font-size:14px;color:var(--dim);font-weight:600;margin-bottom:4px;display:block}
+.fg{display:grid;align-content:center;background:var(--blue);color:#fff;padding:16px 20px;border-radius:4px}.fg b{font:800 clamp(52px,7vw,92px)/.95 "Sofia Sans Condensed","Arial Narrow",sans-serif;letter-spacing:-.02em;color:var(--yel)}.fg span{font-weight:600;margin-top:8px}
+.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;padding-bottom:28px;border-bottom:3px solid var(--blue);margin-bottom:28px}.first .fg{min-height:260px}.first .fg b{font-size:clamp(72px,12vw,150px)}.first h2{font-size:clamp(34px,4.6vw,52px)}.first .t{align-self:center}.first p{font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 28px}.grid .fg{min-height:146px;align-content:start;margin-bottom:12px}.grid .fg b{font-size:56px}.grid h3{font-size:24px}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.first,.grid{grid-template-columns:minmax(0,1fr)}.first .fg{min-height:170px}.tools{flex:1 1 100%}#bell{padding:0 10px}}
+.read{max-width:680px;margin:auto}.read h2{font-size:clamp(36px,5.5vw,56px);text-wrap:balance}.read .ingress{font-size:20px;line-height:1.45;font-weight:600;margin:14px 0 12px}.read .by{font-size:14px;color:var(--dim);margin-bottom:22px}.read .fg{margin-bottom:24px;min-height:170px}.read .fg b{font-size:clamp(64px,12vw,112px)}.read .bd p{font-size:18px;line-height:1.65;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 24px}.tags button{min-height:44px;padding:0 14px;border-radius:4px;background:var(--soft);font-weight:600}.tags button:hover{background:var(--line)}.src a,.back{color:var(--link)}.back{display:block;min-height:44px;font-weight:600}.read .k{display:block;color:var(--dim);font-weight:600;margin-bottom:4px}
+.hl{display:block;width:100%;padding:9px 0;border-bottom:1px solid var(--line);font:700 19px/1.2 "Sofia Sans Condensed","Arial Narrow",sans-serif}.hl:hover{background:var(--soft)}.hl small{display:block;font:400 14px/1.4 "Sofia Sans",sans-serif;color:var(--dim)}
+.pn{font:inherit;width:auto;min-height:36px;text-align:inherit}.pn:hover,td .pn:hover,.ev .pn:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.m .pn{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif}.bar .pn{min-height:32px}td .pn{width:100%;min-height:37px;font:700 18px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif}@media(max-width:480px){td .pn{font-size:16px}}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 24px;background:var(--blue);color:#fff;padding:18px 20px;border-radius:4px;margin-bottom:14px}.ph h2{font-size:clamp(34px,6vw,56px);line-height:1;margin-top:4px;overflow-wrap:anywhere}.ph>div{flex:1 1 220px}.ph>b{font:800 clamp(48px,9vw,84px)/.9 "Sofia Sans Condensed","Arial Narrow",sans-serif;color:var(--yel);letter-spacing:-.02em;white-space:nowrap}
+.pa{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.pa button{min-height:44px;padding:0 14px;border-radius:4px;background:var(--soft);font-weight:600}.pa button:hover{background:var(--line)}.pa .f{background:var(--yel);color:#0c1030}.pa .f:hover{background:#ffec6b}
+.tls{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:0 18px;margin-bottom:26px}.tls div{border-bottom:1px solid var(--line);padding:9px 0}.tls b{display:block;overflow-wrap:anywhere;font:800 27px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}.tls span{font-size:14px;color:var(--dim);line-height:1.25;display:block}
+.wl{display:flex;gap:2px;margin:12px 0 4px}.wl div{flex:1 1 0;min-width:34px;background:var(--z);color:var(--bg);padding:6px 8px;font-weight:700;line-height:1.2;white-space:nowrap;overflow:hidden}.wl small{display:block;font-size:13px;font-weight:600}
+.fm{display:flex;gap:5px;margin:12px 0 0}.fm i{display:grid;place-items:center;width:32px;height:32px;border-radius:4px;background:var(--z);color:var(--bg);font-style:normal;font-weight:800}
+.cm{display:flex;align-items:flex-end;gap:2px;height:130px;margin-top:14px;border-bottom:1px solid var(--line)}.cm i{flex:1 1 0;background:var(--line);min-height:2px}.cm i.on{background:var(--link)}
+.rc{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:4px;margin-top:12px}.rc div{background:var(--soft);border-radius:4px;padding:6px 8px;font-size:13px;line-height:1.25;overflow-wrap:anywhere}.rc b{display:block;font:800 24px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif}.rc .w{background:var(--yel);color:#0c1030}.rc .p{background:var(--blue);color:#fff}.rc .o{background:none;box-shadow:inset 0 0 0 1px var(--line);color:var(--dim)}
+td small{display:block;font-size:13px;line-height:1.2;color:var(--dim);padding-bottom:5px;margin-top:-5px;white-space:normal}td .pn+small{cursor:default}.sq .pn{display:block;min-height:0;padding:7px 0 1px;line-height:1.15}.sq td small{margin-top:0;font-weight:400}.sq td:last-child{font:inherit}.sq td:nth-child(2),.sq td:nth-child(2) .pn{font-weight:700}tr.on small{color:inherit}.pt td,.pt th{padding-inline:4px}
+footer{border-top:1px solid var(--line);padding-block:18px 32px;font-size:14px;color:var(--dim)}
+button.s{align-self:stretch;display:grid;place-content:center;background:var(--soft);border-radius:4px;padding:5px 4px;min-height:40px}button.s:hover{background:var(--line)}.m .s.lv{background:var(--yel);color:#0c1030}.m .s.lv small{color:#0c1030;font-weight:600}
+.mh{background:var(--blue);color:#fff;border-radius:4px;padding:16px 16px 18px;margin-bottom:20px;text-align:center}.mh .r{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px clamp(8px,2.4vw,18px);align-items:center;margin-top:8px}.mh .pn{font:800 clamp(20px,4.6vw,42px)/1.04 "Sofia Sans Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere;min-height:44px}.mh .r>div:first-child{text-align:right}.mh .r>div:last-child{text-align:left}.mh .r small{display:block;font:400 14px/1.3 "Sofia Sans",sans-serif;letter-spacing:0;margin-top:3px}.mh b{font:800 clamp(38px,11vw,92px)/.95 "Sofia Sans Condensed","Arial Narrow",sans-serif;color:var(--yel);letter-spacing:-.02em;white-space:nowrap}.mh p{font-weight:600;margin-top:8px}
+.vs{padding:9px 0 11px;border-bottom:1px solid var(--line)}.vs div{display:grid;grid-template-columns:72px minmax(0,1fr) 72px;align-items:baseline;text-align:center}.vs b{font:800 21px/1.2 "Sofia Sans Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}.vs div b:first-child{text-align:left}.vs div b:last-child{text-align:right}.vs span{font-size:15px}.vs p{display:flex;gap:3px;height:8px;margin-top:5px}.vs i{background:var(--blue);min-width:2px}.vs i+i{background:var(--yel)}
+.tn{display:flex;justify-content:space-between;gap:16px;padding-top:9px;font-weight:700;font-size:15px}.tn span::before{content:"";display:inline-block;width:12px;height:12px;background:var(--blue);margin-right:6px;vertical-align:-1px}.tn span:last-child::before{background:var(--yel)}
+.hd2{display:grid;grid-template-columns:66px minmax(0,1fr) auto;gap:0 10px;padding:8px 0;border-bottom:1px solid var(--line);align-items:baseline}.hd2 .pn,.hd2 .c{font:700 18px/1.2 "Sofia Sans Condensed","Arial Narrow",sans-serif;min-height:0}.hd2 small{display:block;font-size:14px;color:var(--dim);line-height:1.3}.hd2>b{font:800 20px/1 "Sofia Sans Condensed","Arial Narrow",sans-serif}.hd2>span:first-child{font-size:14px;color:var(--dim)}
+.kt{display:inline-block;width:10px;height:14px;border-radius:2px;background:var(--yel);box-shadow:0 0 0 1px #0c103055;margin-right:7px;vertical-align:-1px}.kt.ro{background:var(--down)}
+@media(max-width:480px){td,th{padding-inline:2px}td:first-child,th:first-child{width:30px}td button{font-size:16px}td:last-child,th:last-child{padding-right:2px}td:last-child{font-size:15px}.m{grid-template-columns:44px minmax(0,1fr) 62px minmax(0,1fr);gap:6px}.m .c{font-size:17px}table{font-size:14px}.ev{grid-template-columns:100px minmax(0,1fr) auto}}
+</style></head><body>
+<header><div class="in"><div class="top"><h1>Sportsikt</h1><div class="tools"><button id="bell" aria-expanded="false" aria-controls="panel">Notiser</button><input class="find" id="find" type="search" placeholder="Sök lag eller spelare" aria-label="Sök lag eller spelare" autocomplete="off"></div></div><nav id="sports" aria-label="Sporter"></nav></div></header>
+<div id="panel" hidden></div>
+<div class="sub" id="sub" hidden><div class="in"><nav id="leagues" aria-label="Ligor"></nav></div></div>
+<main class="in" id="main"><p class="dim">Hämtar tabeller och matcher …</p></main>
+<footer><div class="in" id="foot">Tiderna visas i din egen tidszon.</div></footer>
+<script>{
+const Z=(a,b,t,c)=>({a,b,t,c});
+const CL4=[Z(1,4,'Champions League','up'),Z(18,20,'Nedflyttning','down')];
+const UE=[Z(1,8,'Åttondelsfinal','up'),Z(9,24,'Playoff','mid'),Z(25,36,'Utslagna','down')];
+const L=[
+ {id:'allsvenskan',n:'Allsvenskan',s:'Fotboll',p:'f',top:1,z:[Z(1,1,'Svenska mästare','up'),Z(14,14,'Kval','warn'),Z(15,16,'Nedflyttning','down')]},
+ {id:'epl',n:'Premier League',s:'Fotboll',p:'f',top:1,z:CL4},
+ {id:'ucl',n:'Champions League',s:'Fotboll',p:'f',top:1,z:UE},
+ {id:'uel',n:'Europa League',s:'Fotboll',p:'f',z:UE},
+ {id:'laliga',n:'La Liga',s:'Fotboll',p:'f',top:1,z:CL4},
+ {id:'bundesliga',n:'Bundesliga',s:'Fotboll',p:'f',top:1,z:[Z(1,4,'Champions League','up'),Z(16,16,'Kval','warn'),Z(17,18,'Nedflyttning','down')]},
+ {id:'seriea',n:'Serie A',s:'Fotboll',p:'f',top:1,z:CL4},
+ {id:'ligue1',n:'Ligue 1',s:'Fotboll',p:'f',z:[Z(1,3,'Champions League','up'),Z(4,4,'Champions League-kval','mid'),Z(16,16,'Kval','warn'),Z(17,18,'Nedflyttning','down')]},
+ {id:'eredivisie',n:'Eredivisie',s:'Fotboll',p:'f',z:[Z(16,16,'Kval','warn'),Z(17,18,'Nedflyttning','down')]},
+ {id:'mls',n:'MLS',s:'Fotboll',p:'f',z:[]},
+ {id:'superettan',n:'Superettan',s:'Fotboll',p:'f',z:[Z(1,2,'Uppflyttning','up'),Z(3,3,'Kval uppåt','mid'),Z(13,14,'Kval nedåt','warn'),Z(15,16,'Nedflyttning','down')]},
+ {id:'shl',n:'SHL',s:'Ishockey',p:'shl',top:1,z:[Z(1,6,'Kvartsfinal','up'),Z(7,10,'Åttondelsfinal','mid'),Z(13,14,'Play out','down')]},
+ {id:'nhl',n:'NHL',s:'Ishockey',p:'nhl',top:1,z:[]},
+ {id:'chl',n:'Champions Hockey League',s:'Ishockey',p:'shl',top:1,z:[Z(1,16,'Slutspel','up')]},
+ {id:'hockeyallsvenskan',n:'HockeyAllsvenskan',s:'Ishockey',p:'shl',z:[]},
+ {id:'nba',n:'NBA',s:'Basket',p:'%',top:1,z:[Z(1,6,'Slutspel','up'),Z(7,10,'Play-in','mid')]},
+ {id:'basketligan',n:'Basketligan',s:'Basket',p:'2',z:[Z(1,8,'SM-slutspel','up')]},
+ {id:'wnba',n:'WNBA',s:'Basket',p:'%',z:[]},
+ {id:'ncaam',n:'College herrar',s:'Basket',p:'%',top:1,z:[]},
+ {id:'ncaaw',n:'College damer',s:'Basket',p:'%',z:[]},
+ {id:'handbollsligan',n:'Handbollsligan',s:'Handboll',p:'2',top:1,z:[]},
+ {id:'ssl',n:'SSL herrar',s:'Innebandy',p:'shl',z:[]},
+ {id:'nfl',n:'NFL',s:'Amerikansk fotboll',p:'%',top:1,z:[]},
+ {id:'ncaaf',n:'College',s:'Amerikansk fotboll',p:'%',top:1,z:[]},
+ {id:'superserien',n:'Superserien herrar',s:'Amerikansk fotboll',p:'2',z:[Z(1,4,'Semifinal','up')]},
+ {id:'mlb',n:'MLB',s:'Baseboll',p:'%',top:1,z:[]},
+ {id:'f1',n:'Formel 1',s:'Motorsport',p:'f1',top:1,z:[]},
+ {id:'nascar',n:'NASCAR',s:'Motorsport',p:'r',z:[]},
+ {id:'tennis',n:'Tennis',s:'Tennis',p:'r',z:[]},
+ {id:'golf',n:'Golf',s:'Golf',p:'r',z:[]},
+ {id:'ufc',n:'UFC',s:'Kampsport',p:'r',z:[]},
+ {id:'cricket',n:'Cricket',s:'Cricket',p:'r',z:[]}];
+const S=[...new Set(L.map(l=>l.s))].map(n=>({n,id:'sport-'+n.toLowerCase().replace(/ /g,'-'),l:L.filter(l=>l.s===n)}));
+// Ordningen på startsidan. Menyn följer L.
+const TOP=['mlb','nhl','nfl','f1','allsvenskan','shl','ucl','epl','laliga','bundesliga'],LO=[...TOP.map(i=>L.find(l=>l.id===i)),...L.filter(l=>!TOP.includes(l.id))];
+const D={},$=i=>document.getElementById(i),main=$('main');
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const day=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const loc=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)};
+const fmt=(d,o)=>d.toLocaleDateString('sv-SE',o);
+const long=k=>{const t=day(new Date()),y=new Date();y.setDate(y.getDate()-1);const m=new Date();m.setDate(m.getDate()+1);const f=fmt(loc(k),{weekday:'long',day:'numeric',month:'long',...(k.slice(0,4)!==t.slice(0,4)&&{year:'numeric'})});return k===t?'Idag, '+f:k===day(y)?'Igår, '+f:k===day(m)?'Imorgon, '+f:f};
+let fav=[];try{fav=JSON.parse(localStorage.getItem('sporttavlan-fav')||'[]');if(!Array.isArray(fav))fav=[]}catch{}
+let fp=[];try{fp=JSON.parse(localStorage.getItem('sporttavlan-spelare')||'[]');if(!Array.isArray(fp))fp=[]}catch{}
+const keep=()=>{try{localStorage.setItem('sporttavlan-fav',JSON.stringify(fav));localStorage.setItem('sporttavlan-spelare',JSON.stringify(fp))}catch{}};
+let PF={},PL={},lt='tabell',MT={};
+let view='oversikt',sel=null,q='',st='alla';
+
+const slug=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const pb=(l,k,n,c='')=>`<button class="pn ${c}" data-p="${E(l.id+'-'+k)}">${E(n)}</button>`;
+const ord=n=>n+(/(^|[^1])[12]$/.test(n)?':a':':e');
+// Spelare ur data/players.json, hopslagna per liga: {n, ab, st:[{t, r, rank}]}
+const flt=x=>parseFloat(String(x).replace(',','.'))||0;
+const PC={};function plist(id){if(PC[id])return PC[id];const m=new Map();(PL[id]?.tables||[]).forEach(t=>t.rows.forEach(r=>{const v=flt(r[2+t.by]),rank=1+t.rows.filter(q=>t.low?flt(q[2+t.by])<v:flt(q[2+t.by])>v).length;if(!m.has(r[0]))m.set(r[0],{n:r[0],ab:r[1],st:[]});m.get(r[0]).st.push({t,r,rank})}));return PC[id]=[...m.values()]}
+const tnm=(l,ab)=>D[l.id]?.nm?.[ab]||ab,pn2=x=>typeof x==='number'?x.toLocaleString('sv-SE',Number.isInteger(x)?{}:{minimumFractionDigits:1,maximumFractionDigits:1}):x;
+const SH={Matcher:'M',Mål:'Mål',Assist:'A',Poäng:'P',Returer:'Ret',Snitt:'Snitt',Yards:'Yds',Touchdowns:'TD',Interceptions:'INT',Löpförsök:'Förs',Mottagningar:'Mott',Segrar:'V',Räddningsprocent:'%',Homeruns:'HR',Slagsnitt:'Snitt','Inslagna poäng':'RBI',Strikeouts:'SO','Poäng/match':'P','Returer/match':'Ret','Assist/match':'A',Vinster:'V',Förluster:'F','Insläppta/match':'IM',Passningsyard:'Pass','Passnings-TD':'TD',Löpyard:'Löp',Mottagningsyard:'Mott.yd'};
+const ptab=(l,t)=>`<h3 class="cap">${E(t.name)}</h3>${t.asof?`<p class="dim" style="font-size:14px">Till och med ${fmt(loc(t.asof),{day:'numeric',month:'long'})}</p>`:''}<div class="scroll"><table class="pt"><thead><tr><th>#</th><th>Spelare</th>${t.cols.map(c=>`<th title="${E(c)}">${E(SH[c]||c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr><td>${plist(l.id).find(e=>e.n===r[0]).st.find(s=>s.t===t).rank}</td><td>${pb(l,'s-'+slug(r[0]),r[0])}<small>${E(tnm(l,r[1]))}</small></td>${r.slice(2).map((x,j)=>`<td${j===t.by?' style="font-weight:700"':''}>${E(pn2(x))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+function players(l,d){const p=PL[l.id],h=p.tables.length===3?1:Math.ceil(p.tables.length/2),a=p.tables.length===1?p.tables:p.tables.slice(0,h),b=p.tables.slice(a.length);
+  main.innerHTML=`${lhead(l,d)}<div class="${b.length?'two lg':''}"${b.length?'':' style="max-width:720px"'}><div>${a.map(t=>ptab(l,t)).join('')}</div>${b.length?`<div>${b.map(t=>ptab(l,t)).join('')}</div>`:''}</div><p class="key">Statistiken uppdaterad ${E(ago(p.updated).replace('Idag','idag'))}. Tryck på en spelare för profilen.</p>`;foot({...p})}
+const lhead=(l,d)=>`<div class="hd"><h2>${l.n}</h2>${d.note&&lt!=='spelare'?`<p class="lead" style="margin-bottom:0">${E(d.note)}</p>`:''}${lt==='spelare'&&PL[l.id]?'':upd(d)}</div>${PL[l.id]?`<div class="seg" role="group" aria-label="Välj innehåll">${[['tabell','Tabell och matcher'],['spelare','Spelare']].map(([k,n])=>`<button data-lt="${k}" aria-pressed="${lt===k}">${n}</button>`).join('')}</div>`:''}`;
+// Trupper: data/trupper.json säger var lagets trupp finns, data/trupp-<liga>.json hämtas först när den behövs.
+// Rad i truppen: [nummer, namn, grupp, position, ålder, ...siffror enligt cols]
+let TI={have:{},alias:{}},ptk='';const TF={},TQ={};
+const tref=(id,ab)=>TI.have?.[id]?.includes(ab)?[id,ab]:TI.alias?.[id]?.[ab]||null;
+const tload=id=>TQ[id]||=fetch(`data/trupp-${id}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(f=>{f.m=new Map();for(const ab in f.teams)for(const r of f.teams[ab].r){let k=slug(r[1]);if(f.m.has(k))k+='-'+ab.toLowerCase();f.m.set(k,{k,ab,r,n:r[1]})}TF[id]=f}).catch(()=>{TF[id]={err:1,teams:{},m:new Map()}}).then(()=>{if(q||/^[pm]-/.test(view)||view==='oversikt'&&fp.length)draw()});
+const bs=s=>slug(s).replace(/-(jr|sr|ii|iii|iv)$/,''),ini=s=>{const a=bs(s).split('-');return a[0][0]+' '+a.at(-1)};
+const same=(a,b)=>bs(a)===bs(b)||ini(a)===ini(b);
+const inT=(id,ab,n)=>{const t=tref(id,ab),f=t&&TF[t[0]];return f&&!f.err?[...f.m.values()].filter(x=>x.ab===t[1]).find(x=>bs(x.n)===bs(n))||[...f.m.values()].filter(x=>x.ab===t[1]&&ini(x.n)===ini(n)).reduce((a,x,i,v)=>v.length===1?x:null,null):null};
+const inP=(id,x)=>{const a=plist(id).filter(q=>q.ab===x.ab&&same(q.n,x.n));return a.find(q=>bs(q.n)===bs(x.n))||(a.length===1&&[...TF[id].m.values()].filter(y=>y.ab===x.ab&&ini(y.n)===ini(x.n)).length===1?a[0]:null)};
+const pm=(c,x)=>/match$/.test(c)&&typeof x==='number'?x.toLocaleString('sv-SE',{minimumFractionDigits:1,maximumFractionDigits:1}):pn2(x);
+const nr=r=>r[0]!==''&&r[0]!=null,gub=(f,r)=>f.gc?.[r[2]]||r[2]===0&&f.gcols||f.cols,GN={Målvakter:'målvakt',Backar:'back',Mittfältare:'mittfältare',Anfallare:'anfallare',Forwards:'forward',Guards:'guard',Centrar:'center'};
+const PN={MV:'målvakt',B:'back',VB:'vänsterback',HB:'högerback',C:'center',VF:'vänsterforward',HF:'högerforward',F:'forward'},AF={QB:'quarterback',RB:'running back',FB:'fullback',WR:'wide receiver',TE:'tight end',C:'center',G:'guard',OL:'offensiv linje',OT:'offensiv tackle',DE:'defensive end',DT:'defensiv tackle',DL:'defensiv linje',LB:'linebacker',CB:'cornerback',S:'safety',DB:'defensive back',K:'kicker',P:'punter',LS:'long snapper'},BB={P:'pitcher',SP:'startpitcher',RP:'reliefpitcher',C:'catcher',IF:'infielder',OF:'outfielder',DH:'designated hitter','1B':'första bas','2B':'andra bas','3B':'tredje bas',SS:'shortstop',LF:'vänsterfält',CF:'centerfält',RF:'högerfält'},BK={G:'guard',F:'forward',C:'center',PG:'point guard',SG:'shooting guard',SF:'small forward',PF:'power forward'};
+const pos=(id,f,r)=>{const M=id==='mlb'?BB:/^(nfl|superserien)$/.test(id)?AF:/^(nba|wnba|basketligan)$/.test(id)?BK:PN;return r[3]?r[3].split('-').map(x=>M[x]||x).join('/'):GN[f.groups[r[2]]]||''};
+const tday=s=>fmt(loc(s),{day:'numeric',month:'long'});
+const tsrc=(f,t)=>`<p class="dim" style="font-size:14px;margin-top:14px">${f.played?'Listan har alla som spelat för laget den här säsongen. ':''}Spelarlista från ${E(f.source)}, ${f.source==='Superserien.se'?'säsongen 2026':'läget '+tday(t.d)}.</p>`;
+function squad(l,k){const[id,ab]=tref(l.id,k),f=TF[id];if(!f){tload(id);return'<p class="lead">Hämtar spelarna.</p>'}
+  const t=f.teams[ab];if(!t)return'<p class="lead">Det gick inte att hämta spelarna. Ladda om sidan och försök igen.</p>';
+  const ks=new Map([...f.m.values()].map(x=>[x.r,x.k])),hn=t.r.some(nr),gs=[...f.groups.map((n,i)=>[n,t.r.filter(r=>r[2]===i)]),[t.r.some(r=>r[2]!=null)?'Övriga':'Spelare',t.r.filter(r=>r[2]==null)]].filter(g=>g[1].length),half=t.r.length/2,A=[],B=[];let c=0;
+  gs.forEach((g,i)=>{(i===0||c+g[1].length/2<=half?A:B).push(g);c+=g[1].length});
+  const tb=([n,rs])=>{const C=gub(f,rs[0]).map((c,j)=>[c,j]).filter(([,j])=>rs.some(r=>r[5+j]!=null));return`<h3 class="cap">${E(n)}</h3><div class="scroll"><table class="pt sq"><thead><tr><th>${hn?'Nr':''}</th><th>Spelare</th>${C.map(([c])=>`<th title="${E(c)}">${E(SH[c]||c)}</th>`).join('')}</tr></thead><tbody>${rs.map(r=>{const p=pos(id,f,r),s=[p&&p[0].toUpperCase()+p.slice(1),r[4]&&r[4]+' år'].filter(Boolean).join(', ');return`<tr><td>${E(r[0])}</td><td>${pb(LN(id),'s-'+ks.get(r),r[1])}${s?`<small>${E(s)}</small>`:''}</td>${C.map(([,j])=>`<td>${r[5+j]==null?'':E(pm(gub(f,r)[j],r[5+j]))}</td>`).join('')}</tr>`}).join('')}</tbody></table></div>`};
+  return`<div class="${B.length?'two':''}"><div>${A.map(tb).join('')}</div>${B.length?`<div>${B.map(tb).join('')}</div>`:''}</div>${tsrc(f,t)}`}
+// Vem en profiladress (p-liga-nyckel) pekar på. Lag har förkortning som nyckel, personer sitt namn.
+function prof(v=view){const m=/^p-([a-z0-9]+)-(.+)$/.exec(v),l=m&&LN(m[1]),d=l&&D[l.id],k=m&&m[2];if(!d)return null;
+  if(l.p==='f1'){const i=d.drivers.findIndex(r=>slug(r[0])===k);if(i>=0)return{l,d,k,i,n:d.drivers[i][0],kind:'driver'};const j=d.teams.findIndex(r=>'stall-'+slug(r[0])===k);return j>=0?{l,d,k,i:j,n:d.teams[j][0],kind:'stall'}:null}
+  if(l.p==='r'){for(const t of d.tables){const i=t.rows.findIndex(r=>slug(r[0])===k);if(i>=0)return{l,d,k,t,i,n:t.rows[i][0],kind:'person'}}const g=d.games.find(g=>slug(g.h)===k||slug(g.w)===k);return g?{l,d,k,n:slug(g.h)===k?g.h:g.w,kind:'person'}:null}
+  if(k.startsWith('s-')){const e=plist(l.id).find(e=>'s-'+slug(e.n)===k);if(e){const t=tref(l.id,e.ab);if(t&&!TF[t[0]])tload(t[0]);return{l,d,k,n:e.n,e,x:inT(l.id,e.ab,e.n),xl:t?.[0],kind:'spelare'}}
+    if(!TI.have?.[l.id])return null;const f=TF[l.id];if(!f){tload(l.id);return{l,d,k,n:'Hämtar spelaren',kind:'vänta'}}const x=f.m.get(k.slice(2));if(!x)return null;const p=inP(l.id,x);return{l,d,k,n:p?p.n:x.n,e:p,x,xl:l.id,kind:p?'spelare':'trupp'}}
+  return d.nm[k]?{l,d,k,n:d.nm[k],r:d.rows.find(r=>r.ab===k),kind:'lag'}:null}
+function prep(l,d){
+  if(l.p==='f1'){d.games=[];return D.f1=d}
+  if(l.p==='r'){d.games=(d.bouts||[]).map(b=>{const t=new Date(b[0]);return{l,t,clock:true,k:day(t),h:b[1],w:b[2],win:+b[3]||0,txt:b[4],note:b[5],done:!!b[3],live:b[4]==='pågår'}}).sort((a,b)=>a.t-b.t);d.nm=null;return D[l.id]=d}
+  const nm={...(d.extra||{})},rows=[];
+  d.groups.forEach(g=>g.rows=g.rows.map((r,i)=>{
+    const o={ab:r[0],n:r[1],rank:i+1,g:g.name};d.cols.forEach((c,k)=>o[c]=r[k+2]);
+    const v=c=>o[c]||0;o.S=v('V')+v('O')+v('F')+v('ÖV')+v('ÖF');
+    if(l.p==='f')o.P=3*v('V')+v('O');if(l.p==='shl')o.P=3*v('V')+2*v('ÖV')+v('ÖF');if(l.p==='2')o.P=2*v('V')+v('O');if(l.p==='nhl')o.P=2*v('V')+v('ÖF');
+    if(l.p==='%')o.P=o.S?((v('V')+v('O')/2)/o.S).toFixed(3).replace('.',','):'–';
+    nm[o.ab]=o.n;rows.push(o);return o}));
+  d.rows=rows;d.nm=nm;
+  d.games=d.games.map(s=>{const[a,note]=s.split(' ; '),[t,h,w,sc,x]=a.split(' '),clock=t.includes('T'),at=clock?new Date(t):loc(t);
+    return{l,t:at,clock,k:day(at),dk:t.slice(0,10),h,w,sc:sc&&/^\d+-\d+$/.test(sc)?sc.split('-').map(Number):null,x,note,done:/^\d+-\d+$/.test(sc||'')}}).sort((a,b)=>a.t-b.t);
+  D[l.id]=d}
+
+let news=[],seen=[];try{seen=JSON.parse(localStorage.getItem('sporttavlan-sett')||'[]');if(!Array.isArray(seen))seen=[]}catch{}
+const LN=id=>L.find(l=>l.id===id),ago=d=>{const t=new Date(d),k=day(t),c=t.toLocaleTimeString('sv-SE',{hour:'2-digit',minute:'2-digit'});return(k===day(new Date())?'Idag':fmt(t,{day:'numeric',month:'long'}))+' '+c};
+const tn=t=>{const[i,b]=t.split(':');return D[i]?.nm?.[b]||''},art=id=>news.find(a=>a.id===id),isFav=a=>a.teams.some(t=>fav.includes(t));
+const kick=a=>`<span class="k">${E(LN(a.league)?.n||'')}</span>`,fg=a=>a.fig?`<div class="fg"><b>${E(a.fig[0])}</b><span>${E(a.fig[1])}</span></div>`:'';
+const heads=(as,n)=>as.slice(0,n).map(a=>`<button class="hl" data-art="${E(a.id)}">${E(a.title)}<small>${E(LN(a.league)?.n||'')}</small></button>`).join('');
+let ns='Alla';
+function front(){const ss=['Alla',...S.map(x=>x.n).filter(n=>news.some(a=>LN(a.league)?.s===n))],as=news.filter(a=>ns==='Alla'||LN(a.league)?.s===ns),f=as[0];
+  main.innerHTML=`<div class="hrow"><h2>Nyheter</h2><div class="seg" role="group" aria-label="Filtrera nyheter">${ss.map(n=>`<button data-ns="${E(n)}" aria-pressed="${n===ns}">${E(n)}</button>`).join('')}</div></div>${f?`<button class="art first" data-art="${E(f.id)}">${fg(f)}<div class="t">${kick(f)}<h2>${E(f.title)}</h2><p>${E(f.lead)}</p></div></button><div class="grid">${as.slice(1).map(a=>`<button class="art" data-art="${E(a.id)}">${fg(a)}${kick(a)}<h3>${E(a.title)}</h3><p>${E(a.lead)}</p></button>`).join('')}</div>`:'<p class="dim">Inga artiklar just nu.</p>'}`}
+function story(a){const rel=news.filter(x=>x!==a).sort((x,y)=>(LN(y.league)?.s===LN(a.league)?.s)-(LN(x.league)?.s===LN(a.league)?.s));const un=[...new Map(a.teams.map(t=>[tn(t),t])).entries()].filter(x=>x[0]);
+  main.innerHTML=`<article class="read"><button class="back" data-go="nyheter">Alla nyheter</button>${kick(a)}<h2>${E(a.title)}</h2><p class="ingress">${E(a.lead)}</p><p class="by">Skriven av Claude (AI) utifrån källorna nedan. ${E(ago(a.date))}</p>${fg(a)}<div class="bd">${a.body.map(p=>`<p>${E(p)}</p>`).join('')}</div>
+  <div class="tags">${un.map(([n,t])=>`<button data-fl="${E(t)}" aria-pressed="${fav.includes(t)}">${fav.includes(t)?'Följer':'Följ'} ${E(n)}</button>`).join('')}<button data-go="${E(a.league)}">Tabell: ${E(LN(a.league)?.n||'')}</button></div>
+  <p class="src">Källor: ${a.sources.filter(x=>/^https:\/\//.test(x[1])).map(x=>`<a href="${E(x[1])}" target="_blank" rel="noopener">${E(x[0])}</a>`).join(', ')}</p>
+  <section class="blk" style="margin-top:32px"><div class="bh"><h3>Läs mer</h3></div>${heads(rel,4)}</section></article>`}
+function notes(){const now=new Date(),o=[],dn=new Set();
+  fav.forEach(f=>{const[i,b]=String(f).split(':'),d=D[i];d?.games?.forEach(g=>{if(g.h!==b&&g.w!==b)return;const id=i+g.t.getTime()+g.h+(g.done?'r':'k'),h=(now-g.t)/36e5;if(dn.has(id))return;
+    if(g.done&&h<96){dn.add(id);o.push({id,f:1,t:+g.t,ti:`${nm(g,g.h)} ${g.sc?g.sc.join('–'):'–'} ${nm(g,g.w)}`,s:`Resultat, ${g.l.n}, ${long(g.k).toLowerCase()}`,go:i,tm:b})}
+    else if(!g.done&&h<0&&h>-30){dn.add(id);o.push({id,f:1,t:+now,ti:`${nm(g,g.h)} – ${nm(g,g.w)}`,s:`Snart match, ${long(g.k).toLowerCase()} ${tm(g)}`,go:i,tm:b})}})});
+  news.forEach(a=>{if((now-new Date(a.date))/36e5<72)o.push({id:'a'+a.id,f:isFav(a),t:+new Date(a.date),ti:a.title,s:(isFav(a)?'Artikel om lag du följer, ':'Ny artikel, ')+(LN(a.league)?.n||''),art:a.id})});
+  return o.sort((a,b)=>!!b.f-!!a.f||b.t-a.t).slice(0,24)}
+function bell(){const n=notes().filter(x=>!seen.includes(x.id)).length,open=!$('panel').hidden;$('bell').innerHTML='Notiser'+(n&&!open?`<b>${n}</b>`:'');$('bell').setAttribute('aria-label',n?`Notiser, ${n} nya`:'Notiser');$('bell').setAttribute('aria-expanded',open)}
+function toggle(v){const p=$('panel');p.hidden=!v;if(v){const o=notes();p.innerHTML=`<div class="in"><h3 style="margin-bottom:6px">Notiser</h3>${fav.length?'':'<p class="dim" style="margin-bottom:8px">Följ ett lag så får du dess resultat och kommande matcher här.</p>'}<div class="cols">${o.map(x=>`<button class="ld${seen.includes(x.id)?'':' new'}" ${x.art?`data-art="${E(x.art)}"`:`data-go="${E(x.go)}" data-team="${E(x.tm)}"`}><span class="c">${E(x.ti)}</span><small style="grid-column:1/-1">${E(x.s)}</small></button>`).join('')||'<p class="dim">Inget nytt just nu.</p>'}</div></div>`;
+    seen=[...new Set([...seen,...o.map(x=>x.id)])].slice(-400);try{localStorage.setItem('sporttavlan-sett',JSON.stringify(seen))}catch{}}bell()}
+const tm=g=>g.clock?g.t.toLocaleTimeString('sv-SE',{hour:'2-digit',minute:'2-digit'}):'';
+const gk=(g,x)=>g.l.p==='r'?slug(x):x;
+const nm=(g,x)=>D[g.l.id].nm?.[x]??x;
+function match(g){const c=g.sc,late=!g.done&&!g.live&&(g.clock?g.t<new Date():g.k<day(new Date())),a=g.win===1||c&&c[0]>c[1],b=g.win===2||c&&c[1]>c[0];
+  return `<div class="m"><time>${tm(g)}</time>${pb(g.l,gk(g,g.h),nm(g,g.h),'c h'+(a?' w':''))}${g.l.p==='r'?'<span class="s">':`<button class="s${g.live?' lv':''}" data-m="${E(mid(g))}" aria-label="Visa matchen ${E(nm(g,g.h))} mot ${E(nm(g,g.w))}">`}${c?c[0]+'–'+c[1]:g.live?'<small>pågår</small>':g.txt?E(g.txt):'–'}${g.live&&c?`<small>${E(g.ur||'pågår')}</small>`:g.x?'<small>förlängning</small>':late?'<small>ej inlagt</small>':''}${g.l.p==='r'?'</span>':'</button>'}${pb(g.l,gk(g,g.w),nm(g,g.w),'c'+(b?' w':''))}${g.note?`<span class="nt">${E(g.note)}</span>`:''}${g.live&&shot(g)?`<span class="nt">Skott på mål ${E(shot(g)[1])}–${E(shot(g)[2])}</span>`:''}</div>`}
+// Spelare i en händelse: hitta i truppen för rätt stavning och länk
+const nrm=s=>bs(String(s).replace(/ø/gi,'o').replace(/æ/gi,'ae').replace(/ı/g,'i')).split('-');
+const who=(g,w,n)=>{const ab=w==='h'?g.h:g.w,t=tref(g.l.id,ab),a=nrm(n),c=t&&TF[t[0]]?[...TF[t[0]].m.values()].filter(x=>{if(x.ab!==t[1])return 0;const b=nrm(x.n);return a.at(-1)===b.at(-1)&&a[0][0]===b[0][0]||(a.length===1||b.length===1)&&(a[0]===b[0]||a.at(-1)===b.at(-1))}):[],x=inT(g.l.id,ab,n)||(c.length===1?c[0]:null);return x?pb(LN(t[0]),'s-'+x.k,x.n):`<span class="c">${E(n)}</span>`};
+const bars=(n,a,b)=>{const f=x=>{const m=/^(\d+):(\d\d)$/.exec(x);return m?+m[1]+m[2]/60:flt(x)},p=f(a),q=f(b);return`<div class="vs"><div><b>${E(num2(a))}</b><span>${E(n)}</span><b>${E(num2(b))}</b></div><p aria-hidden="true">${p+q?`<i style="flex:${p}"></i><i style="flex:${q}"></i>`:'<i style="flex:1;background:var(--line)"></i>'}</p></div>`};
+const num2=x=>typeof x==='number'?x.toLocaleString('sv-SE'):x;
+const frm=(l,k,b)=>D[l.id].games.filter(x=>x.done&&x.sc&&(x.h===k||x.w===k)&&x.t<b).slice(-5).map(x=>{const[a,c]=x.h===k?x.sc:[x.sc[1],x.sc[0]];return a>c?['V','up']:a<c?['F','down']:['O','dim']});
+function mpage(g){const{l,m}=g,d=D[l.id],H=d.rows.find(r=>r.ab===g.h),B=d.rows.find(r=>r.ab===g.w),hn=nm(g,g.h),bn=nm(g,g.w),now=new Date();let L1='',L2='';
+  [g.h,g.w].forEach(k=>{const t=tref(l.id,k);if(t&&!TF[t[0]])tload(t[0])});
+  const pl=r=>r?`<small>${ord(r.rank)}${r.g?' i '+E(r.g):''}, ${r.P}${unit(l)}</small>`:'',tn=`<div class="tn"><span>${E(hn)}</span><span>${E(bn)}</span></div>`;
+  const st=g.live?`Pågår${g.ur?', '+g.ur:''}. Läget kl ${new Date(m?.at||now).toLocaleTimeString('sv-SE',{hour:'2-digit',minute:'2-digit'})}.`:g.done?(g.x?'Slut efter förlängning':'Slut'):g.clock&&g.t<now||!g.clock&&g.k<day(now)?'Resultatet är inte inlagt ännu':g.clock?'Matchen börjar '+tm(g):'Tiden är inte satt';
+  if(m?.s?.length)L1+=cell('Statistik',tn+m.s.map(x=>bars(...x)).join(''));
+  if(m?.h?.length){const ki={gult:'<i class="kt"></i>',rött:'<i class="kt ro"></i>'},go=m.h.filter(x=>x[5]),an=m.h.filter(x=>!x[5]),row=x=>`<div class="hd2"><span>${E(x[0])}</span><span>${ki[x[2]]||''}${x[3]?who(g,x[1],x[3]):''}<small>${E([x[2]==='mål'||ki[x[2]]?'':x[2][0].toUpperCase()+x[2].slice(1),x[4],x[1]==='h'?hn:bn].filter(Boolean).join(', ').replace(/^./,y=>y.toUpperCase()))}</small></span><b>${E((x[5]||'').replace('-','–'))}</b></div>`;
+    if(go.length)L1+=cell(l.s==='Amerikansk fotboll'?'Poäng i matchen':'Mål',go.map(row).join(''));if(an.length)L2+=cell('Kort och byten',an.map(row).join(''))}
+  if(m?.b?.length)L1+=cell('Bäst i matchen',m.b.map(x=>`<div class="hd2" style="grid-template-columns:minmax(0,1fr)"><span style="font-size:inherit;color:inherit">${who(g,x[0],x[1])}<small>${E(x[2])}, ${E(x[0]==='h'?hn:bn)}</small></span></div>`).join(''));
+  if(m?.per?.length>1){const pn=/Ishockey|Innebandy/.test(l.s)?'P':/Basket|Amerikansk/.test(l.s)?'Q':'';L1+=cell(pn==='P'?'Perioder':l.s==='Baseboll'?'Innings':'Delresultat',`<div class="scroll"><table><thead><tr><th></th><th>Lag</th>${m.per.map((_,i)=>`<th>${pn&&i>(pn==='P'?2:3)?'ÖT':pn+(i+1)}</th>`).join('')}<th>Totalt</th></tr></thead><tbody>${[[hn,0],[bn,1]].map(([n,i])=>`<tr><td></td><td><b class="c" style="font-size:18px">${E(n)}</b></td>${m.per.map(p=>`<td>${E(p[i])}</td>`).join('')}<td>${E(g.sc?.[i]??'')}</td></tr>`).join('')}</tbody></table></div>`)}
+  if((g.done||g.live)&&!m?.s?.length)L1+=`<p class="lead">Matchstatistik finns inte inlagd för den här matchen.</p>`;
+  if(m?.s?.length)L1+=`<p class="dim" style="font-size:14px;margin-bottom:24px">Matchstatistik från Sportradar${g.live?'. Sidan uppdateras ungefär varje halvtimme under matchen':''}.</p>`;
+  let J='';if(H&&B){const pc=l.p==='%',a=(r,x)=>r.S?Math.round(r[x]/r.S*10)/10:0;J=tn+[[pc?'Vinstprocent':'Poäng',H.P,B.P],['Vinster',(H.V||0)+(H['ÖV']||0),(B.V||0)+(B['ÖV']||0)],['Spelade matcher',H.S,B.S],H.GM!=null&&['Gjorda mål per match',a(H,'GM'),a(B,'GM')],H.GM!=null&&['Insläppta mål per match',a(H,'IM'),a(B,'IM')],H.GP!=null&&['Gjorda poäng per match',a(H,'GP'),a(B,'GP')],H.GP!=null&&['Insläppta poäng per match',a(H,'IP'),a(B,'IP')]].filter(Boolean).map(x=>bars(...x)).join('')}
+  if(J){const c=cell('Lagen i tabellen',J);m?.s?.length?L2=c+L2:L1+=c}
+  const F=[[g.h,hn],[g.w,bn]].map(([k,n])=>[k,n,frm(l,k,g.t)]);if(F.some(x=>x[2].length))L2=cell('Form före matchen',F.filter(x=>x[2].length).map(([k,n,f])=>`<p style="margin-top:12px;font-weight:700">${E(n)}</p><div class="fm" style="margin-top:4px">${f.map(x=>`<i style="--z:var(--${x[1]})">${x[0]}</i>`).join('')}</div>`).join('')+'<p class="dim" style="margin-top:8px;font-size:14px">Nyast till höger. Bara matcher som finns på sidan räknas.</p>')+L2;
+  const A=L.filter(x=>x.s===l.s&&D[x.id]?.nm&&x.p!=='r'&&x.p!=='f1').flatMap(x=>D[x.id].games.filter(y=>y!==g&&[nm(y,y.h),nm(y,y.w)].sort().join()===[hn,bn].sort().join())).sort((a,b)=>b.t-a.t);
+  L2+=A.length?cell('Andra möten mellan lagen',byDay(A)):'';
+  const T=[[g.h,hn],[g.w,bn]].map(([k,n])=>{const t=tref(l.id,k),f=t&&TF[t[0]],rs=f?.teams?.[t[1]]?.r;if(!rs)return'';for(const c of ['Poäng','Poäng/match','Mål','Homeruns']){const v=r=>{const G=gub(f,r),j=G?G.indexOf(c):-1;return j<0||r[2]===0&&c!=='Poäng/match'?0:+r[5+j]||0},a=[...rs].sort((x,y)=>v(y)-v(x)).filter(v).slice(0,3);if(a.length)return`<p style="margin-top:12px;font-weight:700">${E(n)}</p>`+a.map(r=>`<button class="ld" data-p="${t[0]}-s-${[...f.m.values()].find(y=>y.r===r).k}"><span class="c">${E(r[1])}</span><span class="v c">${E(pm(c,v(r)))}</span><small>${E(c.replace('/',' per ').toLowerCase())} den här säsongen</small></button>`).join('')}return''}).join('');
+  if(T)L2+=cell('Spelare att hålla koll på',T);
+  main.innerHTML=`<button class="back" data-go="${l.id}">Till ${E(l.n)}</button><div class="mh"><span>${E(l.n)}${g.note?', '+E(g.note):''}, ${E(long(g.k).replace(/^(Idag|Igår|Imorgon)/,x=>x.toLowerCase()))}${g.clock?' '+tm(g):''}</span><h2 class="r" tabindex="-1"><div>${pb(l,g.h,hn)}${pl(H)}</div><b>${g.sc?g.sc.join('–'):'–'}</b><div>${pb(l,g.w,bn)}${pl(B)}</div></h2><p>${E(st)}</p></div><div class="${L2?'two lg':''}"><div>${L1||(L2?'<p class="lead">Mer om matchen kommer när den har spelats.</p>':'')}</div>${L2?`<div>${L2}</div>`:''}</div>`;foot(d)}
+
+// Matchsidor: data/matcher.json har statistik per match, nyckeln är liga:HEMMA-BORTA:datum som i ligafilen
+const mid=g=>`m-${g.l.id}-${g.h}-${g.w}-${g.dk}`,games=()=>L.flatMap(l=>l.p==='r'||l.p==='f1'?[]:D[l.id]?.games||[]),mgame=v=>v.startsWith('m-')&&games().find(g=>mid(g)===v)||null;
+function live(){const now=new Date();games().forEach(g=>{const m=MT[`${g.l.id}:${g.h}-${g.w}:${g.dk}`];if(!m)return;g.m=m;if(g.done)return;
+  if(m.st==='slut'&&m.r){g.sc=m.r;g.done=true;g.x=m.x}else if(m.r&&(now-new Date(m.at))/36e5<3){g.sc=m.r;g.live=true;g.ur=m.st==='paus'?'paus':m.ur}})}
+const shot=g=>g.m?.s?.find(x=>/^Skott på mål/.test(x[0]));
+const byDay=a=>{let k='';return a.map(g=>(g.k!==k?(k=g.k,`<div class="dt">${E(long(k))}</div>`):'')+match(g)).join('')};
+const cur=()=>S.find(x=>x.id===view);
+const unit=l=>l.p==='%'||l.id==='golf'?'':' p';
+
+function overview(){const sp=cur(),LL=sp?sp.l:LO,A=LL.flatMap(l=>D[l.id]?.games||[]);
+  const now=new Date(),ks=[];for(let i=-4;i<=6;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);ks.push(day(d))}
+  const cnt=k=>A.filter(g=>g.k===k).length,t=day(now);
+  if(!sel||!ks.includes(sel))sel=cnt(t)?t:ks.slice(4).find(cnt)||ks.slice(0,4).reverse().find(cnt)||t;
+  const gs=A.filter(g=>g.k===sel&&(st==='alla'||(st==='klara')===g.done));
+  const blocks=LL.map(l=>{const x=gs.filter(g=>g.l===l);return x.length?`<section class="blk"><div class="bh"><h3>${l.n}${sp||l.s===l.n?'':`<small>${l.s}</small>`}</h3><button data-go="${l.id}">${l.p==='r'?'Visa alla':'Tabell'}</button></div>${x.map(match).join('')}</section>`:''}).join('');
+  const leads=LL.filter(l=>sp||l.top).map(l=>{const d=D[l.id];if(!d)return'';
+    if(l.p==='r')return d.tables.map(t=>`<button class="ld" data-p="${l.id}-${slug(t.rows[0][0])}"><span class="c">${E(t.rows[0][0])}</span><span class="v c">${num(t.rows[0].at(-1))}${unit(l)}</span><small>${E(l.n===t.name?l.n:l.n+', '+t.name)}</small></button>`).join('');
+    if(l.p==='f1')return`<button class="ld" data-p="f1-${slug(d.drivers[0][0])}"><span class="c">${E(d.drivers[0][0])}</span><span class="v c">${+d.drivers[0][2]} p</span><small>Formel 1, världsmästare 2026</small></button>`;
+    const tp=d.toplist&&d.rows.find(r=>r.ab===d.toplist.teams[0]);if(tp)return`<button class="ld" data-p="${l.id}-${E(tp.ab)}"><span class="c">${E(tp.n)}</span><span class="v c">${tp.V}–${tp.F}</span><small>${l.s}, ${l.n.toLowerCase()}, ${E(d.toplist.short)}</small></button>`;
+    const r=[...d.rows].sort((a,b)=>l.p==='%'?parseFloat(String(b.P).replace(',','.'))-parseFloat(String(a.P).replace(',','.')):b.P-a.P||a.rank-b.rank);
+    const o=r[0],gap=l.p==='%'?'':o.P-r[1].P;
+    return`<button class="ld" data-p="${l.id}-${E(o.ab)}"><span class="c">${E(o.n)}</span><span class="v c">${o.P}${unit(l)}</span><small>${l.n}${gap===''?`, ${o.V}–${o.F}`:gap?`, ${gap} p före ${E(r[1].n)}`:`, samma poäng som ${E(r[1].n)}`}</small></button>`}).join('');
+  const lv=A.filter(g=>g.live&&g.l.p!=='r');
+  main.innerHTML=`${lv.length?`<section class="blk"><div class="bh"><h3>Pågår nu</h3></div>${lv.map(match).join('')}</section>`:''}<div class="days" role="group" aria-label="Välj dag">${ks.map(k=>`<button data-day="${k}" aria-pressed="${k===sel}"><small>${k===t?'Idag':fmt(loc(k),{weekday:'short'})}</small><b>${fmt(loc(k),{day:'numeric',month:'numeric'})}</b><small>${cnt(k)||'inga'} ${cnt(k)===1?'match':'matcher'}</small></button>`).join('')}</div>
+  <div class="two"><div><div class="hrow"><h2 class="hd">${E(long(sel).replace(/^./,c=>c.toUpperCase()))}</h2><div class="seg" role="group" aria-label="Filtrera matcher">${[['alla','Alla'],['kommande','Kommande'],['klara','Avslutade']].map(([k,n])=>`<button data-st="${k}" aria-pressed="${st===k}">${n}</button>`).join('')}</div></div>${blocks||`<p class="dim">${cnt(sel)?'Inga matcher med det filtret den här dagen.':'Inga matcher inlagda den här dagen. Välj en annan dag eller en liga ovanför.'}</p>`}</div>
+  <div>${sp?'':mine()+stars()}${(x=>x.length?`<section class="blk"><div class="bh"><h3>Nyheter</h3><button data-go="nyheter">Visa alla</button></div>${heads(x,4)}</section>`:'')(news.filter(a=>!sp||LN(a.league)?.s===sp.n))}${leads?`<section class="blk"><div class="bh"><h3>I topp just nu</h3></div>${leads}</section>`:''}</div></div>`;
+  const b=main.querySelector('.days [aria-pressed=true]'),w=b.parentNode;w.scrollLeft=b.offsetLeft-w.offsetLeft-w.clientWidth/2+b.offsetWidth/2}
+
+function mine(){const now=new Date();const x=fav.map(f=>{const[id,ab]=String(f).split(':'),l=L.find(l=>l.id===id),d=D[id];const o=d?.rows?.find(r=>r.ab===ab);if(!o)return'';
+    const nx=d.games.find(g=>!g.sc&&g.t>now&&(g.h===ab||g.w===ab));
+    return`<button class="ld" data-go="${l.id}" data-team="${E(ab)}"><span class="c">${E(o.n)}</span><span class="v c">${o.rank}:a</span><small>${nx?`${fmt(nx.t,{weekday:'short',day:'numeric',month:'short'})} ${tm(nx)}, ${E(d.nm[nx.h===ab?nx.w:nx.h])} ${nx.h===ab?'hemma':'borta'}`:l.n+', ingen kommande match inlagd'}</small></button>`.replace(/>(\d+):a</,(m,n)=>'>'+n+(/(^|[^1])[12]$/.test(n)?':a':':e')+'<')}).join('');
+  return`<section class="blk"><div class="bh"><h3>Dina lag</h3></div>${x||'<p class="dim" style="padding-top:8px">Öppna en liga, tryck på ett lag och välj Följ, så visas laget här.</p>'}</section>`}
+
+// Följda spelare sparas som liga|profilnyckel|lag|namn
+function stars(){const now=new Date(),x=fp.map(f=>{const[id,k,ab,n]=String(f).split('|'),l=LN(id),d=D[id];if(!d||!n)return'';let v='',s='';
+    if(l.p==='f1'){const i=d.drivers.findIndex(r=>slug(r[0])===k);if(i<0)return'';v=ord(i+1);s=`Formel 1, ${d.drivers[i][2]} poäng`}
+    else if(l.p==='r'){for(const t of d.tables){const i=t.rows.findIndex(r=>slug(r[0])===k);if(i>=0){v=ord(i+1);s=l.n+', '+t.rows[i].slice(1).map((x,j)=>num(x)+' '+t.cols[j].toLowerCase()).join(', ');break}}s=s||l.n}
+    else{const e=plist(id).find(e=>'s-'+slug(e.n)===k),tr=tref(id,ab);if(tr&&!TF[tr[0]])tload(tr[0]);const r=inT(id,ab,n)?.r,f2=tr&&TF[tr[0]],G=r&&f2?gub(f2,r):[];
+      const a=G.map((c,j)=>[c,r[5+j]]).filter(y=>y[1]!=null),big=a.find(y=>/^Poäng|^Mål$|yard$|Strikeouts|Homeruns/.test(y[0]))||(e?[e.st[0].t.cols[e.st[0].t.by],e.st[0].r[2+e.st[0].t.by]]:a[0]);
+      const b=a.length?a:e?e.st[0].t.cols.map((c,j)=>[c,e.st[0].r[2+j]]):[];v=big?pm(big[0],big[1]):'';s=tnm(l,ab)+(b.length?': '+b.map(([c,y])=>`${pm(c,y)} ${/^(ERA|Pass.*TD)$/.test(c)?c:c.toLowerCase().replace('/',' per ')}`).join(', '):'');
+      const g=d.games.find(g=>!g.done&&(g.live||g.t>now)&&(g.h===ab||g.w===ab));if(g)s+=g.live?`. Spelar nu mot ${nm(g,g.h===ab?g.w:g.h)}`:`. Nästa match ${fmt(g.t,{weekday:'short',day:'numeric',month:'short'})}`}
+    return`<button class="ld" data-p="${E(id+'-'+k)}"><span class="c">${E(n)}</span><span class="v c">${E(v)}</span><small>${E(s)}</small></button>`}).join('');
+  return`<section class="blk"><div class="bh"><h3>Dina spelare</h3></div>${x||'<p class="dim" style="padding-top:8px">Öppna en spelares profil och tryck på Följ spelaren, så visas siffrorna här.</p>'}</section>`}
+function league(l){const d=D[l.id];
+  if(!d){main.innerHTML=`<h2>${l.n}</h2><p class="lead">Det gick inte att läsa in ligan. Ladda om sidan och försök igen.</p>`;return}
+  if(l.p==='f1')return f1(d);if(l.p==='r')return ranks(l,d);
+  if(lt==='spelare'&&PL[l.id])return players(l,d);
+  const C=['S',...d.cols],pl=l.p==='%'?'%':'P',T={S:'Spelade',V:'Vinster',O:'Oavgjorda',F:'Förluster','ÖV':'Vinster efter förlängning','ÖF':'Förluster efter förlängning',GM:'Gjorda mål',IM:'Insläppta mål',GP:'Gjorda poäng',IP:'Insläppta poäng',P:'Poäng',KV:'Vinster i konferensen',KF:'Förluster i konferensen','%':'Vinstprocent'};
+  const zn=r=>l.z.find(z=>r.rank>=z.a&&r.rank<=z.b);
+  const tb=d.groups.map(g=>`${g.name?`<h3 class="cap">${E(g.name)}</h3>`:''}<div class="scroll"><table><thead><tr><th>#</th><th>Lag</th>${[...C,pl].map(c=>`<th title="${T[c]}">${c}</th>`).join('')}</tr></thead><tbody>${g.rows.map(r=>{const z=zn(r);return`<tr${z?` data-z style="--z:var(--${z.c})"`:''}><td>${r.rank}</td><td>${pb(l,r.ab,r.n)}</td>${C.map(c=>`<td>${+r[c]}</td>`).join('')}<td>${r.P}</td></tr>`}).join('')}</tbody></table></div>`).join('');
+  const tl=d.toplist?`<h3 class="cap">${E(d.toplist.name)}</h3><div class="scroll"><table><thead><tr><th>#</th><th>Lag</th><th title="Vinster och förluster">V–F</th></tr></thead><tbody>${d.toplist.teams.map((a,i)=>{const r=d.rows.find(r=>r.ab===a);return`<tr><td>${i+1}</td><td>${pb(l,a,d.nm[a]||a)}</td><td>${r?+r.V+'–'+ +r.F:'–'}</td></tr>`}).join('')}</tbody></table></div>`:'';
+  const key=[...l.z.map(z=>`<span style="--z:var(--${z.c})"><i></i>${z.t}</span>`)].join('');
+  const gs=d.games,res=gs.filter(g=>g.done).reverse(),nxt=gs.filter(g=>!g.done);
+  main.innerHTML=`${lhead(l,d)}
+  <div class="two lg"><div>${tl}${tb}${key?`<p class="key">${key}</p>`:''}<p class="key">${[...C,pl].map(c=>`<span>${c} = ${T[c].toLowerCase()}</span>`).join('')}</p></div>
+  <div>
+  <section class="blk"><div class="bh"><h3>Kommande matcher</h3></div>${nxt.length?byDay(nxt):'<p class="dim" style="padding-top:8px">Inga kommande matcher inlagda.</p>'}</section>
+  <section class="blk"><div class="bh"><h3>Senaste resultat</h3></div>${res.length?byDay(res):`<p class="dim" style="padding-top:8px">Inga matchresultat inlagda för den här ligan, bara tabellen.</p>`}</section>${(x=>x.length?`<section class="blk"><div class="bh"><h3>Nyheter</h3></div>${heads(x,3)}</section>`:'')(news.filter(a=>a.league===l.id))}</div></div>`;foot(d)}
+
+const upd=d=>`<p class="dim" style="margin-top:6px;font-size:14px">Uppdaterad ${E(ago(d.updated).replace('Idag','idag'))}</p>`;
+const num=x=>typeof x==='number'?x.toLocaleString('sv-SE',Number.isInteger(x)?{}:{minimumFractionDigits:2}):E(x);
+const span=r=>{const a=loc(r[0]),b=loc(r[1]),m={day:'numeric',month:'short'};return a.getMonth()===b.getMonth()?a.getDate()+'–'+fmt(b,m):fmt(a,m)+'–'+fmt(b,m)};
+function ranks(l,d){const up=d.games.filter(g=>!g.done),ok=d.games.filter(g=>g.done).reverse();
+  const sec=(n,h)=>`<section class="blk"><div class="bh"><h3>${E(n)}</h3></div>${h}</section>`;
+  const tb=d.tables.map(t=>`<h3 class="cap">${E(t.name)}</h3><div class="scroll"><table><thead><tr><th>#</th><th>${E(t.who)}</th>${t.cols.map(c=>`<th>${E(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r,i)=>`<tr><td>${i+1}</td><td>${pb(l,slug(r[0]),r[0])}</td>${r.slice(1).map(x=>`<td>${num(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+  const ga=(up.length?sec('Kommande och pågående',byDay(up)):'')+(ok.length?sec('Senaste resultat',byDay(ok)):'');
+  const ev=(d.events||[]).map(e=>sec(e.name,e.rows.map(r=>`<div class="ev"><span class="n">${span(r)}</span><span><span class="c">${E(r[2])}</span> <span class="dim">${E(r[3])}</span></span><b>${E(r[4])}</b></div>`).join(''))).join('');
+  const a=tb.length?tb[0]:up.length?sec('Kommande och pågående',byDay(up)):'',b=tb.length?tb.slice(1).join('')+(tb.length>1&&ga?'<div style="height:24px"></div>':'')+ga+ev:ok.length?sec('Senaste resultat',byDay(ok)):'';
+  main.innerHTML=`<div class="hd"><h2>${l.n}</h2>${d.note?`<p class="lead" style="margin-bottom:0">${E(d.note)}</p>`:''}${upd(d)}</div><div class="${b?'two lg':''}"${b?'':' style="max-width:720px"'}><div>${a}</div>${b?`<div>${b}</div>`:''}</div>`;foot(d)}
+
+function f1(d){const mx=d.teams[0][1]||1,t=day(new Date()),rs=d.races.filter(r=>r[1]>=t);
+  main.innerHTML=`<div class="hd"><h2>Formel 1</h2><p class="lead" style="margin-bottom:0">${E(d.note)}</p>${upd(d)}</div><div class="two lg"><div>
+  <h3 class="cap">Förare</h3><div class="scroll"><table><thead><tr><th>#</th><th>Förare</th><th style="text-align:left">Stall</th><th>P</th></tr></thead><tbody>${d.drivers.map((r,i)=>`<tr><td>${i+1}</td><td>${pb(LN('f1'),slug(r[0]),r[0])}</td><td style="text-align:left">${E(r[1])}</td><td>${+r[2]}</td></tr>`).join('')}</tbody></table></div></div>
+  <div><section class="blk"><div class="bh"><h3>Konstruktörer</h3></div><div style="padding-top:8px">${d.teams.map(r=>`<div class="bar">${pb(LN('f1'),'stall-'+slug(r[0]),r[0])}<span><i style="width:${100*r[1]/mx}%"></i></span><b>${+r[1]}</b></div>`).join('')}</div></section>
+  <section class="blk"><div class="bh"><h3>${E(d.last.name)}</h3><span class="dim n">${fmt(loc(d.last.date),{day:'numeric',month:'long'})}</span></div><ol style="margin:8px 0 0;padding-left:28px;columns:2">${d.last.top.map(x=>`<li>${d.drivers.some(r=>r[0]===x)?pb(LN('f1'),slug(x),x):E(x)}</li>`).join('')}</ol></section>
+  <section class="blk"><div class="bh"><h3>Kommande lopp</h3></div>${rs.map(r=>`<div class="ev"><span class="n">${span(r)}</span><span><span class="c">${E(r[2])}</span> <span class="dim">${r[3]!==r[2]?E(r[3]):''}</span></span><span class="dim">${r[4]?'Sprint':''}</span></div>`).join('')}</section></div></div>`;foot(d)}
+
+const tls=a=>`<div class="tls">${a.filter(Boolean).map(([v,n])=>`<div><b${String(v).length>9?' style="font-size:20px;line-height:30px"':''}>${E(v)}</b><span>${E(n)}</span></div>`).join('')}</div>`;
+const cell=(n,h)=>`<section class="blk"><div class="bh"><h3>${E(n)}</h3></div>${h}</section>`;
+const cols=(v,i)=>{const mx=Math.max(...v)||1;return`<div class="cm" aria-hidden="true">${v.map((x,j)=>`<i class="${j===i?'on':''}" style="height:${Math.max(2,100*x/mx)}%"></i>`).join('')}</div>`};
+const dec=x=>x.toLocaleString('sv-SE',{maximumFractionDigits:2});
+const f1s=n=>{const p=PF.f1?.pos?.[n];if(!p)return null;const x=p.map(Number).filter(Boolean);return{p,win:x.filter(a=>a===1).length,pod:x.filter(a=>a<4).length,ten:x.filter(a=>a<11).length,best:x.length?Math.min(...x):0,avg:x.length?x.reduce((a,b)=>a+b,0)/x.length:0,ret:p.filter(a=>a==='Ret').length}};
+const mates=(l,a)=>a.map(q=>{const{t,r,rank}=q.st[0];return`<button class="ld" data-p="${l.id}-s-${slug(q.n)}"><span class="c">${E(q.n)}</span><span class="v c">${E(pn2(r[2+t.by]))}</span><small>${E(t.name.replace(/ 20\d\d$/,''))}, ${ord(rank)}</small></button>`}).join('');
+// Nummer, position och ålder ur truppen
+const ptl=o=>{const f=TF[o.xl],r=o.x?.r;if(!r)return[];const p=pos(o.xl,f,r);return[nr(r)&&[r[0],'tröjnummer'],p&&[p[0].toUpperCase()+p.slice(1),'position'],r[4]&&[r[4],'år']].filter(Boolean)};
+function profile(o){const{l,d,k,n}=o;let big='',sub=l.n,L1='',L2='',act='',L3='',tab='';
+  if(o.kind==='vänta'){main.innerHTML=`<button class="back" data-go="${l.id}">Till ${E(l.n)}</button><div class="ph"><div><span>${E(l.n)}</span><h2 tabindex="-1">Hämtar spelaren</h2></div></div>`;return foot(d)}
+  if(o.kind==='driver'){const r=d.drivers[o.i],s=f1s(n),ld=d.drivers[0],yr=PF.f1?.season,mates=d.drivers.filter(x=>x[1]===r[1]);
+    big=ord(o.i+1);sub=`Formel 1, ${r[1]}`;act=`<button data-p="f1-stall-${slug(r[1])}">${E(r[1])}</button>`;
+    L1=tls([[+r[2],'poäng'],s&&[s.win,s.win===1?'seger':'segrar'],s&&[s.pod,s.pod===1?'pallplats':'pallplatser'],s&&[s.ten,'lopp bland de tio'],s&&s.best&&[ord(s.best),'bästa placering'],s&&s.best&&[dec(s.avg),'i snitt i mål'],s&&[s.ret,s.ret===1?'brutet lopp':'brutna lopp'],o.i?[ld[2]-r[2],'poäng bakom '+ld[0]]:[r[2]-d.drivers[1][2],'poäng före tvåan']])
+      +(s?cell('Lopp för lopp '+yr,`<div class="rc">${s.p.map((x,j)=>`<div class="${x==='1'?'w':+x&&+x<4?'p':+x?'':'o'}"><b>${x==='Ret'?'Bröt':x==='DNS'||x==='WD'?'Ej start':x==='NC'?'Oplac.':x==='–'?'–':E(x)}</b>${E(PF.f1.rounds[j])}</div>`).join('')}</div><p class="key">Placering i huvudloppet. Gult är seger, blått är pallplats. Sprintpoäng ingår i totalen men sprintloppen visas inte. Källa: ${E(PF.f1.source)}.</p>`):'');
+    L2=cell('VM-poäng jämfört med alla förare',cols(d.drivers.map(x=>x[2]),o.i))+(mates.length>1?cell('Inom stallet',mates.map(x=>`<button class="ld" data-p="f1-${slug(x[0])}"><span class="c">${E(x[0])}</span><span class="v c">${x[2]} p</span><small>${ord(d.drivers.indexOf(x)+1)} i VM</small></button>`).join('')):'')}
+  else if(o.kind==='stall'){const r=d.teams[o.i],ds=d.drivers.filter(x=>x[1]===n),s=ds.map(x=>f1s(x[0])).filter(Boolean),sum=q=>s.reduce((a,b)=>a+b[q],0);
+    big=ord(o.i+1);sub='Formel 1, stall';
+    L1=tls([[+r[1],'poäng'],s.length&&[sum('win'),'segrar'],s.length&&[sum('pod'),'pallplatser'],o.i?[d.teams[0][1]-r[1],'poäng bakom '+d.teams[0][0]]:[r[1]-d.teams[1][1],'poäng före tvåan']])
+      +cell('Förare',ds.map(x=>`<button class="ld" data-p="f1-${slug(x[0])}"><span class="c">${E(x[0])}</span><span class="v c">${x[2]} p</span><small>${ord(d.drivers.indexOf(x)+1)} i VM</small></button>`).join('')+'<p class="key">Förarens poäng gäller hela säsongen, även lopp för ett annat stall.</p>');
+    L2=cell('Poäng jämfört med alla stall',cols(d.teams.map(x=>x[1]),o.i))}
+  else if(o.kind==='spelare'){const e=o.e,s0=e.st.reduce((a,b)=>b.rank<a.rank?b:a),tm1=D[l.id].nm[e.ab]?e.ab:null,seen=new Set(),ts=[];
+    big=ord(s0.rank);sub=`${l.n}, ${tnm(l,e.ab)}`;if(tm1)act=`<button data-p="${l.id}-${E(tm1)}">${E(tnm(l,tm1))}</button>`;
+    if(tm1)L.filter(x=>x!==l&&x.s===l.s&&PL[x.id]).forEach(x=>{const q=plist(x.id).find(q=>q.n===n&&tnm(x,q.ab)===tnm(l,tm1));if(q)act+=`<button data-p="${x.id}-s-${slug(n)}">${E(x.n)}</button>`});
+    e.st.forEach(({t,r})=>t.cols.forEach((c,j)=>{const x=r[2+j];if(seen.has(c+x))return;seen.add(c+x);ts.push([pn2(x),(c==='ERA'?c:c.toLowerCase())+(/per match/.test(t.name)&&c!=='Matcher'?' per match':'')])}));
+    const gp=s0.t.cols.indexOf('Matcher'),pg=/per match/.test(s0.t.name);if(gp>=0&&!pg&&!s0.t.cols.includes('Snitt'))e.st.forEach(({t,r})=>{const g=t.cols.indexOf('Matcher'),c=t.cols[t.by];if(g>=0&&r[2+g])ts.push([dec(flt(r[2+t.by])/r[2+g]),c.toLowerCase()+' per match'])});
+    L1=tls([...ptl(o),...ts])+cell('Placering i ligan',e.st.map(({t,r,rank})=>`<div class="ld"><span class="c">${E(t.name)}</span><span class="v c">${ord(rank)}</span><small>${E(pn2(r[2+t.by]))} ${E(t.cols[t.by]==='ERA'?'ERA':t.cols[t.by].toLowerCase())}${t.asof?', till och med '+fmt(loc(t.asof),{day:'numeric',month:'long'}):''}</small></div>`).join(''));
+    const v=s0.t.rows.map(r=>flt(r[2+s0.t.by])),at=s0.t.rows.indexOf(s0.r),near=s0.t.rows.slice(Math.max(0,Math.min(at-2,v.length-5)),Math.max(5,at+3));
+    L2=cell(`${s0.t.cols[s0.t.by]} jämfört med topp ${v.length}`,cols(v,at))+cell('Runt spelaren i listan',`<table><tbody>${near.map(r=>`<tr class="${r===s0.r?'on':''}"><td>${plist(l.id).find(q=>q.n===r[0]).st.find(x=>x.t===s0.t).rank}</td><td>${r===s0.r?`<b class="c" style="font-size:18px">${E(r[0])}</b>`:pb(l,'s-'+slug(r[0]),r[0])}<small>${E(tnm(l,r[1]))}</small></td><td>${E(pn2(r[2+s0.t.by]))}</td></tr>`).join('')}</tbody></table>`);
+    if(tm1){const m8=plist(l.id).filter(q=>q.ab===tm1&&q!==e);if(m8.length)L2+=cell('Lagkamrater i topp',mates(l,m8));const gs=d.games.filter(g=>g.h===tm1||g.w===tm1),up=gs.filter(g=>!g.done).slice(0,4),dn=gs.filter(g=>g.done).slice(-4).reverse();if(up.length)L1+=cell('Lagets kommande matcher',byDay(up));if(dn.length)L1+=cell('Lagets senaste resultat',byDay(dn))}
+    L1+=`<p class="dim" style="font-size:14px">Spelarstatistik från ${E(PL[l.id].source)}, uppdaterad ${E(ago(PL[l.id].updated).replace('Idag','idag'))}.</p>`}
+  else if(o.kind==='trupp'){const f=TF[l.id],x=o.x,r=x.r,ab=x.ab,T=f.teams[ab],G=gub(f,r),ks=new Map([...f.m.values()].map(y=>[y.r,y.k])),v=c=>{const j=G.indexOf(c);return j<0?null:r[5+j]};
+    big=nr(r)?'#'+r[0]:'';sub=`${l.n}, ${tnm(l,ab)}`;if(d.nm[ab])act=`<button data-p="${l.id}-${E(ab)}">${E(tnm(l,ab))}</button>`;
+    const m=v('Matcher'),pt=[[v('Mål'),'mål per match'],[v('Poäng'),'poäng per match']].filter(y=>m&&y[0]).map(y=>[dec(y[0]/m),y[1]]);
+    L1=tls([...ptl(o),...G.map((c,j)=>r[5+j]!=null&&[pm(c,r[5+j]),/^ERA$|TD/.test(c)?c:c.replace('/',' per ').toLowerCase()]),...pt]);
+    if(!G.some((c,j)=>r[5+j]!=null))L1+='<p class="dim" style="margin-bottom:22px">Matchstatistik finns inte för spelaren ännu.</p>';
+    const gs=d.games.filter(g=>g.h===ab||g.w===ab),up=gs.filter(g=>!g.done).slice(0,5),dn=gs.filter(g=>g.done).slice(-5).reverse();if(up.length)L1+=cell('Lagets kommande matcher',byDay(up));if(dn.length)L1+=cell('Lagets senaste resultat',byDay(dn));
+    for(const c of ['Poäng','Mål','Poäng/match']){const j=f.cols.indexOf(c);if(j<0||r[2]===0&&f.gcols||!r[5+j])continue;const a=T.r.filter(y=>!(y[2]===0&&f.gcols)&&y[5+j]).sort((y,z)=>z[5+j]-y[5+j]);if(a.length>2)L2+=cell(`${c.replace('/',' per ')} jämfört med laget`,cols(a.map(y=>y[5+j]),a.indexOf(r)));break}
+    const ma=T.r.filter(y=>y!==r&&y[2]===r[2]);if(ma.length)L2+=cell(r[2]==null?'Lagkamrater':'Lagets '+f.groups[r[2]].toLowerCase().replace(/^anfall$/,'anfallsspelare').replace('försvar','försvarsspelare').replace('specialteam','specialteamsspelare').replace('infield','infielders').replace('outfield','outfielders'),ma.map(y=>{const p=pos(l.id,f,y);return`<button class="ld" data-p="${l.id}-s-${ks.get(y)}"><span class="c">${E(y[1])}</span><span class="v c">${nr(y)?'#'+E(y[0]):''}</span><small>${E([p&&p[0].toUpperCase()+p.slice(1),y[4]&&y[4]+' år'].filter(Boolean).join(', '))}</small></button>`}).join(''));
+    L1+=tsrc(f,T)}
+  else if(o.kind==='person'){const t=o.t,gs=d.games.filter(g=>slug(g.h)===k||slug(g.w)===k),dn=gs.filter(g=>g.done),up=gs.filter(g=>!g.done),won=g=>(g.win===1)===(slug(g.h)===k),w=dn.filter(won).length,wins=PF[l.id]?.wins?.[n];
+    if(t){const r=t.rows[o.i],v=t.rows.map(x=>+x.at(-1)),f=x=>num(Math.round(x*100)/100);big=ord(o.i+1);sub=l.n===t.name||t.name===t.who?l.n:`${l.n}, ${t.name}`;
+      L1+=tls([...r.slice(1).map((x,j)=>[num(x),t.cols[j].toLowerCase()]),o.i?[f(v[0]-v[o.i]),'bakom '+t.rows[0][0]]:v[1]!=null&&[f(v[0]-v[1]),'före tvåan'],o.i&&[f(v[o.i-1]-v[o.i]),'upp till '+ord(o.i)+' plats'],wins&&[wins.length,(wins.length===1?'seger ':'segrar ')+PF[l.id].season],dn.length&&[w+'–'+(dn.length-w),'senaste matcherna']]);
+      L2+=cell(`${t.cols.at(-1)} jämfört med topp ${t.rows.length}`,cols(v,o.i))}
+    else{big=up.length?fmt(up[0].t,{day:'numeric',month:'numeric'}):won(dn.at(-1))?'Vinst':'Förlust';L1+=tls([dn.length&&[w,w===1?'vinst':'vinster'],dn.length&&[dn.length-w,dn.length-w===1?'förlust':'förluster'],up.length&&[long(up[0].k)+' '+tm(up[0]),up[0].live?'pågår':'nästa match']])}
+    if(wins)L1+=cell('Segrar '+PF[l.id].season,[...wins].reverse().map(x=>`<div class="ev"><span class="n">${fmt(loc(x[0]),{day:'numeric',month:'long'})}</span><span class="c">${E(x[1])}</span></div>`).join(''));
+    if(up.length)L1+=cell('Kommande och pågående',byDay(up));if(dn.length)L1+=cell('Senaste resultat',byDay([...dn].reverse()))}
+  else{const r=o.r,gs=d.games.filter(g=>g.h===k||g.w===k),dn=gs.filter(g=>g.done),up=gs.filter(g=>!g.done),fk=l.id+':'+k,ff=fav.includes(fk);
+    if(r){const g=d.rows.filter(x=>x.g===r.g),v=x=>r[x]||0,pc=l.p==='%',mx=Math.max(...g.map(x=>flt(x.P))),W=v('V')+v('ÖV'),F=v('F')+v('ÖF'),gm=r.GM!=null?['GM','IM','mål']:r.GP!=null?['GP','IP','poäng']:null,z=l.z.find(z=>r.rank>=z.a&&r.rank<=z.b),tp=d.toplist?d.toplist.teams.indexOf(k)+1:0,at=g.indexOf(r),near=g.slice(Math.max(0,Math.min(at-2,g.length-5)),Math.max(5,at+3));
+      big=ord(r.rank);sub=r.g?`${l.n}, ${r.g}`:l.n;act=`<button class="f" data-fl="${E(fk)}" aria-pressed="${ff}">${ff?'Sluta följa':'Följ laget'}</button>`;
+      L1+=tls([[r.P,pc?'vinstprocent':'poäng'],[r.S,'spelade matcher'],!pc&&r.S&&[dec(r.P/r.S),'poäng per match'],!pc&&(mx-r.P?[mx-r.P,'poäng upp till toppen']:['0','poäng upp till toppen']),gm&&[r[gm[0]]+'–'+r[gm[1]],`${gm[2]}, skillnad ${r[gm[0]]-r[gm[1]]>0?'+':''}${r[gm[0]]-r[gm[1]]}`],gm&&r.S&&[dec(r[gm[0]]/r.S),`gjorda ${gm[2]} per match`],gm&&r.S&&[dec(r[gm[1]]/r.S),`insläppta ${gm[2]} per match`],r.KV!=null&&(r.KV+r.KF>0)&&[r.KV+'–'+r.KF,'i konferensen'],v('ÖV')+v('ÖF')>0&&[r['ÖV']!=null?v('ÖV')+'–'+v('ÖF'):v('ÖF'),r['ÖV']!=null?'vinster–förluster på övertid':'förluster på övertid'],tp&&[ord(tp),d.toplist.name.split(',')[0]],z&&[z.t,'tabellplatsen ger']]);
+      const last=dn.slice(-6).filter(g=>g.sc),rs=g=>{const[a,b]=g.h===k?g.sc:[g.sc[1],g.sc[0]];return a>b?['V','up']:a<b?['F','down']:['O','dim']};
+      L1+=cell('Säsongen',`<div class="wl">${[['Vinster',W,'up'],['Oavgjorda',v('O'),'dim'],['Förluster',F,'down']].filter(x=>x[1]).map(x=>`<div style="--z:var(--${x[2]});flex-grow:${x[1]}">${x[1]}<small>${x[0]}</small></div>`).join('')}</div>${last.length?`<p class="dim" style="margin-top:14px;font-size:14px">Senaste matcherna, nyast till höger</p><div class="fm" style="margin-top:4px">${last.map(g=>{const x=rs(g);return`<i style="--z:var(--${x[1]})">${x[0]}</i>`}).join('')}</div>`:''}`);
+      L2+=cell((pc?'Vinstprocent':'Poäng')+' jämfört med '+(r.g||'alla lag'),cols(g.map(x=>flt(x.P)),at))+cell('Runt laget i tabellen',`<table><tbody>${near.map(x=>`<tr class="${x===r?'on':''}"><td>${x.rank}</td><td>${x===r?`<b class="c" style="font-size:18px">${E(x.n)}</b>`:pb(l,x.ab,x.n)}</td><td>${x.P}</td></tr>`).join('')}</tbody></table>`)}
+    else L1+='<p class="lead">Laget spelar utanför tabellerna på sidan, så här visas bara matcherna.</p>';
+    const tr=tref(l.id,k);if(tr){if(!TF[tr[0]])tload(tr[0]);const on=ptk===view,c=TF[tr[0]]?.teams[tr[1]]?.r.length;tab=`<div class="seg" role="group" aria-label="Välj innehåll"><button data-pt="" aria-pressed="${!on}">Översikt</button><button data-pt="1" aria-pressed="${on}">${c?`Alla ${c} spelare`:'Alla spelare'}</button></div>`;if(on)L3=squad(l,k)}
+    else L1+='<p class="dim" style="margin-bottom:22px">Det finns ingen spelarlista för laget på sidan ännu.</p>';
+    const ps=plist(l.id).filter(q=>q.ab===k);if(ps.length)L1+=cell('Spelare i topp',mates(l,ps));
+    const also=L.filter(x=>x!==l&&x.s===l.s&&D[x.id]?.rows).flatMap(x=>D[x.id].rows.filter(q=>q.n===n).map(q=>`<button data-p="${x.id}-${E(q.ab)}">${E(x.n)}</button>`)).join('');act+=also;
+    if(up.length)L1+=cell('Kommande matcher',byDay(up));if(dn.length)L1+=cell('Senaste resultat',byDay([...dn].reverse()));if(!gs.length)L1+=cell('Matcher','<p class="dim" style="padding-top:8px">Inga matcher inlagda för laget just nu.</p>')}
+  const ns=news.filter(a=>a.teams.includes(l.id+':'+k)||o.kind!=='lag'&&(a.league===l.id||o.kind==='spelare'&&LN(a.league)?.s===l.s)&&JSON.stringify([a.title,a.lead,a.body]).includes(n));if(ns.length)L2+=cell('Nyheter',heads(ns,4));
+  if(/^(driver|person|spelare|trupp)$/.test(o.kind)){const key=[l.id,k,o.x&&o.kind==='trupp'?o.x.ab:o.e?.ab||'',n].join('|'),on=fp.some(x=>x.startsWith(l.id+'|'+k+'|'));act=`<button class="f" data-fp="${E(key)}" aria-pressed="${on}">${on?'Sluta följa':'Följ spelaren'}</button>`.replace('spelaren',o.kind==='driver'?'föraren':'spelaren')+act}
+  main.innerHTML=`<button class="back" data-go="${l.id}">Till ${E(l.n)}</button><div class="ph"><div><span>${E(sub)}</span><h2 tabindex="-1">${E(n)}</h2></div><b>${E(big)}</b></div>${act?`<div class="pa">${act}</div>`:''}${tab}${L3||`<div class="${L2?'two lg':''}"><div>${L1}</div>${L2?`<div>${L2}</div>`:''}</div>`}`;foot(d)}
+
+function search(){const s=q.toLowerCase(),hit=[];if(s.length>1)L.forEach(l=>TI.have?.[l.id]&&tload(l.id));L.forEach(l=>(D[l.id]?.rows||[]).forEach(r=>{if(r.n.toLowerCase().includes(s))hit.push([l,r])}));
+  const pl=[];L.forEach(l=>{const d=D[l.id];if(d)(d.drivers?[{name:'Förare',rows:d.drivers}]:d.tables||[]).forEach(t=>t.rows.forEach((r,i)=>{if(r[0].toLowerCase().includes(s))pl.push([l,t,r,i])}))});
+  const sp=L.flatMap(l=>D[l.id]?plist(l.id).filter(q=>q.n.toLowerCase().includes(s)).map(q=>[l,q]):[]);
+  const z=slug(s),tp=z.length<2?[]:L.flatMap(l=>TF[l.id]&&D[l.id]?[...TF[l.id].m.values()].filter(x=>(x.k.includes(z)||x.n.toLowerCase().includes(s))&&!sp.some(([a,q])=>a===l&&q.ab===x.ab&&same(q.n,x.n))).map(x=>[l,x]):[]).sort((a,b)=>b[1].k.split('-').some(w=>w.startsWith(z))-a[1].k.split('-').some(w=>w.startsWith(z)));
+  main.innerHTML=`<h2 class="hd">${hit.length+pl.length+sp.length+tp.length?`Träffar på ”${E(q)}”`:`Inget matchar ”${E(q)}”`}</h2><div style="max-width:560px">${sp.slice(0,20).map(([l,q])=>`<button class="ld" data-p="${l.id}-s-${slug(q.n)}"><span class="c">${E(q.n)}</span><span class="v c">${E(pn2(q.st[0].r[2+q.st[0].t.by]))}</span><small>${E(l.n)}, ${E(tnm(l,q.ab))}, ${E(q.st[0].t.cols[q.st[0].t.by].toLowerCase())}</small></button>`).join('')+hit.slice(0,40).map(([l,r])=>`<button class="ld" data-go="${l.id}" data-team="${E(r.ab)}"><span class="c">${E(r.n)}</span><span class="v c">${r.P}${unit(l)}</span><small>${l.n}, plats ${r.rank}${r.g?' i '+E(r.g):''}</small></button>`).join('')+pl.slice(0,20).map(([l,t,r,i])=>`<button class="ld" data-p="${l.id}-${slug(r[0])}"><span class="c">${E(r[0])}</span><span class="v c">${num(r.at(-1))}${unit(l)}</span><small>${E(l.n)}, plats ${i+1}</small></button>`).join('')+tp.slice(0,40).map(([l,x])=>{const p=pos(l.id,TF[l.id],x.r);return`<button class="ld" data-p="${l.id}-s-${x.k}"><span class="c">${E(x.n)}</span><span class="v c">${nr(x.r)?'#'+E(x.r[0]):''}</span><small>${E(l.n)}, ${E(tnm(l,x.ab))}${p?', '+E(p):''}</small></button>`}).join('')||'<p class="dim">Prova en kortare del av namnet.</p>'}</div>`}
+
+function foot(d){const ds=d?[d]:Object.values(D),u=ds.map(x=>new Date(x.updated)).sort((a,b)=>a-b)[d?0:ds.length-1];
+  $('foot').textContent=(u?'Uppdaterad '+u.toLocaleString('sv-SE',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'. ':'')+(d?'Källa: '+d.source+'. ':'')+'Tiderna visas i din egen tidszon.'}
+function draw(){bell();const pr=prof(),mg=mgame(view),l=pr?pr.l:mg?mg.l:L.find(l=>l.id===view),sp=l?S.find(x=>x.n===l.s):cur(),link=(h,n,on)=>`<a href="#${h}"${on?' aria-current="page"':''}>${n}</a>`;
+  $('sports').querySelectorAll('a').forEach(a=>{!q&&a.hash==='#'+(sp?sp.id:/^(nyheter|a-)/.test(view)?'nyheter':'oversikt')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  const sub=!q&&sp&&sp.l.length>1;$('sub').hidden=!sub;if(sub)$('leagues').innerHTML=link(sp.id,'Alla matcher',!l)+sp.l.map(x=>link(x.id,x.n,x===l)).join('');
+  if(q)return search(),foot();if(view==='nyheter')return front(),foot();if(view.startsWith('a-')){const a=art(view.slice(2));if(a)return story(a),foot()}mg?mpage(mg):pr?profile(pr):l?league(l):(overview(),foot())}
+function route(){const h=decodeURIComponent(location.hash.slice(1));view=L.some(l=>l.id===h)||S.some(x=>x.id===h)||h==='nyheter'||h.startsWith('a-')&&art(h.slice(2))||prof(h)||mgame(h)?h:'oversikt';const x=cur();if(x&&x.l.length===1)view=x.l[0].id}
+function bring(){document.querySelectorAll('nav [aria-current]').forEach(a=>{const n=a.parentNode;n.scrollLeft=a.offsetLeft-n.offsetLeft-n.clientWidth/2+a.offsetWidth/2})}
+function go(id,t=null){if(!/^[pm]-/.test(id)&&!view.startsWith('p-'+id+'-'))lt='tabell';if(t)id='p-'+id+'-'+t;toggle(false);q='';$('find').value='';const x=S.find(x=>x.id===id);if(x&&x.l.length===1)id=x.l[0].id;view=id;if(location.hash!=='#'+id)try{history.pushState(null,'','#'+id)}catch{}draw();scrollTo(0,0);bring()}
+
+$('sports').innerHTML='<a href="#oversikt">Översikt</a><a href="#nyheter">Nyheter</a>'+S.map(x=>`<a href="#${x.id}">${x.n}</a>`).join('');
+for(const n of ['sports','leagues'])$(n).addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(a.hash.slice(1))}});
+$('find').addEventListener('input',e=>{q=e.target.value.trim();draw()});
+addEventListener('hashchange',()=>{route();q='';$('find').value='';draw()});
+$('bell').addEventListener('click',()=>toggle($('panel').hidden));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('panel').hidden){toggle(false);$('bell').focus()}});
+$('panel').addEventListener('click',e=>{const s=e.target.closest('button')?.dataset;if(s)s.art?go('a-'+s.art):go(s.go,s.team)});
+main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset;
+  if(s.p)return go('p-'+s.p);
+  if(s.art)return go('a-'+s.art);
+  if(s.ns){ns=s.ns;draw();return main.querySelector(`[data-ns="${ns}"]`)?.focus({preventScroll:true})}
+  if(s.fl){const y=scrollY;fav=fav.includes(s.fl)?fav.filter(x=>x!==s.fl):[...fav,s.fl];keep();draw();scrollTo(0,y);return main.querySelector(`[data-fl="${s.fl}"]`)?.focus({preventScroll:true})}
+  if(s.m)return go(s.m);
+  if(s.fp){const y=scrollY,k=s.fp.split('|').slice(0,2).join('|')+'|';fp=fp.some(x=>x.startsWith(k))?fp.filter(x=>!x.startsWith(k)):[...fp,s.fp];keep();draw();scrollTo(0,y);return main.querySelector('[data-fp]')?.focus({preventScroll:true})}
+  if(s.go)return go(s.go,s.team||null);
+  if(s.day){sel=s.day;draw();return main.querySelector(`[data-day="${sel}"]`)?.focus({preventScroll:true})}
+  const y=scrollY;
+  if(s.pt!=null){ptk=s.pt?view:'';draw();scrollTo(0,y);return main.querySelector(`[data-pt="${s.pt}"]`)?.focus({preventScroll:true})}
+  if(s.lt){lt=s.lt;draw();return main.querySelector(`[data-lt="${lt}"]`)?.focus({preventScroll:true})}
+  if(s.st){st=s.st;draw();scrollTo(0,y);return main.querySelector(`[data-st="${st}"]`)?.focus({preventScroll:true})}});
+Promise.all([fetch('data/matcher.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>MT=d.m||{}).catch(()=>{}),fetch('data/trupper.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>TI=d||TI).catch(()=>{}),fetch('data/players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PL=d||{}).catch(()=>{}),fetch('data/profiles.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PF=d||{}).catch(()=>{}),fetch('data/news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>news=(d.articles||[]).filter(a=>a.id&&a.title&&Array.isArray(a.body)).map(a=>({teams:[],sources:[],lead:'',...a}))).catch(()=>{}),...L.map(l=>fetch('data/'+l.id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>prep(l,d)).catch(()=>{}))]).then(()=>{
+  if(!Object.keys(D).length){main.innerHTML='<h2>Det gick inte att hämta resultaten</h2><p class="lead">Ladda om sidan och försök igen.</p>';return}
+  live();route();draw();bring()});
+const born=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-born>6e5)location.reload()});
+}</script></body></html>
+
+</body></html>
