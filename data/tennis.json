@@ -1,0 +1,61 @@
+{
+ "updated": "2026-12-10T16:02+01:00",
+ "source": "Sportradar, atptour.com",
+ "note": "Touruppehåll mellan säsongerna. Just nu spelas Next Gen ATP Finals.",
+ "tables": [
+  {
+   "name": "ATP, herrar",
+   "who": "Spelare",
+   "cols": ["Poäng"],
+   "rows": [
+    ["Alexander Zverev",10350],
+    ["Jannik Sinner",7950],
+    ["Carlos Alcaraz",7600],
+    ["Ben Shelton",5570],
+    ["Daniil Medvedev",4220],
+    ["Arthur Fils",3825],
+    ["Flavio Cobolli",3680],
+    ["Frances Tiafoe",3590],
+    ["Taylor Fritz",3300],
+    ["Rafael Jódar",3234],
+    ["Alex de Minaur",3170],
+    ["Novak Djokovic",2940],
+    ["Tommy Paul",2925],
+    ["Jiri Lehecka",2540],
+    ["Jakub Mensik",2500]
+   ]
+  },
+  {
+   "name": "WTA, damer",
+   "who": "Spelare",
+   "cols": ["Poäng"],
+   "rows": [
+    ["Elena Rybakina",8099],
+    ["Mirra Andreeva",7806],
+    ["Aryna Sabalenka",6685],
+    ["Coco Gauff",6163],
+    ["Jessica Pegula",6160],
+    ["Elina Svitolina",5921],
+    ["Linda Noskova",4743],
+    ["Karolina Muchova",4665],
+    ["Iga Swiatek",4188],
+    ["Marta Kostyuk",3910],
+    ["Diana Shnaider",3238],
+    ["Maja Chwalinska",2987],
+    ["Iva Jovic",2941],
+    ["Elise Mertens",2540],
+    ["Alexandra Eala",2392]
+   ]
+  }
+ ],
+ "bouts": [
+  ["2026-12-09T13:00Z","Moise Kouame","Pierluigi Basile","1","3–2","Next Gen ATP Finals, 2–4, 2–4, 4–1, 4–3, 4–3"],
+  ["2026-12-09T13:00Z","Rei Sakamoto","Jan Kumstat","2","0–3","Next Gen ATP Finals, 1–4, 1–4, 1–4, eftermiddagens andra match"],
+  ["2026-12-09T18:30Z","Federico Cina","Darwin Blanch","2","1–3","Next Gen ATP Finals, 4–2, 2–4, 2–4, 3–4"],
+  ["2026-12-09T20:25Z","Martin Landaluce","Joel Schwärzler","1","3–0","Next Gen ATP Finals, 4–1, 4–2, 4–2"],
+  ["2026-12-10T13:00Z","Rei Sakamoto","Pierluigi Basile","1","3–0","Next Gen ATP Finals, 4–3, 4–2, 4–1"],
+  ["2026-12-10T14:35Z","Moise Kouame","Jan Kumstat","","pågår","Next Gen ATP Finals, Kumstat vann första set med 4–0"],
+  ["2026-12-10T18:30Z","Federico Cina","Joel Schwärzler","","","Next Gen ATP Finals"],
+  ["2026-12-10T18:30Z","Martin Landaluce","Darwin Blanch","","","Next Gen ATP Finals, direkt efter kvällens första match"]
+ ]
+}

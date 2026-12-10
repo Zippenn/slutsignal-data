@@ -1,0 +1,39 @@
+{
+ "updated": "2026-12-09T23:40+01:00",
+ "source": "Sportradar",
+ "note": "Säsongen 2026 är slut. Här är slutställningen i Cup Series, topp 25.",
+ "tables": [
+  {
+   "name": "Förare",
+   "who": "Förare",
+   "cols": ["Segrar","Poäng"],
+   "rows": [
+    ["Kyle Larson",3,2501],
+    ["Christopher Bell",1,2452],
+    ["Denny Hamlin",4,2445],
+    ["Ryan Blaney",4,2407],
+    ["Tyler Reddick",6,2397],
+    ["Chase Briscoe",3,2386],
+    ["Joey Logano",3,2386],
+    ["William Byron",1,2344],
+    ["Ty Gibbs",2,2335],
+    ["Austin Cindric",0,2306],
+    ["Bubba Wallace",0,2293],
+    ["Chase Elliott",2,2287],
+    ["Daniel Suárez",1,2243],
+    ["Carson Hocevar",1,2234],
+    ["Ryan Preece",1,2226],
+    ["Chris Buescher",0,2212],
+    ["Shane van Gisbergen",2,774],
+    ["Ross Chastain",0,752],
+    ["Brad Keselowski",0,723],
+    ["Michael McDowell",0,691],
+    ["Todd Gilliland",0,656],
+    ["Josh Berry",0,651],
+    ["Erik Jones",0,643],
+    ["Austin Dillon",0,607],
+    ["AJ Allmendinger",0,606]
+   ]
+  }
+ ]
+}

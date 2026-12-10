@@ -1,0 +1,183 @@
+{
+ "updated": "2026-12-10T16:15+01:00",
+ "source": "Sportradar, espn.com, byucougars.com, AP-listan 7 december, cbssports.com",
+ "note": "De sex största konferenserna. Matchlistan visar lag på AP-listan och möten mellan lag i tabellerna.",
+ "toplist": {
+  "name": "AP-listan, topp 25",
+  "short": "etta på AP-listan",
+  "teams": ["HOU","ILL","TEX","MSU","KU","DUKE","SJU","TTU","FLA","VAN","UVA","UCLA","ARIZ","LSU","IND","MIA","TENN","LOU","BYU","CONN","MISS","USC","PITT","NEB","USU"]
+ },
+ "extra": {
+  "WAG": "Wagner Seahawks",
+  "MVSU": "Mississippi Valley State Delta Devils",
+  "COOK": "Bethune-Cookman Wildcats",
+  "OMA": "Omaha Mavericks",
+  "JKST": "Jackson State Tigers",
+  "USD": "San Diego Toreros",
+  "ULM": "Louisiana-Monroe Warhawks",
+  "UWG": "West Georgia Wolves",
+  "MRMK": "Merrimack Warriors",
+  "TNTC": "Tennessee Tech Golden Eagles",
+  "CSUF": "Cal State Fullerton Titans",
+  "WIN": "Winthrop Eagles",
+  "WCU": "Western Carolina Catamounts"
+ },
+ "cols": ["V","F","KV","KF"],
+ "groups": [
+  {
+   "name": "Big 12",
+   "rows": [
+    ["HOU","Houston Cougars",11,0,0,0],
+    ["KU","Kansas Jayhawks",9,1,0,0],
+    ["CIN","Cincinnati Bearcats",9,1,0,0],
+    ["TTU","Texas Tech Red Raiders",8,1,0,0],
+    ["TCU","TCU Horned Frogs",8,2,0,0],
+    ["ARIZ","Arizona Wildcats",8,2,0,0],
+    ["ASU","Arizona State Sun Devils",8,2,0,0],
+    ["BYU","BYU Cougars",8,2,0,0],
+    ["OKST","Oklahoma State Cowboys",8,2,0,0],
+    ["WVU","West Virginia Mountaineers",8,2,0,0],
+    ["BAY","Baylor Bears",7,3,0,0],
+    ["UCF","UCF Knights",7,3,0,0],
+    ["ISU","Iowa State Cyclones",6,3,0,0],
+    ["COLO","Colorado Buffaloes",5,4,0,0],
+    ["UTAH","Utah Runnin' Utes",4,5,0,0],
+    ["KSU","Kansas State Wildcats",4,6,0,0]
+   ]
+  },
+  {
+   "name": "Southeastern (SEC)",
+   "rows": [
+    ["LSU","LSU Tigers",10,0,0,0],
+    ["TEX","Texas Longhorns",10,0,0,0],
+    ["VAN","Vanderbilt Commodores",10,0,0,0],
+    ["TXAM","Texas A&M Aggies",9,1,0,0],
+    ["MISS","Ole Miss Rebels",8,1,0,0],
+    ["SCAR","South Carolina Gamecocks",8,1,0,0],
+    ["FLA","Florida Gators",8,2,0,0],
+    ["TENN","Tennessee Volunteers",8,2,0,0],
+    ["ARK","Arkansas Razorbacks",7,3,0,0],
+    ["UGA","Georgia Bulldogs",7,3,0,0],
+    ["UK","Kentucky Wildcats",7,3,0,0],
+    ["MSST","Mississippi State Bulldogs",7,3,0,0],
+    ["MIZZ","Missouri Tigers",7,3,0,0],
+    ["AUB","Auburn Tigers",6,3,0,0],
+    ["ALA","Alabama Crimson Tide",6,4,0,0],
+    ["OKLA","Oklahoma Sooners",6,4,0,0]
+   ]
+  },
+  {
+   "name": "Big Ten",
+   "rows": [
+    ["IND","Indiana Hoosiers",11,0,2,0],
+    ["USC","USC Trojans",10,1,2,0],
+    ["MSU","Michigan State Spartans",9,1,2,0],
+    ["ILL","Illinois Fighting Illini",9,1,1,0],
+    ["UCLA","UCLA Bruins",9,1,1,0],
+    ["IOWA","Iowa Hawkeyes",6,3,1,1],
+    ["MD","Maryland Terrapins",5,6,1,1],
+    ["OSU","Ohio State Buckeyes",6,4,1,1],
+    ["PUR","Purdue Boilermakers",5,6,1,1],
+    ["NEB","Nebraska Cornhuskers",9,1,1,1],
+    ["RUTG","Rutgers Scarlet Knights",6,3,1,1],
+    ["WIS","Wisconsin Badgers",6,4,1,1],
+    ["PSU","Penn State Nittany Lions",7,3,0,1],
+    ["WASH","Washington Huskies",7,4,0,1],
+    ["MICH","Michigan Wolverines",6,5,0,1],
+    ["NW","Northwestern Wildcats",5,5,0,1],
+    ["MINN","Minnesota Golden Gophers",7,3,0,2],
+    ["ORE","Oregon Ducks",5,5,0,2]
+   ]
+  },
+  {
+   "name": "Atlantic Coast (ACC)",
+   "rows": [
+    ["PITT","Pittsburgh Panthers",10,1,0,0],
+    ["UVA","Virginia Cavaliers",10,1,0,0],
+    ["BC","Boston College Eagles",9,2,0,0],
+    ["MIA","Miami Hurricanes",9,2,0,0],
+    ["SMU","SMU Mustangs",9,2,0,0],
+    ["DUKE","Duke Blue Devils",8,2,0,0],
+    ["FSU","Florida State Seminoles",8,2,0,0],
+    ["NCST","NC State Wolfpack",8,2,0,0],
+    ["SYR","Syracuse Orange",7,2,0,0],
+    ["ND","Notre Dame Fighting Irish",9,3,0,0],
+    ["WAKE","Wake Forest Demon Deacons",8,3,0,0],
+    ["CAL","California Golden Bears",7,3,0,0],
+    ["LOU","Louisville Cardinals",7,3,0,0],
+    ["VT","Virginia Tech Hokies",7,3,0,0],
+    ["UNC","North Carolina Tar Heels",6,3,0,0],
+    ["GT","Georgia Tech Yellow Jackets",7,4,0,0],
+    ["STAN","Stanford Cardinal",7,4,0,0],
+    ["CLEM","Clemson Tigers",5,5,0,0]
+   ]
+  },
+  {
+   "name": "Big East",
+   "rows": [
+    ["SJU","St. John's Red Storm",10,1,0,0],
+    ["HALL","Seton Hall Pirates",9,1,0,0],
+    ["DEP","DePaul Blue Demons",8,2,0,0],
+    ["GTWN","Georgetown Hoyas",8,2,0,0],
+    ["XAV","Xavier Musketeers",8,3,0,0],
+    ["CREI","Creighton Bluejays",7,3,0,0],
+    ["VILL","Villanova Wildcats",7,3,0,0],
+    ["CONN","UConn Huskies",6,3,0,0],
+    ["MARQ","Marquette Golden Eagles",7,4,0,0],
+    ["PROV","Providence Friars",7,4,0,0],
+    ["BUT","Butler Bulldogs",6,4,0,0]
+   ]
+  },
+  {
+   "name": "Pac-12",
+   "rows": [
+    ["ORST","Oregon State Beavers",10,0,0,0],
+    ["TXST","Texas State Bobcats",12,1,0,0],
+    ["USU","Utah State Aggies",9,1,0,0],
+    ["SDSU","San Diego State Aztecs",7,2,0,0],
+    ["FRES","Fresno State Bulldogs",8,3,0,0],
+    ["BSU","Boise State Broncos",7,3,0,0],
+    ["GONZ","Gonzaga Bulldogs",7,3,0,0],
+    ["CSU","Colorado State Rams",7,4,0,0],
+    ["WSU","Washington State Cougars",4,8,0,0]
+   ]
+  }
+ ],
+ "games": [
+  "2026-12-08T23:30Z HOU ALA 84-78 ; Neutral plan",
+  "2026-12-08T23:30Z SJU WAG 85-55",
+  "2026-12-09T00:00Z MINN ILL 77-91",
+  "2026-12-09T00:00Z CONN MVSU 86-50",
+  "2026-12-09T00:00Z UVA COOK 70-42",
+  "2026-12-09T00:30Z TTU OMA 79-38",
+  "2026-12-09T01:00Z PSU NEB 69-98",
+  "2026-12-09T01:00Z TEX JKST 83-41",
+  "2026-12-09T02:00Z WIS PUR 62-65",
+  "2026-12-09T02:00Z DUKE UGA 74-63",
+  "2026-12-09T02:30Z USD USC 59-66",
+  "2026-12-09T23:00Z PITT WVU 59-93",
+  "2026-12-09T23:30Z RUTG MICH 83-73",
+  "2026-12-10T01:30Z MD MSU 66-76",
+  "2026-12-10T03:00Z BYU USU 82-95",
+  "2026-12-11T00:00Z IOWA ISU",
+  "2026-12-12T01:00Z PUR TENN",
+  "2026-12-12T17:00Z FLA GT ; Neutral plan",
+  "2026-12-12T17:00Z IND UCF",
+  "2026-12-12T19:00Z ILL PSU",
+  "2026-12-12T19:00Z MISS ULM",
+  "2026-12-12T19:00Z VAN UWG",
+  "2026-12-12T19:00Z MSU MRMK",
+  "2026-12-12T19:30Z ARIZ TNTC",
+  "2026-12-12T20:30Z ALA SJU",
+  "2026-12-12T21:00Z UK LOU",
+  "2026-12-12T21:30Z BYU CSUF",
+  "2026-12-12T22:30Z TEX MIA ; Neutral plan",
+  "2026-12-13T00:00Z MIZZ NEB ; Neutral plan",
+  "2026-12-13T01:00Z CONN KU",
+  "2026-12-13T03:00Z USU WIN",
+  "2026-12-13T17:00Z UVA WCU",
+  "2026-12-13T19:00Z TTU USC",
+  "2026-12-13T20:30Z HOU LSU",
+  "2026-12-14T01:00Z WASH UCLA"
+ ]
+}

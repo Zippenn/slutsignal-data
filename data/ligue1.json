@@ -1,0 +1,62 @@
+{
+ "updated": "2026-12-09T23:40+01:00",
+ "source": "Sportradar",
+ "cols": [
+  "V",
+  "O",
+  "F"
+ ],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["PSG","Paris Saint-Germain",10,2,1],
+    ["OLM","Marseille",8,0,5],
+    ["PAR","Paris FC",7,3,3],
+    ["OL","Lyon",7,2,4],
+    ["ASM","Monaco",6,5,2],
+    ["LIL","Lille",6,4,3],
+    ["STB","Brest",6,3,4],
+    ["NIC","Nice",6,2,5],
+    ["REN","Rennes",6,2,5],
+    ["FCL","Lorient",5,4,4],
+    ["RCL","Lens",5,2,6],
+    ["TFC","Toulouse",4,5,4],
+    ["MAN","Le Mans",3,6,4],
+    ["RCS","Strasbourg",4,1,8],
+    ["AUX","Auxerre",3,3,7],
+    ["EST","Troyes",3,2,8],
+    ["ANG","Angers",2,2,9],
+    ["HAC","Le Havre",1,2,10]
+   ]
+  }
+ ],
+ "games": [
+  "2026-11-29T14:00Z AUX OLM 0-2",
+  "2026-11-29T16:15Z TFC REN 3-2",
+  "2026-11-29T19:45Z OL ASM 1-3",
+  "2026-12-04T19:45Z TFC PSG 0-2",
+  "2026-12-05T16:15Z LIL AUX 1-1",
+  "2026-12-05T19:45Z RCL HAC 0-1",
+  "2026-12-05T19:45Z ASM ANG 2-1",
+  "2026-12-05T19:45Z PAR MAN 0-0",
+  "2026-12-05T19:45Z RCS FCL 0-2",
+  "2026-12-06T14:00Z EST OL 1-2",
+  "2026-12-06T16:15Z REN STB 4-3",
+  "2026-12-06T19:45Z OLM NIC 1-0",
+  "2026-12-11T19:45Z AUX TFC",
+  "2026-12-12T16:15Z PSG PAR",
+  "2026-12-12T19:45Z ANG RCS",
+  "2026-12-12T19:45Z STB EST",
+  "2026-12-12T19:45Z HAC MAN",
+  "2026-12-12T19:45Z NIC RCL",
+  "2026-12-13T14:00Z FCL LIL",
+  "2026-12-13T16:15Z REN ASM",
+  "2026-12-13T19:45Z OL OLM",
+  "2027-01-02T16:00Z STB OLM",
+  "2027-01-02T20:00Z FCL AUX",
+  "2027-01-02T20:00Z ASM NIC",
+  "2027-01-02T20:00Z TFC ANG",
+  "2027-01-02T20:00Z EST REN"
+ ]
+}

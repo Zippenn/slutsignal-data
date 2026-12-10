@@ -1,0 +1,247 @@
+{
+ "updated": "2026-12-10T01:14+01:00",
+ "source": "Sportradar, slutspelskommitténs seedning 6 december",
+ "note": "Grundserien är klar. Tolv lag spelar slutspel från 18 december, de fyra högst seedade går direkt till kvartsfinal. Finalen är 25 januari.",
+ "toplist": {
+  "name": "Slutspelets seedning",
+  "short": "toppseedat i slutspelet",
+  "teams": [
+   "UGA",
+   "UTAH",
+   "ND",
+   "WAKE",
+   "TEX",
+   "TENN",
+   "MIA",
+   "BYU",
+   "IND",
+   "TTU",
+   "IOWA",
+   "BSU"
+  ]
+ },
+ "extra": {},
+ "cols": [
+  "V",
+  "F",
+  "KV",
+  "KF"
+ ],
+ "groups": [
+  {
+   "name": "Southeastern (SEC)",
+   "rows": [
+    ["UGA","Georgia Bulldogs",12,1,8,1],
+    ["TEX","Texas Longhorns",10,3,7,2],
+    ["TENN","Tennessee Volunteers",10,2,7,2],
+    ["ALA","Alabama Crimson Tide",9,3,6,3],
+    ["OKLA","Oklahoma Sooners",8,4,6,3],
+    ["FLA","Florida Gators",8,4,5,4],
+    ["MISS","Ole Miss Rebels",8,4,5,4],
+    ["AUB","Auburn Tigers",8,4,5,4],
+    ["UK","Kentucky Wildcats",8,4,5,4],
+    ["LSU","LSU Tigers",7,5,4,5],
+    ["MIZZ","Missouri Tigers",7,5,4,5],
+    ["SCAR","South Carolina Gamecocks",6,6,4,5],
+    ["MSST","Mississippi State Bulldogs",5,7,2,7],
+    ["ARK","Arkansas Razorbacks",4,8,2,7],
+    ["TXAM","Texas A&M Aggies",4,8,1,8],
+    ["VAN","Vanderbilt Commodores",4,8,1,8]
+   ]
+  },
+  {
+   "name": "Big Ten",
+   "rows": [
+    ["IND","Indiana Hoosiers",11,2,7,2],
+    ["UCLA","UCLA Bruins",10,3,7,2],
+    ["IOWA","Iowa Hawkeyes",10,2,7,2],
+    ["ORE","Oregon Ducks",8,4,6,3],
+    ["WIS","Wisconsin Badgers",8,4,6,3],
+    ["USC","USC Trojans",9,3,6,3],
+    ["OSU","Ohio State Buckeyes",8,4,6,3],
+    ["WASH","Washington Huskies",8,4,5,4],
+    ["NW","Northwestern Wildcats",7,5,4,5],
+    ["PSU","Penn State Nittany Lions",7,5,4,5],
+    ["ILL","Illinois Fighting Illini",6,6,4,5],
+    ["MINN","Minnesota Golden Gophers",6,6,4,5],
+    ["NEB","Nebraska Cornhuskers",7,5,4,5],
+    ["MICH","Michigan Wolverines",6,6,3,6],
+    ["MSU","Michigan State Spartans",4,8,2,7],
+    ["RUTG","Rutgers Scarlet Knights",3,9,2,7],
+    ["MD","Maryland Terrapins",4,8,2,7],
+    ["PUR","Purdue Boilermakers",3,9,2,7]
+   ]
+  },
+  {
+   "name": "Big 12",
+   "rows": [
+    ["UTAH","Utah Utes",13,0,9,0],
+    ["TTU","Texas Tech Red Raiders",11,2,8,1],
+    ["BYU","BYU Cougars",10,2,7,2],
+    ["HOU","Houston Cougars",9,3,6,3],
+    ["ARIZ","Arizona Wildcats",9,3,6,3],
+    ["OKST","Oklahoma State Cowboys",8,4,6,3],
+    ["BAY","Baylor Bears",6,6,4,5],
+    ["ASU","Arizona State Sun Devils",6,6,4,5],
+    ["UCF","UCF Knights",6,6,4,5],
+    ["ISU","Iowa State Cyclones",6,6,4,5],
+    ["CIN","Cincinnati Bearcats",6,6,3,6],
+    ["COLO","Colorado Buffaloes",5,7,3,6],
+    ["TCU","TCU Horned Frogs",5,7,3,6],
+    ["KU","Kansas Jayhawks",4,8,2,7],
+    ["WVU","West Virginia Mountaineers",5,7,2,7],
+    ["KSU","Kansas State Wildcats",4,8,1,8]
+   ]
+  },
+  {
+   "name": "Atlantic Coast (ACC)",
+   "rows": [
+    ["MIA","Miami Hurricanes",11,2,9,0],
+    ["WAKE","Wake Forest Demon Deacons",12,1,8,1],
+    ["LOU","Louisville Cardinals",8,4,7,2],
+    ["CLEM","Clemson Tigers",8,4,5,3],
+    ["STAN","Stanford Cardinal",7,5,5,4],
+    ["SMU","SMU Mustangs",7,5,5,4],
+    ["UVA","Virginia Cavaliers",7,5,5,4],
+    ["DUKE","Duke Blue Devils",7,5,4,5],
+    ["FSU","Florida State Seminoles",5,7,3,5],
+    ["UNC","North Carolina Tar Heels",6,6,3,5],
+    ["BC","Boston College Eagles",5,7,3,5],
+    ["CAL","California Golden Bears",4,8,3,6],
+    ["PITT","Pittsburgh Panthers",6,6,3,6],
+    ["SYR","Syracuse Orange",5,7,3,6],
+    ["NCST","NC State Wolfpack",5,7,3,6],
+    ["VT","Virginia Tech Hokies",6,6,3,6],
+    ["GT","Georgia Tech Yellow Jackets",3,9,2,6]
+   ]
+  },
+  {
+   "name": "Pac-12",
+   "rows": [
+    ["BSU","Boise State Broncos",11,2,6,1],
+    ["SDSU","San Diego State Aztecs",6,7,5,2],
+    ["TXST","Texas State Bobcats",7,5,5,2],
+    ["ORST","Oregon State Beavers",7,5,4,3],
+    ["USU","Utah State Aggies",5,7,3,4],
+    ["FRES","Fresno State Bulldogs",6,6,3,4],
+    ["WSU","Washington State Cougars",3,9,1,6],
+    ["CSU","Colorado State Rams",3,9,1,6]
+   ]
+  },
+  {
+   "name": "American",
+   "rows": [
+    ["UTSA","UTSA Roadrunners",11,2,7,1],
+    ["UNT","North Texas Mean Green",8,5,6,2],
+    ["MEM","Memphis Tigers",8,4,5,3],
+    ["FAU","Florida Atlantic Owls",8,4,5,3],
+    ["ECU","East Carolina Pirates",7,5,5,3],
+    ["ARMY","Army Black Knights",6,5,5,3],
+    ["UAB","UAB Blazers",6,6,4,4],
+    ["NAVY","Navy Midshipmen",5,6,4,4],
+    ["TLSA","Tulsa Golden Hurricane",7,5,4,4],
+    ["TULN","Tulane Green Wave",6,6,4,4],
+    ["USF","South Florida Bulls",7,5,3,5],
+    ["TEM","Temple Owls",3,9,2,6],
+    ["RICE","Rice Owls",2,10,1,7],
+    ["CHAR","Charlotte 49ers",1,11,1,7]
+   ]
+  },
+  {
+   "name": "Mountain West",
+   "rows": [
+    ["UNM","New Mexico Lobos",11,2,7,1],
+    ["NDSU","North Dakota State Bison",10,3,7,2],
+    ["UNLV","UNLV Rebels",8,4,6,2],
+    ["WYO","Wyoming Cowboys",7,5,6,2],
+    ["AFA","Air Force Falcons",9,3,5,3],
+    ["NEV","Nevada Wolf Pack",5,7,4,4],
+    ["SJSU","San Jose State Spartans",5,8,3,6],
+    ["HAW","Hawai'i Rainbow Warriors",4,8,2,6],
+    ["NIU","Northern Illinois Huskies",1,11,1,7],
+    ["UTEP","UTEP Miners",1,11,0,8]
+   ]
+  },
+  {
+   "name": "Sun Belt",
+   "rows": [
+    ["GASO","Georgia Southern Eagles",9,4,7,1],
+    ["LT","Louisiana Tech Bulldogs",9,4,7,1],
+    ["JMU","James Madison Dukes",9,3,6,2],
+    ["ULL","Louisiana Ragin' Cajuns",9,3,6,2],
+    ["USA","South Alabama Jaguars",7,5,5,3],
+    ["APP","Appalachian State Mountaineers",7,5,4,4],
+    ["MRSH","Marshall Thundering Herd",7,5,4,4],
+    ["ARST","Arkansas State Red Wolves",5,7,3,5],
+    ["CCAR","Coastal Carolina Chanticleers",4,8,3,5],
+    ["USM","Southern Miss Golden Eagles",4,8,3,5],
+    ["GAST","Georgia State Panthers",5,7,2,6],
+    ["ULM","Louisiana-Monroe Warhawks",2,10,2,6],
+    ["ODU","Old Dominion Monarchs",3,9,2,6],
+    ["TROY","Troy Trojans",4,8,2,6]
+   ]
+  },
+  {
+   "name": "Mid-American (MAC)",
+   "rows": [
+    ["BUFF","Buffalo Bulls",9,4,7,1],
+    ["TOL","Toledo Rockets",11,2,7,1],
+    ["M-OH","Miami (OH) RedHawks",8,4,6,2],
+    ["OHIO","Ohio Bobcats",8,4,6,2],
+    ["WMU","Western Michigan Broncos",8,4,6,2],
+    ["CMU","Central Michigan Chippewas",6,6,4,4],
+    ["EMU","Eastern Michigan Eagles",5,7,4,4],
+    ["MASS","UMass Minutemen",6,6,3,5],
+    ["BGSU","Bowling Green Falcons",3,9,3,5],
+    ["KENT","Kent State Golden Flashes",3,9,2,6],
+    ["BALL","Ball State Cardinals",3,9,2,6],
+    ["AKR","Akron Zips",2,10,1,7],
+    ["SAC","Sacramento State Hornets",2,10,1,7]
+   ]
+  },
+  {
+   "name": "Conference USA",
+   "rows": [
+    ["LIB","Liberty Flames",11,2,8,0],
+    ["JVST","Jacksonville State Gamecocks",10,3,7,1],
+    ["KENN","Kennesaw State Owls",6,6,5,3],
+    ["MTU","Middle Tennessee Blue Raiders",7,5,5,3],
+    ["DEL","Delaware Fightin' Blue Hens",6,6,4,4],
+    ["FIU","Florida International Panthers",5,7,3,5],
+    ["WKU","Western Kentucky Hilltoppers",4,8,3,5],
+    ["MOSU","Missouri State Bears",4,8,3,5],
+    ["NMSU","New Mexico State Aggies",3,9,2,6],
+    ["SHSU","Sam Houston Bearkats",1,11,0,8]
+   ]
+  },
+  {
+   "name": "Utan konferens",
+   "rows": [
+    ["ND","Notre Dame Fighting Irish",11,1,0,0],
+    ["CONN","UConn Huskies",7,5,0,0]
+   ]
+  }
+ ],
+ "games": [
+  "2026-12-04T23:00Z LIB JVST 17-20 ; Final i Conference USA",
+  "2026-12-05T00:00Z GASO LT 41-17 ; Final i Sun Belt",
+  "2026-12-05T01:00Z UTAH TTU 34-33 ; Final i Big 12",
+  "2026-12-05T01:00Z BSU SDSU 28-17 ; Final i Pac-12",
+  "2026-12-05T02:00Z UNM NDSU 30-27 ; Final i Mountain West",
+  "2026-12-05T17:00Z BUFF TOL 16-17 ; Final i MAC",
+  "2026-12-05T17:00Z MIA WAKE 31-34 ; Final i ACC",
+  "2026-12-05T21:00Z UGA TEX 34-17 ; Final i SEC",
+  "2026-12-06T01:00Z UTSA UNT 39-38 ; Final i American",
+  "2026-12-06T01:00Z IND UCLA 31-21 ; Final i Big Ten",
+  "2026-12-12T20:00Z ARMY NAVY",
+  "2026-12-15T22:30Z TLSA KENN ; Salute to Veterans Bowl",
+  "2026-12-16T02:00Z UNT BUFF ; Frisco Football Classic",
+  "2026-12-17T00:30Z FRES USA ; San Juan Bowl",
+  "2026-12-18T16:00Z FAU CONN ; Boca Raton Bowl",
+  "2026-12-18T19:30Z ALA CIN ; Gasparilla Bowl",
+  "2026-12-19T01:00Z BYU IND ; Slutspel, första omgången",
+  "2026-12-19T17:00Z TENN IOWA ; Slutspel, första omgången",
+  "2026-12-19T20:30Z TEX BSU ; Slutspel, första omgången",
+  "2026-12-20T00:30Z MIA TTU ; Slutspel, första omgången"
+ ]
+}

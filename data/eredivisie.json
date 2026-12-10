@@ -1,0 +1,57 @@
+{
+ "updated": "2026-12-10T16:15+01:00",
+ "source": "sportsmole.co.uk, ziggo.nl, wanneerspeelt.nl",
+ "cols": ["V","O","F","GM","IM"],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["PSV","PSV Eindhoven",11,2,2,50,17],
+    ["AJA","Ajax",9,5,1,40,16],
+    ["TWE","Twente",9,3,3,35,16],
+    ["HEE","Heerenveen",9,3,3,31,19],
+    [
+     "AZ",
+     "AZ Alkmaar",
+     8,
+     3,
+     4,
+     31,
+     20
+    ],
+    ["FEY","Feyenoord",7,5,3,39,22],
+    ["FOR","Fortuna Sittard",6,6,3,22,22],
+    ["GAE","Go Ahead Eagles",5,5,5,27,34],
+    ["CAM","Cambuur",5,4,6,31,33],
+    ["GRO","Groningen",4,5,6,32,33],
+    ["NEC","NEC Nijmegen",4,5,6,24,26],
+    ["PEC","PEC Zwolle",4,5,6,17,26],
+    ["EXC","Excelsior",5,2,7,20,31],
+    ["UTR","Utrecht",4,3,8,27,44],
+    ["SPA","Sparta Rotterdam",3,4,8,24,39],
+    ["TEL","Telstar",2,5,8,20,30],
+    ["ADO","ADO Den Haag",2,3,9,19,32],
+    ["WIL","Willem II",1,4,10,14,43]
+   ]
+  }
+ ],
+ "games": [
+  "2026-12-12T15:30Z UTR FOR",
+  "2026-12-12T17:45Z HEE GAE",
+  "2026-12-12T20:00Z PEC EXC",
+  "2026-12-13T11:15Z PSV TEL",
+  "2026-12-13T13:30Z GRO FEY",
+  "2026-12-13T13:30Z WIL ADO",
+  "2026-12-13T15:45Z AZ NEC",
+  "2026-12-13T19:00Z AJA CAM",
+  "2026-12-18T19:00Z TEL WIL",
+  "2026-12-19T15:30Z EXC AZ",
+  "2026-12-19T17:45Z FOR SPA",
+  "2026-12-19T20:00Z UTR HEE",
+  "2026-12-20T11:15Z NEC ADO",
+  "2026-12-20T13:30Z CAM GRO",
+  "2026-12-20T13:30Z FEY TWE",
+  "2026-12-20T15:45Z GAE AJA",
+  "2026-12-20T19:00Z PSV PEC"
+ ]
+}

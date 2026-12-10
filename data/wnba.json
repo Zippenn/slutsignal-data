@@ -1,0 +1,37 @@
+{
+ "updated": "2026-12-09T23:40+01:00",
+ "source": "Sportradar",
+ "note": "Säsongen 2026 är slut. Tabellen visar grundserien.",
+ "cols": [
+  "V",
+  "F"
+ ],
+ "groups": [
+  {
+   "name": "Eastern Conference",
+   "rows": [
+    ["ATL","Atlanta Dream",30,14],
+    ["WAS","Washington Mystics",28,16],
+    ["IND","Indiana Fever",28,16],
+    ["NYL","New York Liberty",26,18],
+    ["CHI","Chicago Sky",16,28],
+    ["TOR","Toronto Tempo",11,33],
+    ["CON","Connecticut Sun",11,33]
+   ]
+  },
+  {
+   "name": "Western Conference",
+   "rows": [
+    ["MIN","Minnesota Lynx",33,11],
+    ["GSV","Golden State Valkyries",32,12],
+    ["LVA","Las Vegas Aces",31,13],
+    ["DAL","Dallas Wings",27,17],
+    ["POR","Portland Fire",17,27],
+    ["PHX","Phoenix Mercury",16,28],
+    ["LAS","Los Angeles Sparks",16,28],
+    ["SEA","Seattle Storm",8,36]
+   ]
+  }
+ ],
+ "games": []
+}

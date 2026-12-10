@@ -1,0 +1,48 @@
+{
+ "updated": "2026-12-08T22:22+01:00",
+ "source": "tabellen.se",
+ "cols": [
+  "V",
+  "F"
+ ],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["SOD","Södertälje Kings",12,3],
+    ["JAM","Jämtland",12,3],
+    ["LUL","BC Luleå",11,3],
+    ["NOR","Norrköping Dolphins",10,4],
+    ["BOR","Borås",9,6],
+    ["UPP","Uppsala",7,8],
+    ["NAS","Nässjö",6,8],
+    ["KOP","Köping Stars",4,10],
+    ["SLO","Sloga Uppsala",4,10],
+    ["UME","Umeå",3,12],
+    ["HOG","Högsbo",2,13]
+   ]
+  }
+ ],
+ "games": [
+  "2026-12-04 BOR UME 101-74",
+  "2026-12-04 KOP LUL 86-88",
+  "2026-12-04 NAS HOG 88-71",
+  "2026-12-04 SLO JAM 103-118",
+  "2026-12-05 UPP SOD 94-93",
+  "2026-12-08 BOR UPP 95-88",
+  "2026-12-08 HOG NOR 65-92",
+  "2026-12-08 KOP SOD 63-72",
+  "2026-12-08 SLO NAS 78-67",
+  "2026-12-08 UME JAM 94-103",
+  "2026-12-11T18:04Z KOP HOG",
+  "2026-12-11T18:04Z NAS BOR",
+  "2026-12-11T18:04Z NOR UME",
+  "2026-12-11T18:04Z UPP LUL",
+  "2026-12-12T16:04Z SLO SOD",
+  "2026-12-15T18:04Z LUL NAS",
+  "2026-12-15T18:04Z BOR SLO",
+  "2026-12-15T18:04Z JAM UPP",
+  "2026-12-15T18:04Z SOD NOR",
+  "2026-12-18T18:04Z HOG SOD"
+ ]
+}

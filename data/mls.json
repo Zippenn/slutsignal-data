@@ -1,0 +1,69 @@
+{
+ "updated": "2026-12-09T23:40+01:00",
+ "source": "Sportradar",
+ "note": "Grundserien är klar och slutspelet pågår. Semifinalerna spelas natten till söndag den 13 december.",
+ "cols": [
+  "V",
+  "O",
+  "F"
+ ],
+ "groups": [
+  {
+   "name": "Eastern Conference",
+   "rows": [
+    ["NSH","Nashville SC",23,8,3],
+    ["MIA","Inter Miami",16,12,6],
+    ["NE","New England Revolution",18,4,12],
+    ["CHI","Chicago Fire",16,7,11],
+    ["CLT","Charlotte FC",15,9,10],
+    ["PHI","Philadelphia Union",14,8,12],
+    ["CLB","Columbus Crew",14,5,15],
+    ["ORL","Orlando City",13,7,14],
+    ["CIN","FC Cincinnati",12,10,12],
+    ["RBNY","New York Red Bulls",12,6,16],
+    ["NYC","New York City FC",10,12,12],
+    ["TOR","Toronto FC",9,12,13],
+    ["ATL","Atlanta United",9,6,19],
+    ["DC","DC United",7,12,15],
+    ["MTL","CF Montréal",6,8,20]
+   ]
+  },
+  {
+   "name": "Western Conference",
+   "rows": [
+    ["VAN","Vancouver Whitecaps",19,7,8],
+    ["DAL","FC Dallas",16,10,8],
+    ["STL","St. Louis City",15,9,10],
+    ["SJ","San Jose Earthquakes",14,10,10],
+    ["HOU","Houston Dynamo",14,9,11],
+    ["LAFC","Los Angeles FC",12,11,11],
+    ["POR","Portland Timbers",13,7,14],
+    ["SEA","Seattle Sounders",12,10,12],
+    ["RSL","Real Salt Lake",13,6,15],
+    ["MIN","Minnesota United",11,11,12],
+    ["LA","LA Galaxy",11,11,12],
+    ["COL","Colorado Rapids",12,7,15],
+    ["SD","San Diego FC",9,11,14],
+    ["ATX","Austin FC",8,10,16],
+    ["SKC","Sporting Kansas City",7,5,22]
+   ]
+  }
+ ],
+ "games": [
+  "2026-11-28T17:30Z CLT CHI 2-1",
+  "2026-11-28T19:30Z HOU SJ 3-2",
+  "2026-11-28T21:30Z PHI NE 1-0",
+  "2026-11-28T23:30Z CIN NSH 1-0",
+  "2026-11-29T01:30Z LAFC STL 4-1",
+  "2026-11-29T03:45Z POR DAL 2-2 ; Dallas vann straffläggningen med 5–3",
+  "2026-12-03T00:00Z NE PHI 2-1",
+  "2026-12-03T01:30Z STL LAFC 1-0",
+  "2026-12-03T03:00Z SJ HOU 3-1",
+  "2026-12-06T00:30Z NE CLB 2-1 ; Kvartsfinal",
+  "2026-12-06T17:00Z CLT CIN 3-1 ; Kvartsfinal",
+  "2026-12-06T20:30Z DAL STL 0-2 ; Kvartsfinal",
+  "2026-12-06T23:30Z VAN SJ 4-2 ; Kvartsfinal",
+  "2026-12-12T23:30Z NE CLT ; Semifinal",
+  "2026-12-13T02:00Z VAN STL ; Semifinal"
+ ]
+}

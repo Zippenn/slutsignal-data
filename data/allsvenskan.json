@@ -1,0 +1,50 @@
+{
+ "updated": "2026-12-09T23:40+01:00",
+ "source": "allsvenskanstatistik.se, tvmatchen.nu, svenskfotboll.se",
+ "note": "Säsongen 2026 är färdigspelad och IK Sirius är svenska mästare. Örgryte klarade kvalet mot Varberg med 4–2 totalt. Premiäromgången 2027 spelas kring söndagen den 4 april, med IFK Norrköping och Falkenberg som nykomlingar.",
+ "extra": {
+  "VAR": "Varbergs BoIS"
+ },
+ "cols": [
+  "V",
+  "O",
+  "F",
+  "GM",
+  "IM"
+ ],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["SIR","IK Sirius",20,4,6,60,35],
+    ["HAM","Hammarby",19,4,7,63,25],
+    ["DIF","Djurgården",17,4,9,57,28],
+    ["BKH","Häcken",14,10,6,52,35],
+    ["VSK","Västerås SK",14,6,10,42,41],
+    ["IFE","Elfsborg",12,11,7,44,34],
+    ["GAI","GAIS",12,8,10,40,30],
+    ["MFF","Malmö FF",12,7,11,44,38],
+    ["AIK","AIK",11,9,10,46,54],
+    ["IFK","IFK Göteborg",10,9,11,37,50],
+    ["BP","Brommapojkarna",9,9,12,40,48],
+    ["MAIF","Mjällby",6,11,13,32,46],
+    ["KFF","Kalmar FF",8,5,17,31,45],
+    ["OIS","Örgryte",6,8,16,38,62],
+    ["HBK","Halmstad",7,5,18,25,53],
+    ["DEG","Degerfors",5,6,19,23,50]
+   ]
+  }
+ ],
+ "games": [
+  "2026-11-29 DIF BKH 1-0",
+  "2026-11-29 IFK SIR 0-1",
+  "2026-11-29 MFF BP 1-1",
+  "2026-11-29 IFE GAI 1-1",
+  "2026-11-29 DEG OIS 0-2",
+  "2026-11-29 VSK HAM 1-0",
+  "2026-11-29 KFF AIK 5-0",
+  "2026-11-29 HBK MAIF 2-1",
+  "2026-12-03T18:00Z VAR OIS 1-1 ; Kval",
+  "2026-12-06T13:00Z OIS VAR 3-1 ; Kval"
+ ]
+}

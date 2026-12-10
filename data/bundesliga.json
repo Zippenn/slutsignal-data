@@ -1,0 +1,59 @@
+{
+ "updated": "2026-12-10T16:15+01:00",
+ "source": "Sportradar, fixturedownload.com",
+ "cols": ["V","O","F"],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["BVB","Borussia Dortmund",8,3,1],
+    ["BMU","Bayern München",7,5,0],
+    ["LEV","Bayer Leverkusen",8,1,3],
+    ["SCF","Freiburg",7,3,2],
+    ["RBL","RB Leipzig",7,1,4],
+    ["SVW","Werder Bremen",5,4,3],
+    ["SGE","Eintracht Frankfurt",5,4,3],
+    ["FCA","Augsburg",5,3,4],
+    ["M05","Mainz",5,1,6],
+    ["SVE","Elversberg",5,1,6],
+    ["HSV","Hamburger SV",5,1,6],
+    ["VFB","Stuttgart",4,2,6],
+    ["KOE","1. FC Köln",3,4,5],
+    ["PAD","Paderborn",3,4,5],
+    ["TSG","Hoffenheim",4,1,7],
+    ["SCH","Schalke 04",1,4,7],
+    ["UNI","Union Berlin",1,4,7],
+    ["BMG","Mönchengladbach",1,2,9]
+   ]
+  }
+ ],
+ "games": [
+  "2026-12-04T19:30Z BMU PAD 1-0",
+  "2026-12-05T14:30Z RBL M05 1-3",
+  "2026-12-05T14:30Z LEV BMG 3-1",
+  "2026-12-05T14:30Z SCF TSG 1-1",
+  "2026-12-05T14:30Z FCA KOE 2-0",
+  "2026-12-05T14:30Z UNI HSV 1-2",
+  "2026-12-05T17:30Z SGE SVW 2-1",
+  "2026-12-06T14:30Z SCH BVB 0-1",
+  "2026-12-06T16:30Z SVE VFB 5-2",
+  "2026-12-11T19:30Z HSV SCH",
+  "2026-12-12T14:30Z BVB FCA",
+  "2026-12-12T14:30Z VFB UNI",
+  "2026-12-12T14:30Z KOE RBL",
+  "2026-12-12T14:30Z PAD SVE",
+  "2026-12-12T17:30Z BMG SGE",
+  "2026-12-13T14:30Z M05 SCF",
+  "2026-12-13T16:30Z TSG BMU",
+  "2026-12-13T18:30Z SVW LEV",
+  "2026-12-18T19:30Z BMU SVW",
+  "2026-12-19T14:30Z SVE HSV",
+  "2026-12-19T14:30Z M05 KOE",
+  "2026-12-19T14:30Z FCA PAD",
+  "2026-12-19T14:30Z LEV SGE",
+  "2026-12-19T17:30Z RBL BVB",
+  "2026-12-20T14:30Z SCF VFB",
+  "2026-12-20T16:30Z UNI TSG",
+  "2026-12-20T18:30Z SCH BMG"
+ ]
+}

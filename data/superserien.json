@@ -1,0 +1,119 @@
+{
+ "updated": "2026-12-10T01:24+01:00",
+ "source": "superserien.se, SWE3",
+ "note": "Säsongen 2026 är slut. Tyresö Royal Crowns blev svenska mästare efter 49–33 mot Stockholm Mean Machines i finalen. Tabellen visar grundserien.",
+ "cols": [
+  "V",
+  "F",
+  "GP",
+  "IP"
+ ],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    [
+     "CC",
+     "Carlstad Crusaders",
+     7,
+     1,
+     372,
+     152
+    ],
+    [
+     "OBK",
+     "Örebro Black Knights",
+     7,
+     1,
+     235,
+     126
+    ],
+    [
+     "SMM",
+     "Stockholm Mean Machines",
+     5,
+     3,
+     237,
+     134
+    ],
+    [
+     "TRC",
+     "Tyresö Royal Crowns",
+     5,
+     3,
+     223,
+     91
+    ],
+    [
+     "GG",
+     "Göteborg Giants",
+     3,
+     5,
+     168,
+     211
+    ],
+    [
+     "LG",
+     "Limhamn Griffins",
+     3,
+     5,
+     101,
+     237
+    ],
+    [
+     "KP",
+     "Kristianstad Predators",
+     1,
+     7,
+     116,
+     250
+    ],
+    [
+     "AIK",
+     "AIK",
+     1,
+     7,
+     32,
+     283
+    ]
+   ]
+  }
+ ],
+ "games": [
+  "2026-04-06 TRC GG 22-20",
+  "2026-04-11 LG KP 14-13",
+  "2026-04-11 AIK GG 7-34",
+  "2026-04-17 AIK SMM 0-54",
+  "2026-04-18 OBK CC 21-49",
+  "2026-04-18 KP TRC 7-27",
+  "2026-04-19 GG LG 34-13",
+  "2026-04-25 SMM OBK 20-23",
+  "2026-04-25 CC LG 42-0",
+  "2026-05-01 KP CC 6-52",
+  "2026-05-01 TRC SMM 20-21",
+  "2026-05-02 LG AIK 31-0",
+  "2026-05-02 OBK GG 19-7",
+  "2026-05-09 GG TRC 7-34",
+  "2026-05-09 SMM KP 34-8",
+  "2026-05-10 CC AIK 51-0",
+  "2026-05-16 SMM CC 31-54",
+  "2026-05-16 KP OBK 7-42",
+  "2026-05-22 AIK TRC 0-39",
+  "2026-05-23 LG OBK 0-42",
+  "2026-05-23 CC GG 49-21",
+  "2026-05-30 LG SMM 14-31",
+  "2026-05-30 AIK KP 21-28",
+  "2026-05-31 OBK TRC 1-0 ; Slutade 21–35, ändrat för otillåten spelare",
+  "2026-06-06 CC OBK 40-41",
+  "2026-06-06 TRC LG 49-0",
+  "2026-06-07 GG KP 31-21",
+  "2026-06-07 SMM AIK 0-1 ; Slutade 61–7, ändrat för otillåten spelare",
+  "2026-06-12 KP LG 26-29",
+  "2026-06-13 GG SMM 14-46",
+  "2026-06-13 OBK AIK 46-3",
+  "2026-06-14 TRC CC 32-35",
+  "2026-06-28T13:00Z OBK SMM 24-27 ; Semifinal",
+  "2026-06-28T15:00Z CC TRC 22-28 ; Semifinal",
+  "2026-07-04 SMM TRC 33-49 ; SM-final i Karlstad"
+ ]
+}

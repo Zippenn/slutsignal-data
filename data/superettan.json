@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-09T23:50+01:00",
+ "source": "sportstatistik.nu",
+ "note": "Säsongen 2026 är färdigspelad. IFK Norrköping och Falkenberg gick upp i Allsvenskan. Varberg förlorade kvalet mot Örgryte.",
+ "cols": [
+  "V",
+  "O",
+  "F",
+  "GM",
+  "IM"
+ ],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["NOR","IFK Norrköping",21,5,4,63,18],
+    ["FAL","Falkenberg",16,6,8,54,40],
+    ["VAR","Varberg",14,9,7,50,37],
+    ["OST","Östersund",12,13,5,38,29],
+    ["LAN","Landskrona",13,9,8,49,35],
+    ["ODD","Oddevold",12,10,8,50,38],
+    ["OIF","Öster",14,4,12,50,46],
+    ["SAN","Sandviken",12,8,10,50,39],
+    ["NUF","Nordic United",11,9,10,46,52],
+    ["VMO","Värnamo",10,5,15,38,50],
+    ["HIF","Helsingborg",9,8,13,38,51],
+    ["LJU","Ljungskile",7,11,12,38,43],
+    ["OSK","Örebro SK",6,12,12,33,45],
+    ["NBY","Norrby",5,13,12,32,45],
+    ["BRA","Brage",6,9,15,47,58],
+    ["SUN","GIF Sundsvall",6,1,23,21,71]
+   ]
+  }
+ ],
+ "games": []
+}

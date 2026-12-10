@@ -1,0 +1,58 @@
+{
+ "updated": "2026-12-10T01:00+01:00",
+ "source": "Wikipedia, tvmatchen.nu, nau.ch, flashscore.com",
+ "note": "Tabellen visar den avslutade grundserien. Returmötena i kvartsfinalerna spelas den 15 december. Semifinalerna spelas i januari och finalen den 23 februari.",
+ "cols": [
+  "V",
+  "ÖV",
+  "ÖF",
+  "F",
+  "GM",
+  "IM"
+ ],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["PLZ","Škoda Plzeň",6,0,0,0,30,12],
+    ["SKE","Skellefteå",5,0,0,1,24,12],
+    ["KOL","Kölner Haie",4,1,1,0,24,13],
+    ["PAR","Dynamo Pardubice",4,1,0,1,22,9],
+    ["EBB","Eisbären Berlin",4,0,0,2,16,20],
+    ["FHC","Frölunda",3,1,1,1,28,14],
+    ["GSH","Genève-Servette",3,1,0,2,16,14],
+    ["MAN","Adler Mannheim",3,1,0,2,20,20],
+    ["TAP","Tappara",3,0,2,1,19,18],
+    ["FRI","Fribourg-Gottéron",3,0,1,2,21,16],
+    ["VLH","Växjö",3,0,1,2,16,11],
+    ["KOO","KooKoo",3,0,1,2,20,19],
+    ["SAI","SaiPa",3,0,1,2,19,20],
+    ["LIB","Bílí Tygři Liberec",2,2,0,2,16,14],
+    ["RBK","Rögle",3,0,0,3,13,12],
+    ["DAV","HC Davos",2,1,0,3,19,17],
+    ["NIT","HK Nitra",2,1,0,3,15,19],
+    ["STO","Storhamar",1,1,1,3,14,19],
+    ["BOR","Bordeaux Boxers",1,0,1,4,16,35],
+    ["GRA","Graz 99ers",1,0,0,5,14,24],
+    ["RBS","Red Bull Salzburg",1,0,0,5,13,24],
+    ["HER","Herning Blue Fox",0,1,1,4,10,22],
+    ["KAC","EC KAC",0,1,0,5,9,16],
+    ["TYC","GKS Tychy",0,0,1,5,10,24]
+   ]
+  }
+ ],
+ "games": [
+  "2026-11-10T18:00Z RBK SKE 2-2 ; Åttondelsfinal, match 1",
+  "2026-11-10T18:00Z VLH FHC 3-4 ; Åttondelsfinal, match 1",
+  "2026-11-17T18:00Z SKE RBK 3-2 ; Åttondelsfinal, match 2. Skellefteå vidare med 5–4 totalt",
+  "2026-11-17T18:00Z FHC VLH 3-3 ; Åttondelsfinal, match 2. Frölunda vidare med 7–6 totalt",
+  "2026-12-01T18:00Z FHC KOL 6-2 ; Kvartsfinal, match 1",
+  "2026-12-01 MAN DAV 4-1 ; Kvartsfinal, match 1",
+  "2026-12-01T18:45Z FRI SKE 0-3 ; Kvartsfinal, match 1",
+  "2026-12-02T18:00Z EBB PAR 7-3 ; Kvartsfinal, match 1",
+  "2026-12-15T17:00Z PAR EBB ; Kvartsfinal, match 2",
+  "2026-12-15T18:00Z SKE FRI ; Kvartsfinal, match 2",
+  "2026-12-15T18:30Z KOL FHC ; Kvartsfinal, match 2",
+  "2026-12-15T18:45Z DAV MAN ; Kvartsfinal, match 2"
+ ]
+}

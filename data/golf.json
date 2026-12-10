@@ -1,0 +1,66 @@
+{
+ "updated": "2026-12-09T23:40+01:00",
+ "source": "Sportradar",
+ "note": "Världsrankingens topp 25 och PGA-tourens senaste vinnare.",
+ "tables": [
+  {
+   "name": "Världsrankingen",
+   "who": "Spelare",
+   "cols": ["Snittpoäng"],
+   "rows": [
+    ["Scottie Scheffler",15.53],
+    ["Rory McIlroy",7.5],
+    ["Cameron Young",6.73],
+    ["Matt Fitzpatrick",6.42],
+    ["Wyndham Clark",5.69],
+    ["Jon Rahm",4.78],
+    ["Xander Schauffele",4.78],
+    ["Sam Burns",4.71],
+    ["Chris Gotterup",4.57],
+    ["Tommy Fleetwood",4.51],
+    ["J.J. Spaun",4.43],
+    ["Russell Henley",4.38],
+    ["Si Woo Kim",4.28],
+    ["Collin Morikawa",4.17],
+    ["Viktor Hovland",4.12],
+    ["Tyrrell Hatton",4.03],
+    ["Jacob Bridgeman",3.92],
+    ["Justin Rose",3.87],
+    ["Aaron Rai",3.71],
+    ["Michael Brennan",3.69],
+    ["Ludvig Åberg",3.63],
+    ["Robert MacIntyre",3.51],
+    ["Ryan Gerard",3.44],
+    ["Ryan Fox",3.38],
+    ["Joaquin Niemann",3.34]
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "Kommande tävling",
+   "rows": [
+    ["2026-12-11","2026-12-13","Grant Thornton Invitational","Tiburon Golf Club",""]
+   ]
+  },
+  {
+   "name": "Senaste vinnare",
+   "rows": [
+    ["2026-12-03","2026-12-06","Hero World Challenge","Albany, Bahamas","Scottie Scheffler"],
+    ["2026-11-19","2026-11-23","The RSM Classic","Sea Island","Marco Penge"],
+    ["2026-11-12","2026-11-16","Austin Championship","Barton Creek","Chad Ramey"],
+    ["2026-11-05","2026-11-08","World Wide Technology Championship","El Cardonal","Blades Brown"],
+    ["2026-10-29","2026-11-01","Mexico Open","Vidanta Vallarta","Andrew Novak"]
+   ]
+  },
+  {
+   "name": "Årets majorvinnare",
+   "rows": [
+    ["2026-07-16","2026-07-19","The Open","Royal Birkdale","Ryan Fox"],
+    ["2026-06-18","2026-06-21","US Open","Shinnecock Hills","Wyndham Clark"],
+    ["2026-05-14","2026-05-17","PGA Championship","Aronimink","Aaron Rai"],
+    ["2026-04-09","2026-04-12","Masters","Augusta National","Rory McIlroy"]
+   ]
+  }
+ ]
+}

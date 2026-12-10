@@ -1,0 +1,43 @@
+{
+ "updated": "2026-12-10T08:15+01:00",
+ "source": "innebandyplus.se, svt.se, ssl.se",
+ "note": "Tabellen är efter omgång 10. Serien fortsätter fredagen den 18 december.",
+ "cols": ["V","ÖV","ÖF","F","GM","IM"],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["STO","Storvreta",7,3,0,0,73,42],
+    ["FAL","Falun",5,3,2,0,80,56],
+    ["LIN","Linköping",6,1,1,2,62,42],
+    ["VAX","Växjö",6,0,1,3,73,62],
+    ["JON","Jönköping",6,0,1,3,64,53],
+    ["KAL","Kalmarsund",4,1,1,4,61,50],
+    ["NYK","Nykvarn",2,2,3,3,49,48],
+    ["MUL","Mullsjö",3,1,2,4,54,62],
+    ["DAL","Dalen",3,1,2,4,62,73],
+    ["LUN","Lund",3,1,1,5,54,61],
+    ["PIX","Pixbo",3,0,2,5,60,67],
+    ["WAR","Warberg",2,2,0,6,45,58],
+    ["VIS","Visby",2,1,0,7,44,78],
+    ["AIK","AIK",2,0,0,8,44,73]
+   ]
+  }
+ ],
+ "games": [
+  "2026-12-18T17:30Z FAL NYK",
+  "2026-12-18T18:00Z PIX WAR",
+  "2026-12-19T12:00Z LUN MUL",
+  "2026-12-19T16:00Z AIK STO",
+  "2026-12-19T16:00Z VIS DAL",
+  "2026-12-19T16:30Z KAL JON",
+  "2026-12-19T17:00Z VAX LIN",
+  "2026-12-26T15:00Z FAL LUN",
+  "2026-12-26T15:00Z DAL PIX",
+  "2026-12-26T15:00Z JON AIK",
+  "2026-12-26T15:00Z LIN NYK",
+  "2026-12-26T15:00Z MUL KAL",
+  "2026-12-26T15:00Z VAX STO",
+  "2026-12-26T15:00Z VIS WAR"
+ ]
+}

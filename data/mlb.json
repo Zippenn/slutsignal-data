@@ -1,0 +1,78 @@
+{
+ "updated": "2026-12-09T23:40+01:00",
+ "source": "Sportradar, playoffswiki.com, foxsports.com",
+ "note": "Säsongen 2026 är slut. Milwaukee Brewers vann World Series med 4–1 i matcher mot Tampa Bay Rays, klubbens första titel. Tabellen visar grundserien.",
+ "cols": [
+  "V",
+  "F"
+ ],
+ "groups": [
+  {
+   "name": "American League East",
+   "rows": [
+    ["TB","Tampa Bay Rays",98,64],
+    ["NYY","New York Yankees",93,68],
+    ["BOS","Boston Red Sox",87,75],
+    ["BAL","Baltimore Orioles",79,82],
+    ["TOR","Toronto Blue Jays",79,83]
+   ]
+  },
+  {
+   "name": "American League Central",
+   "rows": [
+    ["CLE","Cleveland Guardians",85,77],
+    ["CWS","Chicago White Sox",84,78],
+    ["MIN","Minnesota Twins",77,85],
+    ["DET","Detroit Tigers",76,86],
+    ["KC","Kansas City Royals",69,93]
+   ]
+  },
+  {
+   "name": "American League West",
+   "rows": [
+    ["HOU","Houston Astros",81,81],
+    ["TEX","Texas Rangers",80,82],
+    ["SEA","Seattle Mariners",76,86],
+    ["ATH","Athletics",64,98],
+    ["LAA","Los Angeles Angels",62,100]
+   ]
+  },
+  {
+   "name": "National League East",
+   "rows": [
+    ["ATL","Atlanta Braves",94,68],
+    ["PHI","Philadelphia Phillies",88,74],
+    ["MIA","Miami Marlins",80,82],
+    ["WSH","Washington Nationals",77,85],
+    ["NYM","New York Mets",74,88]
+   ]
+  },
+  {
+   "name": "National League Central",
+   "rows": [
+    ["MIL","Milwaukee Brewers",103,59],
+    ["CHC","Chicago Cubs",89,73],
+    ["PIT","Pittsburgh Pirates",82,80],
+    ["STL","St. Louis Cardinals",77,85],
+    ["CIN","Cincinnati Reds",75,87]
+   ]
+  },
+  {
+   "name": "National League West",
+   "rows": [
+    ["LAD","Los Angeles Dodgers",100,62],
+    ["SD","San Diego Padres",91,71],
+    ["AZ","Arizona Diamondbacks",86,76],
+    ["SF","San Francisco Giants",65,97],
+    ["COL","Colorado Rockies",58,104]
+   ]
+  }
+ ],
+ "games": [
+  "2026-10-23 MIL TB 3-2 ; World Series, match 1",
+  "2026-10-24 MIL TB 5-4 ; World Series, match 2",
+  "2026-10-26 TB MIL 1-10 ; World Series, match 3",
+  "2026-10-27 TB MIL 4-3 ; World Series, match 4",
+  "2026-10-28 TB MIL 1-4 ; World Series, match 5"
+ ]
+}

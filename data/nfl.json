@@ -1,0 +1,128 @@
+{
+ "updated": "2026-12-10T16:15+01:00",
+ "source": "Sportradar, cbssports.com",
+ "cols": ["V","F","O"],
+ "groups": [
+  {
+   "name": "AFC East",
+   "rows": [
+    ["BUF","Buffalo Bills",10,2,0],
+    ["NE","New England Patriots",7,5,0],
+    ["NYJ","New York Jets",4,8,0],
+    ["MIA","Miami Dolphins",1,11,0]
+   ]
+  },
+  {
+   "name": "AFC North",
+   "rows": [
+    ["PIT","Pittsburgh Steelers",8,4,0],
+    ["CIN","Cincinnati Bengals",8,4,0],
+    ["CLE","Cleveland Browns",7,5,0],
+    ["BAL","Baltimore Ravens",4,8,0]
+   ]
+  },
+  {
+   "name": "AFC South",
+   "rows": [
+    ["JAC","Jacksonville Jaguars",8,4,0],
+    ["HOU","Houston Texans",5,7,0],
+    ["IND","Indianapolis Colts",3,9,0],
+    ["TEN","Tennessee Titans",2,10,0]
+   ]
+  },
+  {
+   "name": "AFC West",
+   "rows": [
+    ["DEN","Denver Broncos",9,3,0],
+    ["KC","Kansas City Chiefs",9,3,0],
+    ["LV","Las Vegas Raiders",5,7,0],
+    ["LAC","Los Angeles Chargers",1,11,0]
+   ]
+  },
+  {
+   "name": "NFC East",
+   "rows": [
+    ["NYG","New York Giants",7,4,1],
+    ["WAS","Washington Commanders",5,6,1],
+    ["DAL","Dallas Cowboys",5,8,0],
+    ["PHI","Philadelphia Eagles",4,8,0]
+   ]
+  },
+  {
+   "name": "NFC North",
+   "rows": [
+    ["CHI","Chicago Bears",10,2,0],
+    ["DET","Detroit Lions",9,3,0],
+    ["MIN","Minnesota Vikings",9,3,0],
+    ["GB","Green Bay Packers",7,5,0]
+   ]
+  },
+  {
+   "name": "NFC South",
+   "rows": [
+    ["CAR","Carolina Panthers",6,6,0],
+    ["TB","Tampa Bay Buccaneers",4,8,0],
+    ["ATL","Atlanta Falcons",3,9,0],
+    ["NO","New Orleans Saints",3,9,0]
+   ]
+  },
+  {
+   "name": "NFC West",
+   "rows": [
+    ["SF","San Francisco 49ers",11,1,0],
+    ["SEA","Seattle Seahawks",7,5,0],
+    ["LA","Los Angeles Rams",7,5,0],
+    ["ARI","Arizona Cardinals",4,9,0]
+   ]
+  }
+ ],
+ "games": [
+  "2026-11-30T01:20Z CLE LV 13-16",
+  "2026-12-01T01:15Z TB CAR 20-38",
+  "2026-12-04T01:15Z LA KC 10-17",
+  "2026-12-06T18:00Z TEN WAS 27-20",
+  "2026-12-06T18:00Z NO GB 20-33",
+  "2026-12-06T18:00Z NYG SF 23-33",
+  "2026-12-06T18:00Z CHI JAC 27-9",
+  "2026-12-06T18:00Z TB LAC 20-12",
+  "2026-12-06T18:00Z ATL DET 12-20",
+  "2026-12-06T18:00Z CLE CIN 27-10",
+  "2026-12-06T21:05Z ARI PHI 39-38",
+  "2026-12-06T21:05Z DEN MIA 41-10",
+  "2026-12-06T21:25Z NE BUF 26-24",
+  "2026-12-06T21:25Z MIN CAR 30-17",
+  "2026-12-07T01:20Z PIT HOU 13-10",
+  "2026-12-08T01:15Z SEA DAL 36-10",
+  "2026-12-11T01:15Z NE MIN",
+  "2026-12-13T18:00Z BAL TB",
+  "2026-12-13T18:00Z CIN KC",
+  "2026-12-13T18:00Z WAS HOU",
+  "2026-12-13T18:00Z CLE ATL",
+  "2026-12-13T18:00Z NYJ DEN",
+  "2026-12-13T18:00Z MIA CHI",
+  "2026-12-13T18:00Z PHI IND",
+  "2026-12-13T18:00Z CAR NO",
+  "2026-12-13T18:00Z DET TEN",
+  "2026-12-13T21:05Z LV LAC",
+  "2026-12-13T21:25Z SEA NYG",
+  "2026-12-13T21:25Z SF LA",
+  "2026-12-14T01:20Z GB BUF",
+  "2026-12-15T01:15Z JAC PIT",
+  "2026-12-18T01:15Z LAC SF",
+  "2026-12-19T22:00Z PHI SEA",
+  "2026-12-20T01:20Z BUF CHI",
+  "2026-12-20T18:00Z PIT BAL",
+  "2026-12-20T18:00Z WAS ATL",
+  "2026-12-20T18:00Z CAR CIN",
+  "2026-12-20T18:00Z NYG CLE",
+  "2026-12-20T18:00Z TEN IND",
+  "2026-12-20T18:00Z HOU JAC",
+  "2026-12-20T18:00Z GB MIA",
+  "2026-12-20T18:00Z TB NO",
+  "2026-12-20T21:05Z ARI NYJ",
+  "2026-12-20T21:25Z LA DAL",
+  "2026-12-20T21:25Z LV DEN",
+  "2026-12-21T01:20Z MIN DET",
+  "2026-12-22T01:15Z KC NE"
+ ]
+}

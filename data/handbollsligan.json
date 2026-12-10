@@ -1,0 +1,52 @@
+{
+ "updated": "2026-12-08T21:07+01:00",
+ "source": "tabellen.se",
+ "cols": [
+  "V",
+  "O",
+  "F"
+ ],
+ "groups": [
+  {
+   "name": "",
+   "rows": [
+    ["SAV","Sävehof",10,1,2],
+    ["KRI","Kristianstad",10,1,3],
+    ["HAM","Hammarby",8,2,4],
+    ["OVH","OV Helsingborg",7,4,3],
+    ["AMO","Amo",8,1,5],
+    ["MAL","HK Malmö",7,3,4],
+    ["SKO","Skövde",7,2,4],
+    ["AHK","Alingsås",8,0,6],
+    ["YIF","Ystads IF",7,1,6],
+    ["ONN","Önnered",3,4,7],
+    ["KAR","Karlskrona",4,1,8],
+    ["SKA","Skånela",3,0,11],
+    ["LUG","Lugi",2,1,11],
+    ["HAL","Hallby",1,1,11]
+   ]
+  }
+ ],
+ "games": [
+  "2026-11-29 AHK OVH 22-29",
+  "2026-12-01 KRI SKO 32-26",
+  "2026-12-04 KRI OVH 30-30",
+  "2026-12-04 SAV YIF 33-27",
+  "2026-12-05 HAM SKA 34-31",
+  "2026-12-05 ONN MAL 36-36",
+  "2026-12-07 HAL AMO 27-32",
+  "2026-12-07 YIF KAR 23-24",
+  "2026-12-08 OVH AHK 31-28",
+  "2026-12-08 SAV LUG 33-31",
+  "2026-12-10T18:00Z SKA YIF",
+  "2026-12-11T18:00Z HAL KAR",
+  "2026-12-11T18:00Z SKO OVH",
+  "2026-12-12T15:00Z LUG ONN",
+  "2026-12-13T15:15Z AMO SAV",
+  "2026-12-13T15:15Z MAL HAM",
+  "2026-12-13T16:00Z AHK KRI",
+  "2026-12-16T18:00Z ONN AHK",
+  "2026-12-16T18:00Z AMO LUG",
+  "2026-12-16T18:00Z HAL YIF"
+ ]
+}
