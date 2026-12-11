@@ -102,6 +102,9 @@ button.s{align-self:stretch;display:grid;place-content:center;background:var(--s
 .tn{display:flex;justify-content:space-between;gap:16px;padding-top:9px;font-weight:700;font-size:15px}.tn span::before{content:"";display:inline-block;width:12px;height:12px;background:var(--blue);margin-right:6px;vertical-align:-1px}.tn span:last-child::before{background:var(--yel)}
 .hd2{display:grid;grid-template-columns:66px minmax(0,1fr) auto;gap:0 10px;padding:8px 0;border-bottom:1px solid var(--line);align-items:baseline}.hd2 .pn,.hd2 .c{font:700 18px/1.2 "Archivo Narrow","Arial Narrow",sans-serif;min-height:0}.hd2 small{display:block;font-size:14px;color:var(--dim);line-height:1.3}.hd2>b{font:800 20px/1 "Archivo Narrow","Arial Narrow",sans-serif}.hd2>span:first-child{font-size:14px;color:var(--dim)}
 .kt{display:inline-block;width:10px;height:14px;border-radius:2px;background:var(--yel);box-shadow:0 0 0 1px #0c103055;margin-right:7px;vertical-align:-1px}.kt.ro{background:var(--down)}
+/* Slutspelsträd */
+.brk{display:grid;grid-template-columns:repeat(5,minmax(170px,1fr));gap:12px;min-width:900px;padding-bottom:8px}.bcol h3{font-size:18px;margin-bottom:8px;border-bottom:2px solid var(--ink);padding-bottom:4px}.bcol>div{display:flex;flex-direction:column;justify-content:space-around;gap:8px;height:100%;min-height:640px}
+.bc{border:1px solid var(--line);border-radius:4px;background:var(--soft);padding:4px 8px}.bt{display:flex;align-items:baseline;gap:6px;min-height:30px;line-height:1.2;font-size:15px}.bt small{color:var(--dim);min-width:22px}.bt .pn{min-height:30px;text-align:left;font-weight:600}.bc .bt+.bt{border-top:1px solid var(--line)}
 @media(max-width:480px){td,th{padding-inline:2px}td:first-child,th:first-child{width:30px}td button{font-size:16px}td:last-child,th:last-child{padding-right:2px}td:last-child{font-size:15px}.m{grid-template-columns:44px minmax(0,1fr) 62px minmax(0,1fr);gap:6px}.m .c{font-size:17px}table{font-size:14px}.ev{grid-template-columns:100px minmax(0,1fr) auto}}
 
 /* Sportbilaga-lager */
@@ -133,7 +136,7 @@ const UE=[Z(1,8,'Åttondelsfinal','up'),Z(9,24,'Playoff','mid'),Z(25,36,'Utslagn
 const L=[
  {id:'allsvenskan',n:'Allsvenskan',s:'Fotboll',p:'f',top:1,z:[Z(1,1,'Svenska mästare','up'),Z(14,14,'Kval','warn'),Z(15,16,'Nedflyttning','down')]},
  {id:'epl',n:'Premier League',s:'Fotboll',p:'f',top:1,z:CL4},
- {id:'ucl',n:'Champions League',s:'Fotboll',p:'f',top:1,z:UE},
+ {id:'ucl',n:'Champions League',s:'Fotboll',p:'f',top:1,ko:1,z:UE},
  {id:'uel',n:'Europa League',s:'Fotboll',p:'f',z:UE},
  {id:'uecl',n:'Conference League',s:'Fotboll',p:'f',z:UE},
  {id:'laliga',n:'La Liga',s:'Fotboll',p:'f',top:1,z:CL4},
@@ -194,7 +197,7 @@ const SH={Matcher:'M',Mål:'Mål',Assist:'A',Poäng:'P',Returer:'Ret',Snitt:'Sni
 const ptab=(l,t)=>`<h3 class="cap">${E(t.name)}</h3>${t.asof?`<p class="dim" style="font-size:14px">Till och med ${fmt(loc(t.asof),{day:'numeric',month:'long'})}</p>`:''}<div class="scroll"><table class="pt"><thead><tr><th>#</th><th>Spelare</th>${t.cols.map(c=>`<th title="${E(c)}">${E(SH[c]||c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr><td>${plist(l.id).find(e=>e.n===r[0]).st.find(s=>s.t===t).rank}</td><td>${pb(l,'s-'+slug(r[0]),r[0])}<small>${E(tnm(l,r[1]))}</small></td>${r.slice(2).map((x,j)=>`<td${j===t.by?' style="font-weight:700"':''}>${E(pn2(x))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 function players(l,d){const p=PL[l.id],h=p.tables.length===3?1:Math.ceil(p.tables.length/2),a=p.tables.length===1?p.tables:p.tables.slice(0,h),b=p.tables.slice(a.length);
   main.innerHTML=`${lhead(l,d)}<div class="${b.length?'two lg':''}"${b.length?'':' style="max-width:720px"'}><div>${a.map(t=>ptab(l,t)).join('')}</div>${b.length?`<div>${b.map(t=>ptab(l,t)).join('')}</div>`:''}</div><p class="key">Statistiken uppdaterad ${E(ago(p.updated).replace('Idag','idag'))}. Tryck på en spelare för profilen.</p>`;foot({...p})}
-const lhead=(l,d)=>`<div class="hd"><h2>${l.n}</h2>${d.note&&lt!=='spelare'?`<p class="lead" style="margin-bottom:0">${E(d.note)}</p>`:''}${lt==='spelare'&&PL[l.id]?'':upd(d)}</div>${PL[l.id]?`<div class="seg" role="group" aria-label="Välj innehåll">${[['tabell','Tabell och matcher'],['spelare','Spelare']].map(([k,n])=>`<button data-lt="${k}" aria-pressed="${lt===k}">${n}</button>`).join('')}</div>`:''}`;
+const lhead=(l,d)=>`<div class="hd"><h2>${l.n}</h2>${d.note&&lt!=='spelare'?`<p class="lead" style="margin-bottom:0">${E(d.note)}</p>`:''}${lt==='spelare'&&PL[l.id]?'':upd(d)}</div>${(x=>x.length>1?`<div class="seg" role="group" aria-label="Välj innehåll">${x.map(([k,n])=>`<button data-lt="${k}" aria-pressed="${lt===k||(k==='tabell'&&!x.some(y=>y[0]===lt))}">${n}</button>`).join('')}</div>`:'')([['tabell','Tabell och matcher'],...(PL[l.id]?[['spelare','Spelare']]:[]),...(l.ko?[['slutspel','Slutspel']]:[])])}`;
 // Trupper: data/trupper.json säger var lagets trupp finns, data/trupp-<liga>.json hämtas först när den behövs.
 // Rad i truppen: [nummer, namn, grupp, position, ålder, ...siffror enligt cols]
 let TI={have:{},alias:{}},ptk='';const TF={},TQ={};
@@ -343,10 +346,25 @@ function stars(){const now=new Date(),x=fp.map(f=>{const[id,k,ab,n]=String(f).sp
       const g=d.games.find(g=>!g.done&&(g.live||g.t>now)&&(g.h===ab||g.w===ab));if(g)s+=g.live?`. Spelar nu mot ${nm(g,g.h===ab?g.w:g.h)}`:`. Nästa match ${fmt(g.t,{weekday:'short',day:'numeric',month:'short'})}`}
     return`<button class="ld" data-p="${E(id+'-'+k)}"><span class="c">${E(n)}</span><span class="v c">${E(v)}</span><small>${E(s)}</small></button>`}).join('');
   return`<section class="blk"><div class="bh"><h3>Dina spelare</h3></div>${x||'<p class="dim" style="padding-top:8px">Öppna en spelares profil och tryck på Följ spelaren, så visas siffrorna här.</p>'}</section>`}
+// Slutspelsträd för Europacuperna: 1–8 till åttondelsfinal, 9–24 möts i playoff. Lottningen avgör vem av två lag i ett par som hamnar var.
+const KO=[[1,[16,17]],[8,[9,24]],[3,[14,19]],[6,[11,22]],[2,[15,18]],[7,[10,23]],[4,[13,20]],[5,[12,21]]];
+const KR=[['Playoff',/playoff/i],['Åttondelsfinal',/åttondel/i],['Kvartsfinal',/kvartsfinal/i],['Semifinal',/semifinal/i],['Final',/^final|, final|\bfinal\b/i]];
+function bracket(l,d){const R=k=>d.rows.find(r=>r.rank===k),tm=k=>{const r=R(k);return`<div class="bt"><small>${k}.</small> ${r?pb(l,r.ab,r.n):'–'}</div>`},
+  done=d.rows.every(r=>+r.S>=8),card=x=>`<div class="bc">${x}</div>`,w=t=>`<div class="bt dim">${t}</div>`;
+  const po=KO.map(([s,[a,b]])=>card(tm(a)+tm(b))),r16=KO.map(([s,[a,b]])=>card(tm(s)+w(`Vinnare ${a}/${b}`))),
+    qf=[0,2,4,6].map(i=>card(w(`Vinnare ${KO[i][0]}–${KO[i][1].join('/')}`)+w(`Vinnare ${KO[i+1][0]}–${KO[i+1][1].join('/')}`))),
+    sf=[0,1].map(i=>card(w(`Kvartsfinal ${2*i+1}`)+w(`Kvartsfinal ${2*i+2}`))),fi=[card(w('Semifinal 1')+w('Semifinal 2'))];
+  const col=(n,x)=>`<div class="bcol"><h3>${n}</h3><div>${x.join('')}</div></div>`;
+  const ko=d.games.filter(g=>g.note&&KR.some(([,re])=>re.test(g.note)));
+  const rounds=KR.map(([n,re])=>[n,ko.filter(g=>re.test(g.note))]).filter(([,x])=>x.length);
+  main.innerHTML=`${lhead(l,d)}<p class="lead" style="margin-top:0">${done?'Ligaspelet är klart. Så här ser slutspelsträdet ut':'Så här skulle slutspelsträdet se ut om ligaspelet slutade nu'}. Lag 1–8 går direkt till åttondelsfinal, lag 9–24 spelar playoff. Lottningen avgör vem av de två lagen i varje par som hamnar på vilken plats, så mötena kan bli spegelvända.</p>
+  <div class="scroll"><div class="brk">${col('Playoff',po)}${col('Åttondelsfinal',r16)}${col('Kvartsfinal',qf)}${col('Semifinal',sf)}${col('Final',fi)}</div></div>
+  ${rounds.length?rounds.map(([n,x])=>`<section class="blk" style="margin-top:24px"><div class="bh"><h3>${n}</h3></div>${byDay(x)}</section>`).join(''):''}`;foot(d)}
 function league(l){const d=D[l.id];
   if(!d){main.innerHTML=`<h2>${l.n}</h2><p class="lead">Det gick inte att läsa in ligan. Ladda om sidan och försök igen.</p>`;return}
   if(l.p==='f1')return f1(d);if(l.p==='r')return ranks(l,d);
   if(lt==='spelare'&&PL[l.id])return players(l,d);
+  if(lt==='slutspel'&&l.ko)return bracket(l,d);
   const C=['S',...d.cols],pl=l.p==='%'?'%':'P',T={S:'Spelade',V:'Vinster',O:'Oavgjorda',F:'Förluster','ÖV':'Vinster efter förlängning','ÖF':'Förluster efter förlängning',GM:'Gjorda mål',IM:'Insläppta mål',GP:'Gjorda poäng',IP:'Insläppta poäng',P:'Poäng',KV:'Vinster i konferensen',KF:'Förluster i konferensen','%':'Vinstprocent'};
   const zn=r=>l.z.find(z=>r.rank>=z.a&&r.rank<=z.b);
   const tb=d.groups.map(g=>`${g.name?`<h3 class="cap">${E(g.name)}</h3>`:''}<div class="scroll"><table><thead><tr><th>#</th><th>Lag</th>${[...C,pl].map(c=>`<th title="${T[c]}">${c}</th>`).join('')}</tr></thead><tbody>${g.rows.map(r=>{const z=zn(r);return`<tr${z?` data-z style="--z:var(--${z.c})"`:''}><td>${r.rank}</td><td>${pb(l,r.ab,r.n)}</td>${C.map(c=>`<td>${+r[c]}</td>`).join('')}<td>${r.P}</td></tr>`}).join('')}</tbody></table></div>`).join('');
