@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-11T07:45+01:00",
+ "updated": "2026-12-11T07:50+01:00",
  "articles": [
+  {
+   "id": "nhl-svenskarna-11-dec",
+   "date": "2026-12-11T07:50+01:00",
+   "league": "nhl",
+   "title": "Markström höll nollan och fyra svenskar gjorde mål i natt",
+   "lead": "Jacob Markström räddade alla 25 skott när Florida slog Pittsburgh. Zetterlund, Frondell och Lundeström gjorde mål.",
+   "fig": [
+    "25",
+    "räddningar av Markström"
+   ],
+   "teams": [
+    "nhl:FLA",
+    "nhl:OTT",
+    "nhl:CHI",
+    "nhl:CBJ",
+    "nhl:WPG",
+    "nhl:MIN",
+    "nhl:BUF",
+    "nhl:NSH",
+    "nhl:SEA",
+    "nhl:ANA",
+    "nhl:PIT"
+   ],
+   "body": [
+    "Jacob Markström var nattens bästa svensk. Han räddade alla 25 skott när Florida vann med 2–0 hemma mot Pittsburgh. Båda målen kom i tredje perioden, Carter Verhaeghe gjorde 1–0 och Aleksander Barkov satte 2–0 i tom bur. Erik Karlsson och Rickard Rakell blev poänglösa för Pittsburgh.",
+    "Fabian Zetterlund kvitterade till 1–1 när Ottawa slog Vegas med 5–2. Linus Ullmark tog segern i målet med 15 räddningar på 17 skott. Hos Vegas blev William Karlsson, Victor Olofsson och Rasmus Andersson poänglösa.",
+    "Anton Frondell kvitterade till 2–2 för Chicago när det var två sekunder kvar av andra perioden, men Winnipeg avgjorde i tredje och vann med 5–2. Kyle Connor gjorde två mål. På andra sidan gjorde 18-årige Viggo Björck och Elias Salomonsson en assist var för Winnipeg.",
+    "Isac Lundeström satte 6–4 med knappt sex minuter kvar när Columbus slog Minnesota med 7–4. Filip Gustavsson släppte in fyra mål på tio skott i första perioden och byttes ut, och Jesper Wallstedt fick förlusten. Joel Eriksson Ek gjorde en assist för Minnesota.",
+    "Rasmus Dahlin spelade fram till Buffalos enda mål i 1–3-förlusten mot Edmonton, där Connor McDavid gjorde två mål. Adam Wilsby gjorde en assist när Nashville vann med 5–1 i Vancouver, och Adam Larsson en assist när Seattle förlorade med 3–6 mot Washington.",
+    "Leo Carlsson blev poänglös när Anaheim vann med 4–3 efter förlängning i Montreal. Beckett Sennecke avgjorde. Victor Hedman, Hampus Lindholm, Filip Forsberg och Mattias Ekholm fick inte heller några poäng."
+   ],
+   "sources": [
+    [
+     "Sportradar, matchstatistik",
+     ""
+    ],
+    [
+     "AP via TSN",
+     "https://www.tsn.ca/nhl/article/blue-jackets-beat-the-wild-for-their-5th-straight-victory/"
+    ]
+   ]
+  },
   {
    "id": "pelle-larsson-heat",
    "date": "2026-12-11T07:45+01:00",
