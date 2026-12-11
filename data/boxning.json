@@ -1,0 +1,252 @@
+{
+ "updated": "2026-12-11T13:20+01:00",
+ "source": "boxingscene.com, Wikipedia, fightnights.com, scores24.live",
+ "note": "Tyson Fury möter Anthony Joshua i Cardiff i kväll. Tabellen visar världsmästarna hos de fyra stora förbunden (WBA, WBC, IBF, WBO) i ett urval viktklasser.",
+ "tables": [
+  {
+   "name": "Tungvikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "Agit Kabayel",
+     "WBC"
+    ],
+    [
+     "Daniel Dubois",
+     "WBO"
+    ],
+    [
+     "Filip Hrgović",
+     "IBF"
+    ],
+    [
+     "Murat Gassiev",
+     "WBA"
+    ]
+   ]
+  },
+  {
+   "name": "Cruiservikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "David Benavidez",
+     "WBA, WBC, WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Lätt tungvikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "Dmitry Bivol",
+     "WBA, IBF, WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Lätt mellanvikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "Jaron Ennis",
+     "WBA, WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Weltervikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "Devin Haney",
+     "WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Lätt weltervikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "Shakur Stevenson",
+     "WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Lättvikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "William Zepeda",
+     "WBC"
+    ],
+    [
+     "Floyd Schofield",
+     "WBA"
+    ],
+    [
+     "Andy Cruz",
+     "IBF"
+    ],
+    [
+     "Abdullah Mason",
+     "WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Superfjädervikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "O'Shaquie Foster",
+     "WBC, IBF, WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Superbantamvikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "Naoya Inoue",
+     "WBA, WBC, IBF, WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Flugvikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "Sergio Mendoza",
+     "WBA, WBC"
+    ],
+    [
+     "Anthony Olascuaga",
+     "WBO"
+    ]
+   ]
+  },
+  {
+   "name": "Lätt flugvikt",
+   "who": "Boxare",
+   "cols": [
+    "Bälten"
+   ],
+   "rows": [
+    [
+     "René Santiago",
+     "WBA, WBO"
+    ]
+   ]
+  }
+ ],
+ "bouts": [
+  [
+   "2026-12-24",
+   "Jake Paul",
+   "Cédric Doumbé",
+   "",
+   "",
+   "Cruiservikt, Dubai"
+  ],
+  [
+   "2026-12-19",
+   "Devin Haney",
+   "Liam Paro",
+   "",
+   "",
+   "WBO-titeln i weltervikt, San Francisco"
+  ],
+  [
+   "2026-12-13",
+   "Erislandy Lara",
+   "Tim Tszyu",
+   "",
+   "",
+   "Titelmatch, Gold Coast"
+  ],
+  [
+   "2026-12-12T19:00Z",
+   "Dmitry Bivol",
+   "Callum Smith",
+   "",
+   "",
+   "Lätt tungvikt, Jekaterinburg. Tiden är när galan startar"
+  ],
+  [
+   "2026-12-11T19:00Z",
+   "Tyson Fury",
+   "Anthony Joshua",
+   "",
+   "",
+   "Tungvikt, Cardiff. Tiden är när galan startar, huvudmatchen går senare"
+  ],
+  [
+   "2026-12-11T19:00Z",
+   "Deontay Wilder",
+   "Martin Bakole",
+   "",
+   "",
+   "Tungvikt, Cardiff"
+  ],
+  [
+   "2026-12-05",
+   "David Benavidez",
+   "Michał Cieślak",
+   "1",
+   "TKO rond 3",
+   "Cruiservikt, tre titlar"
+  ],
+  [
+   "2026-12-05",
+   "Conah Walker",
+   "Alexis Rocha",
+   "1",
+   "KO rond 2",
+   "Wolverhampton"
+  ],
+  [
+   "2026-12-04",
+   "Aaron McKenna",
+   "Jevgenijs Aleksejevs",
+   "1",
+   "Enhälligt domslut",
+   "IBF-titeln i mellanvikt, Riyadh"
+  ]
+ ]
+}
