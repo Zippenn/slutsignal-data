@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-10T01:10+01:00",
+ "updated": "2026-12-11T06:30+01:00",
  "articles": [
+  {
+   "id": "vikings-patriots",
+   "date": "2026-12-11T06:30+01:00",
+   "league": "nfl",
+   "title": "En field goal från 57 yards avgjorde i Foxborough",
+   "lead": "Minnesota vann med 10–9 mot New England i en match utan en enda passningstouchdown. Vikings har nu tio segrar.",
+   "fig": [
+    "10–9",
+    "Minnesota mot New England"
+   ],
+   "teams": [
+    "nfl:MIN",
+    "nfl:NE"
+   ],
+   "body": [
+    "Det var en kväll för försvar och sparkar. New England ledde med 3–0 i paus efter en field goal från 47 yards av Andy Borregales.",
+    "Jordan Mason gav Minnesota ledningen med en löpning på tre yards i tredje perioden. Borregales svarade med en field goal från hela 60 yards och reducerade till 6–7.",
+    "Will Reichard ökade till 10–6 från 57 yards med elva minuter kvar, och Borregales tredje field goal, från 29 yards, räckte inte för att vända. Han satte alla tre försöken under matchen.",
+    "Kirk Cousins kastade för 266 yards men också två interceptions, och Justin Jefferson tog sju bollar för 83 yards. Hos Patriots startade Tommy DeVito som quarterback med Drake Maye skadad. Han kastade två interceptions och kom upp i 163 yards.",
+    "Minnesota har nu tio segrar och tre förluster och ligger tvåa i NFC North bakom Chicago. New England föll till 7–6. Nästa match för Vikings är hemma mot Detroit natten till måndagen den 21 december."
+   ],
+   "sources": [
+    [
+     "Fox Sports",
+     "https://www.foxsports.com/nfl/week-14-minnesota-vikings-vs-new-england-patriots-dec-10-2026-game-boxscore-11311"
+    ],
+    [
+     "Vikings.com",
+     "https://www.vikings.com/news/new-england-patriots-game-preview-nfl-week-14-2026"
+    ]
+   ]
+  },
+  {
+   "id": "heat-cavaliers",
+   "date": "2026-12-11T06:30+01:00",
+   "league": "nba",
+   "title": "Miami vann med 50 poäng mot Cleveland",
+   "lead": "Heat ledde med 39–15 efter första perioden och släppte aldrig taget. Slutsiffrorna blev 139–89.",
+   "fig": [
+    "139–89",
+    "Miami mot Cleveland"
+   ],
+   "teams": [
+    "nba:MIA",
+    "nba:CLE"
+   ],
+   "body": [
+    "Matchen var i praktiken avgjord efter tolv minuter. Miami vann första perioden med 24 poäng och fortsatte sedan att dra ifrån i varje period.",
+    "Heat satte 21 trepoängare på 43 försök och hade 39 assist. Giannis Antetokounmpo gjorde 21 poäng och Bam Adebayo 20 poäng och elva returer, med tre träffar på tre försök bakom bågen. Ryan Conwell kom in från bänken och gjorde 19 poäng.",
+    "Cleveland träffade bara 37 procent av sina skott och tappade bollen 25 gånger. Donovan Mitchell och James Harden gjorde 20 poäng var.",
+    "Miami har nu 15 segrar och åtta förluster och är trea i östra konferensen. Cleveland har förlorat 14 av 24 matcher och ligger nia."
+   ],
+   "sources": [
+    [
+     "TSN",
+     "https://www.tsn.ca/nba/article/giannis-adebayo-help-showcase-heats-potential-in-win-over-cavs-n1-50477867/"
+    ]
+   ]
+  },
+  {
+   "id": "bournemouth-plzen",
+   "date": "2026-12-11T06:30+01:00",
+   "league": "uel",
+   "title": "Bournemouth tappade full pott mot Plzeň",
+   "lead": "Engelsmännen ledde två gånger hemma men förlorade med 2–3. Juventus och Leverkusen tog över topplatserna.",
+   "fig": [
+    "2–3",
+    "Bournemouth mot Viktoria Plzeň"
+   ],
+   "teams": [
+    "uel:BOU",
+    "uel:PLZ",
+    "epl:BOU"
+   ],
+   "body": [
+    "Junior Kroupi gav Bournemouth ledningen redan i sjunde minuten på Vitality Stadium. Christophe Kabongo kvitterade efter 17 minuter innan Amine Adli satte 2–1 strax före paus.",
+    "Plzeň vände direkt efter vilan. Filip Prebsl kvitterade i den 46:e minuten och Tobiáš Pališčák gjorde 3–2 efter 66 minuter.",
+    "Det var Bournemouths första förlust i Europa League. Laget har 15 poäng och ligger fyra i tabellen. Juventus leder med 16 poäng efter 5–1 borta mot Hapoel Beer Sheva, och Bayer Leverkusen är tvåa efter 4–0 mot Beşiktaş.",
+    "Två omgångar återstår i ligaspelet. De åtta första går direkt till åttondelsfinal, och lagen på plats nio till 24 spelar playoff."
+   ],
+   "sources": [
+    [
+     "t-online",
+     "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62514/bournemouth-vikt-pilsen-europa-league-im-liveticker.html"
+    ],
+    [
+     "Football Web Pages",
+     "https://www.footballwebpages.co.uk/uefa-europa-league/20261210"
+    ]
+   ]
+  },
   {
    "id": "real-arsenal",
    "date": "2026-12-10T01:10+01:00",

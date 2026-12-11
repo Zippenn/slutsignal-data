@@ -1,46 +1,199 @@
 {
- "updated": "2026-12-10T16:15+01:00",
+ "updated": "2026-12-11T07:02+01:00",
  "source": "Sportradar, basketball-reference.com",
- "cols": ["V","F"],
+ "cols": [
+  "V",
+  "F"
+ ],
  "groups": [
   {
    "name": "Eastern Conference",
    "rows": [
-    ["PHI","Philadelphia 76ers",18,6],
-    ["BOS","Boston Celtics",16,8],
-    ["MIA","Miami Heat",14,8],
-    ["DET","Detroit Pistons",14,8],
-    ["ATL","Atlanta Hawks",14,9],
-    ["ORL","Orlando Magic",11,10],
-    ["NYK","New York Knicks",12,11],
-    ["CLE","Cleveland Cavaliers",10,13],
-    ["TOR","Toronto Raptors",9,13],
-    ["IND","Indiana Pacers",9,14],
-    ["CHI","Chicago Bulls",8,14],
-    ["WAS","Washington Wizards",8,15],
-    ["BKN","Brooklyn Nets",7,15],
-    ["CHA","Charlotte Hornets",5,16],
-    ["MIL","Milwaukee Bucks",5,19]
+    [
+     "PHI",
+     "Philadelphia 76ers",
+     18,
+     7
+    ],
+    [
+     "BOS",
+     "Boston Celtics",
+     16,
+     8
+    ],
+    [
+     "MIA",
+     "Miami Heat",
+     15,
+     8
+    ],
+    [
+     "DET",
+     "Detroit Pistons",
+     15,
+     8
+    ],
+    [
+     "ATL",
+     "Atlanta Hawks",
+     14,
+     9
+    ],
+    [
+     "NYK",
+     "New York Knicks",
+     13,
+     11
+    ],
+    [
+     "ORL",
+     "Orlando Magic",
+     11,
+     11
+    ],
+    [
+     "TOR",
+     "Toronto Raptors",
+     10,
+     13
+    ],
+    [
+     "CLE",
+     "Cleveland Cavaliers",
+     10,
+     14
+    ],
+    [
+     "CHI",
+     "Chicago Bulls",
+     9,
+     14
+    ],
+    [
+     "IND",
+     "Indiana Pacers",
+     9,
+     15
+    ],
+    [
+     "WAS",
+     "Washington Wizards",
+     9,
+     15
+    ],
+    [
+     "BKN",
+     "Brooklyn Nets",
+     8,
+     15
+    ],
+    [
+     "CHA",
+     "Charlotte Hornets",
+     5,
+     17
+    ],
+    [
+     "MIL",
+     "Milwaukee Bucks",
+     5,
+     20
+    ]
    ]
   },
   {
    "name": "Western Conference",
    "rows": [
-    ["SAS","San Antonio Spurs",20,5],
-    ["HOU","Houston Rockets",18,5],
-    ["LAL","Los Angeles Lakers",18,5],
-    ["MIN","Minnesota Timberwolves",18,6],
-    ["POR","Portland Trail Blazers",15,8],
-    ["MEM","Memphis Grizzlies",16,9],
-    ["DEN","Denver Nuggets",12,9],
-    ["DAL","Dallas Mavericks",12,10],
-    ["GSW","Golden State Warriors",12,10],
-    ["OKC","Oklahoma City Thunder",11,12],
-    ["PHX","Phoenix Suns",10,12],
-    ["NOP","New Orleans Pelicans",7,17],
-    ["UTA","Utah Jazz",6,18],
-    ["LAC","LA Clippers",5,17],
-    ["SAC","Sacramento Kings",2,20]
+    [
+     "SAS",
+     "San Antonio Spurs",
+     20,
+     5
+    ],
+    [
+     "HOU",
+     "Houston Rockets",
+     19,
+     5
+    ],
+    [
+     "LAL",
+     "Los Angeles Lakers",
+     18,
+     6
+    ],
+    [
+     "MIN",
+     "Minnesota Timberwolves",
+     18,
+     7
+    ],
+    [
+     "MEM",
+     "Memphis Grizzlies",
+     16,
+     9
+    ],
+    [
+     "POR",
+     "Portland Trail Blazers",
+     15,
+     9
+    ],
+    [
+     "DAL",
+     "Dallas Mavericks",
+     13,
+     10
+    ],
+    [
+     "GSW",
+     "Golden State Warriors",
+     13,
+     10
+    ],
+    [
+     "DEN",
+     "Denver Nuggets",
+     12,
+     10
+    ],
+    [
+     "OKC",
+     "Oklahoma City Thunder",
+     12,
+     12
+    ],
+    [
+     "PHX",
+     "Phoenix Suns",
+     10,
+     13
+    ],
+    [
+     "NOP",
+     "New Orleans Pelicans",
+     7,
+     18
+    ],
+    [
+     "UTA",
+     "Utah Jazz",
+     7,
+     18
+    ],
+    [
+     "LAC",
+     "LA Clippers",
+     5,
+     18
+    ],
+    [
+     "SAC",
+     "Sacramento Kings",
+     3,
+     20
+    ]
    ]
   }
  ],
@@ -65,19 +218,19 @@
   "2026-12-08T01:00Z CHI BKN 91-118",
   "2026-12-09T00:00Z ATL BOS 97-111 ; NBA Cup, semifinal",
   "2026-12-09T02:30Z MEM SAS 91-109 ; NBA Cup, semifinal",
-  "2026-12-11T00:00Z WAS IND",
-  "2026-12-11T00:00Z CHA NYK",
-  "2026-12-11T00:00Z PHI DET",
-  "2026-12-11T00:00Z ORL CHI",
-  "2026-12-11T00:30Z BKN NOP",
-  "2026-12-11T00:30Z MIA CLE",
-  "2026-12-11T01:00Z DAL POR",
-  "2026-12-11T01:00Z MIL TOR",
-  "2026-12-11T02:00Z PHX OKC",
-  "2026-12-11T03:00Z LAL UTA",
-  "2026-12-11T03:00Z GSW DEN",
-  "2026-12-11T03:00Z SAC MIN",
-  "2026-12-11T03:30Z LAC HOU",
+  "2026-12-11T00:00Z WAS IND 106-105",
+  "2026-12-11T00:00Z CHA NYK 103-114",
+  "2026-12-11T00:00Z PHI DET 93-110",
+  "2026-12-11T00:00Z ORL CHI 101-106",
+  "2026-12-11T00:30Z BKN NOP 121-116",
+  "2026-12-11T00:30Z MIA CLE 139-89",
+  "2026-12-11T01:00Z DAL POR 129-95",
+  "2026-12-11T01:00Z MIL TOR 119-130",
+  "2026-12-11T02:00Z PHX OKC 104-123",
+  "2026-12-11T03:00Z LAL UTA 119-120",
+  "2026-12-11T03:00Z GSW DEN 142-117",
+  "2026-12-11T03:00Z SAC MIN 109-106",
+  "2026-12-11T03:30Z LAC HOU 113-127",
   "2026-12-12T01:00Z BOS SAS ; NBA Cup, final",
   "2026-12-12T22:00Z MEM MIL",
   "2026-12-13T00:00Z WAS CHA",

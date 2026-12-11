@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:00+01:00",
+ "updated": "2026-12-11T02:05+01:00",
  "source": "sportpress.international, cbssports.com",
  "cols": [
   "V",
@@ -12,42 +12,330 @@
   {
    "name": "",
    "rows": [
-    ["JUV","Juventus",5,1,0,20,6],
-    ["BOU","Bournemouth",5,0,0,13,3],
-    ["FER","Ferencváros",4,1,0,11,3],
-    ["NEC","NEC Nijmegen",4,1,1,14,12],
-    ["LEV","Bayer Leverkusen",4,0,1,10,1],
-    ["BEN","Benfica",4,0,1,13,7],
-    ["AZ","AZ Alkmaar",4,0,2,12,6],
-    ["USG","Union Saint-Gilloise",3,2,0,12,4],
-    ["OLY","Olympiakos",3,2,1,7,6],
-    ["TSG","Hoffenheim",3,1,2,13,8],
-    ["BES","Beşiktaş",3,1,1,13,9],
-    ["CRY","Crystal Palace",2,3,1,13,9],
-    ["AND","Anderlecht",3,0,3,10,8],
-    ["REN","Rennes",2,3,1,7,7],
-    ["CEL","Celtic",3,0,3,11,14],
-    ["SUN","Sunderland",2,2,1,5,5],
-    ["OL","Lyon",2,2,1,6,7],
-    ["LEVS","Levski Sofia",2,1,2,4,4],
-    ["DIN","Dinamo Zagreb",2,1,3,6,8],
-    ["RBS","Red Bull Salzburg",2,1,2,5,8],
-    ["OLM","Marseille",2,1,3,4,7],
-    ["PLZ","Viktoria Plzeň",2,0,3,7,7],
-    ["ACM","Milan",2,0,3,8,9],
-    ["OFI","OFI Kreta",2,0,3,6,7],
-    ["TRR","Torreense",2,0,3,8,11],
-    ["CLJ","Celje",1,3,2,6,10],
-    ["OMO","Omonia",2,0,4,9,14],
-    ["RSO","Real Sociedad",1,2,2,10,6],
-    ["JAG","Jagiellonia",1,2,3,7,10],
-    ["SPA","Sparta Prag",1,1,3,8,10],
-    ["RCC","Celta Vigo",1,1,4,6,9],
-    ["STU","Sturm Graz",1,1,4,4,10],
-    ["LSK","Lillestrøm",0,2,3,2,10],
-    ["LPO","Lech Poznań",0,2,3,4,14],
-    ["HBS","Hapoel Beer Sheva",0,1,5,3,15],
-    ["ARA","Ararat-Armenia",0,0,6,6,19]
+    [
+     "JUV",
+     "Juventus",
+     5,
+     1,
+     0,
+     20,
+     6
+    ],
+    [
+     "LEV",
+     "Bayer Leverkusen",
+     5,
+     0,
+     1,
+     14,
+     1
+    ],
+    [
+     "BEN",
+     "Benfica",
+     5,
+     0,
+     1,
+     19,
+     8
+    ],
+    [
+     "BOU",
+     "Bournemouth",
+     5,
+     0,
+     1,
+     15,
+     6
+    ],
+    [
+     "FER",
+     "Ferencváros",
+     4,
+     1,
+     1,
+     12,
+     5
+    ],
+    [
+     "NEC",
+     "NEC Nijmegen",
+     4,
+     1,
+     1,
+     14,
+     12
+    ],
+    [
+     "USG",
+     "Union Saint-Gilloise",
+     3,
+     3,
+     0,
+     14,
+     6
+    ],
+    [
+     "AZ",
+     "AZ Alkmaar",
+     4,
+     0,
+     2,
+     12,
+     6
+    ],
+    [
+     "OLY",
+     "Olympiakos",
+     3,
+     2,
+     1,
+     7,
+     6
+    ],
+    [
+     "TSG",
+     "Hoffenheim",
+     3,
+     1,
+     2,
+     13,
+     8
+    ],
+    [
+     "BES",
+     "Beşiktaş",
+     3,
+     1,
+     2,
+     13,
+     13
+    ],
+    [
+     "RBS",
+     "Red Bull Salzburg",
+     3,
+     1,
+     2,
+     6,
+     8
+    ],
+    [
+     "CRY",
+     "Crystal Palace",
+     2,
+     3,
+     1,
+     13,
+     9
+    ],
+    [
+     "ACM",
+     "Milan",
+     3,
+     0,
+     3,
+     11,
+     9
+    ],
+    [
+     "AND",
+     "Anderlecht",
+     3,
+     0,
+     3,
+     10,
+     8
+    ],
+    [
+     "PLZ",
+     "Viktoria Plzeň",
+     3,
+     0,
+     3,
+     10,
+     9
+    ],
+    [
+     "REN",
+     "Rennes",
+     2,
+     3,
+     1,
+     7,
+     7
+    ],
+    [
+     "OL",
+     "Lyon",
+     2,
+     3,
+     1,
+     8,
+     9
+    ],
+    [
+     "CEL",
+     "Celtic",
+     3,
+     0,
+     3,
+     11,
+     14
+    ],
+    [
+     "RSO",
+     "Real Sociedad",
+     2,
+     2,
+     2,
+     13,
+     8
+    ],
+    [
+     "LEVS",
+     "Levski Sofia",
+     2,
+     2,
+     2,
+     7,
+     7
+    ],
+    [
+     "SUN",
+     "Sunderland",
+     2,
+     2,
+     2,
+     5,
+     8
+    ],
+    [
+     "DIN",
+     "Dinamo Zagreb",
+     2,
+     1,
+     3,
+     6,
+     8
+    ],
+    [
+     "OLM",
+     "Marseille",
+     2,
+     1,
+     3,
+     4,
+     7
+    ],
+    [
+     "TRR",
+     "Torreense",
+     2,
+     0,
+     4,
+     10,
+     14
+    ],
+    [
+     "CLJ",
+     "Celje",
+     1,
+     3,
+     2,
+     6,
+     10
+    ],
+    [
+     "OMO",
+     "Omonia",
+     2,
+     0,
+     4,
+     9,
+     14
+    ],
+    [
+     "OFI",
+     "OFI Kreta",
+     2,
+     0,
+     4,
+     7,
+     13
+    ],
+    [
+     "JAG",
+     "Jagiellonia",
+     1,
+     2,
+     3,
+     7,
+     10
+    ],
+    [
+     "LPO",
+     "Lech Poznań",
+     1,
+     2,
+     3,
+     6,
+     15
+    ],
+    [
+     "SPA",
+     "Sparta Prag",
+     1,
+     1,
+     4,
+     8,
+     11
+    ],
+    [
+     "RCC",
+     "Celta Vigo",
+     1,
+     1,
+     4,
+     6,
+     9
+    ],
+    [
+     "STU",
+     "Sturm Graz",
+     1,
+     1,
+     4,
+     4,
+     10
+    ],
+    [
+     "LSK",
+     "Lillestrøm",
+     0,
+     3,
+     3,
+     5,
+     13
+    ],
+    [
+     "HBS",
+     "Hapoel Beer Sheva",
+     0,
+     1,
+     5,
+     3,
+     15
+    ],
+    [
+     "ARA",
+     "Ararat-Armenia",
+     0,
+     0,
+     6,
+     6,
+     19
+    ]
    ]
   }
  ],
@@ -61,14 +349,14 @@
   "2026-12-10T17:45Z HBS JUV 1-5",
   "2026-12-10T17:45Z OMO CEL 2-3",
   "2026-12-10T17:45Z AZ STU 1-0",
-  "2026-12-10T20:00Z RSO TRR",
-  "2026-12-10T20:00Z OL USG",
-  "2026-12-10T20:00Z RBS SPA",
-  "2026-12-10T20:00Z LEV BES",
-  "2026-12-10T20:00Z BEN OFI",
-  "2026-12-10T20:00Z LEVS LSK",
-  "2026-12-10T20:00Z LPO FER",
-  "2026-12-10T20:00Z BOU PLZ",
-  "2026-12-10T20:00Z ACM SUN"
+  "2026-12-10T20:00Z RSO TRR 3-2",
+  "2026-12-10T20:00Z OL USG 2-2",
+  "2026-12-10T20:00Z RBS SPA 1-0",
+  "2026-12-10T20:00Z LEV BES 4-0",
+  "2026-12-10T20:00Z BEN OFI 6-1",
+  "2026-12-10T20:00Z LEVS LSK 3-3",
+  "2026-12-10T20:00Z LPO FER 2-1",
+  "2026-12-10T20:00Z BOU PLZ 2-3",
+  "2026-12-10T20:00Z ACM SUN 3-0"
  ]
 }
