@@ -1,0 +1,419 @@
+{
+ "updated": "2026-12-11T10:30+01:00",
+ "source": "sportbibeln.se, langd.se",
+ "note": "Ställningen efter Trondheim den 6 december. Nästa tävlingar i Davos 11–13 december, säsongen avslutas i Ulricehamn 21 mars.",
+ "tables": [
+  {
+   "name": "Världscupen damer",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Linn Svahn",
+     "Sverige",
+     634
+    ],
+    [
+     "Frida Karlsson",
+     "Sverige",
+     504
+    ],
+    [
+     "Moa Ilar",
+     "Sverige",
+     452
+    ],
+    [
+     "Ebba Andersson",
+     "Sverige",
+     384
+    ],
+    [
+     "Heidi Weng",
+     "Norge",
+     319
+    ],
+    [
+     "Kristin Austgulen Fosnæs",
+     "Norge",
+     316
+    ],
+    [
+     "Gina del Rio",
+     "Andorra",
+     311
+    ],
+    [
+     "Tiril Udnes Weng",
+     "Norge",
+     296
+    ],
+    [
+     "Maja Dahlqvist",
+     "Sverige",
+     272
+    ],
+    [
+     "Eva Ingebrigtsen",
+     "Norge",
+     253
+    ]
+   ]
+  },
+  {
+   "name": "Världscupen herrar",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Johannes Høsflot Klæbo",
+     "Norge",
+     631
+    ],
+    [
+     "Lars Heggen",
+     "Norge",
+     419
+    ],
+    [
+     "Martin Løwstrøm Nyenget",
+     "Norge",
+     410
+    ],
+    [
+     "Emil Iversen",
+     "Norge",
+     355
+    ],
+    [
+     "Harald Østberg Amundsen",
+     "Norge",
+     313
+    ],
+    [
+     "Davide Graz",
+     "Italien",
+     311
+    ],
+    [
+     "Andreas Fjorden Ree",
+     "Norge",
+     305
+    ],
+    [
+     "Gus Schumacher",
+     "USA",
+     292
+    ],
+    [
+     "Mattis Stenshagen",
+     "Norge",
+     283
+    ],
+    [
+     "Théo Schely",
+     "Frankrike",
+     251
+    ]
+   ]
+  },
+  {
+   "name": "Sprintcupen damer",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Linn Svahn",
+     "Sverige",
+     230
+    ],
+    [
+     "Maja Dahlqvist",
+     "Sverige",
+     190
+    ],
+    [
+     "Johanna Hagström",
+     "Sverige",
+     176
+    ],
+    [
+     "Gina del Rio",
+     "Andorra",
+     173
+    ],
+    [
+     "Kristine Stavås Skistad",
+     "Norge",
+     167
+    ]
+   ]
+  },
+  {
+   "name": "Sprintcupen herrar",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Johannes Høsflot Klæbo",
+     "Norge",
+     203
+    ],
+    [
+     "Lars Heggen",
+     "Norge",
+     191
+    ],
+    [
+     "Jules Chappaz",
+     "Frankrike",
+     151
+    ],
+    [
+     "Harald Østberg Amundsen",
+     "Norge",
+     144
+    ],
+    [
+     "Valerio Grond",
+     "Schweiz",
+     143
+    ]
+   ]
+  },
+  {
+   "name": "Distanscupen damer",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Frida Karlsson",
+     "Sverige",
+     408
+    ],
+    [
+     "Linn Svahn",
+     "Sverige",
+     404
+    ],
+    [
+     "Ebba Andersson",
+     "Sverige",
+     384
+    ],
+    [
+     "Moa Ilar",
+     "Sverige",
+     335
+    ],
+    [
+     "Heidi Weng",
+     "Norge",
+     319
+    ]
+   ]
+  },
+  {
+   "name": "Distanscupen herrar",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Johannes Høsflot Klæbo",
+     "Norge",
+     428
+    ],
+    [
+     "Martin Løwstrøm Nyenget",
+     "Norge",
+     410
+    ],
+    [
+     "Emil Iversen",
+     "Norge",
+     355
+    ],
+    [
+     "Andreas Fjorden Ree",
+     "Norge",
+     305
+    ],
+    [
+     "Mattis Stenshagen",
+     "Norge",
+     283
+    ]
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "Kommande tävlingar",
+   "rows": [
+    [
+     "2026-12-11",
+     "2026-12-13",
+     "Teamsprint, sprint och 5 km masstart (fri)",
+     "Davos",
+     ""
+    ],
+    [
+     "2027-01-01",
+     "2027-01-10",
+     "Tour de Ski",
+     "Les Rousses, Oberstdorf, Val di Fiemme",
+     ""
+    ],
+    [
+     "2027-01-22",
+     "2027-01-24",
+     "Mixedstafett, sprint och 20 km masstart",
+     "Engadin",
+     ""
+    ],
+    [
+     "2027-01-29",
+     "2027-01-31",
+     "10 km, sprint och 20 km masstart",
+     "Toblach",
+     ""
+    ],
+    [
+     "2027-02-12",
+     "2027-02-14",
+     "Sprint, skiathlon och 10 km klassiskt",
+     "Lahti",
+     ""
+    ],
+    [
+     "2027-03-13",
+     "2027-03-14",
+     "50 km klassiskt masstart",
+     "Holmenkollen",
+     ""
+    ],
+    [
+     "2027-03-16",
+     "2027-03-16",
+     "Sprint klassiskt",
+     "Drammen",
+     ""
+    ],
+    [
+     "2027-03-19",
+     "2027-03-21",
+     "Final: 10 km, sprint och 20 km masstart",
+     "Ulricehamn",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "Senaste vinnare",
+   "rows": [
+    [
+     "2026-12-06",
+     "2026-12-06",
+     "20 km skiathlon, damer",
+     "Trondheim",
+     "Frida Karlsson"
+    ],
+    [
+     "2026-12-06",
+     "2026-12-06",
+     "20 km skiathlon, herrar",
+     "Trondheim",
+     "Johannes Høsflot Klæbo"
+    ],
+    [
+     "2026-12-05",
+     "2026-12-05",
+     "Sprint fri stil, damer",
+     "Trondheim",
+     "Linn Svahn"
+    ],
+    [
+     "2026-12-05",
+     "2026-12-05",
+     "Sprint fri stil, herrar",
+     "Trondheim",
+     "Lars Heggen"
+    ],
+    [
+     "2026-12-04",
+     "2026-12-04",
+     "10 km klassiskt, damer",
+     "Trondheim",
+     "Frida Karlsson"
+    ],
+    [
+     "2026-12-04",
+     "2026-12-04",
+     "10 km klassiskt, herrar",
+     "Trondheim",
+     "Martin Løwstrøm Nyenget"
+    ],
+    [
+     "2026-11-29",
+     "2026-11-29",
+     "20 km masstart fri stil, damer",
+     "Ruka",
+     "Linn Svahn"
+    ],
+    [
+     "2026-11-29",
+     "2026-11-29",
+     "20 km masstart fri stil, herrar",
+     "Ruka",
+     "Johannes Høsflot Klæbo"
+    ],
+    [
+     "2026-11-28",
+     "2026-11-28",
+     "Sprint klassiskt, damer",
+     "Ruka",
+     "Linn Svahn"
+    ],
+    [
+     "2026-11-28",
+     "2026-11-28",
+     "Sprint klassiskt, herrar",
+     "Ruka",
+     "Oskar Opstad Vike"
+    ],
+    [
+     "2026-11-27",
+     "2026-11-27",
+     "10 km klassiskt, damer",
+     "Ruka",
+     "Ebba Andersson"
+    ],
+    [
+     "2026-11-27",
+     "2026-11-27",
+     "10 km klassiskt, herrar",
+     "Ruka",
+     "Martin Løwstrøm Nyenget"
+    ]
+   ]
+  }
+ ]
+}
