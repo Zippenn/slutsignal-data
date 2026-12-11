@@ -1,0 +1,574 @@
+{
+ "updated": "2026-12-11T23:10+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NBA.com och NFL-lagens sidor",
+ "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
+ "leagues": {
+  "epl": [
+   [
+    "Erling Haaland",
+    "Manchester City",
+    "12 mål på 14 matcher, flest mål i ligan"
+   ],
+   [
+    "Dominic Calvert-Lewin",
+    "Leeds United",
+    "7 mål på 14 matcher"
+   ],
+   [
+    "Thierno Barry",
+    "Everton",
+    "7 mål på 14 matcher"
+   ],
+   [
+    "Declan Rice",
+    "Arsenal",
+    "6 assist på 13 matcher, flest assist i ligan"
+   ],
+   [
+    "Alexander Isak",
+    "Liverpool",
+    "7 mål på 13 matcher"
+   ]
+  ],
+  "laliga": [
+   [
+    "Raphinha",
+    "Barcelona",
+    "21 mål på 15 matcher, flest mål i ligan"
+   ],
+   [
+    "Kylian Mbappé",
+    "Real Madrid",
+    "14 mål på 16 matcher"
+   ],
+   [
+    "Lamine Yamal",
+    "Barcelona",
+    "12 mål på 15 matcher"
+   ],
+   [
+    "Yassir Zabiri",
+    "Racing Santander",
+    "12 mål på 15 matcher"
+   ],
+   [
+    "Ante Budimir",
+    "Osasuna",
+    "10 mål på 15 matcher"
+   ]
+  ],
+  "bundesliga": [
+   [
+    "Patrik Schick",
+    "Bayer Leverkusen",
+    "13 mål på 12 matcher, flest mål i ligan"
+   ],
+   [
+    "Niclas Füllkrug",
+    "Werder Bremen",
+    "11 mål på 12 matcher"
+   ],
+   [
+    "Phillip Tietz",
+    "Mainz",
+    "8 mål på 12 matcher"
+   ],
+   [
+    "Harry Kane",
+    "Bayern München",
+    "8 assist på 10 matcher, flest assist i ligan"
+   ],
+   [
+    "Younes Ebnoutalib",
+    "Eintracht Frankfurt",
+    "7 mål på 12 matcher"
+   ]
+  ],
+  "seriea": [
+   [
+    "Donyell Malen",
+    "Roma",
+    "13 mål på 13 matcher, flest mål i ligan"
+   ],
+   [
+    "Gustavo Varela",
+    "Monza",
+    "12 mål på 13 matcher"
+   ],
+   [
+    "Nikola Krstovic",
+    "Atalanta",
+    "9 mål på 14 matcher"
+   ],
+   [
+    "Mattia Zaccagni",
+    "Lazio",
+    "7 assist på 12 matcher, flest assist i ligan"
+   ],
+   [
+    "Marcus Thuram",
+    "Inter",
+    "9 mål på 13 matcher"
+   ]
+  ],
+  "ligue1": [
+   [
+    "Esteban Lepaul",
+    "Rennes",
+    "11 mål på 10 matcher, flest mål i ligan"
+   ],
+   [
+    "Amine Gouiri",
+    "Marseille",
+    "9 mål på 13 matcher"
+   ],
+   [
+    "Lassine Sinayoko",
+    "Paris FC",
+    "9 mål på 12 matcher"
+   ],
+   [
+    "Florian Thauvin",
+    "Lens",
+    "8 assist på 13 matcher, flest assist i ligan"
+   ],
+   [
+    "Elye Wahi",
+    "Nice",
+    "9 mål på 12 matcher"
+   ]
+  ],
+  "eredivisie": [
+   [
+    "Thom van Bergen",
+    "Groningen",
+    "10 mål på 15 matcher, flest mål i ligan"
+   ],
+   [
+    "Brynjólfur Willumsson",
+    "Groningen",
+    "10 mål på 15 matcher"
+   ],
+   [
+    "Sven Mijnans",
+    "PSV Eindhoven",
+    "10 mål på 13 matcher"
+   ],
+   [
+    "Oscar Gloukh",
+    "Ajax",
+    "8 assist på 15 matcher, flest assist i ligan"
+   ],
+   [
+    "Wout Weghorst",
+    "Twente",
+    "9 mål på 15 matcher"
+   ]
+  ],
+  "ucl": [
+   [
+    "Kylian Mbappé",
+    "Real Madrid",
+    "Två mål när Real vann med 4–2 borta mot Arsenal i onsdags"
+   ],
+   [
+    "Nicolo Tresoldi",
+    "Club Brugge",
+    "6 mål på 6 matcher, flest mål i turneringen"
+   ],
+   [
+    "Luis Suárez",
+    "Sporting CP",
+    "6 mål på 6 matcher"
+   ],
+   [
+    "Erling Haaland",
+    "Manchester City",
+    "6 mål på 5 matcher"
+   ],
+   [
+    "Nico Paz",
+    "Como",
+    "5 assist på 5 matcher, flest assist i turneringen"
+   ]
+  ],
+  "uel": [
+   [
+    "Bryan Linssen",
+    "NEC Nijmegen",
+    "5 mål på 5 matcher, flest mål i turneringen"
+   ],
+   [
+    "Alphadjo Cissè",
+    "Milan",
+    "4 mål på 5 matcher"
+   ],
+   [
+    "Camilo Durán",
+    "Celtic",
+    "4 mål på 5 matcher"
+   ],
+   [
+    "Andrej Kramaric",
+    "Hoffenheim",
+    "4 assist, flest assist i turneringen"
+   ],
+   [
+    "Dion Drena Beljo",
+    "Dinamo Zagreb",
+    "4 mål på 4 matcher"
+   ]
+  ],
+  "mls": [
+   [
+    "Lionel Messi",
+    "Inter Miami",
+    "26 mål och 17 assist i grundserien, flest mål i ligan"
+   ],
+   [
+    "Petar Musa",
+    "FC Dallas",
+    "22 mål och 6 assist i grundserien"
+   ],
+   [
+    "Sam Surridge",
+    "Nashville SC",
+    "21 mål och 2 assist i grundserien"
+   ],
+   [
+    "Brian White",
+    "Vancouver Whitecaps",
+    "20 mål och 2 assist i grundserien"
+   ],
+   [
+    "Rafael Navarro",
+    "St. Louis City",
+    "19 mål och 8 assist i grundserien"
+   ]
+  ],
+  "shl": [
+   [
+    "Oscar Lindberg",
+    "Skellefteå",
+    "27 poäng (9+18) på 22 matcher, leder poängligan"
+   ],
+   [
+    "Viktor Lodin",
+    "Färjestad",
+    "25 poäng (12+13) på 22 matcher"
+   ],
+   [
+    "Lukas Elvenes",
+    "Växjö",
+    "22 poäng (4+18) på 18 matcher"
+   ],
+   [
+    "Rickard Hugg",
+    "Skellefteå",
+    "21 poäng (9+12) på 22 matcher"
+   ],
+   [
+    "Fredrik Olofsson",
+    "Rögle",
+    "21 poäng (5+16) på 23 matcher"
+   ]
+  ],
+  "hockeyallsvenskan": [
+   [
+    "Tyler Kelleher",
+    "Leksand",
+    "41 poäng (19+22) på 24 matcher, leder poängligan"
+   ],
+   [
+    "Joel Svensson",
+    "Oskarshamn",
+    "39 poäng (20+19) på 28 matcher"
+   ],
+   [
+    "Calle Karlsson",
+    "Oskarshamn",
+    "34 poäng (17+17) på 28 matcher"
+   ],
+   [
+    "Scott Pooley",
+    "AIK",
+    "29 poäng (13+16) på 27 matcher"
+   ],
+   [
+    "Hugo Lejon",
+    "Vimmerby",
+    "28 poäng (11+17) på 24 matcher"
+   ]
+  ],
+  "chl": [
+   [
+    "Marcel Noebels",
+    "Kölner Haie",
+    "12 poäng (7+5) på 6 matcher, leder turneringens poängliga"
+   ],
+   [
+    "Patrick Russell",
+    "Kölner Haie",
+    "11 poäng (7+4) på 5 matcher"
+   ],
+   [
+    "Gregor MacLeod",
+    "Kölner Haie",
+    "10 poäng (1+9) på 5 matcher"
+   ],
+   [
+    "Aapeli Räsänen",
+    "Tappara",
+    "9 poäng (5+4) på 6 matcher"
+   ],
+   [
+    "Filip Cederqvist",
+    "Frölunda",
+    "9 poäng (3+6) på 6 matcher"
+   ]
+  ],
+  "nhl": [
+   [
+    "Brandon Montour",
+    "Seattle Kraken",
+    "5 mål och 3 assist på 4 matcher, veckans första stjärna i NHL"
+   ],
+   [
+    "Jack Hughes",
+    "New Jersey Devils",
+    "Veckans andra stjärna i NHL"
+   ],
+   [
+    "Cole Hutson",
+    "Washington Capitals",
+    "2 mål och 5 assist på 3 matcher, bästa rookie med 26 poäng"
+   ],
+   [
+    "Connor McDavid",
+    "Edmonton Oilers",
+    "70 poäng (19+51) på 33 matcher, leder poängligan"
+   ],
+   [
+    "Leon Draisaitl",
+    "Edmonton Oilers",
+    "57 poäng (28+29) på 33 matcher"
+   ]
+  ],
+  "nba": [
+   [
+    "Franz Wagner",
+    "Orlando Magic",
+    "31,5 poäng, 9,5 returer och 6,5 assist per match, veckans spelare i öst"
+   ],
+   [
+    "Alperen Sengun",
+    "Houston Rockets",
+    "27,0 poäng, 8,3 returer och 8,0 assist per match, veckans spelare i väst"
+   ],
+   [
+    "Luka Doncic",
+    "Los Angeles Lakers",
+    "35,9 poäng, 6,8 returer och 7,9 assist per match, flest poäng per match"
+   ],
+   [
+    "Shai Gilgeous-Alexander",
+    "Oklahoma City Thunder",
+    "31,6 poäng, 4,1 returer och 5,4 assist per match"
+   ],
+   [
+    "Victor Wembanyama",
+    "San Antonio Spurs",
+    "31,6 poäng, 12,3 returer och 3,0 assist per match"
+   ]
+  ],
+  "basketligan": [
+   [
+    "Jordan Ivy-Curry",
+    "Borås",
+    "22,2 poäng, 4,1 returer och 6,0 assist per match, flest poäng per match"
+   ],
+   [
+    "Charles Barton",
+    "Högsbo",
+    "21,1 poäng, 2,2 returer och 7,4 assist per match"
+   ],
+   [
+    "Stan Okoye",
+    "Högsbo",
+    "21,0 poäng, 3,8 returer och 1,0 assist per match"
+   ],
+   [
+    "Jalen Leach",
+    "BC Luleå",
+    "20,0 poäng, 3,4 returer och 3,6 assist per match"
+   ],
+   [
+    "Gustav Hansson",
+    "Jämtland",
+    "19,3 poäng, 3,5 returer och 6,1 assist per match"
+   ]
+  ],
+  "ncaam": [
+   [
+    "Jake Hall",
+    "New Mexico",
+    "27,0 poäng, 3,8 returer och 2,3 assist per match, flest poäng per match"
+   ],
+   [
+    "Paulius Murauskas",
+    "Arizona State Sun Devils",
+    "26,4 poäng, 9,6 returer och 2,8 assist per match"
+   ],
+   [
+    "Dior Johnson",
+    "UCF Knights",
+    "26,0 poäng, 4,0 returer och 2,8 assist per match"
+   ],
+   [
+    "Tim Ibukunoluwa",
+    "Siena",
+    "24,5 poäng, 11,0 returer och 2,6 assist per match"
+   ],
+   [
+    "Larry Johnson",
+    "McNeese",
+    "23,7 poäng, 3,4 returer och 3,7 assist per match"
+   ]
+  ],
+  "ncaaw": [
+   [
+    "Mia Pauldo",
+    "Rutgers Scarlet Knights",
+    "22,4 poäng per match (269 på 12), flest poäng"
+   ],
+   [
+    "Hannah Hidalgo",
+    "Notre Dame Fighting Irish",
+    "27,0 poäng per match (243 på 9)"
+   ],
+   [
+    "Katie Fiso",
+    "Oregon Ducks",
+    "20,2 poäng per match (242 på 12)"
+   ],
+   [
+    "Jasmine Bascoe",
+    "Villanova Wildcats",
+    "21,7 poäng per match (239 på 11)"
+   ],
+   [
+    "Lena Girardi",
+    "Utah Utes",
+    "23,9 poäng per match (239 på 10)"
+   ]
+  ],
+  "handbollsligan": [
+   [
+    "Mathias Mark Pedersen",
+    "Amo",
+    "119 mål på 14 matcher, flest mål i ligan"
+   ],
+   [
+    "Måns Fredriksson",
+    "Önnered",
+    "113 mål på 14 matcher"
+   ],
+   [
+    "Colin Tønnesen",
+    "HK Malmö",
+    "111 mål på 14 matcher"
+   ],
+   [
+    "Sebastian Durlanu",
+    "Sävehof",
+    "102 mål på 12 matcher"
+   ],
+   [
+    "Thilo Knutzen",
+    "HK Malmö",
+    "85 mål på 14 matcher"
+   ]
+  ],
+  "ssl": [
+   [
+    "Arvid Äse",
+    "Pixbo",
+    "32 poäng (20+12) på 10 matcher, leder poängligan"
+   ],
+   [
+    "Gabriel Kohonen",
+    "Storvreta",
+    "31 poäng (12+19) på 10 matcher"
+   ],
+   [
+    "Malte Lundmark",
+    "Falun",
+    "30 poäng (21+9) på 10 matcher"
+   ],
+   [
+    "Filip Eriksson",
+    "Storvreta",
+    "28 poäng (16+12) på 10 matcher"
+   ],
+   [
+    "Victor Wettergren",
+    "Kalmarsund",
+    "25 poäng (15+10) på 10 matcher"
+   ]
+  ],
+  "nfl": [
+   [
+    "Justin Jefferson",
+    "Minnesota Vikings",
+    "13 mottagningar för 219 yards och en touchdown, karriärrekord"
+   ],
+   [
+    "Shedeur Sanders",
+    "Cleveland Browns",
+    "Veckans offensiva spelare i AFC"
+   ],
+   [
+    "Joe Burrow",
+    "Cincinnati Bengals",
+    "3 542 passningsyards och 30 touchdowns, flest passningsyards"
+   ],
+   [
+    "Jahmyr Gibbs",
+    "Detroit Lions",
+    "1 337 yards på marken och 17 touchdowns, flest yards på marken"
+   ],
+   [
+    "Jaxon Smith-Njigba",
+    "Seattle Seahawks",
+    "88 mottagningar för 1 377 yards och 11 touchdowns, flest mottagningsyards"
+   ]
+  ],
+  "ncaaf": [
+   [
+    "Darian Mensah",
+    "Miami Hurricanes",
+    "3 970 passningsyards och 36 touchdowns, flest passningsyards"
+   ],
+   [
+    "Jeremiah Smith",
+    "Ohio State Buckeyes",
+    "94 mottagningar för 1 572 yards och 20 touchdowns, flest mottagningsyards"
+   ],
+   [
+    "Drew Mestemaker",
+    "Oklahoma State Cowboys",
+    "3 926 passningsyards och 34 touchdowns"
+   ],
+   [
+    "Caden Veltkamp",
+    "Florida Atlantic Owls",
+    "3 725 passningsyards och 34 touchdowns"
+   ],
+   [
+    "Noah Fifita",
+    "Arizona Wildcats",
+    "3 705 passningsyards och 29 touchdowns"
+   ]
+  ]
+ }
+}

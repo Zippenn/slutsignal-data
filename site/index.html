@@ -322,7 +322,9 @@ function overview(){const sp=cur(),LL=sp?sp.l:LO,A=LL.flatMap(l=>D[l.id]?.games|
   const b=main.querySelector('.days [aria-pressed=true]'),w=b.parentNode;w.scrollLeft=b.offsetLeft-w.offsetLeft-w.clientWidth/2+b.offsetWidth/2}
 
 // Heta spelare: data/heta.json har fem spelare per sport. Sportsidan visar alla fem, startsidan den hetaste i varje sport.
-let HT={};
+let HT={},HL={};
+// Ligasidan: data/heta-ligor.json har fem spelare per liga.
+function hotl(l){const x=HL[l.id];if(!x?.length)return'';return`<section class="blk"><div class="bh"><h3>Heta spelare</h3></div>${x.slice(0,5).map((r,i)=>`<div class="ld" style="grid-template-columns:minmax(0,1fr)"><span class="c">${i+1}. ${E(r[0])}</span><small>${E(r[1])} · ${E(r[2])}</small></div>`).join('')}</section>`}
 function hot(sp){if(sp){const x=HT[sp.n];if(!x?.length)return'';return`<section class="blk"><div class="bh"><h3>Heta spelare</h3></div>${x.slice(0,5).map((r,i)=>`<div class="ld" style="grid-template-columns:minmax(0,1fr)"><span class="c">${i+1}. ${E(r[0])}</span><small>${E(r[1])} · ${E(r[2])}</small></div>`).join('')}</section>`}
   const x=S.filter(s=>HT[s.n]?.length).map(s=>`<button class="ld" data-go="${s.id}"><span class="c">${E(HT[s.n][0][0])}</span><span class="v"><small>${E(s.n)}</small></span><small>${E(HT[s.n][0][1])} · ${E(HT[s.n][0][2])}</small></button>`).join('');
   return x?`<section class="blk"><div class="bh"><h3>Heta spelare</h3></div>${x}</section>`:''}
@@ -353,7 +355,7 @@ function league(l){const d=D[l.id];
   const gs=d.games,res=gs.filter(g=>g.done).reverse(),nxt=gs.filter(g=>!g.done);
   main.innerHTML=`${lhead(l,d)}
   <div class="two lg"><div>${tl}${tb}${key?`<p class="key">${key}</p>`:''}<p class="key">${[...C,pl].map(c=>`<span>${c} = ${T[c].toLowerCase()}</span>`).join('')}</p></div>
-  <div>
+  <div>${hotl(l)}
   <section class="blk"><div class="bh"><h3>Kommande matcher</h3></div>${nxt.length?byDay(nxt):'<p class="dim" style="padding-top:8px">Inga kommande matcher inlagda.</p>'}</section>
   <section class="blk"><div class="bh"><h3>Senaste resultat</h3></div>${res.length?byDay(res):`<p class="dim" style="padding-top:8px">Inga matchresultat inlagda för den här ligan, bara tabellen.</p>`}</section>${(x=>x.length?`<section class="blk"><div class="bh"><h3>Nyheter</h3></div>${heads(x,3)}</section>`:'')(news.filter(a=>a.league===l.id))}</div></div>`;foot(d)}
 
@@ -474,7 +476,7 @@ main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
   if(s.pt!=null){ptk=s.pt?view:'';draw();scrollTo(0,y);return main.querySelector(`[data-pt="${s.pt}"]`)?.focus({preventScroll:true})}
   if(s.lt){lt=s.lt;draw();return main.querySelector(`[data-lt="${lt}"]`)?.focus({preventScroll:true})}
   if(s.st){st=s.st;draw();scrollTo(0,y);return main.querySelector(`[data-st="${st}"]`)?.focus({preventScroll:true})}});
-Promise.all([fetch('data/matcher.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>MT=d.m||{}).catch(()=>{}),fetch('data/live.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>LV=d.m||{}).catch(()=>{}),fetch('data/trupper.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>TI=d||TI).catch(()=>{}),fetch('data/players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PL=d||{}).catch(()=>{}),fetch('data/profiles.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PF=d||{}).catch(()=>{}),fetch('data/heta.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>HT=d.sports||{}).catch(()=>{}),fetch('data/news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>news=(d.articles||[]).filter(a=>a.id&&a.title&&Array.isArray(a.body)).map(a=>({teams:[],sources:[],lead:'',...a}))).catch(()=>{}),...L.map(l=>fetch('data/'+l.id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>prep(l,d)).catch(()=>{const e=document.getElementById('d-'+l.id);if(e)try{prep(l,JSON.parse(e.textContent))}catch{}}))]).then(()=>{
+Promise.all([fetch('data/matcher.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>MT=d.m||{}).catch(()=>{}),fetch('data/live.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>LV=d.m||{}).catch(()=>{}),fetch('data/trupper.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>TI=d||TI).catch(()=>{}),fetch('data/players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PL=d||{}).catch(()=>{}),fetch('data/profiles.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PF=d||{}).catch(()=>{}),fetch('data/heta-ligor.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>HL=d.leagues||{}).catch(()=>{}),fetch('data/heta.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>HT=d.sports||{}).catch(()=>{}),fetch('data/news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>news=(d.articles||[]).filter(a=>a.id&&a.title&&Array.isArray(a.body)).map(a=>({teams:[],sources:[],lead:'',...a}))).catch(()=>{}),...L.map(l=>fetch('data/'+l.id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>prep(l,d)).catch(()=>{const e=document.getElementById('d-'+l.id);if(e)try{prep(l,JSON.parse(e.textContent))}catch{}}))]).then(()=>{
   if(!Object.keys(D).length){main.innerHTML='<h2>Det gick inte att hämta resultaten</h2><p class="lead">Ladda om sidan och försök igen.</p>';return}
   mlv();live();route();draw();bring()});
 // Pågående matcher: data/live.json skrivs av servern varje minut. Hämta om när en match pågår.
