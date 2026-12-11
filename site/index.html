@@ -180,7 +180,7 @@ const long=k=>{const t=day(new Date()),y=new Date();y.setDate(y.getDate()-1);con
 let fav=[];try{fav=JSON.parse(localStorage.getItem('sporttavlan-fav')||'[]');if(!Array.isArray(fav))fav=[]}catch{}
 let fp=[];try{fp=JSON.parse(localStorage.getItem('sporttavlan-spelare')||'[]');if(!Array.isArray(fp))fp=[]}catch{}
 const keep=()=>{try{localStorage.setItem('sporttavlan-fav',JSON.stringify(fav));localStorage.setItem('sporttavlan-spelare',JSON.stringify(fp))}catch{}};
-let PF={},PL={},lt='tabell',MT={};
+let PF={},PL={},lt='tabell',MT={},LV={};
 let view='oversikt',sel=null,q='',st='alla';
 
 const slug=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -469,9 +469,15 @@ main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
   if(s.pt!=null){ptk=s.pt?view:'';draw();scrollTo(0,y);return main.querySelector(`[data-pt="${s.pt}"]`)?.focus({preventScroll:true})}
   if(s.lt){lt=s.lt;draw();return main.querySelector(`[data-lt="${lt}"]`)?.focus({preventScroll:true})}
   if(s.st){st=s.st;draw();scrollTo(0,y);return main.querySelector(`[data-st="${st}"]`)?.focus({preventScroll:true})}});
-Promise.all([fetch('data/matcher.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>MT=d.m||{}).catch(()=>{}),fetch('data/trupper.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>TI=d||TI).catch(()=>{}),fetch('data/players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PL=d||{}).catch(()=>{}),fetch('data/profiles.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PF=d||{}).catch(()=>{}),fetch('data/news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>news=(d.articles||[]).filter(a=>a.id&&a.title&&Array.isArray(a.body)).map(a=>({teams:[],sources:[],lead:'',...a}))).catch(()=>{}),...L.map(l=>fetch('data/'+l.id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>prep(l,d)).catch(()=>{const e=document.getElementById('d-'+l.id);if(e)try{prep(l,JSON.parse(e.textContent))}catch{}}))]).then(()=>{
+Promise.all([fetch('data/matcher.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>MT=d.m||{}).catch(()=>{}),fetch('data/live.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>LV=d.m||{}).catch(()=>{}),fetch('data/trupper.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>TI=d||TI).catch(()=>{}),fetch('data/players.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PL=d||{}).catch(()=>{}),fetch('data/profiles.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>PF=d||{}).catch(()=>{}),fetch('data/news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>news=(d.articles||[]).filter(a=>a.id&&a.title&&Array.isArray(a.body)).map(a=>({teams:[],sources:[],lead:'',...a}))).catch(()=>{}),...L.map(l=>fetch('data/'+l.id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>prep(l,d)).catch(()=>{const e=document.getElementById('d-'+l.id);if(e)try{prep(l,JSON.parse(e.textContent))}catch{}}))]).then(()=>{
   if(!Object.keys(D).length){main.innerHTML='<h2>Det gick inte att hämta resultaten</h2><p class="lead">Ladda om sidan och försök igen.</p>';return}
-  live();route();draw();bring()});
+  mlv();live();route();draw();bring()});
+// Pågående matcher: data/live.json skrivs av servern varje minut. Hämta om när en match pågår.
+function mlv(){for(const[k,e]of Object.entries(LV)){const o=MT[k];if(o?.st==='slut'||(o&&new Date(o.at)>new Date(e.at)))continue;MT[k]={...(o||{}),...e};if(!e.ur)delete MT[k].ur}}
+const j=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+setInterval(async()=>{if(document.hidden||document.activeElement?.matches?.('input,textarea'))return;const now=Date.now(),act=L.filter(l=>(D[l.id]?.games||[]).some(g=>g.live||(!g.done&&g.clock&&g.t<=now+12e4&&now-g.t<3*36e5)));if(!act.length)return;
+  const[m,v]=await Promise.all([j('data/matcher.json').catch(()=>null),j('data/live.json').catch(()=>null)]);if(m)MT=m.m||{};if(v)LV=v.m||{};
+  await Promise.all(act.map(l=>j('data/'+l.id+'.json').then(d=>prep(l,d)).catch(()=>{})));mlv();live();const y=scrollY;draw();scrollTo(0,y)},6e4);
 const born=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-born>6e5)location.reload()});
 }</script></body></html>
 
