@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T23:00+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, handbollsligan.se, Sportbibeln, tvmatchen.nu, etusuora.com",
+ "updated": "2026-12-11T22:55+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, handbollsligan.se, Sportbibeln, tvmatchen.nu, etusuora.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
    [
     "Raphinha",
     "Barcelona",
-    "21 mål på 15 matcher, leder La Ligas skytteliga"
+    "Mål mot Manchester City i Champions League, 21 mål på 15 matcher leder La Ligas skytteliga"
    ],
    [
     "Kylian Mbappé",
@@ -37,19 +37,19 @@
     "5 mål och 3 assist på 4 matcher, veckans första stjärna i NHL"
    ],
    [
-    "Jack Hughes",
+    "Nico Hischier",
     "New Jersey Devils",
-    "Veckans andra stjärna i NHL"
-   ],
-   [
-    "Cole Hutson",
-    "Washington Capitals",
-    "2 mål och 5 assist på 3 matcher, bästa rookie med 26 poäng"
+    "Hattrick när New Jersey vann med 7–1 mot Detroit i veckan"
    ],
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "70 poäng på 33 matcher, leder NHL:s poängliga"
+    "Två mål när Edmonton vann med 3–1 i Buffalo natten till fredag, leder NHL:s poängliga"
+   ],
+   [
+    "Cole Hutson",
+    "Washington Capitals",
+    "Två mål när Washington vann med 6–3 i Seattle natten till fredag"
    ],
    [
     "Oscar Lindberg",
@@ -79,9 +79,9 @@
     "31,6 poäng och 12,3 returer per match"
    ],
    [
-    "Giannis Antetokounmpo",
-    "Miami Heat",
-    "Veckans spelare i öst veckan innan"
+    "Shai Gilgeous-Alexander",
+    "Oklahoma City Thunder",
+    "31,6 poäng per match, delad tvåa i NBA:s poängliga"
    ]
   ],
   "Amerikansk fotboll": [
@@ -93,7 +93,7 @@
    [
     "Shedeur Sanders",
     "Cleveland Browns",
-    "Veckans offensiva spelare i AFC"
+    "209 yards och två touchdowns i 27–10 mot Cincinnati, veckans offensiva spelare i AFC"
    ],
    [
     "Jaylon Johnson",
