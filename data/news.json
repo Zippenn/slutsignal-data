@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-11T08:15+01:00",
+ "updated": "2026-12-11T08:20+01:00",
  "articles": [
+  {
+   "id": "blue-jackets-wild",
+   "date": "2026-12-11T08:20+01:00",
+   "league": "nhl",
+   "title": "Columbus sköt sju mål mot Minnesota – Lundeström gav luft",
+   "lead": "Charlie Coyle och Adam Fantilli gjorde två mål var när Columbus slog Minnesota med 7–4. Isac Lundeström satte 6–4 i tredje perioden.",
+   "fig": [
+    "7–4",
+    "Columbus mot Minnesota"
+   ],
+   "teams": [
+    "nhl:CBJ",
+    "nhl:MIN"
+   ],
+   "body": [
+    "Columbus har haft svårt att hitta jämnheten den här säsongen, men mot Minnesota visade laget hur farligt det kan vara när det lossnar. Det blev femte raka segern för Blue Jackets och den första av dem på hemmaplan.",
+    "Matchen avgjordes i praktiken redan i första perioden. Charlie Coyle öppnade, Adam Fantilli gjorde 2–0 och efter Blake Colemans reducering satte Zach Werenski och Fantilli två powerplaymål på en dryg minut sent i perioden. Det stod 4–1 efter tjugo minuter och Filip Gustavsson, som släppt in fyra mål på tio skott, fick lämna Minnesotas mål till Jesper Wallstedt.",
+    "Minnesota gav sig inte. Michael McCarron och Kirill Kaprizov, med sitt 21:a mål för säsongen, gjorde mål i andra perioden och Bobby Brink reducerade till 5–4. Däremellan hade Coyle satt sitt andra för kvällen.",
+    "I tredje perioden stängde Columbus matchen. Isac Lundeström gjorde 6–4 med knappt sex minuter kvar och Conor Garland satte 7–4 i tom bur. Jet Greaves räddade 32 av 36 skott, medan Wallstedt räddade nio av elva efter bytet. Joel Eriksson Ek spelade fram till Kaprizovs mål.",
+    "Coyle blev matchens förste stjärna med två mål och en assist, före Fantilli och Werenski. Columbus har nu 14 segrar, 14 förluster och en förlust efter förlängning, och 7–7–1 på hemmaplan, och jagar en wild card-plats till slutspelet. Minnesota leder fortfarande Central-divisionen trots förlusten."
+   ],
+   "sources": [
+    [
+     "Flashscore News",
+     "https://www.flashscore.se/r/?t=5&id=juGxYqct"
+    ],
+    [
+     "AP via TSN",
+     "https://www.tsn.ca/nhl/article/blue-jackets-beat-the-wild-for-their-5th-straight-victory/"
+    ]
+   ]
+  },
   {
    "id": "oilers-sabres-mcdavid",
    "date": "2026-12-11T08:15+01:00",
