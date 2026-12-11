@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-11T06:30+01:00",
+ "updated": "2026-12-11T07:45+01:00",
  "articles": [
+  {
+   "id": "pelle-larsson-heat",
+   "date": "2026-12-11T07:45+01:00",
+   "league": "nba",
+   "title": "Pelle Larsson har tagit en fast plats i Miamis startfemma",
+   "lead": "Svensken spelar trots en stukad fotled, och Heat har inte förlorat två matcher i rad sedan oktober. Laget har nu 15 segrar och åtta förluster.",
+   "fig": [
+    "10,8",
+    "poäng per match för Larsson"
+   ],
+   "teams": [
+    "nba:MIA"
+   ],
+   "body": [
+    "Pelle Larsson har blivit en av de självklara i Miami Heat den här säsongen. Han startar numera på small forward, där tränarna vill ha någon som kan försvara mot motståndarnas forwards och samtidigt sätta skott utifrån.",
+    "I natt vann Miami med 139–89 mot Cleveland, klubbens näst största seger genom tiderna, och Larsson bidrog med tio poäng. Två dagar tidigare förlorade laget med 138–110 i Indiana. Där gjorde Larsson 14 poäng och tog fem offensiva returer, vilket är nytt personbästa.",
+    "Han stukade höger fotled mot Washington i början av december och missade en del av träningen efteråt. Han var ändå tillbaka i startfemman mot Indiana.",
+    "Säsongens bästa match kom mot Oklahoma City i november, med 21 poäng, fem assist och tre steals. Han har i snitt 10,8 poäng, 3,3 returer och 3,4 assist per match.",
+    "I september skrev 25-åringen från Nacka på en förlängning med Miami på fyra år, värd 60 miljoner dollar."
+   ],
+   "sources": [
+    [
+     "HoopsHype via Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/heat-beat-cavs-50-points-042159195.html"
+    ],
+    [
+     "Hot Hot Hoops",
+     "https://hothothoops.com/2026/12/08/miami-heat-3-winners-3-losers-loss-pacers-haliburton/"
+    ],
+    [
+     "Heat Nation",
+     "https://heatnation.com/team-news/pelle-larsson-returns-to-limited-heat-practice-before-pacers-game/"
+    ],
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/pelle-larsson-locks-down-heat-222500386.html"
+    ],
+    [
+     "CBS Sports",
+     "https://www.cbssports.com/fantasy/basketball/news/heats-pelle-larsson-strong-two-way-effort-in-victory/"
+    ],
+    [
+     "ESPN",
+     "https://www.espn.com/nba/story/_/id/49975177/heat-pelle-larsson-agree-4-year-60m-extension"
+    ]
+   ]
+  },
   {
    "id": "vikings-patriots",
    "date": "2026-12-11T06:30+01:00",
