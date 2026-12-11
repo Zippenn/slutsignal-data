@@ -1,0 +1,196 @@
+{
+ "updated": "2026-12-11T23:00+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, handbollsligan.se, Sportbibeln, tvmatchen.nu, etusuora.com",
+ "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
+ "sports": {
+  "Fotboll": [
+   [
+    "Raphinha",
+    "Barcelona",
+    "21 mål på 15 matcher, leder La Ligas skytteliga"
+   ],
+   [
+    "Kylian Mbappé",
+    "Real Madrid",
+    "Två mål när Real vann med 4–2 borta mot Arsenal i Champions League i onsdags"
+   ],
+   [
+    "Erling Haaland",
+    "Manchester City",
+    "12 mål i Premier League och 6 i Champions League"
+   ],
+   [
+    "Patrik Schick",
+    "Leverkusen",
+    "13 mål på 12 matcher, leder Bundesligas skytteliga"
+   ],
+   [
+    "Donyell Malen",
+    "Roma",
+    "13 mål på 13 matcher, leder Serie A:s skytteliga"
+   ]
+  ],
+  "Ishockey": [
+   [
+    "Brandon Montour",
+    "Seattle Kraken",
+    "5 mål och 3 assist på 4 matcher, veckans första stjärna i NHL"
+   ],
+   [
+    "Jack Hughes",
+    "New Jersey Devils",
+    "Veckans andra stjärna i NHL"
+   ],
+   [
+    "Cole Hutson",
+    "Washington Capitals",
+    "2 mål och 5 assist på 3 matcher, bästa rookie med 26 poäng"
+   ],
+   [
+    "Connor McDavid",
+    "Edmonton Oilers",
+    "70 poäng på 33 matcher, leder NHL:s poängliga"
+   ],
+   [
+    "Oscar Lindberg",
+    "Skellefteå",
+    "27 poäng på 22 matcher, leder SHL:s poängliga"
+   ]
+  ],
+  "Basket": [
+   [
+    "Franz Wagner",
+    "Orlando Magic",
+    "31,5 poäng, 9,5 returer och 6,5 assist per match, veckans spelare i öst"
+   ],
+   [
+    "Alperen Sengun",
+    "Houston Rockets",
+    "27,0 poäng, 8,3 returer och 8,0 assist per match, veckans spelare i väst"
+   ],
+   [
+    "Luka Dončić",
+    "Los Angeles Lakers",
+    "35,9 poäng per match, flest i NBA"
+   ],
+   [
+    "Victor Wembanyama",
+    "San Antonio Spurs",
+    "31,6 poäng och 12,3 returer per match"
+   ],
+   [
+    "Giannis Antetokounmpo",
+    "Miami Heat",
+    "Veckans spelare i öst veckan innan"
+   ]
+  ],
+  "Amerikansk fotboll": [
+   [
+    "Justin Jefferson",
+    "Minnesota Vikings",
+    "13 mottagningar för 219 yards och en touchdown, karriärrekord"
+   ],
+   [
+    "Shedeur Sanders",
+    "Cleveland Browns",
+    "Veckans offensiva spelare i AFC"
+   ],
+   [
+    "Jaylon Johnson",
+    "Chicago Bears",
+    "Två interceptions och en sack, veckans defensiva spelare i NFC"
+   ],
+   [
+    "Ja'Marr Chase",
+    "Cincinnati Bengals",
+    "12 mottagningar för 172 yards"
+   ],
+   [
+    "Joe Burrow",
+    "Cincinnati Bengals",
+    "3 542 passningsyards och 30 touchdowns, flest i NFL"
+   ]
+  ],
+  "Handboll": [
+   [
+    "Mathias Mark Pedersen",
+    "Amo",
+    "119 mål på 14 matcher, leder Handbollsligans skytteliga"
+   ],
+   [
+    "Måns Fredriksson",
+    "Önnered",
+    "113 mål på 14 matcher"
+   ],
+   [
+    "Colin Tønnesen",
+    "HK Malmö",
+    "111 mål på 14 matcher"
+   ],
+   [
+    "Sebastian Durlanu",
+    "Sävehof",
+    "102 mål på 12 matcher"
+   ],
+   [
+    "Thilo Knutzen",
+    "HK Malmö",
+    "85 mål på 14 matcher"
+   ]
+  ],
+  "Innebandy": [
+   [
+    "Arvid Äse",
+    "Pixbo",
+    "32 poäng (20 mål) på 10 matcher, leder SSL:s poängliga"
+   ],
+   [
+    "Gabriel Kohonen",
+    "Storvreta",
+    "31 poäng på 10 matcher"
+   ],
+   [
+    "Malte Lundmark",
+    "Falun",
+    "30 poäng och 21 mål, flest mål i SSL"
+   ],
+   [
+    "Filip Eriksson",
+    "Storvreta",
+    "28 poäng på 10 matcher"
+   ],
+   [
+    "Victor Wettergren",
+    "Kalmarsund",
+    "25 poäng på 10 matcher"
+   ]
+  ],
+  "Längdskidor": [
+   [
+    "Linn Svahn",
+    "Sverige",
+    "Vann sprinterna i Ruka och Trondheim och lagsprinten i Davos i dag, leder världscupen"
+   ],
+   [
+    "Frida Karlsson",
+    "Sverige",
+    "Vann skiathlon i Trondheim, tvåa i världscupen"
+   ],
+   [
+    "Moa Ilar",
+    "Sverige",
+    "Trea i världscupen, trea i lagsprinten i Davos"
+   ],
+   [
+    "Ebba Andersson",
+    "Sverige",
+    "Vann 10 km klassiskt i världscupen"
+   ],
+   [
+    "Johannes Høsflot Klæbo",
+    "Norge",
+    "Leder herrarnas världscup"
+   ]
+  ]
+ }
+}
