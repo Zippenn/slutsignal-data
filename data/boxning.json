@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T13:20+01:00",
+ "updated": "2026-12-11T22:30+01:00",
  "source": "boxingscene.com, Wikipedia, fightnights.com, scores24.live",
- "note": "Tyson Fury möter Anthony Joshua i Cardiff i kväll. Tabellen visar världsmästarna hos de fyra stora förbunden (WBA, WBC, IBF, WBO) i ett urval viktklasser.",
+ "note": "Tyson Fury möter Anthony Joshua om det lediga WBA-bältet i tungvikt i Cardiff i natt, med ringentré runt klockan 02 svensk tid. Deontay Wilder möter Martin Bakole i matchen före. Tabellen visar världsmästarna hos de fyra stora förbunden (WBA, WBC, IBF, WBO) i ett urval viktklasser.",
  "tables": [
   {
    "name": "Tungvikt",
@@ -220,20 +220,20 @@
    "Lätt tungvikt, Jekaterinburg. Tiden är när galan startar"
   ],
   [
-   "2026-12-11T19:00Z",
+   "2026-12-12T01:00Z",
    "Tyson Fury",
    "Anthony Joshua",
    "",
    "",
-   "Tungvikt, Cardiff. Tiden är när galan startar, huvudmatchen går senare"
+   "Tungvikt, ledigt WBA-bälte, Cardiff. Tiden är ungefärlig ringentré"
   ],
   [
-   "2026-12-11T19:00Z",
+   "2026-12-12T00:00Z",
    "Deontay Wilder",
    "Martin Bakole",
    "",
    "",
-   "Tungvikt, Cardiff"
+   "Tungvikt, 10 ronder, Cardiff. Tiden är ungefärlig ringentré"
   ],
   [
    "2026-12-05",
