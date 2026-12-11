@@ -26,7 +26,8 @@
      "Murat Gassiev",
      "WBA"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Cruiservikt",
@@ -39,7 +40,8 @@
      "David Benavidez",
      "WBA, WBC, WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Lätt tungvikt",
@@ -52,7 +54,8 @@
      "Dmitry Bivol",
      "WBA, IBF, WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Lätt mellanvikt",
@@ -65,7 +68,8 @@
      "Jaron Ennis",
      "WBA, WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Weltervikt",
@@ -78,7 +82,8 @@
      "Devin Haney",
      "WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Lätt weltervikt",
@@ -91,7 +96,8 @@
      "Shakur Stevenson",
      "WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Lättvikt",
@@ -116,7 +122,8 @@
      "Abdullah Mason",
      "WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Superfjädervikt",
@@ -129,7 +136,8 @@
      "O'Shaquie Foster",
      "WBC, IBF, WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Superbantamvikt",
@@ -142,7 +150,8 @@
      "Naoya Inoue",
      "WBA, WBC, IBF, WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Flugvikt",
@@ -159,7 +168,8 @@
      "Anthony Olascuaga",
      "WBO"
     ]
-   ]
+   ],
+   "norank": 1
   },
   {
    "name": "Lätt flugvikt",
@@ -172,7 +182,8 @@
      "René Santiago",
      "WBA, WBO"
     ]
-   ]
+   ],
+   "norank": 1
   }
  ],
  "bouts": [

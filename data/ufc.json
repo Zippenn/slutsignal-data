@@ -1,35 +1,467 @@
 {
  "updated": "2026-12-09T23:40+01:00",
- "source": "Sportradar",
- "note": "Nästa gala är UFC 335 natten till söndag den 13 december, med titelmatchen Charles Oliveira mot Diego Lopes.",
- "tables": [],
+ "source": "Sportradar, kalshi.com (ranking)",
+ "note": "Nästa gala är UFC 335 natten till söndag den 13 december, med titelmatchen Charles Oliveira mot Diego Lopes. Tabellerna visar mästarna och de tre högst rankade utmanarna i varje viktklass enligt UFC:s ranking den 9 december.",
+ "tables": [
+  {
+   "name": "Mästare",
+   "who": "Fighter",
+   "cols": [
+    "Viktklass",
+    "Facit"
+   ],
+   "rows": [
+    [
+     "Joshua Van",
+     "Flugvikt",
+     "18–2"
+    ],
+    [
+     "Petr Yan",
+     "Bantamvikt",
+     "21–5"
+    ],
+    [
+     "Alexander Volkanovski",
+     "Fjädervikt",
+     "29–4"
+    ],
+    [
+     "Justin Gaethje",
+     "Lättvikt",
+     "28–5"
+    ],
+    [
+     "Islam Makhachev",
+     "Weltervikt",
+     "29–1"
+    ],
+    [
+     "Sean Strickland",
+     "Mellanvikt",
+     "31–7"
+    ],
+    [
+     "Carlos Ulberg",
+     "Lätt tungvikt",
+     "15–1"
+    ],
+    [
+     "Ciryl Gane",
+     "Tungvikt",
+     "15–2"
+    ],
+    [
+     "Mackenzie Dern",
+     "Stråvikt damer",
+     "17–5"
+    ],
+    [
+     "Natalia Silva",
+     "Flugvikt damer",
+     "21–5–1"
+    ],
+    [
+     "Kayla Harrison",
+     "Bantamvikt damer",
+     "20–1"
+    ]
+   ],
+   "norank": 1
+  },
+  {
+   "name": "Flugvikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Manel Kape"
+    ],
+    [
+     "Alexandre Pantoja"
+    ],
+    [
+     "Brandon Royval"
+    ]
+   ]
+  },
+  {
+   "name": "Bantamvikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Merab Dvalishvili"
+    ],
+    [
+     "Song Yadong"
+    ],
+    [
+     "Sean O'Malley"
+    ]
+   ]
+  },
+  {
+   "name": "Fjädervikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Movsar Evloev"
+    ],
+    [
+     "Diego Lopes"
+    ],
+    [
+     "Kevin Vallejos"
+    ]
+   ]
+  },
+  {
+   "name": "Lättvikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Ilia Topuria"
+    ],
+    [
+     "Arman Tsarukyan"
+    ],
+    [
+     "Charles Oliveira"
+    ]
+   ]
+  },
+  {
+   "name": "Weltervikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Carlos Prates"
+    ],
+    [
+     "Ian Machado Garry"
+    ],
+    [
+     "Michael Morales"
+    ]
+   ]
+  },
+  {
+   "name": "Mellanvikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Khamzat Chimaev"
+    ],
+    [
+     "Dricus Du Plessis"
+    ],
+    [
+     "Nassourdine Imavov"
+    ]
+   ]
+  },
+  {
+   "name": "Lätt tungvikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Alex Pereira"
+    ],
+    [
+     "Magomed Ankalaev"
+    ],
+    [
+     "Navajo Stirling"
+    ]
+   ]
+  },
+  {
+   "name": "Tungvikt: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Tom Aspinall"
+    ],
+    [
+     "Alexander Volkov"
+    ],
+    [
+     "Alex Pereira"
+    ]
+   ]
+  },
+  {
+   "name": "Stråvikt damer: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Tatiana Suarez"
+    ],
+    [
+     "Zhang Weili"
+    ],
+    [
+     "Denise Gomes"
+    ]
+   ]
+  },
+  {
+   "name": "Flugvikt damer: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Valentina Shevchenko"
+    ],
+    [
+     "Alexa Grasso"
+    ],
+    [
+     "Jasmine Jasudavicius"
+    ]
+   ]
+  },
+  {
+   "name": "Bantamvikt damer: utmanare",
+   "who": "Fighter",
+   "cols": [],
+   "rows": [
+    [
+     "Joselyne Edwards"
+    ],
+    [
+     "Ailin Perez"
+    ],
+    [
+     "Luana Santos"
+    ]
+   ]
+  }
+ ],
  "bouts": [
-  ["2026-12-05T15:03Z","Anvarbek Daniyalbekov","Robert Bryczek","1","","Mellanvikt, enhälligt domslut"],
-  ["2026-12-05T15:30Z","Marco Tulio","Jun Yong Park","2","","Mellanvikt, delat domslut"],
-  ["2026-12-05T15:50Z","Pavel Andrusca","Mahammadali Osmanli","1","","Bantamvikt, delat domslut"],
-  ["2026-12-05T16:24Z","Bruno Silva","Jafel Filho","2","","Flugvikt, submission i rond 1"],
-  ["2026-12-05T16:38Z","Modestino Rodrigues","Matthieu Letho Duclos","2","","Mellanvikt, enhälligt domslut"],
-  ["2026-12-05T17:04Z","Mateusz Rebecki","Elves Brener","2","","Lättvikt, KO/TKO i rond 2"],
-  ["2026-12-05T17:25Z","Abdul Hussein","Hecher Sosa","1","","Bantamvikt, enhälligt domslut"],
-  ["2026-12-05T17:52Z","Uran Satybaldiev","Ivan Gnizditskiy","1","","Lätt tungvikt, KO/TKO i rond 2"],
-  ["2026-12-05T18:15Z","Magomed Tuchalov","Ion Cutelaba","1","","Lätt tungvikt, delat domslut"],
-  ["2026-12-05T18:58Z","Mairon Santos","Akbar Abdullaev","1","","Lättvikt, KO/TKO i rond 2"],
-  ["2026-12-05T19:24Z","Levan Chokheli","Islam Dulatov","1","","Weltervikt, delat domslut"],
-  ["2026-12-05T19:56Z","Luke Riley","Gabriel Santos","1","","Fjädervikt, enhälligt domslut"],
-  ["2026-12-05T20:30Z","Ian Machado Garry","Yaroslav Amosov","1","","Weltervikt, KO/TKO i rond 4"],
-  ["2026-12-05T21:12Z","Israel Adesanya","Roman Kopylov","2","","Huvudmatch, mellanvikt, enhälligt domslut"],
-  ["2026-12-12T22:00Z","Roque Conceicao Moreira Junior","Nilson Rojas","","","UFC 335, flugvikt"],
-  ["2026-12-12T22:20Z","Angela Hill","Shanelle Dyer","","","UFC 335, stråvikt"],
-  ["2026-12-12T22:40Z","Malcolm Wellmaker","John Yannis","","","UFC 335, fjädervikt"],
-  ["2026-12-12T23:00Z","Jacqueline Cavalcanti","Michelle Montague","","","UFC 335, bantamvikt"],
-  ["2026-12-13T00:00Z","Quentin Pasley","Junior Tafa","","","UFC 335, lätt tungvikt"],
-  ["2026-12-13T00:20Z","Chris Gutierrez","Cody Haddon","","","UFC 335, bantamvikt"],
-  ["2026-12-13T00:40Z","Chase Hooper","Christopher Padilla","","","UFC 335, lättvikt"],
-  ["2026-12-13T01:00Z","Kyler Phillips","Ethyn Ewing","","","UFC 335, bantamvikt"],
-  ["2026-12-13T02:00Z","Damian Pinas","Christopher Ewert","","","UFC 335, lätt tungvikt"],
-  ["2026-12-13T02:20Z","King Green","Jared Gordon","","","UFC 335, catchweight"],
-  ["2026-12-13T02:40Z","Brandon Moreno","Charles Johnson","","","UFC 335, flugvikt"],
-  ["2026-12-13T03:00Z","Alex Pereira","Sergei Pavlovich","","","UFC 335, tungvikt"],
-  ["2026-12-13T03:20Z","Charles Oliveira","Diego Lopes","","","UFC 335, titelmatch, lättvikt"]
+  [
+   "2026-12-05T15:03Z",
+   "Anvarbek Daniyalbekov",
+   "Robert Bryczek",
+   "1",
+   "",
+   "Mellanvikt, enhälligt domslut"
+  ],
+  [
+   "2026-12-05T15:30Z",
+   "Marco Tulio",
+   "Jun Yong Park",
+   "2",
+   "",
+   "Mellanvikt, delat domslut"
+  ],
+  [
+   "2026-12-05T15:50Z",
+   "Pavel Andrusca",
+   "Mahammadali Osmanli",
+   "1",
+   "",
+   "Bantamvikt, delat domslut"
+  ],
+  [
+   "2026-12-05T16:24Z",
+   "Bruno Silva",
+   "Jafel Filho",
+   "2",
+   "",
+   "Flugvikt, submission i rond 1"
+  ],
+  [
+   "2026-12-05T16:38Z",
+   "Modestino Rodrigues",
+   "Matthieu Letho Duclos",
+   "2",
+   "",
+   "Mellanvikt, enhälligt domslut"
+  ],
+  [
+   "2026-12-05T17:04Z",
+   "Mateusz Rebecki",
+   "Elves Brener",
+   "2",
+   "",
+   "Lättvikt, KO/TKO i rond 2"
+  ],
+  [
+   "2026-12-05T17:25Z",
+   "Abdul Hussein",
+   "Hecher Sosa",
+   "1",
+   "",
+   "Bantamvikt, enhälligt domslut"
+  ],
+  [
+   "2026-12-05T17:52Z",
+   "Uran Satybaldiev",
+   "Ivan Gnizditskiy",
+   "1",
+   "",
+   "Lätt tungvikt, KO/TKO i rond 2"
+  ],
+  [
+   "2026-12-05T18:15Z",
+   "Magomed Tuchalov",
+   "Ion Cutelaba",
+   "1",
+   "",
+   "Lätt tungvikt, delat domslut"
+  ],
+  [
+   "2026-12-05T18:58Z",
+   "Mairon Santos",
+   "Akbar Abdullaev",
+   "1",
+   "",
+   "Lättvikt, KO/TKO i rond 2"
+  ],
+  [
+   "2026-12-05T19:24Z",
+   "Levan Chokheli",
+   "Islam Dulatov",
+   "1",
+   "",
+   "Weltervikt, delat domslut"
+  ],
+  [
+   "2026-12-05T19:56Z",
+   "Luke Riley",
+   "Gabriel Santos",
+   "1",
+   "",
+   "Fjädervikt, enhälligt domslut"
+  ],
+  [
+   "2026-12-05T20:30Z",
+   "Ian Machado Garry",
+   "Yaroslav Amosov",
+   "1",
+   "",
+   "Weltervikt, KO/TKO i rond 4"
+  ],
+  [
+   "2026-12-05T21:12Z",
+   "Israel Adesanya",
+   "Roman Kopylov",
+   "2",
+   "",
+   "Huvudmatch, mellanvikt, enhälligt domslut"
+  ],
+  [
+   "2026-12-12T22:00Z",
+   "Roque Conceicao Moreira Junior",
+   "Nilson Rojas",
+   "",
+   "",
+   "UFC 335, flugvikt"
+  ],
+  [
+   "2026-12-12T22:20Z",
+   "Angela Hill",
+   "Shanelle Dyer",
+   "",
+   "",
+   "UFC 335, stråvikt"
+  ],
+  [
+   "2026-12-12T22:40Z",
+   "Malcolm Wellmaker",
+   "John Yannis",
+   "",
+   "",
+   "UFC 335, fjädervikt"
+  ],
+  [
+   "2026-12-12T23:00Z",
+   "Jacqueline Cavalcanti",
+   "Michelle Montague",
+   "",
+   "",
+   "UFC 335, bantamvikt"
+  ],
+  [
+   "2026-12-13T00:00Z",
+   "Quentin Pasley",
+   "Junior Tafa",
+   "",
+   "",
+   "UFC 335, lätt tungvikt"
+  ],
+  [
+   "2026-12-13T00:20Z",
+   "Chris Gutierrez",
+   "Cody Haddon",
+   "",
+   "",
+   "UFC 335, bantamvikt"
+  ],
+  [
+   "2026-12-13T00:40Z",
+   "Chase Hooper",
+   "Christopher Padilla",
+   "",
+   "",
+   "UFC 335, lättvikt"
+  ],
+  [
+   "2026-12-13T01:00Z",
+   "Kyler Phillips",
+   "Ethyn Ewing",
+   "",
+   "",
+   "UFC 335, bantamvikt"
+  ],
+  [
+   "2026-12-13T02:00Z",
+   "Damian Pinas",
+   "Christopher Ewert",
+   "",
+   "",
+   "UFC 335, lätt tungvikt"
+  ],
+  [
+   "2026-12-13T02:20Z",
+   "King Green",
+   "Jared Gordon",
+   "",
+   "",
+   "UFC 335, catchweight"
+  ],
+  [
+   "2026-12-13T02:40Z",
+   "Brandon Moreno",
+   "Charles Johnson",
+   "",
+   "",
+   "UFC 335, flugvikt"
+  ],
+  [
+   "2026-12-13T03:00Z",
+   "Alex Pereira",
+   "Sergei Pavlovich",
+   "",
+   "",
+   "UFC 335, tungvikt"
+  ],
+  [
+   "2026-12-13T03:20Z",
+   "Charles Oliveira",
+   "Diego Lopes",
+   "",
+   "",
+   "UFC 335, titelmatch, lättvikt"
+  ]
  ]
 }
