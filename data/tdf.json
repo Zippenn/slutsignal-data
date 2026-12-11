@@ -1,0 +1,224 @@
+{
+ "updated": "2026-12-11T10:45+01:00",
+ "source": "cyclinguptodate.com, topendsports.com, vavel.com, cyclingnews.com",
+ "note": "Tour de France 2026 är avgjord: Tadej Pogačar vann sin femte Tour. 2027 startar i Edinburgh fredag 2 juli och avslutas i Paris 25 juli.",
+ "tables": [
+  {
+   "name": "Sammanställning 2026 (gula tröjan)",
+   "who": "Cyklist",
+   "cols": [
+    "Lag",
+    "Tid"
+   ],
+   "rows": [
+    [
+     "Tadej Pogačar",
+     "UAE Team Emirates",
+     "73:56:26"
+    ],
+    [
+     "Remco Evenepoel",
+     "Red Bull-Bora",
+     "+6:26"
+    ],
+    [
+     "Isaac del Toro",
+     "UAE Team Emirates",
+     "+9:42"
+    ],
+    [
+     "Paul Seixas",
+     "Decathlon CMA CGM",
+     "+11:56"
+    ],
+    [
+     "Lenny Martinez",
+     "Bahrain Victorious",
+     "+13:02"
+    ],
+    [
+     "Mattias Skjelmose",
+     "Lidl-Trek",
+     "+14:59"
+    ],
+    [
+     "Juan Ayuso",
+     "Lidl-Trek",
+     "+17:48"
+    ],
+    [
+     "Richard Carapaz",
+     "EF Education-EasyPost",
+     "+20:00"
+    ],
+    [
+     "Tom Pidcock",
+     "Pinarello Q36.5",
+     "+29:28"
+    ],
+    [
+     "Jordan Jegat",
+     "TotalEnergies",
+     "+33:21"
+    ]
+   ]
+  },
+  {
+   "name": "Poängtävlingen (gröna tröjan)",
+   "who": "Cyklist",
+   "cols": [
+    "Lag",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Mads Pedersen",
+     "Lidl-Trek",
+     539
+    ],
+    [
+     "Jasper Philipsen",
+     "Alpecin-Premier Tech",
+     445
+    ],
+    [
+     "Biniam Girmay",
+     "NSN Cycling",
+     361
+    ]
+   ]
+  },
+  {
+   "name": "Bergspriset (prickiga tröjan)",
+   "who": "Cyklist",
+   "cols": [
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Richard Carapaz",
+     156
+    ],
+    [
+     "Tadej Pogačar",
+     100
+    ],
+    [
+     "Valentin Paret-Peintre",
+     99
+    ],
+    [
+     "Sepp Kuss",
+     55
+    ],
+    [
+     "Remco Evenepoel",
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Ungdomstävlingen (vita tröjan)",
+   "who": "Cyklist",
+   "cols": [
+    "Tid"
+   ],
+   "rows": [
+    [
+     "Isaac del Toro",
+     "74:06:08"
+    ],
+    [
+     "Paul Seixas",
+     "+2:14"
+    ],
+    [
+     "Lenny Martinez",
+     "+3:20"
+    ]
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "Kommande",
+   "rows": [
+    [
+     "2027-07-02",
+     "2027-07-02",
+     "Etapp 1, Tour de France 2027",
+     "Edinburgh – Carlisle",
+     ""
+    ],
+    [
+     "2027-07-03",
+     "2027-07-03",
+     "Etapp 2",
+     "Keswick – Liverpool",
+     ""
+    ],
+    [
+     "2027-07-04",
+     "2027-07-04",
+     "Etapp 3",
+     "Welshpool – Cardiff",
+     ""
+    ],
+    [
+     "2027-07-02",
+     "2027-07-25",
+     "Tour de France 2027",
+     "Edinburgh – Paris",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "Vinnare 2026",
+   "rows": [
+    [
+     "2026-07-26",
+     "2026-07-26",
+     "Gula tröjan",
+     "Paris",
+     "Tadej Pogačar"
+    ],
+    [
+     "2026-07-26",
+     "2026-07-26",
+     "Gröna tröjan",
+     "Paris",
+     "Mads Pedersen"
+    ],
+    [
+     "2026-07-26",
+     "2026-07-26",
+     "Prickiga tröjan",
+     "Paris",
+     "Richard Carapaz"
+    ],
+    [
+     "2026-07-26",
+     "2026-07-26",
+     "Vita tröjan",
+     "Paris",
+     "Isaac del Toro"
+    ],
+    [
+     "2026-07-26",
+     "2026-07-26",
+     "Lagtävlingen",
+     "Paris",
+     "Lidl-Trek"
+    ],
+    [
+     "2026-07-26",
+     "2026-07-26",
+     "Etapp 21",
+     "Thoiry – Paris",
+     "Mathieu van der Poel"
+    ]
+   ]
+  }
+ ]
+}
