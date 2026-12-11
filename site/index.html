@@ -104,7 +104,7 @@ button.s{align-self:stretch;display:grid;place-content:center;background:var(--s
 .kt{display:inline-block;width:10px;height:14px;border-radius:2px;background:var(--yel);box-shadow:0 0 0 1px #0c103055;margin-right:7px;vertical-align:-1px}.kt.ro{background:var(--down)}
 /* Slutspelsträd */
 .brk{display:grid;grid-template-columns:repeat(5,minmax(170px,1fr));gap:12px;min-width:900px;padding-bottom:8px}.bcol h3{font-size:18px;margin-bottom:8px;border-bottom:2px solid var(--ink);padding-bottom:4px}.bcol>div{display:flex;flex-direction:column;justify-content:space-around;gap:8px;height:100%;min-height:640px}
-.bc{border:1px solid var(--line);border-radius:4px;background:var(--soft);padding:4px 8px}.bt{display:flex;align-items:baseline;gap:6px;min-height:30px;line-height:1.2;font-size:15px}.bt small{color:var(--dim);min-width:22px}.bt .pn{min-height:30px;text-align:left;font-weight:600}.bc .bt+.bt{border-top:1px solid var(--line)}
+.bc{border:1px solid var(--line);border-radius:4px;background:var(--soft);padding:4px 8px}.bt{display:flex;align-items:baseline;gap:6px;min-height:30px;line-height:1.2;font-size:15px}.bt small{color:var(--dim);min-width:22px}.bt .pn{min-height:30px;text-align:left;font-weight:600}.bc .bt+.bt{border-top:1px solid var(--line)}.bt.pj .pn{color:var(--dim);font-weight:500}.bs{font-size:13px;color:var(--dim);padding:2px 0 4px;border-top:1px solid var(--line)}
 @media(max-width:480px){td,th{padding-inline:2px}td:first-child,th:first-child{width:30px}td button{font-size:16px}td:last-child,th:last-child{padding-right:2px}td:last-child{font-size:15px}.m{grid-template-columns:44px minmax(0,1fr) 62px minmax(0,1fr);gap:6px}.m .c{font-size:17px}table{font-size:14px}.ev{grid-template-columns:100px minmax(0,1fr) auto}}
 
 /* Sportbilaga-lager */
@@ -346,6 +346,61 @@ function stars(){const now=new Date(),x=fp.map(f=>{const[id,k,ab,n]=String(f).sp
       const g=d.games.find(g=>!g.done&&(g.live||g.t>now)&&(g.h===ab||g.w===ab));if(g)s+=g.live?`. Spelar nu mot ${nm(g,g.h===ab?g.w:g.h)}`:`. Nästa match ${fmt(g.t,{weekday:'short',day:'numeric',month:'short'})}`}
     return`<button class="ld" data-p="${E(id+'-'+k)}"><span class="c">${E(n)}</span><span class="v c">${E(v)}</span><small>${E(s)}</small></button>`}).join('');
   return`<section class="blk"><div class="bh"><h3>Dina spelare</h3></div>${x||'<p class="dim" style="padding-top:8px">Öppna en spelares profil och tryck på Följ spelaren, så visas siffrorna här.</p>'}</section>`}
+// Slutspelsträd för ligor med slutspel. Trädet bygger på tabellen just nu; senare omgångar visar vem som går vidare om det högst placerade laget vinner.
+// Spelade slutspelsmatcher (kommentar med slutspel, kvartsfinal osv.) visar resultatet i trädet, och i enkelmatcher går vinnaren vidare.
+const POC={shl:{t:'swe'},hockeyallsvenskan:{t:'swe'},ssl:{t:'top8',choice:1},handbollsligan:{t:'top8',choice:1},basketligan:{t:'top8'},superserien:{t:'top4',single:1},
+  nba:{t:'nba'},nhl:{t:'nhl'},nfl:{t:'nfl',single:1},ncaaf:{t:'cfp',single:1},chl:{t:'games'},mls:{t:'games'},uel:{t:'uefa'},uecl:{t:'uefa'},ucl:{t:'uefa'}};
+L.forEach(l=>{if(POC[l.id])l.ko=POC[l.id]});
+const POR=/slutspel|playoff|play-in|åttondel|kvartsfinal|semifinal|final|wild ?card|division/i;
+function po(l,d){const c=l.ko,pct=r=>{const s=+r.V+ +(r.F||0)+ +(r.O||0)+ +(r['ÖV']||0)+ +(r['ÖF']||0);return s?(+r.V+ +(r['ÖV']||0)+(+(r.O||0))/2)/s:0},
+  pts=r=>l.p==='%'?pct(r):+String(r.P).replace(',','.'),by=(a,b)=>pts(b)-pts(a)||(+b.V)-(+a.V),
+  T=(r,s,lab)=>r?{ab:r.ab,n:r.n,s,lab:lab??String(s)}:null,R=d.rows,top=k=>R.find(r=>r.rank===k&&(!R.some(x=>x.g!==R[0].g)||x.g===R[0].g)),
+  gm=(a,b)=>a&&b?d.games.filter(g=>g.done&&g.note&&POR.test(g.note)&&((g.h===a.ab&&g.w===b.ab)||(g.h===b.ab&&g.w===a.ab))):[],
+  win=(a,b)=>{if(!a||!b)return a||b;const g=gm(a,b);if(c.single&&g.length){const x=g[g.length-1],h=x.sc[0]>x.sc[1]?x.h:x.w;return{...(h===a.ab?a:b),real:1}}
+    return{...(a.s<=b.s?a:b),p:1}},
+  fixed=x=>{const o=[];for(let i=0;i<x.length;i+=2)o.push([x[i],x[i+1]]);return o},
+  reseed=x=>{const y=[...x].sort((a,b)=>a.s-b.s),o=[];for(let i=0;i<y.length/2;i++)o.push([y[i],y[y.length-1-i]]);return o},
+  next=t=>t.map(([a,b])=>win(a,b));
+  let cols=[],intro='';
+  const run=(names,first,mode,pre=[])=>{const out=[];let ties=first;names.forEach((n,i)=>{out.push([n,ties]);if(i<names.length-1){const w=next(ties);ties=mode==='re'?reseed([...pre.shift()??[],...w]):fixed(w)}});return out};
+  if(c.t==='swe'){const s=k=>T(R.find(r=>r.rank===k),k),w=next([[s(7),s(10)],[s(8),s(9)]]);
+    const qf=reseed([s(1),s(2),s(3),s(4),s(5),s(6),...w]),sf=reseed(next(qf));cols=[['Åttondelsfinal',[[s(7),s(10)],[s(8),s(9)]]],['Kvartsfinal',qf],['Semifinal',sf],['Final',[next(sf)]]];
+    intro='Lag 1–6 går direkt till kvartsfinal, lag 7–10 spelar åttondelsfinal. Inför kvarts- och semifinal möter det högst placerade laget det lägst placerade som är kvar.'}
+  else if(c.t==='top8'||c.t==='top4'){const n=c.t==='top8'?8:4,s=k=>T(R.find(r=>r.rank===k),k),first=n===8?[[s(1),s(8)],[s(4),s(5)],[s(2),s(7)],[s(3),s(6)]]:[[s(1),s(4)],[s(2),s(3)]];
+    cols=run(n===8?['Kvartsfinal','Semifinal','Final']:['Semifinal','Final'],first,'fixed');
+    intro=`De ${n} bästa lagen i tabellen går till slutspel.`+(c.choice?' De högst placerade lagen väljer själva motståndare i kvartsfinalen, så mötena kan bli andra än 1–8, 2–7, 3–6 och 4–5.':'')}
+  else if(c.t==='cfp'){const tl=d.toplist?.teams||[],s=k=>T(R.find(r=>r.ab===tl[k-1]),k);if(tl.length<12)return poGames(l,d);
+    const r1=[[s(8),s(9)],[s(5),s(12)],[s(6),s(11)],[s(7),s(10)]],w=next(r1),qf=[[s(1),w[0]],[s(4),w[1]],[s(3),w[2]],[s(2),w[3]]];
+    const sf=fixed(next(qf));cols=[['Första omgången',r1],['Kvartsfinal',qf],['Semifinal',sf],['Final',[next(sf)]]];
+    intro='Tolv lag spelar slutspel. De fyra högst seedade börjar i kvartsfinal. Alla omgångar avgörs i en match.'}
+  else if(c.t==='nba'){const conf=g=>{const x=R.filter(r=>r.g===g),s=k=>T(x[k-1],k);const pi=[[s(7),s(8)],[s(9),s(10)]],
+      r1=[[s(1),{...s(8),p:1}],[s(4),s(5)],[s(3),s(6)],[s(2),{...s(7),p:1}]],r2=fixed(next(r1)),cf=fixed(next(r2));return{pi,r1,r2,cf,ch:next(cf)[0]}};
+    const gs=[...new Set(R.map(r=>r.g))],E=conf(gs[0]),W=conf(gs[1]);
+    cols=[['Play-in',[...E.pi,...W.pi]],['Första omgången',[...E.r1,...W.r1]],['Konferenssemifinal',[...E.r2,...W.r2]],['Konferensfinal',[...E.cf,...W.cf]],['Final',[[E.ch,W.ch]]]];
+    intro=`Sex lag per konferens går direkt till slutspel, lag 7–10 spelar play-in om de två sista platserna. Öst står överst, väst under.`}
+  else if(c.t==='nhl'){const conf=(a,b)=>{const A=R.filter(r=>r.g===a).sort(by),B=R.filter(r=>r.g===b).sort(by),all=[...A,...B].sort(by),rk=r=>all.indexOf(r)+1,
+      t=(r,lab)=>T(r,rk(r),lab),rest=all.filter(r=>!A.slice(0,3).includes(r)&&!B.slice(0,3).includes(r)),w1=t(rest[0],'WC1'),w2=t(rest[1],'WC2'),aFirst=by(A[0],B[0])<=0;
+      const r1=[[t(A[0],a.slice(0,3)+' 1'),aFirst?w2:w1],[t(A[1],a.slice(0,3)+' 2'),t(A[2],a.slice(0,3)+' 3')],[t(B[0],b.slice(0,3)+' 1'),aFirst?w1:w2],[t(B[1],b.slice(0,3)+' 2'),t(B[2],b.slice(0,3)+' 3')]];
+      const r2=fixed(next(r1)),cf=fixed(next(r2));return{r1,r2,cf,ch:next(cf)[0]}};
+    const E=conf('Atlantic','Metropolitan'),W=conf('Central','Pacific');
+    cols=[['Åttondelsfinal',[...E.r1,...W.r1]],['Kvartsfinal',[...E.r2,...W.r2]],['Semifinal',[...E.cf,...W.cf]],['Final',[[E.ch,W.ch]]]];
+    intro='De tre bästa i varje division går till slutspel, plus två wildcards per konferens. Öst står överst, väst under.'}
+  else if(c.t==='nfl'){const conf=p=>{const dv=[...new Set(R.filter(r=>r.g.startsWith(p)).map(r=>r.g))],w=dv.map(g=>R.filter(r=>r.g===g).sort(by)[0]).sort(by),
+      rest=R.filter(r=>r.g.startsWith(p)&&!w.includes(r)).sort(by).slice(0,3),sd=[...w,...rest].map((r,i)=>T(r,i+1));
+      const wc=[[sd[1],sd[6]],[sd[2],sd[5]],[sd[3],sd[4]]],dvr=reseed([sd[0],...next(wc)]),cf=[next(dvr)];return{bye:sd[0],wc,dvr,cf,ch:next(cf)[0]}};
+    const A=conf('AFC'),N=conf('NFC');cols=[['Wildcard',[...A.wc,...N.wc]],['Divisionsfinal',[...A.dvr,...N.dvr]],['Konferensfinal',[...A.cf,...N.cf]],['Super Bowl',[[A.ch,N.ch]]]];
+    intro=`Sju lag per konferens: de fyra divisionsvinnarna och tre wildcards. Etta (${E(A.bye.n)} och ${E(N.bye.n)}) står över första omgången. AFC står överst, NFC under.`}
+  else return poGames(l,d);
+  const tm=x=>{if(!x)return'<div class="bt dim">–</div>';return`<div class="bt${x.p?' pj':''}"><small>${E(x.lab)}</small> ${pb(l,x.ab,x.n)}</div>`},
+    sc=(a,b)=>{const g=gm(a,b);if(!g.length)return'';let x=0,y=0;g.forEach(m=>{const h=m.sc[0]>m.sc[1]?m.h:m.w;h===a.ab?x++:y++});return`<div class="bs">${c.single?g.map(m=>m.h===a.ab?m.sc.join('–'):[...m.sc].reverse().join('–')).join(', '):`${x}–${y} i matcher`}</div>`},
+    card=([a,b])=>`<div class="bc">${tm(a)}${tm(b)}${sc(a,b)}</div>`;
+  const ko=d.games.filter(g=>g.note&&POR.test(g.note)&&!/^Final i |NBA Cup|Bowl$/.test(g.note));
+  main.innerHTML=`${lhead(l,d)}<p class="lead" style="margin-top:0">${intro} Trädet bygger på tabellen just nu. Grå namn går vidare om det högst placerade laget vinner.</p>
+  <div class="scroll"><div class="brk" style="grid-template-columns:repeat(${cols.length},minmax(170px,1fr));min-width:${cols.length*185}px">${cols.map(([n,x])=>`<div class="bcol"><h3>${n}</h3><div>${x.map(card).join('')}</div></div>`).join('')}</div></div>
+  ${ko.length?`<section class="blk" style="margin-top:24px"><div class="bh"><h3>Slutspelsmatcher</h3></div>${byDay(ko)}</section>`:''}`;foot(d)}
+function poGames(l,d){const KS=[['Playoff',/playoff/i],['Åttondelsfinal',/åttondel/i],['Kvartsfinal',/kvartsfinal/i],['Semifinal',/semifinal/i],['Final',/final/i]];
+  const ko=d.games.filter(g=>g.note&&POR.test(g.note)),seen=new Set(),rs=KS.map(([n,re])=>[n,ko.filter(g=>!seen.has(g)&&re.test(g.note)&&seen.add(g))]).filter(([,x])=>x.length);
+  main.innerHTML=`${lhead(l,d)}${rs.length?rs.map(([n,x])=>`<section class="blk"><div class="bh"><h3>${n}</h3></div>${byDay(x)}</section>`).join(''):'<p class="lead">Slutspelet har inte börjat än. Här visas matcherna när de är inlagda.</p>'}`;foot(d)}
 // Slutspelsträd för Europacuperna: 1–8 till åttondelsfinal, 9–24 möts i playoff. Lottningen avgör vem av två lag i ett par som hamnar var.
 const KO=[[1,[16,17]],[8,[9,24]],[3,[14,19]],[6,[11,22]],[2,[15,18]],[7,[10,23]],[4,[13,20]],[5,[12,21]]];
 const KR=[['Playoff',/playoff/i],['Åttondelsfinal',/åttondel/i],['Kvartsfinal',/kvartsfinal/i],['Semifinal',/semifinal/i],['Final',/^final|, final|\bfinal\b/i]];
@@ -364,7 +419,7 @@ function league(l){const d=D[l.id];
   if(!d){main.innerHTML=`<h2>${l.n}</h2><p class="lead">Det gick inte att läsa in ligan. Ladda om sidan och försök igen.</p>`;return}
   if(l.p==='f1')return f1(d);if(l.p==='r')return ranks(l,d);
   if(lt==='spelare'&&PL[l.id])return players(l,d);
-  if(lt==='slutspel'&&l.ko)return bracket(l,d);
+  if(lt==='slutspel'&&l.ko)return l.ko.t==='uefa'?bracket(l,d):po(l,d);
   const C=['S',...d.cols],pl=l.p==='%'?'%':'P',T={S:'Spelade',V:'Vinster',O:'Oavgjorda',F:'Förluster','ÖV':'Vinster efter förlängning','ÖF':'Förluster efter förlängning',GM:'Gjorda mål',IM:'Insläppta mål',GP:'Gjorda poäng',IP:'Insläppta poäng',P:'Poäng',KV:'Vinster i konferensen',KF:'Förluster i konferensen','%':'Vinstprocent'};
   const zn=r=>l.z.find(z=>r.rank>=z.a&&r.rank<=z.b);
   const tb=d.groups.map(g=>`${g.name?`<h3 class="cap">${E(g.name)}</h3>`:''}<div class="scroll"><table><thead><tr><th>#</th><th>Lag</th>${[...C,pl].map(c=>`<th title="${T[c]}">${c}</th>`).join('')}</tr></thead><tbody>${g.rows.map(r=>{const z=zn(r);return`<tr${z?` data-z style="--z:var(--${z.c})"`:''}><td>${r.rank}</td><td>${pb(l,r.ab,r.n)}</td>${C.map(c=>`<td>${+r[c]}</td>`).join('')}<td>${r.P}</td></tr>`}).join('')}</tbody></table></div>`).join('');
