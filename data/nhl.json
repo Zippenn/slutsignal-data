@@ -1,1 +1,381 @@
-{"updated":"2026-12-11T07:10+01:00","source":"Sportradar, cbssports.com, hockey-reference.com","cols":["V","F","ÖF"],"groups":[{"name":"Atlantic","rows":[["OTT","Ottawa Senators",22,9,3],["FLA","Florida Panthers",19,10,3],["TB","Tampa Bay Lightning",17,10,3],["BOS","Boston Bruins",18,11,1],["MTL","Montreal Canadiens",15,12,6],["BUF","Buffalo Sabres",13,13,5],["TOR","Toronto Maple Leafs",11,16,5],["DET","Detroit Red Wings",10,17,3]]},{"name":"Metropolitan","rows":[["CAR","Carolina Hurricanes",23,4,3],["NJ","New Jersey Devils",24,8,0],["NYI","New York Islanders",14,11,6],["NYR","New York Rangers",15,14,2],["WSH","Washington Capitals",16,13,0],["CBJ","Columbus Blue Jackets",14,14,1],["PIT","Pittsburgh Penguins",12,18,2],["PHI","Philadelphia Flyers",10,17,6]]},{"name":"Central","rows":[["MIN","Minnesota Wild",21,7,6],["COL","Colorado Avalanche",20,8,3],["DAL","Dallas Stars",19,9,2],["NSH","Nashville Predators",16,9,7],["STL","St. Louis Blues",17,12,3],["UTA","Utah Mammoth",17,13,3],["WPG","Winnipeg Jets",16,13,5],["CHI","Chicago Blackhawks",12,19,2]]},{"name":"Pacific","rows":[["EDM","Edmonton Oilers",23,7,4],["VGK","Vegas Golden Knights",19,8,6],["ANA","Anaheim Ducks",15,16,2],["SEA","Seattle Kraken",14,13,3],["SJ","San Jose Sharks",14,18,3],["CGY","Calgary Flames",14,17,2],["LA","Los Angeles Kings",13,13,2],["VAN","Vancouver Canucks",6,26,2]]}],"games":["2026-12-06T20:00Z PIT SJ 3-2","2026-12-06T22:00Z STL NSH 5-4","2026-12-07T00:00Z CHI EDM 2-4","2026-12-07T00:00Z MTL OTT 1-2","2026-12-07T01:00Z SEA BUF 5-3","2026-12-07T01:00Z ANA WPG 4-3","2026-12-07T18:00Z NYI COL 1-2","2026-12-08T00:00Z TB CBJ 2-3","2026-12-08T00:00Z NYR NJ 2-9","2026-12-08T02:00Z VAN WSH 2-4","2026-12-09T00:00Z MTL VGK 3-5","2026-12-09T00:00Z CAR NYR 6-0","2026-12-09T00:00Z WPG PHI 4-3","2026-12-09T00:00Z OTT ANA 6-1","2026-12-09T00:00Z FLA BOS 7-3","2026-12-09T00:30Z PIT CHI 5-3","2026-12-09T01:00Z MIN EDM 1-5","2026-12-09T01:00Z STL COL 5-2","2026-12-09T01:00Z CGY NSH 6-5","2026-12-09T03:00Z SJ SEA 5-4 OT","2026-12-10T00:00Z NJ DET 7-1","2026-12-10T00:30Z DAL TOR 3-0","2026-12-10T02:30Z LA SJ 6-3","2026-12-11T00:00Z MTL ANA 3-4 OT","2026-12-11T00:00Z NYI CGY 2-3","2026-12-11T00:00Z WPG CHI 5-2","2026-12-11T00:00Z OTT VGK 5-2","2026-12-11T00:00Z BUF EDM 1-3","2026-12-11T00:00Z TB BOS 1-5","2026-12-11T00:00Z CBJ MIN 7-4","2026-12-11T00:00Z FLA PIT 2-0","2026-12-11T02:00Z UTA STL 3-1","2026-12-11T02:00Z VAN NSH 1-5","2026-12-11T02:30Z SEA WSH 3-6","2026-12-12T00:00Z PHI CGY","2026-12-12T00:00Z CAR NYI","2026-12-12T00:00Z DET NYR","2026-12-12T03:00Z SJ LA","2026-12-12T18:00Z BOS NJ","2026-12-12T18:00Z CBJ MTL","2026-12-12T20:30Z MIN WPG","2026-12-12T20:30Z TB PIT","2026-12-13T00:00Z CHI UTA","2026-12-13T00:00Z OTT EDM","2026-12-13T00:00Z BUF ANA","2026-12-13T00:00Z DET FLA","2026-12-13T00:00Z TOR VGK","2026-12-13T01:00Z DAL STL","2026-12-13T02:00Z COL WSH","2026-12-13T03:00Z SEA NSH","2026-12-13T03:00Z LA VAN","2026-12-13T18:00Z CAR BOS","2026-12-13T23:00Z NYR CBJ","2026-12-14T00:00Z TOR ANA","2026-12-14T01:00Z STL TB","2026-12-14T19:00Z OTT BUF","2026-12-15T00:00Z PHI FLA","2026-12-15T00:30Z MTL EDM","2026-12-15T02:00Z COL UTA","2026-12-15T03:00Z SJ VAN","2026-12-16T00:00Z BOS FLA","2026-12-16T00:00Z BUF CGY","2026-12-16T00:00Z CBJ CAR","2026-12-16T00:00Z NJ NYR","2026-12-16T00:00Z PIT TB","2026-12-16T00:30Z DET LA","2026-12-16T01:00Z MIN TOR","2026-12-16T01:00Z NSH SEA","2026-12-16T01:00Z STL WPG","2026-12-16T02:00Z UTA NYI","2026-12-16T02:30Z DAL WSH","2026-12-17T00:30Z PHI NYR","2026-12-17T02:00Z ANA VAN","2026-12-17T02:00Z COL NYI","2026-12-17T03:00Z VGK SJ","2026-12-18T00:00Z BOS STL","2026-12-18T00:00Z CBJ SEA","2026-12-18T00:00Z PIT LA","2026-12-18T00:00Z TB CGY","2026-12-18T00:00Z WSH DET","2026-12-18T00:30Z NJ TOR","2026-12-18T01:00Z EDM DAL","2026-12-18T02:00Z UTA CAR","2026-12-18T18:00Z OTT CHI","2026-12-19T00:00Z NYR NSH","2026-12-19T00:00Z PHI DET","2026-12-19T00:00Z PIT SEA","2026-12-19T00:30Z BUF MTL","2026-12-19T01:00Z MIN ANA","2026-12-19T02:00Z COL CAR","2026-12-19T03:00Z VGK NYI","2026-12-19T17:00Z NJ BOS","2026-12-19T18:00Z FLA CGY","2026-12-19T20:30Z EDM UTA","2026-12-20 CHI OTT","2026-12-20T00:00Z CBJ LA","2026-12-20T00:00Z MIN MTL","2026-12-20T00:00Z TOR TB","2026-12-20T00:00Z WPG DAL","2026-12-20T00:00Z WSH STL","2026-12-20T03:00Z VAN SJ","2026-12-20T18:00Z BOS PHI","2026-12-20T22:00Z DET TB","2026-12-20T23:00Z BUF LA","2026-12-21T00:00Z EDM ANA","2026-12-21T00:00Z NJ NSH","2026-12-21T00:00Z NYI NYR","2026-12-21T01:00Z COL SEA","2026-12-21T19:00Z TOR WSH","2026-12-22T00:00Z FLA STL","2026-12-22T00:00Z PHI CBJ","2026-12-22T02:00Z VAN UTA","2026-12-22T03:00Z VGK CAR","2026-12-23T00:00Z CBJ MTL","2026-12-23T00:00Z DET TOR","2026-12-23T00:00Z NYI BOS","2026-12-23T00:00Z NYR NJ","2026-12-23T00:00Z PIT BUF","2026-12-23T00:00Z TB STL","2026-12-23T01:00Z DAL CGY","2026-12-23T01:00Z MIN LA","2026-12-23T01:00Z NSH WPG","2026-12-23T02:30Z ANA VGK","2026-12-23T02:40Z SEA SJ"]}
+{
+ "updated": "2026-12-11T06:35+01:00",
+ "source": "Sportradar, cbssports.com, hockey-reference.com",
+ "cols": [
+  "V",
+  "F",
+  "ÖF"
+ ],
+ "groups": [
+  {
+   "name": "Atlantic",
+   "rows": [
+    [
+     "OTT",
+     "Ottawa Senators",
+     22,
+     9,
+     3
+    ],
+    [
+     "FLA",
+     "Florida Panthers",
+     19,
+     10,
+     3
+    ],
+    [
+     "TB",
+     "Tampa Bay Lightning",
+     17,
+     10,
+     3
+    ],
+    [
+     "BOS",
+     "Boston Bruins",
+     18,
+     11,
+     1
+    ],
+    [
+     "MTL",
+     "Montreal Canadiens",
+     15,
+     12,
+     6
+    ],
+    [
+     "BUF",
+     "Buffalo Sabres",
+     13,
+     13,
+     5
+    ],
+    [
+     "TOR",
+     "Toronto Maple Leafs",
+     11,
+     16,
+     5
+    ],
+    [
+     "DET",
+     "Detroit Red Wings",
+     10,
+     17,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Metropolitan",
+   "rows": [
+    [
+     "CAR",
+     "Carolina Hurricanes",
+     23,
+     4,
+     3
+    ],
+    [
+     "NJ",
+     "New Jersey Devils",
+     24,
+     8,
+     0
+    ],
+    [
+     "NYI",
+     "New York Islanders",
+     14,
+     11,
+     6
+    ],
+    [
+     "WSH",
+     "Washington Capitals",
+     16,
+     13,
+     0
+    ],
+    [
+     "NYR",
+     "New York Rangers",
+     15,
+     14,
+     2
+    ],
+    [
+     "CBJ",
+     "Columbus Blue Jackets",
+     14,
+     14,
+     1
+    ],
+    [
+     "PIT",
+     "Pittsburgh Penguins",
+     12,
+     18,
+     2
+    ],
+    [
+     "PHI",
+     "Philadelphia Flyers",
+     10,
+     17,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Central",
+   "rows": [
+    [
+     "MIN",
+     "Minnesota Wild",
+     21,
+     7,
+     6
+    ],
+    [
+     "COL",
+     "Colorado Avalanche",
+     20,
+     8,
+     3
+    ],
+    [
+     "DAL",
+     "Dallas Stars",
+     19,
+     9,
+     2
+    ],
+    [
+     "NSH",
+     "Nashville Predators",
+     16,
+     9,
+     7
+    ],
+    [
+     "STL",
+     "St. Louis Blues",
+     17,
+     12,
+     3
+    ],
+    [
+     "UTA",
+     "Utah Mammoth",
+     17,
+     13,
+     3
+    ],
+    [
+     "WPG",
+     "Winnipeg Jets",
+     16,
+     13,
+     5
+    ],
+    [
+     "CHI",
+     "Chicago Blackhawks",
+     12,
+     19,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Pacific",
+   "rows": [
+    [
+     "EDM",
+     "Edmonton Oilers",
+     23,
+     7,
+     4
+    ],
+    [
+     "VGK",
+     "Vegas Golden Knights",
+     19,
+     8,
+     6
+    ],
+    [
+     "ANA",
+     "Anaheim Ducks",
+     15,
+     16,
+     2
+    ],
+    [
+     "SEA",
+     "Seattle Kraken",
+     14,
+     13,
+     3
+    ],
+    [
+     "SJ",
+     "San Jose Sharks",
+     14,
+     18,
+     3
+    ],
+    [
+     "CGY",
+     "Calgary Flames",
+     14,
+     17,
+     2
+    ],
+    [
+     "LA",
+     "Los Angeles Kings",
+     13,
+     13,
+     2
+    ],
+    [
+     "VAN",
+     "Vancouver Canucks",
+     6,
+     26,
+     2
+    ]
+   ]
+  }
+ ],
+ "games": [
+  "2026-12-06T20:00Z PIT SJ 3-2",
+  "2026-12-06T22:00Z STL NSH 5-4",
+  "2026-12-07T00:00Z CHI EDM 2-4",
+  "2026-12-07T00:00Z MTL OTT 1-2",
+  "2026-12-07T01:00Z SEA BUF 5-3",
+  "2026-12-07T01:00Z ANA WPG 4-3",
+  "2026-12-07T18:00Z NYI COL 1-2",
+  "2026-12-08T00:00Z TB CBJ 2-3",
+  "2026-12-08T00:00Z NYR NJ 2-9",
+  "2026-12-08T02:00Z VAN WSH 2-4",
+  "2026-12-09T00:00Z MTL VGK 3-5",
+  "2026-12-09T00:00Z CAR NYR 6-0",
+  "2026-12-09T00:00Z WPG PHI 4-3",
+  "2026-12-09T00:00Z OTT ANA 6-1",
+  "2026-12-09T00:00Z FLA BOS 7-3",
+  "2026-12-09T00:30Z PIT CHI 5-3",
+  "2026-12-09T01:00Z MIN EDM 1-5",
+  "2026-12-09T01:00Z STL COL 5-2",
+  "2026-12-09T01:00Z CGY NSH 6-5",
+  "2026-12-09T03:00Z SJ SEA 5-4 OT",
+  "2026-12-10T00:00Z NJ DET 7-1",
+  "2026-12-10T00:30Z DAL TOR 3-0",
+  "2026-12-10T02:30Z LA SJ 6-3",
+  "2026-12-11T00:00Z MTL ANA 3-4 OT",
+  "2026-12-11T00:00Z NYI CGY 2-3",
+  "2026-12-11T00:00Z WPG CHI 5-2",
+  "2026-12-11T00:00Z OTT VGK 5-2",
+  "2026-12-11T00:00Z BUF EDM 1-3",
+  "2026-12-11T00:00Z TB BOS 1-5",
+  "2026-12-11T00:00Z CBJ MIN 7-4",
+  "2026-12-11T00:00Z FLA PIT 2-0",
+  "2026-12-11T02:00Z UTA STL 3-1",
+  "2026-12-11T02:00Z VAN NSH 1-5",
+  "2026-12-11T02:30Z SEA WSH 3-6",
+  "2026-12-12T00:00Z PHI CGY",
+  "2026-12-12T00:00Z CAR NYI",
+  "2026-12-12T00:00Z DET NYR",
+  "2026-12-12T03:00Z SJ LA",
+  "2026-12-12T18:00Z BOS NJ",
+  "2026-12-12T18:00Z CBJ MTL",
+  "2026-12-12T20:30Z MIN WPG",
+  "2026-12-12T20:30Z TB PIT",
+  "2026-12-13T00:00Z CHI UTA",
+  "2026-12-13T00:00Z OTT EDM",
+  "2026-12-13T00:00Z BUF ANA",
+  "2026-12-13T00:00Z DET FLA",
+  "2026-12-13T00:00Z TOR VGK",
+  "2026-12-13T01:00Z DAL STL",
+  "2026-12-13T02:00Z COL WSH",
+  "2026-12-13T03:00Z SEA NSH",
+  "2026-12-13T03:00Z LA VAN",
+  "2026-12-13T18:00Z CAR BOS",
+  "2026-12-13T23:00Z NYR CBJ",
+  "2026-12-14T00:00Z TOR ANA",
+  "2026-12-14T01:00Z STL TB",
+  "2026-12-14T19:00Z OTT BUF",
+  "2026-12-15T00:00Z PHI FLA",
+  "2026-12-15T00:30Z MTL EDM",
+  "2026-12-15T02:00Z COL UTA",
+  "2026-12-15T03:00Z SJ VAN",
+  "2026-12-16T00:00Z BOS FLA",
+  "2026-12-16T00:00Z BUF CGY",
+  "2026-12-16T00:00Z CBJ CAR",
+  "2026-12-16T00:00Z NJ NYR",
+  "2026-12-16T00:00Z PIT TB",
+  "2026-12-16T00:30Z DET LA",
+  "2026-12-16T01:00Z MIN TOR",
+  "2026-12-16T01:00Z NSH SEA",
+  "2026-12-16T01:00Z STL WPG",
+  "2026-12-16T02:00Z UTA NYI",
+  "2026-12-16T02:30Z DAL WSH",
+  "2026-12-17T00:30Z PHI NYR",
+  "2026-12-17T02:00Z ANA VAN",
+  "2026-12-17T02:00Z COL NYI",
+  "2026-12-17T03:00Z VGK SJ",
+  "2026-12-18T00:00Z BOS STL",
+  "2026-12-18T00:00Z CBJ SEA",
+  "2026-12-18T00:00Z PIT LA",
+  "2026-12-18T00:00Z TB CGY",
+  "2026-12-18T00:00Z WSH DET",
+  "2026-12-18T00:30Z NJ TOR",
+  "2026-12-18T01:00Z EDM DAL",
+  "2026-12-18T02:00Z UTA CAR",
+  "2026-12-18T18:00Z OTT CHI",
+  "2026-12-19T00:00Z NYR NSH",
+  "2026-12-19T00:00Z PHI DET",
+  "2026-12-19T00:00Z PIT SEA",
+  "2026-12-19T00:30Z BUF MTL",
+  "2026-12-19T01:00Z MIN ANA",
+  "2026-12-19T02:00Z COL CAR",
+  "2026-12-19T03:00Z VGK NYI",
+  "2026-12-19T17:00Z NJ BOS",
+  "2026-12-19T18:00Z FLA CGY",
+  "2026-12-19T20:30Z EDM UTA",
+  "2026-12-20 CHI OTT",
+  "2026-12-20T00:00Z CBJ LA",
+  "2026-12-20T00:00Z MIN MTL",
+  "2026-12-20T00:00Z TOR TB",
+  "2026-12-20T00:00Z WPG DAL",
+  "2026-12-20T00:00Z WSH STL",
+  "2026-12-20T03:00Z VAN SJ",
+  "2026-12-20T18:00Z BOS PHI",
+  "2026-12-20T22:00Z DET TB",
+  "2026-12-20T23:00Z BUF LA",
+  "2026-12-21T00:00Z EDM ANA",
+  "2026-12-21T00:00Z NJ NSH",
+  "2026-12-21T00:00Z NYI NYR",
+  "2026-12-21T01:00Z COL SEA",
+  "2026-12-21T19:00Z TOR WSH",
+  "2026-12-22T00:00Z FLA STL",
+  "2026-12-22T00:00Z PHI CBJ",
+  "2026-12-22T02:00Z VAN UTA",
+  "2026-12-22T03:00Z VGK CAR",
+  "2026-12-23T00:00Z CBJ MTL",
+  "2026-12-23T00:00Z DET TOR",
+  "2026-12-23T00:00Z NYI BOS",
+  "2026-12-23T00:00Z NYR NJ",
+  "2026-12-23T00:00Z PIT BUF",
+  "2026-12-23T00:00Z TB STL",
+  "2026-12-23T01:00Z DAL CGY",
+  "2026-12-23T01:00Z MIN LA",
+  "2026-12-23T01:00Z NSH WPG",
+  "2026-12-23T02:30Z ANA VGK",
+  "2026-12-23T02:40Z SEA SJ"
+ ]
+}
