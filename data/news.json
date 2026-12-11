@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-11T08:20+01:00",
+ "updated": "2026-12-11T08:25+01:00",
  "articles": [
+  {
+   "id": "bruins-lightning",
+   "date": "2026-12-11T08:25+01:00",
+   "league": "nhl",
+   "title": "DiPietro stängde Tampa – Boston vann divisionsmötet med 5–1",
+   "lead": "Fraser Minten och JJ Peterka gjorde ett mål och en assist var när Boston vann i Tampa. Michael DiPietro räddade 34 av 35 skott.",
+   "fig": [
+    "34",
+    "räddningar av DiPietro"
+   ],
+   "teams": [
+    "nhl:BOS",
+    "nhl:TB"
+   ],
+   "body": [
+    "Boston har inte varit i sin bästa form på sistone, men i mötet med divisionsrivalen Tampa Bay visade laget vad det går för. Bruins vann med 5–1 på bortaplan och har nu 18 segrar, elva förluster och en förlust efter förlängning.",
+    "Fraser Minten gav Boston ledningen tidigt i första perioden och var sedan med och spelade fram när Matthew Poitras gjorde 2–0, det som blev matchens segermål. Yanni Gourde reducerade för Tampa innan perioden var slut, men närmare kom inte hemmalaget.",
+    "I andra perioden gjorde JJ Peterka 3–1 i powerplay, och i tredje avgjorde Boston helt. Marat Khusnutdinov fick ett tilldömt mål till 4–1 och Morgan Geekie satte 5–1 drygt en minut senare.",
+    "Tampa sköt 35 gånger mot Bostons 30, men Michael DiPietro släppte bara in Gourdes mål. Andrei Vasilevskiy räddade 26 av 30 skott i andra änden. Hemmalaget fick inte heller in något av sina tre powerplay. Matchen var stundtals het: Bostons Mark Kastelic slogs två gånger och samlade på sig 24 utvisningsminuter.",
+    "Minten blev matchens förste stjärna och Peterka tvåa. Boston står nu på sju segrar, fyra förluster och en förlust efter förlängning på bortaplan. Tampa har fortfarande 10–5–1 hemma men har förlorat tre raka matcher och behöver poäng i en jämn Atlantic-division. Victor Hedman och Hampus Lindholm blev poänglösa."
+   ],
+   "sources": [
+    [
+     "Flashscore News",
+     "https://www.flashscore.se/r/?t=5&id=juGxYqct"
+    ]
+   ]
+  },
   {
    "id": "blue-jackets-wild",
    "date": "2026-12-11T08:20+01:00",
