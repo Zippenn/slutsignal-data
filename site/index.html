@@ -439,7 +439,7 @@ function search(){const s=q.toLowerCase(),hit=[];if(s.length>1)L.forEach(l=>TI.h
 function foot(d){const ds=d?[d]:Object.values(D),u=ds.map(x=>new Date(x.updated)).sort((a,b)=>a-b)[d?0:ds.length-1];
   $('foot').textContent=(u?'Uppdaterad '+u.toLocaleString('sv-SE',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'. ':'')+(d?'Källa: '+d.source+'. ':'')+'Tiderna visas i din egen tidszon.'}
 function draw(){bell();const pr=prof(),mg=mgame(view),l=pr?pr.l:mg?mg.l:L.find(l=>l.id===view),sp=l?S.find(x=>x.n===l.s):cur(),link=(h,n,on)=>`<a href="#${h}"${on?' aria-current="page"':''}>${n}</a>`;
-  $('sports').querySelectorAll('a').forEach(a=>{!q&&a.hash==='#'+(sp?sp.id:/^(nyheter|a-)/.test(view)?'nyheter':'oversikt')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  $('sports').querySelectorAll('a').forEach(a=>{!q&&decodeURIComponent(a.hash)==='#'+(sp?sp.id:/^(nyheter|a-)/.test(view)?'nyheter':'oversikt')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   const sub=!q&&sp&&sp.l.length>1;$('sub').hidden=!sub;if(sub)$('leagues').innerHTML=link(sp.id,'Alla matcher',!l)+sp.l.map(x=>link(x.id,x.n,x===l)).join('');
   if(q)return search(),foot();if(view==='nyheter')return front(),foot();if(view.startsWith('a-')){const a=art(view.slice(2));if(a)return story(a),foot()}mg?mpage(mg):pr?profile(pr):l?league(l):(overview(),foot())}
 function route(){const h=decodeURIComponent(location.hash.slice(1));view=L.some(l=>l.id===h)||S.some(x=>x.id===h)||h==='nyheter'||h.startsWith('a-')&&art(h.slice(2))||prof(h)||mgame(h)?h:'oversikt';const x=cur();if(x&&x.l.length===1)view=x.l[0].id}
@@ -447,7 +447,7 @@ function bring(){document.querySelectorAll('nav [aria-current]').forEach(a=>{con
 function go(id,t=null){if(!/^[pm]-/.test(id)&&!view.startsWith('p-'+id+'-'))lt='tabell';if(t)id='p-'+id+'-'+t;toggle(false);q='';$('find').value='';const x=S.find(x=>x.id===id);if(x&&x.l.length===1)id=x.l[0].id;view=id;if(location.hash!=='#'+id)try{history.pushState(null,'','#'+id)}catch{}draw();scrollTo(0,0);bring()}
 
 $('sports').innerHTML='<a href="#oversikt">Översikt</a><a href="#nyheter">Nyheter</a>'+S.map(x=>`<a href="#${x.id}">${x.n}</a>`).join('');
-for(const n of ['sports','leagues'])$(n).addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(a.hash.slice(1))}});
+for(const n of ['sports','leagues'])$(n).addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(decodeURIComponent(a.hash.slice(1)))}});
 $('find').addEventListener('input',e=>{q=e.target.value.trim();draw()});
 addEventListener('hashchange',()=>{route();q='';$('find').value='';draw()});
 $('bell').addEventListener('click',()=>toggle($('panel').hidden));
