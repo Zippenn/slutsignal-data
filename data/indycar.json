@@ -1,0 +1,312 @@
+{
+ "updated": "2026-12-12T00:20+01:00",
+ "source": "racing-reference.info, Wikipedia, racer.com",
+ "note": "Säsongen 2026 är avgjord. Alex Palou vann sin femte titel, med 86 poängs marginal. Indy 500 vanns av Felix Rosenqvist. Säsongen 2027 börjar i St. Petersburg den 7 mars och har 17 lopp, däribland Barcelona.",
+ "teamsName": "Stall (förarnas poäng ihop)",
+ "drivers": [
+  [
+   "Alex Palou",
+   "Chip Ganassi",
+   631
+  ],
+  [
+   "Kyle Kirkwood",
+   "Andretti",
+   545
+  ],
+  [
+   "Christian Lundgaard",
+   "Arrow McLaren",
+   535
+  ],
+  [
+   "Pato O'Ward",
+   "Arrow McLaren",
+   522
+  ],
+  [
+   "David Malukas",
+   "Penske",
+   514
+  ],
+  [
+   "Scott McLaughlin",
+   "Penske",
+   482
+  ],
+  [
+   "Marcus Ericsson",
+   "Andretti",
+   429
+  ],
+  [
+   "Josef Newgarden",
+   "Penske",
+   423
+  ],
+  [
+   "Felix Rosenqvist",
+   "Meyer Shank",
+   412
+  ],
+  [
+   "Rinus VeeKay",
+   "Juncos Hollinger",
+   378
+  ],
+  [
+   "Will Power",
+   "Andretti",
+   368
+  ],
+  [
+   "Scott Dixon",
+   "Chip Ganassi",
+   331
+  ],
+  [
+   "Kyffin Simpson",
+   "Chip Ganassi",
+   327
+  ],
+  [
+   "Marcus Armstrong",
+   "Meyer Shank",
+   320
+  ],
+  [
+   "Alexander Rossi",
+   "Ed Carpenter",
+   307
+  ],
+  [
+   "Graham Rahal",
+   "Rahal Letterman Lanigan",
+   302
+  ],
+  [
+   "Santino Ferrucci",
+   "A.J. Foyt",
+   280
+  ],
+  [
+   "Louis Foster",
+   "Rahal Letterman Lanigan",
+   267
+  ],
+  [
+   "Romain Grosjean",
+   "Dale Coyne",
+   259
+  ],
+  [
+   "Nolan Siegel",
+   "Arrow McLaren",
+   259
+  ],
+  [
+   "Christian Rasmussen",
+   "Ed Carpenter",
+   245
+  ],
+  [
+   "Dennis Hauger",
+   "Dale Coyne",
+   228
+  ],
+  [
+   "Mick Schumacher",
+   "Rahal Letterman Lanigan",
+   213
+  ],
+  [
+   "Caio Collet",
+   "A.J. Foyt",
+   203
+  ],
+  [
+   "Sting Ray Robb",
+   "Juncos Hollinger",
+   182
+  ]
+ ],
+ "teams": [
+  [
+   "Penske",
+   1419
+  ],
+  [
+   "Andretti",
+   1342
+  ],
+  [
+   "Arrow McLaren",
+   1316
+  ],
+  [
+   "Chip Ganassi",
+   1289
+  ],
+  [
+   "Rahal Letterman Lanigan",
+   782
+  ],
+  [
+   "Meyer Shank",
+   732
+  ],
+  [
+   "Juncos Hollinger",
+   560
+  ],
+  [
+   "Ed Carpenter",
+   552
+  ],
+  [
+   "Dale Coyne",
+   487
+  ],
+  [
+   "A.J. Foyt",
+   483
+  ]
+ ],
+ "last": {
+  "name": "Grand Prix of Monterey",
+  "date": "2026-09-06",
+  "top": [
+   "Scott McLaughlin",
+   "Kyle Kirkwood",
+   "Alexander Rossi",
+   "Felix Rosenqvist",
+   "David Malukas",
+   "Christian Lundgaard",
+   "Marcus Armstrong",
+   "Alex Palou",
+   "Marcus Ericsson",
+   "Kyffin Simpson"
+  ]
+ },
+ "races": [
+  [
+   "2027-03-05",
+   "2027-03-07",
+   "St. Petersburg",
+   "Gatubana",
+   ""
+  ],
+  [
+   "2027-03-12",
+   "2027-03-13",
+   "Phoenix",
+   "Oval",
+   ""
+  ],
+  [
+   "2027-03-19",
+   "2027-03-21",
+   "Arlington",
+   "Gatubana",
+   ""
+  ],
+  [
+   "2027-04-02",
+   "2027-04-04",
+   "Barber",
+   "Bana",
+   ""
+  ],
+  [
+   "2027-04-16",
+   "2027-04-18",
+   "Long Beach",
+   "Gatubana",
+   ""
+  ],
+  [
+   "2027-05-14",
+   "2027-05-15",
+   "Indianapolis GP",
+   "Bana",
+   ""
+  ],
+  [
+   "2027-05-30",
+   "2027-05-30",
+   "Indianapolis 500",
+   "Oval",
+   ""
+  ],
+  [
+   "2027-06-04",
+   "2027-06-06",
+   "Detroit",
+   "Gatubana",
+   ""
+  ],
+  [
+   "2027-06-12",
+   "2027-06-13",
+   "Gateway",
+   "Oval",
+   ""
+  ],
+  [
+   "2027-06-25",
+   "2027-06-27",
+   "Road America",
+   "Bana",
+   ""
+  ],
+  [
+   "2027-07-02",
+   "2027-07-04",
+   "Mid-Ohio",
+   "Bana",
+   ""
+  ],
+  [
+   "2027-07-16",
+   "2027-07-18",
+   "Barcelona",
+   "Bana",
+   ""
+  ],
+  [
+   "2027-07-30",
+   "2027-08-01",
+   "Portland",
+   "Bana",
+   ""
+  ],
+  [
+   "2027-08-13",
+   "2027-08-15",
+   "Markham",
+   "Gatubana",
+   ""
+  ],
+  [
+   "2027-08-27",
+   "2027-08-28",
+   "Milwaukee, lopp 1",
+   "Oval",
+   ""
+  ],
+  [
+   "2027-08-29",
+   "2027-08-29",
+   "Milwaukee, lopp 2",
+   "Oval",
+   ""
+  ],
+  [
+   "2027-09-03",
+   "2027-09-05",
+   "Laguna Seca",
+   "Bana",
+   ""
+  ]
+ ]
+}

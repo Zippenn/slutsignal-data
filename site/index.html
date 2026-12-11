@@ -163,6 +163,7 @@ const L=[
  {id:'superserien',n:'Superserien herrar',s:'Amerikansk fotboll',p:'2',z:[Z(1,4,'Semifinal','up')]},
  {id:'mlb',n:'MLB',s:'Baseboll',p:'%',top:1,z:[]},
  {id:'f1',n:'Formel 1',s:'Motorsport',p:'f1',top:1,z:[]},
+ {id:'indycar',n:'IndyCar',s:'Motorsport',p:'f1',z:[]},
  {id:'tdf',n:'Tour de France',s:'Cykling',p:'r',z:[]},
  {id:'nascar',n:'NASCAR',s:'Motorsport',p:'r',z:[]},
  {id:'tennis',n:'Tennis',s:'Tennis',p:'r',z:[]},
@@ -227,7 +228,7 @@ function prof(v=view){const m=/^p-([a-z0-9]+)-(.+)$/.exec(v),l=m&&LN(m[1]),d=l&&
     if(!TI.have?.[l.id])return null;const f=TF[l.id];if(!f){tload(l.id);return{l,d,k,n:'Hämtar spelaren',kind:'vänta'}}const x=f.m.get(k.slice(2));if(!x)return null;const p=inP(l.id,x);return{l,d,k,n:p?p.n:x.n,e:p,x,xl:l.id,kind:p?'spelare':'trupp'}}
   return d.nm[k]?{l,d,k,n:d.nm[k],r:d.rows.find(r=>r.ab===k),kind:'lag'}:null}
 function prep(l,d){
-  if(l.p==='f1'){d.games=[];return D.f1=d}
+  if(l.p==='f1'){d.games=[];return D[l.id]=d}
   if(l.p==='r'){d.games=(d.bouts||[]).map(b=>{const t=new Date(b[0]);return{l,t,clock:/T/.test(b[0]),k:day(t),h:b[1],w:b[2],win:+b[3]||0,txt:b[4],note:b[5],done:!!b[3],live:b[4]==='pågår'}}).sort((a,b)=>a.t-b.t);d.nm=null;return D[l.id]=d}
   const nm={...(d.extra||{})},rows=[];
   d.groups.forEach(g=>g.rows=g.rows.map((r,i)=>{
@@ -319,7 +320,7 @@ function overview(){const sp=cur(),LL=sp?sp.l:LO,A=LL.flatMap(l=>D[l.id]?.games|
   const blocks=LL.map(l=>{const x=gs.filter(g=>g.l===l);return x.length?`<section class="blk"><div class="bh"><h3>${l.n}${sp||l.s===l.n?'':`<small>${l.s}</small>`}</h3><button data-go="${l.id}">${l.p==='r'?'Visa alla':'Tabell'}</button></div>${x.map(match).join('')}</section>`:''}).join('');
   const leads=LL.filter(l=>sp||l.top).map(l=>{const d=D[l.id];if(!d)return'';
     if(l.p==='r')return d.tables.map(t=>`<button class="ld" data-p="${l.id}-${slug(t.rows[0][0])}"><span class="c">${E(t.rows[0][0])}</span><span class="v c">${num(t.rows[0].at(-1))}${unit(l)}</span><small>${E(l.n===t.name?l.n:l.n+', '+t.name)}</small></button>`).join('');
-    if(l.p==='f1')return`<button class="ld" data-p="f1-${slug(d.drivers[0][0])}"><span class="c">${E(d.drivers[0][0])}</span><span class="v c">${+d.drivers[0][2]} p</span><small>Formel 1, världsmästare 2026</small></button>`;
+    if(l.p==='f1')return`<button class="ld" data-p="${l.id}-${slug(d.drivers[0][0])}"><span class="c">${E(d.drivers[0][0])}</span><span class="v c">${+d.drivers[0][2]} p</span><small>${E(l.n)}, ${l.id==='f1'?'världsmästare':'mästare'} 2026</small></button>`;
     const tp=d.toplist&&d.rows.find(r=>r.ab===d.toplist.teams[0]);if(tp)return`<button class="ld" data-p="${l.id}-${E(tp.ab)}"><span class="c">${E(tp.n)}</span><span class="v c">${tp.V}–${tp.F}</span><small>${l.s}, ${l.n.toLowerCase()}, ${E(d.toplist.short)}</small></button>`;
     const r=[...d.rows].sort((a,b)=>l.p==='%'?parseFloat(String(b.P).replace(',','.'))-parseFloat(String(a.P).replace(',','.')):b.P-a.P||a.rank-b.rank);
     const o=r[0],gap=l.p==='%'?'':o.P-r[1].P;
@@ -344,7 +345,7 @@ function mine(){const now=new Date();const x=fav.map(f=>{const[id,ab]=String(f).
 
 // Följda spelare sparas som liga|profilnyckel|lag|namn
 function stars(){const now=new Date(),x=fp.map(f=>{const[id,k,ab,n]=String(f).split('|'),l=LN(id),d=D[id];if(!d||!n)return'';let v='',s='';
-    if(l.p==='f1'){const i=d.drivers.findIndex(r=>slug(r[0])===k);if(i<0)return'';v=ord(i+1);s=`Formel 1, ${d.drivers[i][2]} poäng`}
+    if(l.p==='f1'){const i=d.drivers.findIndex(r=>slug(r[0])===k);if(i<0)return'';v=ord(i+1);s=`${l.n}, ${d.drivers[i][2]} poäng`}
     else if(l.p==='r'){for(const t of d.tables){const i=t.rows.findIndex(r=>slug(r[0])===k);if(i>=0){v=ord(i+1);s=l.n+', '+t.rows[i].slice(1).map((x,j)=>num(x)+' '+t.cols[j].toLowerCase()).join(', ');break}}s=s||l.n}
     else{const e=plist(id).find(e=>'s-'+slug(e.n)===k),tr=tref(id,ab);if(tr&&!TF[tr[0]])tload(tr[0]);const r=inT(id,ab,n)?.r,f2=tr&&TF[tr[0]],G=r&&f2?gub(f2,r):[];
       const a=G.map((c,j)=>[c,r[5+j]]).filter(y=>y[1]!=null),big=a.find(y=>/^Poäng|^Mål$|yard$|Strikeouts|Homeruns/.test(y[0]))||(e?[e.st[0].t.cols[e.st[0].t.by],e.st[0].r[2+e.st[0].t.by]]:a[0]);
@@ -423,7 +424,7 @@ function bracket(l,d){const R=k=>d.rows.find(r=>r.rank===k),tm=k=>{const r=R(k);
   ${rounds.length?rounds.map(([n,x])=>`<section class="blk" style="margin-top:24px"><div class="bh"><h3>${n}</h3></div>${byDay(x)}</section>`).join(''):''}`;foot(d)}
 function league(l){const d=D[l.id];
   if(!d){main.innerHTML=`<h2>${l.n}</h2><p class="lead">Det gick inte att läsa in ligan. Ladda om sidan och försök igen.</p>`;return}
-  if(l.p==='f1')return f1(d);if(l.p==='r')return ranks(l,d);
+  if(l.p==='f1')return f1(d,l);if(l.p==='r')return ranks(l,d);
   if(lt==='spelare'&&PL[l.id])return players(l,d);
   if(lt==='slutspel'&&l.ko)return l.ko.t==='uefa'?bracket(l,d):po(l,d);
   const C=['S',...d.cols],pl=l.p==='%'?'%':'P',T={S:'Spelade',V:'Vinster',O:'Oavgjorda',F:'Förluster','ÖV':'Vinster efter förlängning','ÖF':'Förluster efter förlängning',GM:'Gjorda mål',IM:'Insläppta mål',GP:'Gjorda poäng',IP:'Insläppta poäng',P:'Poäng',KV:'Vinster i konferensen',KF:'Förluster i konferensen','%':'Vinstprocent'};
@@ -449,32 +450,32 @@ function ranks(l,d){const up=d.games.filter(g=>!g.done),ok=d.games.filter(g=>g.d
   const a=tb.length?tb[0]:up.length?sec('Kommande och pågående',byDay(up)):'',b=tb.length?tb.slice(1).join('')+(tb.length>1&&ga?'<div style="height:24px"></div>':'')+ga+ev:ok.length?sec('Senaste resultat',byDay(ok)):'';
   main.innerHTML=`<div class="hd"><h2>${l.n}</h2>${d.note?`<p class="lead" style="margin-bottom:0">${E(d.note)}</p>`:''}${upd(d)}</div><div class="${b?'two lg':''}"${b?'':' style="max-width:720px"'}><div>${a}</div>${b?`<div>${b}</div>`:''}</div>`;foot(d)}
 
-function f1(d){const mx=d.teams[0][1]||1,t=day(new Date()),rs=d.races.filter(r=>r[1]>=t);
-  main.innerHTML=`<div class="hd"><h2>Formel 1</h2><p class="lead" style="margin-bottom:0">${E(d.note)}</p>${upd(d)}</div><div class="two lg"><div>
-  <h3 class="cap">Förare</h3><div class="scroll"><table><thead><tr><th>#</th><th>Förare</th><th style="text-align:left">Stall</th><th>P</th></tr></thead><tbody>${d.drivers.map((r,i)=>`<tr><td>${i+1}</td><td>${pb(LN('f1'),slug(r[0]),r[0])}</td><td style="text-align:left">${E(r[1])}</td><td>${+r[2]}</td></tr>`).join('')}</tbody></table></div></div>
-  <div><section class="blk"><div class="bh"><h3>Konstruktörer</h3></div><div style="padding-top:8px">${d.teams.map(r=>`<div class="bar">${pb(LN('f1'),'stall-'+slug(r[0]),r[0])}<span><i style="width:${100*r[1]/mx}%"></i></span><b>${+r[1]}</b></div>`).join('')}</div></section>
-  <section class="blk"><div class="bh"><h3>${E(d.last.name)}</h3><span class="dim n">${fmt(loc(d.last.date),{day:'numeric',month:'long'})}</span></div><ol style="margin:8px 0 0;padding-left:28px;columns:2">${d.last.top.map(x=>`<li>${d.drivers.some(r=>r[0]===x)?pb(LN('f1'),slug(x),x):E(x)}</li>`).join('')}</ol></section>
+function f1(d,l){const mx=d.teams[0][1]||1,t=day(new Date()),rs=d.races.filter(r=>r[1]>=t);
+  main.innerHTML=`<div class="hd"><h2>${E(l.n)}</h2><p class="lead" style="margin-bottom:0">${E(d.note)}</p>${upd(d)}</div><div class="two lg"><div>
+  <h3 class="cap">Förare</h3><div class="scroll"><table><thead><tr><th>#</th><th>Förare</th><th style="text-align:left">Stall</th><th>P</th></tr></thead><tbody>${d.drivers.map((r,i)=>`<tr><td>${i+1}</td><td>${pb(l,slug(r[0]),r[0])}</td><td style="text-align:left">${E(r[1])}</td><td>${+r[2]}</td></tr>`).join('')}</tbody></table></div></div>
+  <div><section class="blk"><div class="bh"><h3>${E(d.teamsName||'Konstruktörer')}</h3></div><div style="padding-top:8px">${d.teams.map(r=>`<div class="bar">${pb(l,'stall-'+slug(r[0]),r[0])}<span><i style="width:${100*r[1]/mx}%"></i></span><b>${+r[1]}</b></div>`).join('')}</div></section>
+  <section class="blk"><div class="bh"><h3>${E(d.last.name)}</h3><span class="dim n">${fmt(loc(d.last.date),{day:'numeric',month:'long'})}</span></div><ol style="margin:8px 0 0;padding-left:28px;columns:2">${d.last.top.map(x=>`<li>${d.drivers.some(r=>r[0]===x)?pb(l,slug(x),x):E(x)}</li>`).join('')}</ol></section>
   <section class="blk"><div class="bh"><h3>Kommande lopp</h3></div>${rs.map(r=>`<div class="ev"><span class="n">${span(r)}</span><span><span class="c">${E(r[2])}</span> <span class="dim">${r[3]!==r[2]?E(r[3]):''}</span></span><span class="dim">${r[4]?'Sprint':''}</span></div>`).join('')}</section></div></div>`;foot(d)}
 
 const tls=a=>`<div class="tls">${a.filter(Boolean).map(([v,n])=>`<div><b${String(v).length>9?' style="font-size:20px;line-height:30px"':''}>${E(v)}</b><span>${E(n)}</span></div>`).join('')}</div>`;
 const cell=(n,h)=>`<section class="blk"><div class="bh"><h3>${E(n)}</h3></div>${h}</section>`;
 const cols=(v,i)=>{const mx=Math.max(...v)||1;return`<div class="cm" aria-hidden="true">${v.map((x,j)=>`<i class="${j===i?'on':''}" style="height:${Math.max(2,100*x/mx)}%"></i>`).join('')}</div>`};
 const dec=x=>x.toLocaleString('sv-SE',{maximumFractionDigits:2});
-const f1s=n=>{const p=PF.f1?.pos?.[n];if(!p)return null;const x=p.map(Number).filter(Boolean);return{p,win:x.filter(a=>a===1).length,pod:x.filter(a=>a<4).length,ten:x.filter(a=>a<11).length,best:x.length?Math.min(...x):0,avg:x.length?x.reduce((a,b)=>a+b,0)/x.length:0,ret:p.filter(a=>a==='Ret').length}};
+const f1s=(n,id='f1')=>{const p=PF[id]?.pos?.[n];if(!p)return null;const x=p.map(Number).filter(Boolean);return{p,win:x.filter(a=>a===1).length,pod:x.filter(a=>a<4).length,ten:x.filter(a=>a<11).length,best:x.length?Math.min(...x):0,avg:x.length?x.reduce((a,b)=>a+b,0)/x.length:0,ret:p.filter(a=>a==='Ret').length}};
 const mates=(l,a)=>a.map(q=>{const{t,r,rank}=q.st[0];return`<button class="ld" data-p="${l.id}-s-${slug(q.n)}"><span class="c">${E(q.n)}</span><span class="v c">${E(pn2(r[2+t.by]))}</span><small>${E(t.name.replace(/ 20\d\d$/,''))}, ${ord(rank)}</small></button>`}).join('');
 // Nummer, position och ålder ur truppen
 const ptl=o=>{const f=TF[o.xl],r=o.x?.r;if(!r)return[];const p=pos(o.xl,f,r);return[nr(r)&&[r[0],'tröjnummer'],p&&[p[0].toUpperCase()+p.slice(1),'position'],r[4]&&[r[4],'år']].filter(Boolean)};
 function profile(o){const{l,d,k,n}=o;let big='',sub=l.n,L1='',L2='',act='',L3='',tab='';
   if(o.kind==='vänta'){main.innerHTML=`<button class="back" data-go="${l.id}">Till ${E(l.n)}</button><div class="ph"><div><span>${E(l.n)}</span><h2 tabindex="-1">Hämtar spelaren</h2></div></div>`;return foot(d)}
-  if(o.kind==='driver'){const r=d.drivers[o.i],s=f1s(n),ld=d.drivers[0],yr=PF.f1?.season,mates=d.drivers.filter(x=>x[1]===r[1]);
-    big=ord(o.i+1);sub=`Formel 1, ${r[1]}`;act=`<button data-p="f1-stall-${slug(r[1])}">${E(r[1])}</button>`;
-    L1=tls([[+r[2],'poäng'],s&&[s.win,s.win===1?'seger':'segrar'],s&&[s.pod,s.pod===1?'pallplats':'pallplatser'],s&&[s.ten,'lopp bland de tio'],s&&s.best&&[ord(s.best),'bästa placering'],s&&s.best&&[dec(s.avg),'i snitt i mål'],s&&[s.ret,s.ret===1?'brutet lopp':'brutna lopp'],o.i?[ld[2]-r[2],'poäng bakom '+ld[0]]:[r[2]-d.drivers[1][2],'poäng före tvåan']])
-      +(s?cell('Lopp för lopp '+yr,`<div class="rc">${s.p.map((x,j)=>`<div class="${x==='1'?'w':+x&&+x<4?'p':+x?'':'o'}"><b>${x==='Ret'?'Bröt':x==='DNS'||x==='WD'?'Ej start':x==='NC'?'Oplac.':x==='–'?'–':E(x)}</b>${E(PF.f1.rounds[j])}</div>`).join('')}</div><p class="key">Placering i huvudloppet. <i style="display:inline-block;width:12px;height:12px;border-radius:2px;background:var(--yel);vertical-align:-1px;margin-right:5px;box-shadow:inset 0 0 0 1px var(--line)"></i>seger, <i style="display:inline-block;width:12px;height:12px;border-radius:2px;background:var(--ink);vertical-align:-1px;margin-right:5px;box-shadow:inset 0 0 0 1px var(--line)"></i>pallplats (2:a eller 3:e). Sprintpoäng ingår i totalen men sprintloppen visas inte. Källa: ${E(PF.f1.source)}.</p>`):'');
-    L2=cell('VM-poäng jämfört med alla förare',cols(d.drivers.map(x=>x[2]),o.i))+(mates.length>1?cell('Inom stallet',mates.map(x=>`<button class="ld" data-p="f1-${slug(x[0])}"><span class="c">${E(x[0])}</span><span class="v c">${x[2]} p</span><small>${ord(d.drivers.indexOf(x)+1)} i VM</small></button>`).join('')):'')}
-  else if(o.kind==='stall'){const r=d.teams[o.i],ds=d.drivers.filter(x=>x[1]===n),s=ds.map(x=>f1s(x[0])).filter(Boolean),sum=q=>s.reduce((a,b)=>a+b[q],0);
-    big=ord(o.i+1);sub='Formel 1, stall';
+  if(o.kind==='driver'){const r=d.drivers[o.i],s=f1s(n,l.id),ld=d.drivers[0],yr=PF[l.id]?.season,vm=l.id==='f1'?'VM':'mästerskapet',mates=d.drivers.filter(x=>x[1]===r[1]);
+    big=ord(o.i+1);sub=`${l.n}, ${r[1]}`;act=`<button data-p="${l.id}-stall-${slug(r[1])}">${E(r[1])}</button>`;
+    L1=tls([[+r[2],'poäng'],s&&[s.win,s.win===1?'seger':'segrar'],s&&[s.pod,s.pod===1?'pallplats':'pallplatser'],s&&[s.ten,'lopp bland de tio'],s&&s.best&&[ord(s.best),'bästa placering'],s&&s.best&&[dec(s.avg),'i snitt i mål'],s&&l.id==='f1'&&[s.ret,s.ret===1?'brutet lopp':'brutna lopp'],o.i?[ld[2]-r[2],'poäng bakom '+ld[0]]:[r[2]-d.drivers[1][2],'poäng före tvåan']])
+      +(s?cell('Lopp för lopp '+yr,`<div class="rc">${s.p.map((x,j)=>`<div class="${x==='1'?'w':+x&&+x<4?'p':+x?'':'o'}"><b>${x==='Ret'?'Bröt':x==='DNS'||x==='WD'?'Ej start':x==='NC'?'Oplac.':x==='–'?'–':E(x)}</b>${E(PF[l.id].rounds[j])}</div>`).join('')}</div><p class="key">Placering i huvudloppet. <i style="display:inline-block;width:12px;height:12px;border-radius:2px;background:var(--yel);vertical-align:-1px;margin-right:5px;box-shadow:inset 0 0 0 1px var(--line)"></i>seger, <i style="display:inline-block;width:12px;height:12px;border-radius:2px;background:var(--ink);vertical-align:-1px;margin-right:5px;box-shadow:inset 0 0 0 1px var(--line)"></i>pallplats (2:a eller 3:e). ${l.id==='f1'?'Sprintpoäng ingår i totalen men sprintloppen visas inte. ':''}Källa: ${E(PF[l.id].source)}.</p>`):'');
+    L2=cell((l.id==='f1'?'VM-poäng':'Mästerskapspoäng')+' jämfört med alla förare',cols(d.drivers.map(x=>x[2]),o.i))+(mates.length>1?cell('Inom stallet',mates.map(x=>`<button class="ld" data-p="${l.id}-${slug(x[0])}"><span class="c">${E(x[0])}</span><span class="v c">${x[2]} p</span><small>${ord(d.drivers.indexOf(x)+1)} i ${l.id==='f1'?'VM':'mästerskapet'}</small></button>`).join('')):'')}
+  else if(o.kind==='stall'){const r=d.teams[o.i],ds=d.drivers.filter(x=>x[1]===n),s=ds.map(x=>f1s(x[0],l.id)).filter(Boolean),sum=q=>s.reduce((a,b)=>a+b[q],0);
+    big=ord(o.i+1);sub=l.n+', stall';
     L1=tls([[+r[1],'poäng'],s.length&&[sum('win'),'segrar'],s.length&&[sum('pod'),'pallplatser'],o.i?[d.teams[0][1]-r[1],'poäng bakom '+d.teams[0][0]]:[r[1]-d.teams[1][1],'poäng före tvåan']])
-      +cell('Förare',ds.map(x=>`<button class="ld" data-p="f1-${slug(x[0])}"><span class="c">${E(x[0])}</span><span class="v c">${x[2]} p</span><small>${ord(d.drivers.indexOf(x)+1)} i VM</small></button>`).join('')+'<p class="key">Förarens poäng gäller hela säsongen, även lopp för ett annat stall.</p>');
+      +cell('Förare',ds.map(x=>`<button class="ld" data-p="${l.id}-${slug(x[0])}"><span class="c">${E(x[0])}</span><span class="v c">${x[2]} p</span><small>${ord(d.drivers.indexOf(x)+1)} i ${l.id==='f1'?'VM':'mästerskapet'}</small></button>`).join('')+'<p class="key">Förarens poäng gäller hela säsongen, även lopp för ett annat stall.</p>');
     L2=cell('Poäng jämfört med alla stall',cols(d.teams.map(x=>x[1]),o.i))}
   else if(o.kind==='spelare'){const e=o.e,s0=e.st.reduce((a,b)=>b.rank<a.rank?b:a),tm1=D[l.id].nm[e.ab]?e.ab:null,seen=new Set(),ts=[];
     big=ord(s0.rank);sub=`${l.n}, ${tnm(l,e.ab)}`;if(tm1)act=`<button data-p="${l.id}-${E(tm1)}">${E(tnm(l,tm1))}</button>`;
