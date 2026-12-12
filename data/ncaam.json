@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:35+01:00",
+ "updated": "2026-12-12T20:40+01:00",
  "source": "Sportradar, espn.com, byucougars.com, AP-listan 7 december, cbssports.com",
  "note": "De sex största konferenserna. Matchlistan visar lag på AP-listan och möten mellan lag i tabellerna.",
  "toplist": {
@@ -150,7 +150,7 @@
      "UCF",
      "UCF Knights",
      7,
-     3,
+     4,
      0,
      0
     ],
@@ -181,7 +181,7 @@
     [
      "KSU",
      "Kansas State Wildcats",
-     4,
+     5,
      6,
      0,
      0
@@ -242,7 +242,7 @@
     [
      "FLA",
      "Florida Gators",
-     8,
+     9,
      2,
      0,
      0
@@ -251,7 +251,7 @@
      "TENN",
      "Tennessee Volunteers",
      8,
-     2,
+     3,
      0,
      0
     ],
@@ -327,7 +327,7 @@
     [
      "IND",
      "Indiana Hoosiers",
-     11,
+     12,
      0,
      2,
      0
@@ -391,7 +391,7 @@
     [
      "PUR",
      "Purdue Boilermakers",
-     5,
+     6,
      6,
      1,
      1
@@ -532,7 +532,7 @@
     [
      "NCST",
      "NC State Wolfpack",
-     8,
+     9,
      2,
      0,
      0
@@ -597,7 +597,7 @@
      "GT",
      "Georgia Tech Yellow Jackets",
      7,
-     4,
+     5,
      0,
      0
     ],
@@ -807,9 +807,9 @@
   "2026-12-10T01:30Z MD MSU 66-76",
   "2026-12-10T03:00Z BYU USU 82-95",
   "2026-12-11T00:00Z IOWA ISU 61-73",
-  "2026-12-12T01:00Z PUR TENN",
-  "2026-12-12T17:00Z FLA GT ; Neutral plan",
-  "2026-12-12T17:00Z IND UCF",
+  "2026-12-12T01:00Z PUR TENN 90-63",
+  "2026-12-12T17:00Z FLA GT 92-77 ; Neutral plan",
+  "2026-12-12T17:00Z IND UCF 82-80",
   "2026-12-12T19:00Z ILL PSU",
   "2026-12-12T19:00Z MISS ULM",
   "2026-12-12T19:00Z VAN UWG",

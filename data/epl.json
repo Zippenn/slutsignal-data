@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:15+01:00",
+ "updated": "2026-12-12T20:40+01:00",
  "source": "Sportradar, fixturedownload.com",
  "cols": [
   "V",
@@ -21,7 +21,7 @@
      "MCI",
      "Manchester City",
      8,
-     3,
+     4,
      3
     ],
     [
@@ -56,7 +56,7 @@
      "CFC",
      "Chelsea",
      7,
-     1,
+     2,
      6
     ],
     [
@@ -167,7 +167,7 @@
   "2026-12-12T15:00Z FUL BRE 0-2",
   "2026-12-12T15:00Z IPS NEW 0-3",
   "2026-12-12T15:00Z LFC LEE 0-0",
-  "2026-12-12T17:30Z MCI CFC",
+  "2026-12-12T17:30Z MCI CFC 3-3",
   "2026-12-13T14:00Z ARS BOU",
   "2026-12-13T14:00Z BRI EVE",
   "2026-12-13T14:00Z SUN NFO",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:00+01:00",
+ "updated": "2026-12-12T20:40+01:00",
  "source": "Sportradar, on3.com, espn.com, ukathletics.com, AP-listan 7 december, cbssports.com",
  "note": "De sex största konferenserna. Matchlistan visar lag på AP-listan och möten mellan lag i tabellerna.",
  "toplist": {
@@ -88,7 +88,7 @@
     [
      "SCAR",
      "South Carolina Gamecocks",
-     11,
+     12,
      0,
      0,
      0
@@ -121,7 +121,7 @@
      "TXAM",
      "Texas A&M Aggies",
      9,
-     1,
+     2,
      0,
      0
     ],
@@ -168,7 +168,7 @@
     [
      "OKLA",
      "Oklahoma Sooners",
-     9,
+     10,
      2,
      0,
      0
@@ -213,7 +213,7 @@
     [
      "UCLA",
      "UCLA Bruins",
-     9,
+     10,
      0,
      1,
      0
@@ -269,23 +269,23 @@
     [
      "MICH",
      "Michigan Wolverines",
-     10,
+     11,
      0,
-     0,
+     1,
      0
     ],
     [
      "MD",
      "Maryland Terrapins",
      8,
-     2,
+     3,
      0,
-     0
+     1
     ],
     [
      "NEB",
      "Nebraska Cornhuskers",
-     9,
+     10,
      1,
      0,
      1
@@ -342,7 +342,7 @@
      "PSU",
      "Penn State Lady Lions",
      1,
-     9,
+     10,
      0,
      1
     ]
@@ -560,7 +560,7 @@
      "HOU",
      "Houston Cougars",
      9,
-     2,
+     3,
      0,
      0
     ],
@@ -608,7 +608,7 @@
      "OKST",
      "Oklahoma State Cowgirls",
      9,
-     3,
+     4,
      0,
      0
     ],
@@ -822,11 +822,11 @@
   "2026-12-11T01:00Z ILL MIZZ 86-68",
   "2026-12-11T02:00Z MARQ VILL 67-72",
   "2026-12-11T03:00Z WASH SOU 60-23",
-  "2026-12-12T00:00Z MD MICH",
-  "2026-12-12T03:00Z UCLA CSUB",
-  "2026-12-12T17:00Z SCAR WOF",
-  "2026-12-12T17:00Z NEB TXAM",
-  "2026-12-12T17:00Z OKLA OKST ; Neutral plan",
+  "2026-12-12T00:00Z MD MICH 51-93",
+  "2026-12-12T03:00Z UCLA CSUB 85-40",
+  "2026-12-12T17:00Z SCAR WOF 116-49",
+  "2026-12-12T17:00Z NEB TXAM 88-52",
+  "2026-12-12T17:00Z OKLA OKST 92-90 ; Neutral plan",
   "2026-12-12T18:00Z MISS SCST",
   "2026-12-12T19:30Z CONN TENN",
   "2026-12-12T20:00Z MINN UMKC",
