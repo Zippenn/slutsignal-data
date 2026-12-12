@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T22:30+01:00",
- "source": "boxingscene.com, Wikipedia, fightnights.com, scores24.live",
- "note": "Tyson Fury möter Anthony Joshua om det lediga WBA-bältet i tungvikt i Cardiff i natt, med ringentré runt klockan 02 svensk tid. Deontay Wilder möter Martin Bakole i matchen före. Tabellen visar världsmästarna hos de fyra stora förbunden (WBA, WBC, IBF, WBO) i ett urval viktklasser.",
+ "updated": "2026-12-12T07:20+01:00",
+ "source": "ufc.com, ESPN, boxingscene.com, Wikipedia, fightnights.com",
+ "note": "Anthony Joshua slog Tyson Fury på majoritetsbeslut i Cardiff i natt och tog WBA:s superbälte i tungvikt. I matchen före knockade Martin Bakole Deontay Wilder i tredje ronden. Ikväll möter Dmitry Bivol Callum Smith i Jekaterinburg. Tabellen visar världsmästarna hos de fyra stora förbunden (WBA, WBC, IBF, WBO) i ett urval viktklasser.",
  "tables": [
   {
    "name": "Tungvikt",
@@ -10,6 +10,10 @@
     "Bälten"
    ],
    "rows": [
+    [
+     "Anthony Joshua",
+     "WBA (super)"
+    ],
     [
      "Agit Kabayel",
      "WBC"
@@ -223,17 +227,17 @@
    "2026-12-12T01:00Z",
    "Tyson Fury",
    "Anthony Joshua",
-   "",
-   "",
-   "Tungvikt, ledigt WBA-bälte, Cardiff. Tiden är ungefärlig ringentré"
+   "2",
+   "Majoritetsbeslut (114–114, 116–112, 116–112)",
+   "Tungvikt, WBA-bältet (super), Cardiff. Joshua blev världsmästare för tredje gången inför cirka 74 000 åskådare"
   ],
   [
    "2026-12-12T00:00Z",
    "Deontay Wilder",
    "Martin Bakole",
-   "",
-   "",
-   "Tungvikt, 10 ronder, Cardiff. Tiden är ungefärlig ringentré"
+   "2",
+   "KO rond 3 (1.31)",
+   "Tungvikt, 10 ronder, Cardiff. Bakole knockade Wilder i tredje ronden"
   ],
   [
    "2026-12-05",
