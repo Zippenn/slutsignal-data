@@ -1,6 +1,184 @@
 {
- "updated": "2026-12-11T11:55+01:00",
+ "updated": "2026-12-12T08:10+01:00",
  "articles": [
+  {
+   "id": "joshua-fury",
+   "date": "2026-12-12T08:10+01:00",
+   "league": "boxning",
+   "title": "Joshua vann till slut – slog Fury på poäng i Cardiff",
+   "lead": "Anthony Joshua besegrade Tyson Fury på majoritetsbeslut och tog WBA:s superbälte i tungvikt. Det är tredje gången han blir världsmästare.",
+   "fig": [
+    "116–112",
+    "på två av domarnas protokoll, det tredje slutade lika"
+   ],
+   "teams": [],
+   "body": [
+    "Matchen som britterna väntat på i över tio år blev av till slut, men den blev inte det slag som många hade hoppats på. Anthony Joshua var den som tog initiativet och vann på poäng efter tolv ronder inför cirka 74 000 åskådare på Principality Stadium i Cardiff.",
+    "Joshua byggde segern på sin vänsterjabb och slag mot kroppen, medan Fury ofta klinchade och väntade. Domaren fick upprepade gånger säga till båda boxarna. Två domare såg Joshua som klar vinnare med 116–112, medan den tredje dömde 114–114.",
+    "Med segern tog Joshua det lediga WBA-bältet i superklassen i tungvikt. Han har tidigare varit världsmästare två gånger, och segern avslutar ett tungt år för honom. I början av året skadades han i en bilolycka där två nära vänner omkom.",
+    "Många åskådare och kommentatorer var besvikna på matchen, som beskrevs som seg och stökig. För Fury, som vann sin comebackmatch mot Arslanbek Makhmudov i april, är det tredje förlusten i karriären."
+   ],
+   "sources": [
+    [
+     "UFC.com",
+     "https://www.ufc.com/news/fury-vs-joshua-results"
+    ],
+    [
+     "ESPN",
+     "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing"
+    ],
+    [
+     "Bad Left Hook",
+     "https://www.badlefthook.com/live-boxing-updates/120941/tyson-fury-vs-anthony-joshua-live-blog-round-by-round-results-boxing-news-2026"
+    ]
+   ]
+  },
+  {
+   "id": "bakole-wilder",
+   "date": "2026-12-12T08:05+01:00",
+   "league": "boxning",
+   "title": "Bakole knockade Wilder i tredje ronden",
+   "lead": "Martin Bakole, som vägde 83 pund mer än sin motståndare, stoppade Deontay Wilder efter 1.31 av tredje ronden. Det var Wilders femte förlust som proffs.",
+   "fig": [
+    "1.31",
+    "in i tredje ronden kom stoppet"
+   ],
+   "teams": [],
+   "body": [
+    "Deontay Wilder hade hoppats att en seger i Cardiff skulle ta honom tillbaka in i titeldiskussionen i tungvikt. I stället blev det en tung kväll för den förre WBC-mästaren.",
+    "Wilder träffade med flera högerslag i första ronden, men Bakole gick rakt igenom dem. I slutet av andra ronden skakade kongolesen Wilder ordentligt med en vänsterkrok, och Wilder klarade sig med nöd och näppe till gonggongen.",
+    "Tidigt i tredje ronden kom avgörandet. Bakole jagade Wilder över ringen och avslutade med en uppercut och en rak höger, efter 1.31 av ronden.",
+    "Bakole kom in i matchen sent som ersättare för Jai Opetaia, som drog sig ur med en handskada. Wilder har nu 45 segrar, fem förluster och en oavgjord, och efter matchen har flera kommentatorer frågat om det är dags för honom att sluta."
+   ],
+   "sources": [
+    [
+     "Boxing Insider",
+     "https://www.boxinginsider.com/headlines/fury-vs-joshua-undercard-results-bakole-knocks-out-wilder-in-three-cordina-wins-at-home-in-cardiff/"
+    ],
+    [
+     "Forbes",
+     "https://www.forbes.com/sites/brianmazique/2026/12/11/deontay-wilder-got-destroyed-by-a-304-pound-opponent-in-cardiff-and-its-time-for-the-bronze-bomber-to-hang-up-the-gloves/"
+    ],
+    [
+     "Archynewsy",
+     "https://www.archynewsy.com/bakole-stopped-wilder-in-third-round-in-cardiff-wales/"
+    ]
+   ]
+  },
+  {
+   "id": "celtics-nba-cup",
+   "date": "2026-12-12T08:00+01:00",
+   "league": "nba",
+   "title": "Boston vann NBA Cup – Spurs förlorade finalen igen",
+   "lead": "Celtics slog San Antonio med 94–84 i finalen i Indianapolis. Paul George var bäst i Boston med 22 poäng, och Victor Wembanyamas 30 poäng räckte inte.",
+   "fig": [
+    "17–5",
+    "i offensiva returer till Boston"
+   ],
+   "teams": [
+    "nba:BOS",
+    "nba:SAS"
+   ],
+   "body": [
+    "Boston Celtics vann NBA Cup efter en tät och lågpoängsmatch i Hinkle Fieldhouse. Celtics ledde med 53–40 i halvtid och Spurs knappade in tre poäng efter paus men kom aldrig riktigt nära.",
+    "Boston sköt bara 35 procent från fältet, men tog 17 offensiva returer mot Spurs fem och tappade bollen endast fem gånger. Paul George gjorde 22 poäng och Derrick White 19. Jayson Tatum träffade fem av 21 skott men tog 18 returer och slog sju assist. Baylor Scheierman bidrog med 14 poäng och tio returer.",
+    "Victor Wembanyama gjorde 30 poäng och tog 14 returer för San Antonio. Stephon Castle gjorde 15 poäng, men De'Aaron Fox träffade bara ett av åtta skott.",
+    "För Spurs är det andra raka cupfinalen som slutar med förlust. I fjol föll laget mot New York Knicks. Cupfinalen räknas inte in i tabellen, och redan på söndagskvällen möter Boston Brooklyn i grundserien."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "rangers-red-wings",
+   "date": "2026-12-12T07:55+01:00",
+   "league": "nhl",
+   "title": "Detroit hämtade upp 0–4 – men Cuylle avgjorde för Rangers",
+   "lead": "Lucas Raymond gjorde ett mål och två assist när Detroit kom ikapp från 0–4. Will Cuylle avgjorde i förlängningen och vann matchen med 5–4 åt New York Rangers.",
+   "fig": [
+    "0–4",
+    "Detroits underläge innan vändningen"
+   ],
+   "teams": [
+    "nhl:NYR",
+    "nhl:DET"
+   ],
+   "body": [
+    "Rangers såg ut att ha matchen i sin hand. Adam Fox, Will Cuylle och Vladislav Gavrikov gav laget 3–0 i första perioden, och mitt i andra perioden satte Mika Zibanejad 4–0 i powerplay.",
+    "Sedan vände det på bara några minuter. Lucas Raymond reducerade 33 sekunder efter Zibanejads mål, på passning från Viktor Arvidsson och William Wallinder. J.T. Compher gjorde 2–4 och Alex DeBrincat 3–4 i powerplay med Raymond som passningsläggare.",
+    "Med 39 sekunder kvar av tredje perioden kvitterade Justin Faulk till 4–4, även det med Raymond inblandad. Moritz Seider hade två assist.",
+    "I förlängningen avgjorde Will Cuylle med sitt andra mål för kvällen, framspelad av Gavrikov och J.T. Miller, som slutade med tre assist. Joonas Korpisalo räddade 27 av 31 skott för Rangers."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "nhl-svenskarna-12-dec",
+   "date": "2026-12-12T07:50+01:00",
+   "league": "nhl",
+   "title": "Stenberg och Raymond poängsatte – Foerster gjorde hattrick",
+   "lead": "Ivar Stenberg gjorde ett mål och en assist när San Jose slog Los Angeles. Lucas Raymond fick tre poäng i Detroit, och Tyson Foerster sköt tre mål för Philadelphia.",
+   "fig": [
+    "3",
+    "mål av Tyson Foerster mot Calgary"
+   ],
+   "teams": [
+    "nhl:SJ",
+    "nhl:LA",
+    "nhl:DET",
+    "nhl:NYR",
+    "nhl:PHI",
+    "nhl:CGY",
+    "nhl:CAR",
+    "nhl:NYI"
+   ],
+   "body": [
+    "Ivar Stenberg var med och avgjorde när San Jose vann med 5–2 hemma mot Los Angeles. Han spelade fram till Will Smiths 2–1 i andra perioden och satte själv 5–2 i tom bur i slutet. Macklin Celebrini hade tre assist och Michael Misa gjorde det matchvinnande målet. Alexander Wennberg blev poänglös. För Los Angeles spelade Adrian Kempe fram till båda målen.",
+    "Lucas Raymond fick ett mål och två assist för Detroit, som förlorade med 4–5 efter förlängning mot New York Rangers. Viktor Arvidsson och William Wallinder hade en assist var, och hos Rangers gjorde Mika Zibanejad ett powerplaymål.",
+    "I Philadelphia gjorde Tyson Foerster hattrick när Flyers vann med 4–0 mot Calgary. Joseph Woll räddade alla 33 skott. Mikael Backlund blev poänglös för Calgary och vann bara en av nio tekningar.",
+    "Carolina slog New York Islanders med 3–2 efter förlängning. Seth Jarvis kvitterade i numerärt underläge i tredje perioden och Sebastian Aho avgjorde i förlängningen. Hos Islanders blev Emil Heineman, Simon Holmström, Pierre Engvall och Victor Eklund poänglösa."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "frosinone-udinese",
+   "date": "2026-12-12T07:45+01:00",
+   "league": "seriea",
+   "title": "Monterisi avgjorde på stopptid – Frosinone vann i Udine",
+   "lead": "Frosinone ledde med 2–0 efter tio minuter, tappade ledningen och vann till sist med 3–2. Ilario Monterisi gjorde segermålet i den 93:e minuten.",
+   "fig": [
+    "90+3",
+    "minuten för Frosinones segermål"
+   ],
+   "teams": [
+    "seriea:UDI",
+    "seriea:FRO"
+   ],
+   "body": [
+    "Frosinone fick en drömstart i Udine. Fares Ghedjemis gjorde 1–0 efter tre minuter och spelade sedan fram till Romano Schmids 2–0 i tionde minuten.",
+    "Udinese reducerade genom James Abankwah efter drygt halvtimmen, och i den 75:e minuten kvitterade Nicolò Zaniolo till 2–2 efter passning från Mergim Vojvoda.",
+    "När matchen såg ut att sluta oavgjord kom Ilario Monterisi fram på stopptid och avgjorde efter passning från Giacomo Calò. Frosinone drog på sig fem gula kort under kvällen.",
+    "Segern lyfter Frosinone till sjätte plats i Serie A. Udinese ligger kvar på nedflyttningsplats, som nittonde lag. I fredagens andra matcher vann Schalke med 3–1 borta mot Hamburger SV, medan Elche–Sevilla och Auxerre–Toulouse slutade 0–0 respektive 1–1."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
   {
    "id": "next-gen-finals-2026",
    "date": "2026-12-11T11:55+01:00",
