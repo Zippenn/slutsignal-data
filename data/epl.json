@@ -1,31 +1,155 @@
 {
- "updated": "2026-12-10T16:15+01:00",
+ "updated": "2026-12-12T19:15+01:00",
  "source": "Sportradar, fixturedownload.com",
- "cols": ["V","O","F"],
+ "cols": [
+  "V",
+  "O",
+  "F"
+ ],
  "groups": [
   {
    "name": "",
    "rows": [
-    ["ARS","Arsenal",9,4,1],
-    ["MCI","Manchester City",8,3,3],
-    ["LFC","Liverpool",7,4,3],
-    ["BRI","Brighton",7,3,4],
-    ["LEE","Leeds United",6,5,3],
-    ["BRE","Brentford",5,7,2],
-    ["CFC","Chelsea",7,1,6],
-    ["BOU","Bournemouth",6,4,4],
-    ["HUL","Hull City",5,6,3],
-    ["TOT","Tottenham",5,5,4],
-    ["AVL","Aston Villa",4,7,3],
-    ["NEW","Newcastle",5,4,5],
-    ["EVE","Everton",4,6,4],
-    ["COV","Coventry City",5,0,9],
-    ["NFO","Nottingham Forest",3,5,6],
-    ["FUL","Fulham",2,7,5],
-    ["IPS","Ipswich Town",3,3,8],
-    ["SUN","Sunderland",3,3,8],
-    ["MUN","Manchester United",2,5,7],
-    ["CRY","Crystal Palace",2,2,10]
+    [
+     "ARS",
+     "Arsenal",
+     9,
+     4,
+     1
+    ],
+    [
+     "MCI",
+     "Manchester City",
+     8,
+     3,
+     3
+    ],
+    [
+     "LFC",
+     "Liverpool",
+     7,
+     5,
+     3
+    ],
+    [
+     "BRE",
+     "Brentford",
+     6,
+     7,
+     2
+    ],
+    [
+     "BRI",
+     "Brighton",
+     7,
+     3,
+     4
+    ],
+    [
+     "LEE",
+     "Leeds United",
+     6,
+     6,
+     3
+    ],
+    [
+     "CFC",
+     "Chelsea",
+     7,
+     1,
+     6
+    ],
+    [
+     "BOU",
+     "Bournemouth",
+     6,
+     4,
+     4
+    ],
+    [
+     "NEW",
+     "Newcastle",
+     6,
+     4,
+     5
+    ],
+    [
+     "HUL",
+     "Hull City",
+     5,
+     6,
+     3
+    ],
+    [
+     "TOT",
+     "Tottenham",
+     5,
+     5,
+     4
+    ],
+    [
+     "AVL",
+     "Aston Villa",
+     4,
+     7,
+     3
+    ],
+    [
+     "EVE",
+     "Everton",
+     4,
+     6,
+     4
+    ],
+    [
+     "COV",
+     "Coventry City",
+     5,
+     0,
+     9
+    ],
+    [
+     "NFO",
+     "Nottingham Forest",
+     3,
+     5,
+     6
+    ],
+    [
+     "FUL",
+     "Fulham",
+     2,
+     7,
+     6
+    ],
+    [
+     "IPS",
+     "Ipswich Town",
+     3,
+     3,
+     9
+    ],
+    [
+     "SUN",
+     "Sunderland",
+     3,
+     3,
+     8
+    ],
+    [
+     "MUN",
+     "Manchester United",
+     2,
+     5,
+     7
+    ],
+    [
+     "CRY",
+     "Crystal Palace",
+     2,
+     2,
+     10
+    ]
    ]
   }
  ],
@@ -40,9 +164,9 @@
   "2026-12-06T14:00Z EVE FUL 2-2",
   "2026-12-06T14:00Z NEW SUN 0-1",
   "2026-12-06T16:30Z TOT ARS 1-1",
-  "2026-12-12T15:00Z FUL BRE",
-  "2026-12-12T15:00Z IPS NEW",
-  "2026-12-12T15:00Z LFC LEE",
+  "2026-12-12T15:00Z FUL BRE 0-2",
+  "2026-12-12T15:00Z IPS NEW 0-3",
+  "2026-12-12T15:00Z LFC LEE 0-0",
   "2026-12-12T17:30Z MCI CFC",
   "2026-12-13T14:00Z ARS BOU",
   "2026-12-13T14:00Z BRI EVE",

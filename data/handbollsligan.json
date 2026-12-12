@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T05:35+01:00",
- "source": "tabellen.se",
+ "updated": "2026-12-12T19:15+01:00",
+ "source": "tabellen.se, SVT Text",
  "cols": [
   "V",
   "O",
@@ -25,18 +25,18 @@
      3
     ],
     [
+     "OVH",
+     "OV Helsingborg",
+     7,
+     5,
+     3
+    ],
+    [
      "HAM",
      "Hammarby",
      8,
      2,
      4
-    ],
-    [
-     "OVH",
-     "OV Helsingborg",
-     7,
-     4,
-     3
     ],
     [
      "YIF",
@@ -63,7 +63,7 @@
      "SKO",
      "Skövde",
      7,
-     2,
+     3,
      4
     ],
     [
@@ -74,18 +74,25 @@
      6
     ],
     [
+     "KAR",
+     "Karlskrona",
+     5,
+     1,
+     8
+    ],
+    [
      "ONN",
      "Önnered",
      3,
      4,
-     7
+     8
     ],
     [
-     "KAR",
-     "Karlskrona",
-     4,
+     "LUG",
+     "Lugi",
+     3,
      1,
-     8
+     11
     ],
     [
      "SKA",
@@ -95,18 +102,11 @@
      12
     ],
     [
-     "LUG",
-     "Lugi",
-     2,
-     1,
-     11
-    ],
-    [
      "HAL",
      "Hallby",
      1,
      1,
-     11
+     12
     ]
    ]
   }
@@ -123,9 +123,9 @@
   "2026-12-08 OVH AHK 31-28",
   "2026-12-08 SAV LUG 33-31",
   "2026-12-10T18:00Z SKA YIF 14-28",
-  "2026-12-11T18:00Z HAL KAR",
-  "2026-12-11T18:00Z SKO OVH",
-  "2026-12-12T15:00Z LUG ONN",
+  "2026-12-11T18:00Z HAL KAR 22-29",
+  "2026-12-11T18:00Z SKO OVH 29-29",
+  "2026-12-12T15:00Z LUG ONN 39-36",
   "2026-12-13T15:15Z AMO SAV",
   "2026-12-13T15:15Z MAL HAM",
   "2026-12-13T16:00Z AHK KRI",
