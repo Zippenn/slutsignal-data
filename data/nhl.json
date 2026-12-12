@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T06:35+01:00",
- "source": "Sportradar, cbssports.com, hockey-reference.com",
+ "updated": "2026-12-12T07:20+01:00",
+ "source": "cbssports.com, hockey-reference.com, AP",
  "cols": [
   "V",
   "F",
@@ -64,7 +64,7 @@
      "Detroit Red Wings",
      10,
      17,
-     3
+     4
     ]
    ]
   },
@@ -74,7 +74,7 @@
     [
      "CAR",
      "Carolina Hurricanes",
-     23,
+     24,
      4,
      3
     ],
@@ -90,7 +90,14 @@
      "New York Islanders",
      14,
      11,
-     6
+     7
+    ],
+    [
+     "NYR",
+     "New York Rangers",
+     16,
+     14,
+     2
     ],
     [
      "WSH",
@@ -100,13 +107,6 @@
      0
     ],
     [
-     "NYR",
-     "New York Rangers",
-     15,
-     14,
-     2
-    ],
-    [
      "CBJ",
      "Columbus Blue Jackets",
      14,
@@ -114,18 +114,18 @@
      1
     ],
     [
+     "PHI",
+     "Philadelphia Flyers",
+     11,
+     17,
+     6
+    ],
+    [
      "PIT",
      "Pittsburgh Penguins",
      12,
      18,
      2
-    ],
-    [
-     "PHI",
-     "Philadelphia Flyers",
-     10,
-     17,
-     6
     ]
    ]
   },
@@ -208,6 +208,13 @@
      6
     ],
     [
+     "SJ",
+     "San Jose Sharks",
+     15,
+     18,
+     3
+    ],
+    [
      "ANA",
      "Anaheim Ducks",
      15,
@@ -222,24 +229,17 @@
      3
     ],
     [
-     "SJ",
-     "San Jose Sharks",
-     14,
-     18,
-     3
-    ],
-    [
      "CGY",
      "Calgary Flames",
      14,
-     17,
+     18,
      2
     ],
     [
      "LA",
      "Los Angeles Kings",
      13,
-     13,
+     14,
      2
     ],
     [
@@ -287,10 +287,10 @@
   "2026-12-11T02:00Z UTA STL 3-1",
   "2026-12-11T02:00Z VAN NSH 1-5",
   "2026-12-11T02:30Z SEA WSH 3-6",
-  "2026-12-12T00:00Z PHI CGY",
-  "2026-12-12T00:00Z CAR NYI",
-  "2026-12-12T00:00Z DET NYR",
-  "2026-12-12T03:00Z SJ LA",
+  "2026-12-12T00:00Z PHI CGY 4-0",
+  "2026-12-12T00:00Z CAR NYI 3-2 OT",
+  "2026-12-12T00:00Z DET NYR 4-5 OT",
+  "2026-12-12T03:00Z SJ LA 5-2",
   "2026-12-12T18:00Z BOS NJ",
   "2026-12-12T18:00Z CBJ MTL",
   "2026-12-12T20:30Z MIN WPG",

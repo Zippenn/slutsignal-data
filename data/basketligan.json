@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:22+01:00",
+ "updated": "2026-12-12T00:10+01:00",
  "source": "tabellen.se",
  "cols": [
   "V",
@@ -9,17 +9,72 @@
   {
    "name": "",
    "rows": [
-    ["SOD","Södertälje Kings",12,3],
-    ["JAM","Jämtland",12,3],
-    ["LUL","BC Luleå",11,3],
-    ["NOR","Norrköping Dolphins",10,4],
-    ["BOR","Borås",9,6],
-    ["UPP","Uppsala",7,8],
-    ["NAS","Nässjö",6,8],
-    ["KOP","Köping Stars",4,10],
-    ["SLO","Sloga Uppsala",4,10],
-    ["UME","Umeå",3,12],
-    ["HOG","Högsbo",2,13]
+    [
+     "SOD",
+     "Södertälje Kings",
+     12,
+     3
+    ],
+    [
+     "JAM",
+     "Jämtland",
+     12,
+     3
+    ],
+    [
+     "LUL",
+     "BC Luleå",
+     11,
+     4
+    ],
+    [
+     "NOR",
+     "Norrköping Dolphins",
+     11,
+     4
+    ],
+    [
+     "BOR",
+     "Borås",
+     10,
+     6
+    ],
+    [
+     "UPP",
+     "Uppsala",
+     8,
+     8
+    ],
+    [
+     "NAS",
+     "Nässjö",
+     6,
+     9
+    ],
+    [
+     "KOP",
+     "Köping Stars",
+     5,
+     10
+    ],
+    [
+     "SLO",
+     "Sloga Uppsala",
+     4,
+     10
+    ],
+    [
+     "UME",
+     "Umeå",
+     3,
+     13
+    ],
+    [
+     "HOG",
+     "Högsbo",
+     2,
+     14
+    ]
    ]
   }
  ],
@@ -34,15 +89,19 @@
   "2026-12-08 KOP SOD 63-72",
   "2026-12-08 SLO NAS 78-67",
   "2026-12-08 UME JAM 94-103",
-  "2026-12-11T18:04Z KOP HOG",
-  "2026-12-11T18:04Z NAS BOR",
-  "2026-12-11T18:04Z NOR UME",
-  "2026-12-11T18:04Z UPP LUL",
+  "2026-12-11T18:04Z KOP HOG 111-100",
+  "2026-12-11T18:04Z NAS BOR 72-78",
+  "2026-12-11T18:04Z NOR UME 112-73",
+  "2026-12-11T18:04Z UPP LUL 102-97 OT",
   "2026-12-12T16:04Z SLO SOD",
   "2026-12-15T18:04Z LUL NAS",
   "2026-12-15T18:04Z BOR SLO",
   "2026-12-15T18:04Z JAM UPP",
   "2026-12-15T18:04Z SOD NOR",
-  "2026-12-18T18:04Z HOG SOD"
+  "2026-12-18T18:04Z HOG SOD",
+  "2026-12-18T18:04Z NAS JAM",
+  "2026-12-18T18:04Z NOR BOR",
+  "2026-12-18T18:04Z UME KOP",
+  "2026-12-19T16:04Z SLO LUL"
  ]
 }

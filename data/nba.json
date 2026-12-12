@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T07:02+01:00",
- "source": "Sportradar, basketball-reference.com",
+ "updated": "2026-12-12T07:20+01:00",
+ "source": "basketball-reference.com, nba.com, cbssports.com",
  "cols": [
   "V",
   "F"
@@ -231,7 +231,7 @@
   "2026-12-11T03:00Z GSW DEN 142-117",
   "2026-12-11T03:00Z SAC MIN 109-106",
   "2026-12-11T03:30Z LAC HOU 113-127",
-  "2026-12-12T01:00Z BOS SAS ; NBA Cup, final",
+  "2026-12-12T01:00Z BOS SAS 94-84 ; NBA Cup, final i Indianapolis. Boston vann cupen, räknas inte i tabellen",
   "2026-12-12T22:00Z MEM MIL",
   "2026-12-13T00:00Z WAS CHA",
   "2026-12-13T00:30Z PHI ORL",
