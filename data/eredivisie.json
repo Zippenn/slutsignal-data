@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:45+01:00",
+ "updated": "2026-12-12T20:55+01:00",
  "source": "sportsmole.co.uk, nos.nl, ziggo.nl, wanneerspeelt.nl",
  "cols": [
   "V",
@@ -22,6 +22,15 @@
      17
     ],
     [
+     "HEE",
+     "Heerenveen",
+     10,
+     3,
+     3,
+     34,
+     19
+    ],
+    [
      "AJA",
      "Ajax",
      9,
@@ -38,15 +47,6 @@
      3,
      35,
      16
-    ],
-    [
-     "HEE",
-     "Heerenveen",
-     9,
-     3,
-     3,
-     31,
-     19
     ],
     [
      "AZ",
@@ -80,9 +80,9 @@
      "Go Ahead Eagles",
      5,
      5,
-     5,
+     6,
      27,
-     34
+     37
     ],
     [
      "CAM",
@@ -179,7 +179,7 @@
  ],
  "games": [
   "2026-12-12T15:30Z UTR FOR 1-0",
-  "2026-12-12T17:45Z HEE GAE",
+  "2026-12-12T17:45Z HEE GAE 3-0",
   "2026-12-12T20:00Z PEC EXC",
   "2026-12-13T11:15Z PSV TEL",
   "2026-12-13T13:30Z GRO FEY",

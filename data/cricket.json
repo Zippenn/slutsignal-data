@@ -1,24 +1,136 @@
 {
- "updated": "2026-12-10T16:02+01:00",
+ "updated": "2026-12-12T20:55+01:00",
  "source": "Sportradar, cricinfo.com, cricketnews.com",
  "note": "Landskamper och större turneringar. Testmatcher spelas över flera dagar.",
  "tables": [],
  "bouts": [
-  ["2026-12-07T03:15Z","Kuwait","Jersey","2","","VM-kval ODI, 175/7 mot 178/6, vinst med 4 wickets"],
-  ["2026-12-07T03:15Z","Kanada","Förenade Arabemiraten","1","","VM-kval ODI, 220/8 mot 219/10, vinst med 2 wickets"],
-  ["2026-12-07T11:30Z","Sydafrika","Bangladesh","1","","ODI-serie, 274/7 mot 271/9, vinst med 3 wickets"],
-  ["2026-12-07T14:30Z","Gulf Giants","MI Emirates","1","","International League T20, 155/2 mot 152/10, vinst med 8 wickets"],
-  ["2026-12-08T14:30Z","Dubai Capitals","Sharjah Warriors","2","","International League T20, 160/8 mot 164/6, vinst med 4 wickets"],
-  ["2026-12-08T22:30Z","Västindien","Pakistan","1","","T20 damer, 136/4 mot 135/7, vinst med 6 wickets"],
-  ["2026-12-09T02:20Z","Australien","Nya Zeeland","","pågår","Testmatch, Australien 379/10, Nya Zeeland 148/2 efter dag 2"],
-  ["2026-12-09T03:15Z","Kanada","Italien","2","","VM-kval ODI, 233/10 mot 234/4, vinst med 6 wickets"],
-  ["2026-12-09T03:15Z","Jersey","Uganda","2","","VM-kval ODI, 259/10 mot 291/8, vinst med 32 runs"],
-  ["2026-12-09T08:00Z","Sydafrika","Indien","","pågår","Testmatch damer, Sydafrika 276/10, Indien 336/5 dag 2"],
-  ["2026-12-09T14:30Z","Sharjah Warriors","Abu Dhabi Knight Riders","1","","International League T20, 183/5 mot 158/5, vinst med 25 runs"],
-  ["2026-12-10T03:00Z","Nya Zeeland","Bangladesh","1","","T20-serie damer, 177/2 mot 107/7, vinst med 64 runs (DLS)"],
-  ["2026-12-10T03:15Z","Nepal","Förenade Arabemiraten","1","","VM-kval ODI, 141/10 mot 77/10, vinst med 64 runs"],
-  ["2026-12-10T03:15Z","Kuwait","Namibia","2","","VM-kval ODI, 151/10 mot 391/5, vinst med 240 runs"],
-  ["2026-12-10T14:30Z","Dubai Capitals","Gulf Giants","","pågår","International League T20, Gulf Giants 58/2"],
-  ["2026-12-10T16:00Z","Sydafrika","Bangladesh","","","T20-serie herrar"]
+  [
+   "2026-12-07T03:15Z",
+   "Kuwait",
+   "Jersey",
+   "2",
+   "",
+   "VM-kval ODI, 175/7 mot 178/6, vinst med 4 wickets"
+  ],
+  [
+   "2026-12-07T03:15Z",
+   "Kanada",
+   "Förenade Arabemiraten",
+   "1",
+   "",
+   "VM-kval ODI, 220/8 mot 219/10, vinst med 2 wickets"
+  ],
+  [
+   "2026-12-07T11:30Z",
+   "Sydafrika",
+   "Bangladesh",
+   "1",
+   "",
+   "ODI-serie, 274/7 mot 271/9, vinst med 3 wickets"
+  ],
+  [
+   "2026-12-07T14:30Z",
+   "Gulf Giants",
+   "MI Emirates",
+   "1",
+   "",
+   "International League T20, 155/2 mot 152/10, vinst med 8 wickets"
+  ],
+  [
+   "2026-12-08T14:30Z",
+   "Dubai Capitals",
+   "Sharjah Warriors",
+   "2",
+   "",
+   "International League T20, 160/8 mot 164/6, vinst med 4 wickets"
+  ],
+  [
+   "2026-12-08T22:30Z",
+   "Västindien",
+   "Pakistan",
+   "1",
+   "",
+   "T20 damer, 136/4 mot 135/7, vinst med 6 wickets"
+  ],
+  [
+   "2026-12-09T02:20Z",
+   "Australien",
+   "Nya Zeeland",
+   "",
+   "pågår",
+   "Testmatch, Australien 379/10, Nya Zeeland 148/2 efter dag 2"
+  ],
+  [
+   "2026-12-09T03:15Z",
+   "Kanada",
+   "Italien",
+   "2",
+   "",
+   "VM-kval ODI, 233/10 mot 234/4, vinst med 6 wickets"
+  ],
+  [
+   "2026-12-09T03:15Z",
+   "Jersey",
+   "Uganda",
+   "2",
+   "",
+   "VM-kval ODI, 259/10 mot 291/8, vinst med 32 runs"
+  ],
+  [
+   "2026-12-09T08:00Z",
+   "Sydafrika",
+   "Indien",
+   "",
+   "",
+   "Testmatch damer, slutade oavgjort. Sydafrika 276/10 i första innings, Indien 457/10"
+  ],
+  [
+   "2026-12-09T14:30Z",
+   "Sharjah Warriors",
+   "Abu Dhabi Knight Riders",
+   "1",
+   "",
+   "International League T20, 183/5 mot 158/5, vinst med 25 runs"
+  ],
+  [
+   "2026-12-10T03:00Z",
+   "Nya Zeeland",
+   "Bangladesh",
+   "1",
+   "",
+   "T20-serie damer, 177/2 mot 107/7, vinst med 64 runs (DLS)"
+  ],
+  [
+   "2026-12-10T03:15Z",
+   "Nepal",
+   "Förenade Arabemiraten",
+   "1",
+   "",
+   "VM-kval ODI, 141/10 mot 77/10, vinst med 64 runs"
+  ],
+  [
+   "2026-12-10T03:15Z",
+   "Kuwait",
+   "Namibia",
+   "2",
+   "",
+   "VM-kval ODI, 151/10 mot 391/5, vinst med 240 runs"
+  ],
+  [
+   "2026-12-10T14:30Z",
+   "Dubai Capitals",
+   "Gulf Giants",
+   "1",
+   "",
+   "International League T20, 174/6 mot 168/8, vinst med 4 wickets"
+  ],
+  [
+   "2026-12-10T16:00Z",
+   "Sydafrika",
+   "Bangladesh",
+   "1",
+   "",
+   "T20-serie herrar, 214/3 mot 208/4, vinst med 7 wickets"
+  ]
  ]
 }
