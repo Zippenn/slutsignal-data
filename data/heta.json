@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:55+01:00",
+ "updated": "2026-12-12T21:05+01:00",
  "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, handbollsligan.se, Sportbibeln, tvmatchen.nu, etusuora.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
@@ -81,7 +81,7 @@
    [
     "Shai Gilgeous-Alexander",
     "Oklahoma City Thunder",
-    "31,6 poäng per match, delad tvåa i NBA:s poängliga"
+    "31,3 poäng per match, trea i NBA:s poängliga"
    ]
   ],
   "Amerikansk fotboll": [
@@ -169,7 +169,17 @@
    [
     "Linn Svahn",
     "Sverige",
-    "Vann sprinterna i Ruka och Trondheim och lagsprinten i Davos i dag, leder världscupen"
+    "Vann sprinten i Davos i dag och lagsprinten i går, leder världscupen"
+   ],
+   [
+    "Lars Heggen",
+    "Norge",
+    "Vann sprinten i Davos i dag, tvåa i herrarnas världscup"
+   ],
+   [
+    "Johannes Høsflot Klæbo",
+    "Norge",
+    "Tvåa i sprinten i Davos i dag, leder herrarnas världscup"
    ],
    [
     "Frida Karlsson",
@@ -180,16 +190,6 @@
     "Moa Ilar",
     "Sverige",
     "Trea i världscupen, trea i lagsprinten i Davos"
-   ],
-   [
-    "Ebba Andersson",
-    "Sverige",
-    "Vann 10 km klassiskt i världscupen"
-   ],
-   [
-    "Johannes Høsflot Klæbo",
-    "Norge",
-    "Leder herrarnas världscup"
    ]
   ]
  }

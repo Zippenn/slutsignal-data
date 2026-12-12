@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:10+01:00",
+ "updated": "2026-12-12T21:05+01:00",
  "source": "Ligornas statistik på sidan, NHL.com, NBA.com och NFL-lagens sidor",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
@@ -196,17 +196,17 @@
    [
     "Bryan Linssen",
     "NEC Nijmegen",
-    "5 mål på 5 matcher, flest mål i turneringen"
-   ],
-   [
-    "Alphadjo Cissè",
-    "Milan",
-    "4 mål på 5 matcher"
+    "6 mål på 6 matcher, flest mål i turneringen"
    ],
    [
     "Camilo Durán",
     "Celtic",
-    "4 mål på 5 matcher"
+    "5 mål på 6 matcher"
+   ],
+   [
+    "Randal Kolo Muani",
+    "Juventus",
+    "5 mål på 6 matcher"
    ],
    [
     "Andrej Kramaric",
@@ -214,9 +214,9 @@
     "4 assist, flest assist i turneringen"
    ],
    [
-    "Dion Drena Beljo",
-    "Dinamo Zagreb",
-    "4 mål på 4 matcher"
+    "Alphadjo Cissè",
+    "Milan",
+    "4 mål på 6 matcher"
    ]
   ],
   "mls": [
@@ -346,12 +346,12 @@
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "70 poäng (19+51) på 33 matcher, leder poängligan"
+    "73 poäng (21+52) på 34 matcher, leder poängligan"
    ],
    [
     "Leon Draisaitl",
     "Edmonton Oilers",
-    "57 poäng (28+29) på 33 matcher"
+    "59 poäng (29+30) på 34 matcher"
    ]
   ],
   "nba": [
@@ -373,7 +373,7 @@
    [
     "Shai Gilgeous-Alexander",
     "Oklahoma City Thunder",
-    "31,6 poäng, 4,1 returer och 5,4 assist per match"
+    "31,3 poäng, 4,3 returer och 5,3 assist per match"
    ],
    [
     "Victor Wembanyama",
@@ -388,11 +388,6 @@
     "22,2 poäng, 4,1 returer och 6,0 assist per match, flest poäng per match"
    ],
    [
-    "Charles Barton",
-    "Högsbo",
-    "21,1 poäng, 2,2 returer och 7,4 assist per match"
-   ],
-   [
     "Stan Okoye",
     "Högsbo",
     "21,0 poäng, 3,8 returer och 1,0 assist per match"
@@ -400,7 +395,12 @@
    [
     "Jalen Leach",
     "BC Luleå",
-    "20,0 poäng, 3,4 returer och 3,6 assist per match"
+    "20,2 poäng, 3,4 returer och 3,4 assist per match"
+   ],
+   [
+    "Charles Barton",
+    "Högsbo",
+    "19,8 poäng, 2,1 returer och 6,9 assist per match"
    ],
    [
     "Gustav Hansson",
@@ -425,41 +425,41 @@
     "26,0 poäng, 4,0 returer och 2,8 assist per match"
    ],
    [
-    "Tim Ibukunoluwa",
-    "Siena",
-    "24,5 poäng, 11,0 returer och 2,6 assist per match"
-   ],
-   [
     "Larry Johnson",
     "McNeese",
-    "23,7 poäng, 3,4 returer och 3,7 assist per match"
+    "24,6 poäng, 3,5 returer och 3,5 assist per match"
+   ],
+   [
+    "Zyree Collins",
+    "Austin Peay",
+    "24,0 poäng, 5,9 returer och 4,3 assist per match"
    ]
   ],
   "ncaaw": [
    [
     "Mia Pauldo",
     "Rutgers Scarlet Knights",
-    "22,4 poäng per match (269 på 12), flest poäng"
+    "22,2 poäng per match (289 på 13), flest poäng"
    ],
    [
     "Hannah Hidalgo",
     "Notre Dame Fighting Irish",
-    "27,0 poäng per match (243 på 9)"
+    "26,8 poäng per match (268 på 10)"
    ],
    [
-    "Katie Fiso",
-    "Oregon Ducks",
-    "20,2 poäng per match (242 på 12)"
+    "Kaylene Smikle",
+    "Tennessee Lady Volunteers",
+    "21,8 poäng per match (262 på 12)"
    ],
    [
-    "Jasmine Bascoe",
-    "Villanova Wildcats",
-    "21,7 poäng per match (239 på 11)"
+    "Mikayla Blakes",
+    "Vanderbilt Commodores",
+    "20,7 poäng per match (248 på 12)"
    ],
    [
-    "Lena Girardi",
-    "Utah Utes",
-    "23,9 poäng per match (239 på 10)"
+    "Jaloni Cambridge",
+    "Ohio State Buckeyes",
+    "22,5 poäng per match (247 på 11)"
    ]
   ],
   "handbollsligan": [
