@@ -1,0 +1,82 @@
+{
+ "epl:ARS": [
+  "#EF0107",
+  "#FFFFFF"
+ ],
+ "epl:MCI": [
+  "#6CABDD",
+  "#1C2C5B"
+ ],
+ "epl:LFC": [
+  "#C8102E",
+  "#00B2A9"
+ ],
+ "epl:BRI": [
+  "#0057B8",
+  "#FFFFFF"
+ ],
+ "epl:LEE": [
+  "#1D428A",
+  "#FFCD00"
+ ],
+ "epl:BRE": [
+  "#E30613",
+  "#FFFFFF"
+ ],
+ "epl:CFC": [
+  "#034694",
+  "#FFFFFF"
+ ],
+ "epl:BOU": [
+  "#DA291C",
+  "#000000"
+ ],
+ "epl:HUL": [
+  "#F5A12D",
+  "#000000"
+ ],
+ "epl:TOT": [
+  "#132257",
+  "#FFFFFF"
+ ],
+ "epl:AVL": [
+  "#670E36",
+  "#95BFE5"
+ ],
+ "epl:NEW": [
+  "#241F20",
+  "#FFFFFF"
+ ],
+ "epl:EVE": [
+  "#003399",
+  "#FFFFFF"
+ ],
+ "epl:COV": [
+  "#77B5E2",
+  "#FFFFFF"
+ ],
+ "epl:NFO": [
+  "#DD0000",
+  "#FFFFFF"
+ ],
+ "epl:FUL": [
+  "#000000",
+  "#FFFFFF"
+ ],
+ "epl:IPS": [
+  "#0044A9",
+  "#FFFFFF"
+ ],
+ "epl:SUN": [
+  "#EB172B",
+  "#FFFFFF"
+ ],
+ "epl:MUN": [
+  "#DA291C",
+  "#FBE122"
+ ],
+ "epl:CRY": [
+  "#1B458F",
+  "#C4122E"
+ ]
+}

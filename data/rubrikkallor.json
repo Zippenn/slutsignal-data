@@ -1,0 +1,180 @@
+{
+ "_info": "Källor för rubriker på lagsidorna. Servern hämtar dem med rubriker.mjs. Bara rubrik, länk och tid visas.",
+ "leagues": {
+  "epl": {
+   "source": "BBC Sport",
+   "team_url": "https://feeds.bbci.co.uk/sport/football/teams/{slug}/rss.xml",
+   "league_url": "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml",
+   "teams": {
+    "ARS": {
+     "slugs": [
+      "arsenal"
+     ],
+     "names": [
+      "Arsenal",
+      "Gunners"
+     ]
+    },
+    "MCI": {
+     "slugs": [
+      "manchester-city"
+     ],
+     "names": [
+      "Man City",
+      "Manchester City"
+     ]
+    },
+    "LFC": {
+     "slugs": [
+      "liverpool"
+     ],
+     "names": [
+      "Liverpool"
+     ]
+    },
+    "BRI": {
+     "slugs": [
+      "brighton-and-hove-albion"
+     ],
+     "names": [
+      "Brighton"
+     ]
+    },
+    "LEE": {
+     "slugs": [
+      "leeds-united"
+     ],
+     "names": [
+      "Leeds"
+     ]
+    },
+    "BRE": {
+     "slugs": [
+      "brentford"
+     ],
+     "names": [
+      "Brentford"
+     ]
+    },
+    "CFC": {
+     "slugs": [
+      "chelsea"
+     ],
+     "names": [
+      "Chelsea"
+     ]
+    },
+    "BOU": {
+     "slugs": [
+      "afc-bournemouth",
+      "bournemouth"
+     ],
+     "names": [
+      "Bournemouth"
+     ]
+    },
+    "HUL": {
+     "slugs": [
+      "hull-city"
+     ],
+     "names": [
+      "Hull"
+     ]
+    },
+    "TOT": {
+     "slugs": [
+      "tottenham-hotspur"
+     ],
+     "names": [
+      "Tottenham",
+      "Spurs"
+     ]
+    },
+    "AVL": {
+     "slugs": [
+      "aston-villa"
+     ],
+     "names": [
+      "Aston Villa",
+      "Villa"
+     ]
+    },
+    "NEW": {
+     "slugs": [
+      "newcastle-united"
+     ],
+     "names": [
+      "Newcastle"
+     ]
+    },
+    "EVE": {
+     "slugs": [
+      "everton"
+     ],
+     "names": [
+      "Everton"
+     ]
+    },
+    "COV": {
+     "slugs": [
+      "coventry-city"
+     ],
+     "names": [
+      "Coventry"
+     ]
+    },
+    "NFO": {
+     "slugs": [
+      "nottingham-forest"
+     ],
+     "names": [
+      "Nottingham Forest",
+      "Forest"
+     ]
+    },
+    "FUL": {
+     "slugs": [
+      "fulham"
+     ],
+     "names": [
+      "Fulham"
+     ]
+    },
+    "IPS": {
+     "slugs": [
+      "ipswich-town"
+     ],
+     "names": [
+      "Ipswich"
+     ]
+    },
+    "SUN": {
+     "slugs": [
+      "sunderland"
+     ],
+     "names": [
+      "Sunderland"
+     ]
+    },
+    "MUN": {
+     "slugs": [
+      "manchester-united"
+     ],
+     "names": [
+      "Man Utd",
+      "Manchester United"
+     ]
+    },
+    "CRY": {
+     "slugs": [
+      "crystal-palace"
+     ],
+     "names": [
+      "Crystal Palace",
+      "Palace"
+     ]
+    }
+   }
+  }
+ }
+}
