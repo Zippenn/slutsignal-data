@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T07:20+01:00",
+ "updated": "2026-12-12T23:58+01:00",
  "source": "ufc.com, ESPN, boxingscene.com, Wikipedia, fightnights.com",
- "note": "Anthony Joshua slog Tyson Fury på majoritetsbeslut i Cardiff i natt och tog WBA:s superbälte i tungvikt. I matchen före knockade Martin Bakole Deontay Wilder i tredje ronden. Ikväll möter Dmitry Bivol Callum Smith i Jekaterinburg. Tabellen visar världsmästarna hos de fyra stora förbunden (WBA, WBC, IBF, WBO) i ett urval viktklasser.",
+ "note": "Anthony Joshua slog Tyson Fury på majoritetsbeslut i Cardiff natten till lördag och tog WBA:s superbälte i tungvikt. I matchen före knockade Martin Bakole Deontay Wilder i tredje ronden. På lördagskvällen slog Dmitry Bivol Callum Smith på enhälligt domslut i Jekaterinburg och behöll sina bälten i lätt tungvikt. Tabellen visar världsmästarna hos de fyra stora förbunden (WBA, WBC, IBF, WBO) i ett urval viktklasser.",
  "tables": [
   {
    "name": "Tungvikt",
@@ -219,9 +219,9 @@
    "2026-12-12T19:00Z",
    "Dmitry Bivol",
    "Callum Smith",
-   "",
-   "",
-   "Lätt tungvikt, Jekaterinburg. Tiden är när galan startar"
+   "1",
+   "Enhälligt domslut",
+   "Lätt tungvikt, Jekaterinburg. Bivol behöll sina bälten"
   ],
   [
    "2026-12-12T01:00Z",

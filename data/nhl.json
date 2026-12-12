@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:20+01:00",
+ "updated": "2026-12-12T23:58+01:00",
  "source": "cbssports.com, hockey-reference.com, AP",
  "cols": [
   "V",
@@ -25,6 +25,13 @@
      3
     ],
     [
+     "MTL",
+     "Montreal Canadiens",
+     16,
+     12,
+     6
+    ],
+    [
      "TB",
      "Tampa Bay Lightning",
      17,
@@ -35,15 +42,8 @@
      "BOS",
      "Boston Bruins",
      18,
-     11,
-     1
-    ],
-    [
-     "MTL",
-     "Montreal Canadiens",
-     15,
      12,
-     6
+     1
     ],
     [
      "BUF",
@@ -81,7 +81,7 @@
     [
      "NJ",
      "New Jersey Devils",
-     24,
+     25,
      8,
      0
     ],
@@ -110,7 +110,7 @@
      "CBJ",
      "Columbus Blue Jackets",
      14,
-     14,
+     15,
      1
     ],
     [
@@ -291,8 +291,8 @@
   "2026-12-12T00:00Z CAR NYI 3-2 OT",
   "2026-12-12T00:00Z DET NYR 4-5 OT",
   "2026-12-12T03:00Z SJ LA 5-2",
-  "2026-12-12T18:00Z BOS NJ",
-  "2026-12-12T18:00Z CBJ MTL",
+  "2026-12-12T18:00Z BOS NJ 3-5",
+  "2026-12-12T18:00Z CBJ MTL 2-5",
   "2026-12-12T20:30Z MIN WPG",
   "2026-12-12T20:30Z TB PIT",
   "2026-12-13T00:00Z CHI UTA",
