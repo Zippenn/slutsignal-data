@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-12T08:10+01:00",
+ "updated": "2026-12-12T20:55+01:00",
  "articles": [
+  {
+   "id": "nba-cup-hinkle",
+   "date": "2026-12-12T20:55+01:00",
+   "league": "nba",
+   "title": "Ny arena gav NBA Cup liv – Hinkle slog Las Vegas med råge",
+   "lead": "Efter tre finaler i Las Vegas flyttade NBA cupfinalen till anrika Hinkle Fieldhouse i Indianapolis. Spelet var inte vackert, men stämningen var långt bättre än tidigare år.",
+   "fig": [
+    "9 100",
+    "platser i Hinkle Fieldhouse, en bråkdel av arenorna i Las Vegas"
+   ],
+   "teams": [
+    "nba:BOS",
+    "nba:SAS"
+   ],
+   "body": [
+    "NBA:s cupfinal har tidigare spelats i T-Mobile Arena i Las Vegas, och de två senaste åren drog den halvtomma läktare och svag stämning. I år testade ligan något nytt och lade finalen i Butler-universitetets gamla hemmahall Hinkle Fieldhouse, som i Indiana är känd för sina legendariska skolmästerskap på 1950-talet.",
+    "Bytet gav resultat. Celtics-supportrar i grönt fyllde ena kortsidan och Spurs hängivna supporterklubb, som Victor Wembanyama själv varit med och valt ut, den andra. Butlers skolorkester spelade i timeouterna och publiken höll ljudnivån uppe hela kvällen, trots att matchen var allt annat än elegant. Båda lagen sköt svagt från distans och Spurs tappade De'Aaron Fox med en skada i baksida lår redan i första halvlek.",
+    "Boston ledde med 14 poäng i tredje perioden, och San Antonio knappade in till tre poäng tidigt i fjärde innan Celtics drog ifrån igen och vann med 94–84. Jayson Tatum utsågs till turneringens mest värdefulla spelare. Segern ger också en vinnarandel på 600 000 dollar, och medaljerna delades ut av spelare från Crispus Attucks skollag i Indianapolis.",
+    "Spelarna verkar ha gillat förändringen. Wembanyama beskrev det som att spela i en collegemiljö och sa: ”I think I like this better.” NBA-kommissionären Adam Silver lovade att ligan kommer tillbaka till Hinkle, men troligen inte nästa år eftersom flera andra universitet har visat intresse. Enligt uppgifter kan Duke University och Cameron Indoor Stadium stå på tur 2027."
+   ],
+   "sources": [
+    [
+     "The Athletic (David Aldridge)",
+     ""
+    ]
+   ]
+  },
   {
    "id": "joshua-fury",
    "date": "2026-12-12T08:10+01:00",
