@@ -1,0 +1,300 @@
+{
+ "updated": "2026-12-13T00:30+01:00",
+ "source": "sportbibeln.se, langd.se, skidskytte.se, Wikipedia",
+ "note": "Ställningen är efter sprintarna i Le Grand-Bornand den 11 december och räknar inte lördagens jaktstarter. Helgen avslutas med masstarter på söndag den 13 december.",
+ "tables": [
+  {
+   "name": "Världscupen damer",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Elvira Öberg",
+     "Sverige",
+     301
+    ],
+    [
+     "Lisa Vittozzi",
+     "Italien",
+     284
+    ],
+    [
+     "Karoline Offigstad Knotten",
+     "Norge",
+     281
+    ],
+    [
+     "Océane Michelon",
+     "Frankrike",
+     270
+    ],
+    [
+     "Julia Simon",
+     "Frankrike",
+     237
+    ],
+    [
+     "Marthe Kråkstad Johansen",
+     "Norge",
+     198
+    ],
+    [
+     "Maren Kirkeeide",
+     "Norge",
+     188
+    ],
+    [
+     "Sonja Leinamo",
+     "Finland",
+     167
+    ],
+    [
+     "Janina Hettich-Walz",
+     "Tyskland",
+     143
+    ],
+    [
+     "Justine Braisaz-Bouchet",
+     "Frankrike",
+     137
+    ]
+   ]
+  },
+  {
+   "name": "Världscupen herrar",
+   "who": "Åkare",
+   "cols": [
+    "Land",
+    "Poäng"
+   ],
+   "rows": [
+    [
+     "Campbell Wright",
+     "USA",
+     355
+    ],
+    [
+     "Éric Perrot",
+     "Frankrike",
+     320
+    ],
+    [
+     "Sturla Holm Lægreid",
+     "Norge",
+     223
+    ],
+    [
+     "Philipp Nawrath",
+     "Tyskland",
+     216
+    ],
+    [
+     "Johan-Olav Smørdal Botn",
+     "Norge",
+     211
+    ],
+    [
+     "Justus Strelow",
+     "Tyskland",
+     194
+    ],
+    [
+     "Sebastian Samuelsson",
+     "Sverige",
+     189
+    ],
+    [
+     "Martin Uldal",
+     "Norge",
+     181
+    ],
+    [
+     "Émilien Claude",
+     "Frankrike",
+     174
+    ],
+    [
+     "Philipp Horn",
+     "Tyskland",
+     149
+    ]
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "Kommande tävlingar",
+   "rows": [
+    [
+     "2026-12-13",
+     "2026-12-13",
+     "Masstart damer och herrar",
+     "Le Grand-Bornand",
+     ""
+    ],
+    [
+     "2027-01-02",
+     "2027-01-03",
+     "Världscup",
+     "Pokljuka",
+     ""
+    ],
+    [
+     "2027-01-06",
+     "2027-01-10",
+     "Världscup",
+     "Ruhpolding",
+     ""
+    ],
+    [
+     "2027-01-14",
+     "2027-01-17",
+     "Världscup",
+     "Antholz-Anterselva",
+     ""
+    ],
+    [
+     "2027-01-21",
+     "2027-01-24",
+     "Världscup",
+     "Nové Město",
+     ""
+    ],
+    [
+     "2027-02-10",
+     "2027-02-21",
+     "VM",
+     "Otepää",
+     ""
+    ],
+    [
+     "2027-03-04",
+     "2027-03-07",
+     "Världscup",
+     "Oberhof",
+     ""
+    ],
+    [
+     "2027-03-11",
+     "2027-03-14",
+     "Världscup",
+     "Östersund",
+     ""
+    ],
+    [
+     "2027-03-18",
+     "2027-03-21",
+     "Final",
+     "Holmenkollen",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "Senaste vinnare",
+   "rows": [
+    [
+     "2026-12-12",
+     "2026-12-12",
+     "Jaktstart, damer",
+     "Le Grand-Bornand",
+     "Maren Kirkeeide"
+    ],
+    [
+     "2026-12-12",
+     "2026-12-12",
+     "Jaktstart, herrar",
+     "Le Grand-Bornand",
+     "Sturla Holm Lægreid"
+    ],
+    [
+     "2026-12-06",
+     "2026-12-06",
+     "Stafett, damer",
+     "Hochfilzen",
+     "Frankrike"
+    ],
+    [
+     "2026-12-06",
+     "2026-12-06",
+     "Stafett, herrar",
+     "Hochfilzen",
+     "Norge"
+    ],
+    [
+     "2026-12-05",
+     "2026-12-05",
+     "Jaktstart, damer",
+     "Hochfilzen",
+     "Julia Simon"
+    ],
+    [
+     "2026-12-05",
+     "2026-12-05",
+     "Jaktstart, herrar",
+     "Hochfilzen",
+     "Éric Perrot"
+    ],
+    [
+     "2026-12-04",
+     "2026-12-04",
+     "Sprint, damer",
+     "Hochfilzen",
+     "Lisa Vittozzi"
+    ],
+    [
+     "2026-12-04",
+     "2026-12-04",
+     "Sprint, herrar",
+     "Hochfilzen",
+     "Einar Hedegart"
+    ],
+    [
+     "2026-11-29",
+     "2026-11-29",
+     "Sprint, damer",
+     "Kontiolahti",
+     "Elvira Öberg"
+    ],
+    [
+     "2026-11-29",
+     "2026-11-29",
+     "Sprint, herrar",
+     "Kontiolahti",
+     "Éric Perrot"
+    ],
+    [
+     "2026-11-28",
+     "2026-11-28",
+     "Singelmixedstafett",
+     "Kontiolahti",
+     "Sverige"
+    ],
+    [
+     "2026-11-28",
+     "2026-11-28",
+     "Mixedstafett",
+     "Kontiolahti",
+     "Norge"
+    ],
+    [
+     "2026-11-27",
+     "2026-11-27",
+     "Distans, damer",
+     "Kontiolahti",
+     "Elvira Öberg"
+    ],
+    [
+     "2026-11-26",
+     "2026-11-26",
+     "Distans, herrar",
+     "Kontiolahti",
+     "Campbell Wright"
+    ]
+   ]
+  }
+ ]
+}
