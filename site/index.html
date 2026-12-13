@@ -125,8 +125,30 @@ h1{font-weight:900;letter-spacing:-.03em}h1 span{color:var(--link)}
 #temaval fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}#temaval legend{float:left;font:700 16px/44px "Archivo Narrow",sans-serif;text-transform:uppercase;letter-spacing:.04em;margin-right:8px}
 #temaval label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:4px;background:var(--bg);border:1px solid var(--line);font-weight:600;cursor:pointer}#temaval label:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}#temaval input{accent-color:var(--link);margin:0}
 @media(max-width:600px){#tema{padding:0 10px}}
+
+.kula{position:relative;display:inline-block;width:.6em;height:.6em;margin:0 .02em 0 .04em;border-radius:50%;vertical-align:-.04em;background:radial-gradient(circle at 32% 30%,#fff 0 6%,#ff8a96 12%,#d0102e 45%,#7a0016 100%);box-shadow:inset -2px -3px 0 rgba(0,0,0,.18)}
+.kula::before{content:"";position:absolute;left:50%;top:-.11em;width:.2em;height:.12em;transform:translateX(-50%);border-radius:2px 2px 1px 1px;background:linear-gradient(90deg,#a8740c,#f2c14e,#a8740c)}
+.kula::after{content:"";position:absolute;left:50%;top:-.25em;width:.12em;height:.15em;transform:translateX(-50%);border:2px solid #c9a23a;border-bottom:0;border-radius:50% 50% 0 0;box-sizing:border-box}
+.ljus{position:relative;display:inline-block;width:.15em;height:.5em;margin:0 .05em;vertical-align:0;border-radius:2px 2px 1px 1px;background:linear-gradient(90deg,color-mix(in srgb,var(--link) 75%,#000),var(--link) 45%,color-mix(in srgb,var(--link) 70%,#fff))}
+.ljus::before{content:"";position:absolute;left:50%;top:-.08em;width:2px;height:.09em;transform:translateX(-50%);background:#333}
+.ljus::after{content:"";position:absolute;left:50%;top:-.36em;width:.24em;height:.24em;margin-left:-.12em;transform-origin:center;transform:rotate(-45deg);border-radius:50% 50% 50% 0;background:radial-gradient(circle at 60% 60%,#fff6c8 0 25%,#ffc83d 50%,#ff7a1a 100%);box-shadow:0 0 .14em .05em rgba(255,190,60,.55);animation:fla 2.4s ease-in-out infinite}
+@keyframes fla{50%{transform:rotate(-45deg) scale(.86)}}
+@media (prefers-reduced-motion:reduce){.ljus::after{animation:none}}
+/* Jullager: röd och grön dekor, guld, snöfall */
+:root{--link:light-dark(#b3122e,#ff7a87);--yel:light-dark(#b3122e,#ff7a87);--on:light-dark(#fff,#2a0008);--gold:light-dark(#a8740c,#f2c14e);--pine:light-dark(#1f6b3a,#4fbf7a);--snow:light-dark(#9fb6cc,#ffffff)}
+header{border-bottom:0;position:relative;background-image:radial-gradient(circle at 12% 30%,color-mix(in srgb,var(--snow) 35%,transparent) 0 1.5px,transparent 2px),radial-gradient(circle at 37% 70%,color-mix(in srgb,var(--snow) 35%,transparent) 0 1.5px,transparent 2px),radial-gradient(circle at 63% 20%,color-mix(in srgb,var(--snow) 35%,transparent) 0 1.5px,transparent 2px),radial-gradient(circle at 88% 60%,color-mix(in srgb,var(--snow) 35%,transparent) 0 1.5px,transparent 2px);background-size:160px 90px}
+header::after{content:"";display:block;height:6px;background:repeating-linear-gradient(-45deg,var(--link) 0 10px,var(--bg) 10px 20px,var(--pine) 20px 30px,var(--bg) 30px 40px)}
+h1 span{color:var(--link)}h1::before{content:"★";color:var(--gold);font-size:.6em;vertical-align:.45em;margin-right:6px}
+h1::after{content:"God jul";display:inline-block;margin-left:10px;padding:3px 8px;border-radius:3px;background:#1f6b3a;color:#fff;font:700 13px/1.2 "Archivo",sans-serif;letter-spacing:.04em;text-transform:uppercase;vertical-align:.6em}
+.fg b,.ph>b,.mh b{color:#f2c14e}
+.bh{border-bottom-color:var(--pine)}th{border-bottom-color:var(--pine)}
+#sports a[aria-current]{box-shadow:inset 0 -4px var(--link)}
+footer{border-top:4px solid var(--pine)}
+body::before{content:"";position:fixed;inset:-100px 0 0;pointer-events:none;z-index:40;opacity:.55;background-image:radial-gradient(2px 2px at 20px 30px,var(--snow),transparent),radial-gradient(1.5px 1.5px at 90px 120px,var(--snow),transparent),radial-gradient(2.5px 2.5px at 160px 60px,var(--snow),transparent),radial-gradient(1.5px 1.5px at 230px 170px,var(--snow),transparent),radial-gradient(2px 2px at 300px 90px,var(--snow),transparent);background-size:320px 220px;animation:sno 18s linear infinite}
+@keyframes sno{from{transform:translateY(0)}to{transform:translateY(220px)}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none;opacity:.35}}
 </style></head><body>
-<header><div class="in"><div class="top"><h1>Sport<span>sikt</span></h1><div class="tools"><button id="tema" aria-expanded="false" aria-controls="temaval">Utseende</button><button id="bell" aria-expanded="false" aria-controls="panel">Notiser</button><input class="find" id="find" type="search" placeholder="Sök lag eller spelare" aria-label="Sök lag eller spelare" autocomplete="off"></div></div><nav id="sports" aria-label="Sporter"></nav></div></header>
+<header><div class="in"><div class="top"><h1 aria-label="Sportsikt">Sp<i class="kula" aria-hidden="true"></i>rt<span>s<i class="ljus" aria-hidden="true"></i>kt</span></h1><div class="tools"><button id="tema" aria-expanded="false" aria-controls="temaval">Utseende</button><button id="bell" aria-expanded="false" aria-controls="panel">Notiser</button><input class="find" id="find" type="search" placeholder="Sök lag eller spelare" aria-label="Sök lag eller spelare" autocomplete="off"></div></div><nav id="sports" aria-label="Sporter"></nav></div></header>
 <div id="temaval" hidden><div class="in"><fieldset><legend>Utseende</legend><label><input type="radio" name="tema" value="light"> Ljust</label><label><input type="radio" name="tema" value="dark"> Mörkt</label><label><input type="radio" name="tema" value="auto"> Som enheten</label></fieldset></div></div><div id="panel" hidden></div>
 <div class="sub" id="sub" hidden><div class="in"><nav id="leagues" aria-label="Ligor"></nav></div></div>
 <main class="in" id="main"><p class="dim">Hämtar tabeller och matcher …</p></main>
