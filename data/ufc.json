@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T22:05+01:00",
+ "updated": "2026-12-13T04:25+01:00",
  "source": "Sportradar, kalshi.com (ranking)",
- "note": "Nästa gala är UFC 335 natten till söndag den 13 december, med titelmatchen Charles Oliveira mot Diego Lopes. Tabellerna visar mästarna och de tre högst rankade utmanarna i varje viktklass enligt UFC:s ranking den 9 december.",
+ "note": "UFC 335 pågår natten till söndag den 13 december, med titelmatchen Charles Oliveira mot Diego Lopes. Tabellerna visar mästarna och de tre högst rankade utmanarna i varje viktklass enligt UFC:s ranking den 9 december.",
  "tables": [
   {
    "name": "Mästare",
@@ -379,57 +379,57 @@
    "2026-12-12T22:40Z",
    "Malcolm Wellmaker",
    "John Yannis",
+   "2",
    "",
-   "",
-   "UFC 335, fjädervikt"
+   "UFC 335, fjädervikt, delat domslut"
   ],
   [
    "2026-12-12T23:00Z",
    "Jacqueline Cavalcanti",
    "Michelle Montague",
+   "2",
    "",
-   "",
-   "UFC 335, bantamvikt"
+   "UFC 335, bantamvikt, teknisk submission (kimura) i rond 2"
   ],
   [
    "2026-12-13T00:00Z",
    "Quentin Pasley",
    "Junior Tafa",
+   "2",
    "",
-   "",
-   "UFC 335, catchweight"
+   "UFC 335, catchweight, KO/TKO i rond 1"
   ],
   [
    "2026-12-13T00:20Z",
    "Chris Gutierrez",
    "Cody Haddon",
+   "2",
    "",
-   "",
-   "UFC 335, bantamvikt"
+   "UFC 335, bantamvikt, submission i rond 2"
   ],
   [
    "2026-12-13T00:40Z",
    "Chase Hooper",
    "Christopher Padilla",
    "",
-   "",
-   "UFC 335, lättvikt"
+   "No contest",
+   "UFC 335, lättvikt, no contest efter en oavsiktlig knäträff i skrevet i rond 2"
   ],
   [
    "2026-12-13T01:00Z",
    "Kyler Phillips",
    "Ethyn Ewing",
+   "2",
    "",
-   "",
-   "UFC 335, bantamvikt"
+   "UFC 335, bantamvikt, enhälligt domslut"
   ],
   [
    "2026-12-13T02:00Z",
    "Damian Pinas",
    "Christopher Ewert",
+   "1",
    "",
-   "",
-   "UFC 335, lätt tungvikt"
+   "UFC 335, lätt tungvikt, KO/TKO i rond 1"
   ],
   [
    "2026-12-13T02:20Z",
