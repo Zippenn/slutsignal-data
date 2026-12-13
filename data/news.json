@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-13T13:30+01:00",
+ "updated": "2026-12-13T13:45+01:00",
  "articles": [
+  {
+   "id": "nba-natten-13-dec",
+   "date": "2026-12-13T13:45+01:00",
+   "league": "nba",
+   "title": "NBA-natten: Golden State vände i Cleveland – Giannis och Miami stoppade Knicks",
+   "lead": "Det spelades åtta NBA-matcher under natten. Golden State, Miami, Denver och Minnesota vann sina toppmatcher, och Memphis krossade Milwaukee med 33 poäng.",
+   "fig": [
+    "8",
+    "NBA-matcher under natten"
+   ],
+   "teams": [
+    "nba:GSW",
+    "nba:CLE",
+    "nba:MIA",
+    "nba:NYK",
+    "nba:DEN",
+    "nba:UTA",
+    "nba:MIN",
+    "nba:PHX",
+    "nba:MEM",
+    "nba:MIL",
+    "nba:CHA",
+    "nba:WAS",
+    "nba:ORL",
+    "nba:PHI",
+    "nba:ATL",
+    "nba:POR"
+   ],
+   "body": [
+    "Golden State låg under med åtta poäng efter första perioden i Cleveland men vann med 116–106. Yaxel Lendeborg gjorde 27 poäng, och Stephen Curry och Brandin Podziemski 24 var. Donovan Mitchells 38 poäng räckte inte för Cavaliers.",
+    "Miami slog New York Knicks med 104–98. Giannis Antetokounmpo stod för 23 poäng, 16 returer och 7 assist. Knicks träffade bara 36 procent av sina skott.",
+    "Denver vann med 137–123 i Utah efter 31 poäng av Jamal Murray. Brice Sensabaugh gjorde 35 poäng för Jazz.",
+    "Minnesota avgjorde redan i första perioden i Phoenix, som slutade 43–20, och vann till slut med 131–119. Bones Hyland gjorde 28 poäng med sju trepoängare.",
+    "Memphis vann med 136–103 mot Milwaukee. Cam Spencer och Cedric Coward gjorde 25 poäng var och Zach Edey 19 på åtta försök. I nattens övriga matcher vann Charlotte med 96–90 i Washington, Orlando med 118–100 i Philadelphia och Atlanta med 121–114 i Portland."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "warriors-cavaliers-lendeborg",
+   "date": "2026-12-13T13:40+01:00",
+   "league": "nba",
+   "title": "Lendeborg ledde Warriors förbi Cleveland – Mitchell gjorde 38",
+   "lead": "Golden State vände och vann med 116–106 i Cleveland. Yaxel Lendeborg gjorde 27 poäng och 9 assist, och andra halvlek gick till Warriors med 65–49.",
+   "fig": [
+    "38",
+    "poäng av Donovan Mitchell"
+   ],
+   "teams": [
+    "nba:GSW",
+    "nba:CLE"
+   ],
+   "body": [
+    "Cleveland startade bäst och ledde med 31–23 efter första perioden. Men efter paus tog Golden State över och vann både tredje och fjärde perioden med åtta poäng.",
+    "Yaxel Lendeborg var bäst i Warriors med 27 poäng, 9 assist och 7 returer. Brandin Podziemski satte åtta av tio skott, varav fyra av fem trepoängare, och slutade på 24 poäng. Stephen Curry gjorde också 24.",
+    "Donovan Mitchell gjorde 38 poäng för Cleveland, med sex trepoängare. Evan Mobley hade 25 poäng och 10 returer och James Harden 16 poäng och 9 assist.",
+    "Skyttet från distans avgjorde. Cleveland satte bara 10 av 41 trepoängsförsök, medan Golden State träffade 15 av 36."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "heat-knicks-giannis",
+   "date": "2026-12-13T13:35+01:00",
+   "league": "nba",
+   "title": "Giannis nära triple-double när Miami slog Knicks",
+   "lead": "Giannis Antetokounmpo gjorde 23 poäng, 16 returer och 7 assist när Miami Heat vann med 104–98 mot New York Knicks.",
+   "fig": [
+    "16",
+    "returer av Giannis Antetokounmpo"
+   ],
+   "teams": [
+    "nba:MIA",
+    "nba:NYK"
+   ],
+   "body": [
+    "Miami ledde från start och var som mest 17 poäng före. Inför sista perioden stod det 83–68.",
+    "Knicks svarade med 30–21 i fjärde perioden men kom aldrig ikapp. Laget ledde aldrig med mer än två poäng under hela matchen.",
+    "Bredvid Antetokounmpo tog Bam Adebayo 14 returer, och Ryan Conwell gjorde 17 poäng från bänken med fyra trepoängare. Klay Thompson och Davion Mitchell gjorde 15 var.",
+    "Jalen Brunson gjorde 24 poäng för New York men behövde 26 skott för det. OG Anunoby satte sju trepoängare och gjorde 21 poäng, och Karl-Anthony Towns hade 15 poäng och 15 returer."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "nuggets-jazz-murray",
+   "date": "2026-12-13T13:30+01:00",
+   "league": "nba",
+   "title": "Murray sköt Denver till seger – Sensabaugh gjorde 35 i förlust",
+   "lead": "Jamal Murray gjorde 31 poäng när Denver vann med 137–123 i Utah. Brice Sensabaugh var bäst på planen för Jazz med 35 poäng.",
+   "fig": [
+    "37",
+    "assist av Denver"
+   ],
+   "teams": [
+    "nba:DEN",
+    "nba:UTA"
+   ],
+   "body": [
+    "Denver ledde hela vägen och var som mest 26 poäng före. Utah fick aldrig ledningen i matchen.",
+    "Jamal Murray satte 11 av 18 skott, varav fem trepoängare. Nikola Jokić gjorde 19 poäng och 10 assist och hade +34 när han var på planen. Christian Braun gjorde 19 poäng och Julian Strawther 17.",
+    "Denver spelade bra ihop – laget hade 37 assist och stal bollen 14 gånger.",
+    "För Utah gjorde Brice Sensabaugh 35 poäng på 17 skott med sex trepoängare. Jusuf Nurkić satte alla sex skott och hade 11 returer. Matchen blev het mot slutet, och Denver fick fem tekniska fel."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "timberwolves-suns-hyland",
+   "date": "2026-12-13T13:25+01:00",
+   "league": "nba",
+   "title": "Minnesota ledde med 23 efter första perioden – vann i Phoenix",
+   "lead": "Minnesota vann första perioden med 43–20 och slog Phoenix med 131–119. Bones Hyland gjorde 28 poäng och tre spelare till nådde 23 eller mer.",
+   "fig": [
+    "43–20",
+    "Minnesotas första period"
+   ],
+   "teams": [
+    "nba:MIN",
+    "nba:PHX"
+   ],
+   "body": [
+    "Matchen var i princip avgjord efter tolv minuter. Minnesota satte 43 poäng i första perioden och ledde som mest med 25.",
+    "Bones Hyland gjorde 28 poäng med sju trepoängare. Zyon Pullin missade bara ett av nio skott och gjorde 25, lika många som Jonathan Kuminga. Ayo Dosunmu hade 23 poäng och 8 assist, och Rudy Gobert passade fram till sex korgar.",
+    "Phoenix vann de tre sista perioderna men kom aldrig ikapp. Dillon Brooks gjorde 28 poäng, Miles Bridges 26 på bara elva skott och Devin Booker 22.",
+    "Minnesota träffade 18 av 34 trepoängsförsök. Det blev åtta tekniska fel i matchen, fyra per lag."
+   ],
+   "sources": [
+    [
+     "Sportradar (matchstatistik)",
+     ""
+    ]
+   ]
+  },
   {
    "id": "nhl-svenskarna-13-dec",
    "date": "2026-12-13T13:30+01:00",
