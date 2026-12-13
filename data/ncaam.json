@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:40+01:00",
- "source": "Sportradar, espn.com, byucougars.com, AP-listan 7 december, cbssports.com",
+ "updated": "2026-12-13T11:50+01:00",
+ "source": "Sportradar, espn.com, byucougars.com, AP-listan 7 december, cbssports.com, cbssports.com",
  "note": "De sex största konferenserna. Matchlistan visar lag på AP-listan och möten mellan lag i tabellerna.",
  "toplist": {
   "name": "AP-listan, topp 25",
@@ -70,7 +70,7 @@
      "KU",
      "Kansas Jayhawks",
      9,
-     1,
+     2,
      0,
      0
     ],
@@ -101,7 +101,7 @@
     [
      "ARIZ",
      "Arizona Wildcats",
-     8,
+     9,
      2,
      0,
      0
@@ -117,7 +117,7 @@
     [
      "BYU",
      "BYU Cougars",
-     8,
+     9,
      2,
      0,
      0
@@ -202,7 +202,7 @@
     [
      "TEX",
      "Texas Longhorns",
-     10,
+     11,
      0,
      0,
      0
@@ -210,7 +210,7 @@
     [
      "VAN",
      "Vanderbilt Commodores",
-     10,
+     11,
      0,
      0,
      0
@@ -226,7 +226,7 @@
     [
      "MISS",
      "Ole Miss Rebels",
-     8,
+     9,
      1,
      0,
      0
@@ -274,7 +274,7 @@
     [
      "UK",
      "Kentucky Wildcats",
-     7,
+     8,
      3,
      0,
      0
@@ -291,7 +291,7 @@
      "MIZZ",
      "Missouri Tigers",
      7,
-     3,
+     4,
      0,
      0
     ],
@@ -306,7 +306,7 @@
     [
      "ALA",
      "Alabama Crimson Tide",
-     6,
+     7,
      4,
      0,
      0
@@ -343,7 +343,7 @@
     [
      "MSU",
      "Michigan State Spartans",
-     9,
+     10,
      1,
      2,
      0
@@ -351,9 +351,9 @@
     [
      "ILL",
      "Illinois Fighting Illini",
-     9,
+     10,
      1,
-     1,
+     2,
      0
     ],
     [
@@ -399,7 +399,7 @@
     [
      "NEB",
      "Nebraska Cornhuskers",
-     9,
+     10,
      1,
      1,
      1
@@ -424,9 +424,9 @@
      "PSU",
      "Penn State Nittany Lions",
      7,
-     3,
+     4,
      0,
-     1
+     2
     ],
     [
      "WASH",
@@ -501,7 +501,7 @@
      "MIA",
      "Miami Hurricanes",
      9,
-     2,
+     3,
      0,
      0
     ],
@@ -573,7 +573,7 @@
      "LOU",
      "Louisville Cardinals",
      7,
-     3,
+     4,
      0,
      0
     ],
@@ -626,7 +626,7 @@
      "SJU",
      "St. John's Red Storm",
      10,
-     1,
+     2,
      0,
      0
     ],
@@ -681,7 +681,7 @@
     [
      "CONN",
      "UConn Huskies",
-     6,
+     7,
      3,
      0,
      0
@@ -734,7 +734,7 @@
     [
      "USU",
      "Utah State Aggies",
-     9,
+     10,
      1,
      0,
      0
@@ -810,18 +810,18 @@
   "2026-12-12T01:00Z PUR TENN 90-63",
   "2026-12-12T17:00Z FLA GT 92-77 ; Neutral plan",
   "2026-12-12T17:00Z IND UCF 82-80",
-  "2026-12-12T19:00Z ILL PSU",
-  "2026-12-12T19:00Z MISS ULM",
-  "2026-12-12T19:00Z VAN UWG",
-  "2026-12-12T19:00Z MSU MRMK",
-  "2026-12-12T19:30Z ARIZ TNTC",
-  "2026-12-12T20:30Z ALA SJU",
-  "2026-12-12T21:00Z UK LOU",
-  "2026-12-12T21:30Z BYU CSUF",
-  "2026-12-12T22:30Z TEX MIA ; Neutral plan",
-  "2026-12-13T00:00Z MIZZ NEB ; Neutral plan",
-  "2026-12-13T01:00Z CONN KU",
-  "2026-12-13T03:00Z USU WIN",
+  "2026-12-12T19:00Z ILL PSU 115-63",
+  "2026-12-12T19:00Z MISS ULM 85-58",
+  "2026-12-12T19:00Z VAN UWG 109-59",
+  "2026-12-12T19:00Z MSU MRMK 83-55",
+  "2026-12-12T19:30Z ARIZ TNTC 132-101",
+  "2026-12-12T20:30Z ALA SJU 90-83",
+  "2026-12-12T21:00Z UK LOU 68-66",
+  "2026-12-12T21:30Z BYU CSUF 98-57",
+  "2026-12-12T22:30Z TEX MIA 85-80 OT ; Neutral plan",
+  "2026-12-13T00:00Z MIZZ NEB 75-83 OT ; Neutral plan",
+  "2026-12-13T01:00Z CONN KU 84-77",
+  "2026-12-13T03:00Z USU WIN 127-72",
   "2026-12-13T17:00Z UVA WCU",
   "2026-12-13T19:00Z TTU USC",
   "2026-12-13T20:30Z HOU LSU",

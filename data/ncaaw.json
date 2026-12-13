@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:40+01:00",
- "source": "Sportradar, on3.com, espn.com, ukathletics.com, AP-listan 7 december, cbssports.com",
+ "updated": "2026-12-13T11:50+01:00",
+ "source": "Sportradar, on3.com, espn.com, ukathletics.com, AP-listan 7 december, cbssports.com, sportbusy.com, AP",
  "note": "De sex största konferenserna. Matchlistan visar lag på AP-listan och möten mellan lag i tabellerna.",
  "toplist": {
   "name": "AP-listan, topp 25",
@@ -128,7 +128,7 @@
     [
      "MISS",
      "Ole Miss Rebels",
-     8,
+     9,
      1,
      0,
      0
@@ -145,7 +145,7 @@
      "TENN",
      "Tennessee Lady Volunteers",
      10,
-     2,
+     3,
      0,
      0
     ],
@@ -205,7 +205,7 @@
     [
      "MINN",
      "Minnesota Golden Gophers",
-     11,
+     12,
      0,
      1,
      0
@@ -293,7 +293,7 @@
     [
      "WASH",
      "Washington Huskies",
-     8,
+     9,
      1,
      0,
      1
@@ -535,7 +535,7 @@
     [
      "WVU",
      "West Virginia Mountaineers",
-     9,
+     10,
      1,
      0,
      0
@@ -652,7 +652,7 @@
     [
      "CONN",
      "UConn Huskies",
-     7,
+     8,
      4,
      1,
      0
@@ -669,7 +669,7 @@
      "VILL",
      "Villanova Wildcats",
      6,
-     5,
+     6,
      1,
      0
     ],
@@ -827,11 +827,11 @@
   "2026-12-12T17:00Z SCAR WOF 116-49",
   "2026-12-12T17:00Z NEB TXAM 88-52",
   "2026-12-12T17:00Z OKLA OKST 92-90 ; Neutral plan",
-  "2026-12-12T18:00Z MISS SCST",
-  "2026-12-12T19:30Z CONN TENN",
-  "2026-12-12T20:00Z MINN UMKC",
-  "2026-12-12T22:00Z WASH UNCO",
-  "2026-12-12T23:00Z VILL WVU",
+  "2026-12-12T18:00Z MISS SCST 100-36",
+  "2026-12-12T19:30Z CONN TENN 86-78",
+  "2026-12-12T20:00Z MINN UMKC 96-54",
+  "2026-12-12T22:00Z WASH UNCO 75-58",
+  "2026-12-12T23:00Z VILL WVU 61-81",
   "2026-12-13T17:00Z MD MSM",
   "2026-12-13T17:00Z ND BGSU",
   "2026-12-13T17:00Z LEM UK",

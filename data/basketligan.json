@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T00:10+01:00",
- "source": "tabellen.se",
+ "updated": "2026-12-13T11:50+01:00",
+ "source": "tabellen.se, basketplus.se",
  "cols": [
   "V",
   "F"
@@ -12,7 +12,7 @@
     [
      "SOD",
      "Södertälje Kings",
-     12,
+     13,
      3
     ],
     [
@@ -61,7 +61,7 @@
      "SLO",
      "Sloga Uppsala",
      4,
-     10
+     11
     ],
     [
      "UME",
@@ -93,7 +93,7 @@
   "2026-12-11T18:04Z NAS BOR 72-78",
   "2026-12-11T18:04Z NOR UME 112-73",
   "2026-12-11T18:04Z UPP LUL 102-97 OT",
-  "2026-12-12T16:04Z SLO SOD",
+  "2026-12-12T16:04Z SLO SOD 62-82",
   "2026-12-15T18:04Z LUL NAS",
   "2026-12-15T18:04Z BOR SLO",
   "2026-12-15T18:04Z JAM UPP",

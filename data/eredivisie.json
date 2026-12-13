@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T23:55+01:00",
- "source": "sportsmole.co.uk, nos.nl, ziggo.nl, wanneerspeelt.nl",
+ "updated": "2026-12-13T16:05+01:00",
+ "source": "sportsmole.co.uk, nos.nl, ziggo.nl, wanneerspeelt.nl, espn.com",
  "cols": [
   "V",
   "O",
@@ -15,11 +15,11 @@
     [
      "PSV",
      "PSV Eindhoven",
-     11,
+     12,
      2,
      2,
-     50,
-     17
+     54,
+     18
     ],
     [
      "HEE",
@@ -152,9 +152,9 @@
      "Telstar",
      2,
      5,
-     8,
-     20,
-     30
+     9,
+     21,
+     34
     ],
     [
      "ADO",
@@ -181,7 +181,7 @@
   "2026-12-12T15:30Z UTR FOR 1-0",
   "2026-12-12T17:45Z HEE GAE 3-0",
   "2026-12-12T20:00Z PEC EXC 0-2",
-  "2026-12-13T11:15Z PSV TEL",
+  "2026-12-13T11:15Z PSV TEL 4-1",
   "2026-12-13T13:30Z GRO FEY",
   "2026-12-13T13:30Z WIL ADO",
   "2026-12-13T15:45Z AZ NEC",
