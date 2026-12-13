@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-13T13:45+01:00",
+ "updated": "2026-12-13T13:50+01:00",
  "articles": [
+  {
+   "id": "hornets-wizards-vandning",
+   "date": "2026-12-13T13:50+01:00",
+   "league": "nba",
+   "title": "Charlotte vände 23 poängs underläge i Washington",
+   "lead": "Washington ledde med som mest 23 poäng men förlorade ändå med 90–96 mot Charlotte. Brandon Miller gjorde 25 poäng för Hornets.",
+   "fig": [
+    "23",
+    "poäng – Washingtons största ledning"
+   ],
+   "teams": [
+    "nba:CHA",
+    "nba:WAS"
+   ],
+   "body": [
+    "Washington såg länge ut att vinna enkelt och var som mest 23 poäng före. Charlotte ledde aldrig med mer än sex poäng, men det räckte för att ta hem matchen.",
+    "Brandon Miller var bäst för Hornets med 25 poäng. Han satte drygt hälften av sina skott och alla tre straffkasten. Forwarden Reid tog 14 returer, och White spelade fram till åtta korgar.",
+    "Returerna avgjorde. Charlotte tog 60 returer mot Washingtons 49, varav 18 i anfall, och fick 21 poäng på andra chanser mot 15.",
+    "Trae Young gjorde 16 poäng för Washington men träffade bara 37,5 procent av sina skott. Anthony Davis tog 11 returer, och Wizards blockerade 11 skott. Charlotte har nu 6 vinster och 17 förluster, och Washington 9 och 16."
+   ],
+   "sources": [
+    [
+     "The Athletic (matchstatistik)",
+     ""
+    ]
+   ]
+  },
   {
    "id": "nba-natten-13-dec",
    "date": "2026-12-13T13:45+01:00",
@@ -34,7 +61,7 @@
     "Miami slog New York Knicks med 104–98. Giannis Antetokounmpo stod för 23 poäng, 16 returer och 7 assist. Knicks träffade bara 36 procent av sina skott.",
     "Denver vann med 137–123 i Utah efter 31 poäng av Jamal Murray. Brice Sensabaugh gjorde 35 poäng för Jazz.",
     "Minnesota avgjorde redan i första perioden i Phoenix, som slutade 43–20, och vann till slut med 131–119. Bones Hyland gjorde 28 poäng med sju trepoängare.",
-    "Memphis vann med 136–103 mot Milwaukee. Cam Spencer och Cedric Coward gjorde 25 poäng var och Zach Edey 19 på åtta försök. I nattens övriga matcher vann Charlotte med 96–90 i Washington, Orlando med 118–100 i Philadelphia och Atlanta med 121–114 i Portland."
+    "Memphis vann med 136–103 mot Milwaukee. Cam Spencer och Cedric Coward gjorde 25 poäng var och Zach Edey 19 på åtta försök. I nattens övriga matcher vann Charlotte med 96–90 i Washington efter att ha legat under med 23 poäng, Orlando med 118–100 i Philadelphia och Atlanta med 121–114 i Portland."
    ],
    "sources": [
     [
