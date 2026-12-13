@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:40+01:00",
+ "updated": "2026-12-13T19:40+01:00",
  "source": "Sportradar, fixturedownload.com",
  "cols": [
   "V",
@@ -13,7 +13,7 @@
     [
      "ARS",
      "Arsenal",
-     9,
+     10,
      4,
      1
     ],
@@ -64,7 +64,7 @@
      "Bournemouth",
      6,
      4,
-     4
+     5
     ],
     [
      "NEW",
@@ -168,7 +168,7 @@
   "2026-12-12T15:00Z IPS NEW 0-3",
   "2026-12-12T15:00Z LFC LEE 0-0",
   "2026-12-12T17:30Z MCI CFC 3-3",
-  "2026-12-13T14:00Z ARS BOU",
+  "2026-12-13T14:00Z ARS BOU 4-1",
   "2026-12-13T14:00Z BRI EVE",
   "2026-12-13T14:00Z SUN NFO",
   "2026-12-13T16:30Z COV AVL",
