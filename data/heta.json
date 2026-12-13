@@ -1,9 +1,14 @@
 {
- "updated": "2026-12-12T21:05+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, handbollsligan.se, Sportbibeln, tvmatchen.nu, etusuora.com",
+ "updated": "2026-12-13T21:05+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, handbollsligan.se, etusuora.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
+   [
+    "Martin Ødegaard",
+    "Arsenal",
+    "Två mål när Arsenal vann med 4–1 mot Bournemouth i Premier League i dag"
+   ],
    [
     "Raphinha",
     "Barcelona",
@@ -23,11 +28,6 @@
     "Patrik Schick",
     "Leverkusen",
     "13 mål på 12 matcher, leder Bundesligas skytteliga"
-   ],
-   [
-    "Donyell Malen",
-    "Roma",
-    "13 mål på 13 matcher, leder Serie A:s skytteliga"
    ]
   ],
   "Ishockey": [
@@ -44,7 +44,7 @@
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "Två mål när Edmonton vann med 3–1 i Buffalo natten till fredag, leder NHL:s poängliga"
+    "Två mål i Buffalo i veckan, 74 poäng på 35 matcher leder NHL:s poängliga"
    ],
    [
     "Cole Hutson",
@@ -169,27 +169,27 @@
    [
     "Linn Svahn",
     "Sverige",
-    "Vann sprinten i Davos i dag och lagsprinten i går, leder världscupen"
+    "Vann sprinten i Davos i går och tvåa i masstarten i dag, leder världscupen"
+   ],
+   [
+    "Viktoria Carl",
+    "Tyskland",
+    "Vann 5 km masstart i fri stil i Davos i dag"
+   ],
+   [
+    "Antoine Cyr",
+    "Kanada",
+    "Vann 5 km masstart i fri stil i Davos i dag"
    ],
    [
     "Lars Heggen",
     "Norge",
-    "Vann sprinten i Davos i dag, tvåa i herrarnas världscup"
+    "Vann sprinten i Davos i går, tvåa i herrarnas världscup"
    ],
    [
     "Johannes Høsflot Klæbo",
     "Norge",
-    "Tvåa i sprinten i Davos i dag, leder herrarnas världscup"
-   ],
-   [
-    "Frida Karlsson",
-    "Sverige",
-    "Vann skiathlon i Trondheim, tvåa i världscupen"
-   ],
-   [
-    "Moa Ilar",
-    "Sverige",
-    "Trea i världscupen, trea i lagsprinten i Davos"
+    "Tvåa i sprinten i Davos i går, leder herrarnas världscup"
    ]
   ]
  }

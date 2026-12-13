@@ -1,9 +1,14 @@
 {
- "updated": "2026-12-12T21:05+01:00",
+ "updated": "2026-12-13T21:05+01:00",
  "source": "Ligornas statistik på sidan, NHL.com, NBA.com och NFL-lagens sidor",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
+   [
+    "Martin Ødegaard",
+    "Arsenal",
+    "Två mål när Arsenal vann med 4–1 mot Bournemouth i dag"
+   ],
    [
     "Erling Haaland",
     "Manchester City",
@@ -23,11 +28,6 @@
     "Declan Rice",
     "Arsenal",
     "6 assist på 13 matcher, flest assist i ligan"
-   ],
-   [
-    "Alexander Isak",
-    "Liverpool",
-    "7 mål på 13 matcher"
    ]
   ],
   "laliga": [
@@ -277,27 +277,27 @@
    [
     "Tyler Kelleher",
     "Leksand",
-    "41 poäng (19+22) på 24 matcher, leder poängligan"
+    "44 poäng (22+22) på 26 matcher, leder poängligan"
    ],
    [
     "Joel Svensson",
     "Oskarshamn",
-    "39 poäng (20+19) på 28 matcher"
+    "41 poäng (22+19) på 29 matcher"
    ],
    [
     "Calle Karlsson",
     "Oskarshamn",
-    "34 poäng (17+17) på 28 matcher"
+    "34 poäng (17+17) på 29 matcher"
    ],
    [
     "Scott Pooley",
     "AIK",
-    "29 poäng (13+16) på 27 matcher"
+    "32 poäng (16+16) på 28 matcher"
    ],
    [
     "Hugo Lejon",
     "Vimmerby",
-    "28 poäng (11+17) på 24 matcher"
+    "28 poäng (11+17) på 25 matcher"
    ]
   ],
   "chl": [
@@ -346,12 +346,12 @@
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "73 poäng (21+52) på 34 matcher, leder poängligan"
+    "74 poäng (21+53) på 35 matcher, leder poängligan"
    ],
    [
     "Leon Draisaitl",
     "Edmonton Oilers",
-    "59 poäng (29+30) på 34 matcher"
+    "59 poäng (29+30) på 35 matcher"
    ]
   ],
   "nba": [
