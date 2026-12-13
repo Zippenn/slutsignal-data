@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T23:58+01:00",
- "source": "Sportradar, fixturedownload.com",
+ "updated": "2026-12-13T23:45+01:00",
+ "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
   "O",
@@ -20,7 +20,7 @@
     [
      "RMA",
      "Real Madrid",
-     12,
+     13,
      1,
      3
     ],
@@ -28,7 +28,7 @@
      "ATM",
      "Atlético Madrid",
      11,
-     1,
+     2,
      4
     ],
     [
@@ -46,6 +46,13 @@
      4
     ],
     [
+     "RSO",
+     "Real Sociedad",
+     8,
+     1,
+     8
+    ],
+    [
      "VIL",
      "Villarreal",
      7,
@@ -56,15 +63,8 @@
      "ATH",
      "Athletic Bilbao",
      6,
-     5,
+     6,
      4
-    ],
-    [
-     "RSO",
-     "Real Sociedad",
-     7,
-     1,
-     8
     ],
     [
      "ALA",
@@ -85,13 +85,13 @@
      "Osasuna",
      5,
      4,
-     6
+     7
     ],
     [
      "DEP",
      "Deportivo La Coruña",
      4,
-     6,
+     7,
      5
     ],
     [
@@ -112,7 +112,7 @@
      "VCF",
      "Valencia",
      4,
-     4,
+     5,
      7
     ],
     [
@@ -134,7 +134,7 @@
      "Getafe",
      3,
      4,
-     8
+     9
     ],
     [
      "ELC",
@@ -169,10 +169,10 @@
   "2026-12-12T15:15Z VIL RVC 2-0",
   "2026-12-12T17:30Z MCF BAR 0-6",
   "2026-12-12T20:00Z BET RAC 1-1",
-  "2026-12-13T13:00Z ATM VCF",
-  "2026-12-13T15:15Z DEP ATH",
-  "2026-12-13T17:30Z RSO GET",
-  "2026-12-13T20:00Z RMA OSA",
+  "2026-12-13T13:00Z ATM VCF 2-2",
+  "2026-12-13T15:15Z DEP ATH 1-1",
+  "2026-12-13T17:30Z RSO GET 2-0",
+  "2026-12-13T20:00Z RMA OSA 5-0",
   "2026-12-14T20:00Z ESP RCC",
   "2026-12-19T13:00Z SEV RAC",
   "2026-12-19T15:15Z VCF ESP",

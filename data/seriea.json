@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T23:58+01:00",
- "source": "Sportradar, fixturedownload.com",
+ "updated": "2026-12-13T23:45+01:00",
+ "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
   "O",
@@ -13,30 +13,30 @@
     [
      "LAZ",
      "Lazio",
-     11,
+     12,
      3,
      0
-    ],
-    [
-     "ROM",
-     "Roma",
-     10,
-     3,
-     1
     ],
     [
      "INT",
      "Inter",
      10,
-     3,
+     4,
      1
     ],
     [
      "ACM",
      "Milan",
      10,
-     3,
+     4,
      1
+    ],
+    [
+     "ROM",
+     "Roma",
+     10,
+     3,
+     2
     ],
     [
      "COM",
@@ -70,7 +70,7 @@
      "NAP",
      "Napoli",
      5,
-     4,
+     5,
      5
     ],
     [
@@ -98,7 +98,7 @@
      "TOR",
      "Torino",
      4,
-     3,
+     4,
      7
     ],
     [
@@ -120,7 +120,7 @@
      "Fiorentina",
      3,
      3,
-     8
+     9
     ],
     [
      "SAS",
@@ -137,17 +137,17 @@
      10
     ],
     [
+     "PAR",
+     "Parma",
+     3,
+     2,
+     10
+    ],
+    [
      "UDI",
      "Udinese",
      2,
      3,
-     10
-    ],
-    [
-     "PAR",
-     "Parma",
-     2,
-     2,
      10
     ]
    ]
@@ -168,10 +168,10 @@
   "2026-12-12T14:00Z CAG VEN 0-0",
   "2026-12-12T17:00Z LEC SAS 0-1",
   "2026-12-12T19:45Z COM BFC 2-1",
-  "2026-12-13T11:30Z LAZ ROM",
-  "2026-12-13T14:00Z INT TOR",
-  "2026-12-13T17:00Z PAR FIO",
-  "2026-12-13T19:45Z NAP ACM",
+  "2026-12-13T11:30Z LAZ ROM 2-1",
+  "2026-12-13T14:00Z INT TOR 3-3",
+  "2026-12-13T17:00Z PAR FIO 1-0",
+  "2026-12-13T19:45Z NAP ACM 1-1",
   "2026-12-14T17:30Z ATA GEN",
   "2026-12-14T19:45Z JUV MON",
   "2026-12-18T17:30Z FRO LAZ",

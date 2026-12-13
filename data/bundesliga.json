@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:40+01:00",
- "source": "Sportradar, fixturedownload.com",
+ "updated": "2026-12-13T23:45+01:00",
+ "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
   "O",
@@ -18,25 +18,25 @@
      1
     ],
     [
-     "BMU",
-     "Bayern München",
-     7,
-     5,
-     0
-    ],
-    [
      "LEV",
      "Bayer Leverkusen",
-     8,
+     9,
      1,
      3
     ],
     [
      "SCF",
      "Freiburg",
-     7,
+     8,
      3,
      2
+    ],
+    [
+     "BMU",
+     "Bayern München",
+     7,
+     5,
+     1
     ],
     [
      "RBL",
@@ -57,7 +57,7 @@
      "Werder Bremen",
      5,
      4,
-     3
+     4
     ],
     [
      "SVE",
@@ -92,11 +92,18 @@
      "Mainz",
      5,
      1,
-     6
+     7
     ],
     [
      "HSV",
      "Hamburger SV",
+     5,
+     1,
+     7
+    ],
+    [
+     "TSG",
+     "Hoffenheim",
      5,
      1,
      7
@@ -107,13 +114,6 @@
      3,
      4,
      6
-    ],
-    [
-     "TSG",
-     "Hoffenheim",
-     4,
-     1,
-     7
     ],
     [
      "SCH",
@@ -155,9 +155,9 @@
   "2026-12-12T14:30Z KOE RBL 4-1",
   "2026-12-12T14:30Z PAD SVE 1-4",
   "2026-12-12T17:30Z BMG SGE 2-2",
-  "2026-12-13T14:30Z M05 SCF",
-  "2026-12-13T16:30Z TSG BMU",
-  "2026-12-13T18:30Z SVW LEV",
+  "2026-12-13T14:30Z M05 SCF 1-4",
+  "2026-12-13T16:30Z TSG BMU 3-1",
+  "2026-12-13T18:30Z SVW LEV 0-3",
   "2026-12-18T19:30Z BMU SVW",
   "2026-12-19T14:30Z SVE HSV",
   "2026-12-19T14:30Z M05 KOE",

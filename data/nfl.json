@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T05:35+01:00",
- "source": "Sportradar, cbssports.com",
+ "updated": "2026-12-13T23:45+01:00",
+ "source": "Sportradar, cbssports.com, espn.com",
  "cols": [
   "V",
   "F",
@@ -60,7 +60,7 @@
     [
      "CLE",
      "Cleveland Browns",
-     7,
+     8,
      5,
      0
     ],
@@ -93,7 +93,7 @@
     [
      "IND",
      "Indianapolis Colts",
-     3,
+     4,
      9,
      0
     ],
@@ -101,7 +101,7 @@
      "TEN",
      "Tennessee Titans",
      2,
-     10,
+     11,
      0
     ]
    ]
@@ -167,7 +167,7 @@
      "PHI",
      "Philadelphia Eagles",
      4,
-     8,
+     9,
      0
     ]
    ]
@@ -192,7 +192,7 @@
     [
      "DET",
      "Detroit Lions",
-     9,
+     10,
      3,
      0
     ],
@@ -223,17 +223,17 @@
      0
     ],
     [
-     "ATL",
-     "Atlanta Falcons",
+     "NO",
+     "New Orleans Saints",
      3,
      9,
      0
     ],
     [
-     "NO",
-     "New Orleans Saints",
+     "ATL",
+     "Atlanta Falcons",
      3,
-     9,
+     10,
      0
     ]
    ]
@@ -293,12 +293,12 @@
   "2026-12-13T18:00Z BAL TB",
   "2026-12-13T18:00Z CIN KC",
   "2026-12-13T18:00Z WAS HOU",
-  "2026-12-13T18:00Z CLE ATL",
+  "2026-12-13T18:00Z CLE ATL 27-13",
   "2026-12-13T18:00Z NYJ DEN",
   "2026-12-13T18:00Z MIA CHI",
-  "2026-12-13T18:00Z PHI IND",
+  "2026-12-13T18:00Z PHI IND 0-27",
   "2026-12-13T18:00Z CAR NO",
-  "2026-12-13T18:00Z DET TEN",
+  "2026-12-13T18:00Z DET TEN 31-24",
   "2026-12-13T21:05Z LV LAC",
   "2026-12-13T21:25Z SEA NYG",
   "2026-12-13T21:25Z SF LA",
