@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T04:25+01:00",
+ "updated": "2026-12-13T08:30+01:00",
  "source": "Sportradar, mlssoccer.com, ESPN",
- "note": "Grundserien är klar och slutspelet pågår. New England vann semifinalen mot Charlotte med 2–0 och är klart för MLS Cup-finalen. Vancouver och St. Louis spelar den andra semifinalen natten till söndag.",
+ "note": "Grundserien är klar och slutspelet pågår. MLS Cup-finalen spelas mellan New England och Vancouver. New England slog Charlotte med 2–0 och Vancouver slog St. Louis med 2–0 i semifinalerna.",
  "cols": [
   "V",
   "O",
@@ -64,6 +64,6 @@
   "2026-12-06T20:30Z DAL STL 0-2 ; Kvartsfinal",
   "2026-12-06T23:30Z VAN SJ 4-2 ; Kvartsfinal",
   "2026-12-12T23:30Z NE CLT 2-0 ; Semifinal",
-  "2026-12-13T02:00Z VAN STL ; Semifinal"
+  "2026-12-13T02:00Z VAN STL 2-0 ; Semifinal, Brian White gjorde båda målen"
  ]
 }

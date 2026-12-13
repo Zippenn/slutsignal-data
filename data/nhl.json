@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:15+01:00",
+ "updated": "2026-12-13T08:30+01:00",
  "source": "cbssports.com, hockey-reference.com, AP",
  "cols": [
   "V",
@@ -15,14 +15,21 @@
      "Ottawa Senators",
      22,
      9,
-     3
+     4
     ],
     [
      "FLA",
      "Florida Panthers",
-     19,
+     20,
      10,
      3
+    ],
+    [
+     "TB",
+     "Tampa Bay Lightning",
+     17,
+     10,
+     4
     ],
     [
      "MTL",
@@ -30,13 +37,6 @@
      16,
      12,
      6
-    ],
-    [
-     "TB",
-     "Tampa Bay Lightning",
-     17,
-     10,
-     3
     ],
     [
      "BOS",
@@ -48,14 +48,14 @@
     [
      "BUF",
      "Buffalo Sabres",
-     13,
+     14,
      13,
      5
     ],
     [
      "TOR",
      "Toronto Maple Leafs",
-     11,
+     12,
      16,
      5
     ],
@@ -64,7 +64,7 @@
      "Detroit Red Wings",
      10,
      17,
-     4
+     5
     ]
    ]
   },
@@ -93,18 +93,18 @@
      7
     ],
     [
+     "WSH",
+     "Washington Capitals",
+     17,
+     13,
+     0
+    ],
+    [
      "NYR",
      "New York Rangers",
      16,
      14,
      2
-    ],
-    [
-     "WSH",
-     "Washington Capitals",
-     16,
-     13,
-     0
     ],
     [
      "CBJ",
@@ -114,18 +114,18 @@
      1
     ],
     [
+     "PIT",
+     "Pittsburgh Penguins",
+     13,
+     18,
+     2
+    ],
+    [
      "PHI",
      "Philadelphia Flyers",
      11,
      17,
      6
-    ],
-    [
-     "PIT",
-     "Pittsburgh Penguins",
-     12,
-     18,
-     2
     ]
    ]
   },
@@ -135,7 +135,7 @@
     [
      "MIN",
      "Minnesota Wild",
-     21,
+     22,
      7,
      6
     ],
@@ -143,33 +143,33 @@
      "COL",
      "Colorado Avalanche",
      20,
-     8,
+     9,
      3
     ],
     [
      "DAL",
      "Dallas Stars",
-     19,
+     20,
      9,
      2
     ],
     [
      "NSH",
      "Nashville Predators",
-     16,
+     17,
      9,
      7
     ],
     [
-     "STL",
-     "St. Louis Blues",
-     17,
-     12,
+     "UTA",
+     "Utah Mammoth",
+     18,
+     13,
      3
     ],
     [
-     "UTA",
-     "Utah Mammoth",
+     "STL",
+     "St. Louis Blues",
      17,
      13,
      3
@@ -178,14 +178,14 @@
      "WPG",
      "Winnipeg Jets",
      16,
-     13,
+     14,
      5
     ],
     [
      "CHI",
      "Chicago Blackhawks",
      12,
-     19,
+     20,
      2
     ]
    ]
@@ -196,7 +196,7 @@
     [
      "EDM",
      "Edmonton Oilers",
-     23,
+     24,
      7,
      4
     ],
@@ -205,7 +205,14 @@
      "Vegas Golden Knights",
      19,
      8,
-     6
+     7
+    ],
+    [
+     "ANA",
+     "Anaheim Ducks",
+     15,
+     16,
+     3
     ],
     [
      "SJ",
@@ -215,18 +222,11 @@
      3
     ],
     [
-     "ANA",
-     "Anaheim Ducks",
-     15,
-     16,
-     2
-    ],
-    [
      "SEA",
      "Seattle Kraken",
      14,
      13,
-     3
+     4
     ],
     [
      "CGY",
@@ -239,13 +239,13 @@
      "LA",
      "Los Angeles Kings",
      13,
-     14,
+     15,
      2
     ],
     [
      "VAN",
      "Vancouver Canucks",
-     6,
+     7,
      26,
      2
     ]
@@ -293,17 +293,17 @@
   "2026-12-12T03:00Z SJ LA 5-2",
   "2026-12-12T18:00Z BOS NJ 3-5",
   "2026-12-12T18:00Z CBJ MTL 2-5",
-  "2026-12-12T20:30Z MIN WPG ; Mål: Scheifele, Shabanov, Eriksson Ek. Minor penalty: Minnesota (för många spelare på isen), Thrun, Connor, Salomonsson. Inga major",
-  "2026-12-12T20:30Z TB PIT ; Mål: Crosby (powerplay), Pelletiers mål för Tampa Bay bortdömt efter coach challenge. Minor penalty: Lizotte, Mikheyev, Mercuri, Crozier. Dubbel minor (2+2): Rust. Inga major",
-  "2026-12-13T00:00Z CHI UTA",
-  "2026-12-13T00:00Z OTT EDM",
-  "2026-12-13T00:00Z BUF ANA",
-  "2026-12-13T00:00Z DET FLA",
-  "2026-12-13T00:00Z TOR VGK",
-  "2026-12-13T01:00Z DAL STL",
-  "2026-12-13T02:00Z COL WSH",
-  "2026-12-13T03:00Z SEA NSH",
-  "2026-12-13T03:00Z LA VAN",
+  "2026-12-12T20:30Z MIN WPG 3-1",
+  "2026-12-12T20:30Z TB PIT 1-2 OT ; Avgjordes på straffar, Crosby målskytt även i straffläggningen",
+  "2026-12-13T00:00Z CHI UTA 1-7",
+  "2026-12-13T00:00Z OTT EDM 0-1 OT",
+  "2026-12-13T00:00Z BUF ANA 3-2 OT",
+  "2026-12-13T00:00Z DET FLA 4-5 OT",
+  "2026-12-13T00:00Z TOR VGK 4-3 OT",
+  "2026-12-13T01:00Z DAL STL 8-4",
+  "2026-12-13T02:00Z COL WSH 0-2",
+  "2026-12-13T03:00Z SEA NSH 2-3 OT",
+  "2026-12-13T03:00Z LA VAN 2-3",
   "2026-12-13T18:00Z CAR BOS",
   "2026-12-13T23:00Z NYR CBJ",
   "2026-12-14T00:00Z TOR ANA",

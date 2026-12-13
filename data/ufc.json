@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T04:25+01:00",
+ "updated": "2026-12-13T08:30+01:00",
  "source": "Sportradar, kalshi.com (ranking)",
- "note": "UFC 335 pågår natten till söndag den 13 december, med titelmatchen Charles Oliveira mot Diego Lopes. Tabellerna visar mästarna och de tre högst rankade utmanarna i varje viktklass enligt UFC:s ranking den 9 december.",
+ "note": "UFC 335 avgjordes natten till söndag den 13 december. Diego Lopes knockade Charles Oliveira i första ronden och Alex Pereira knockade Sergei Pavlovich. Tabellerna visar mästarna och de tre högst rankade utmanarna i varje viktklass enligt UFC:s ranking den 9 december.",
  "tables": [
   {
    "name": "Mästare",
@@ -363,17 +363,17 @@
    "2026-12-12T22:00Z",
    "Roque Conceicao Moreira Junior",
    "Nilson Rojas",
+   "1",
    "",
-   "",
-   "UFC 335, flugvikt"
+   "UFC 335, flugvikt, enhälligt domslut"
   ],
   [
    "2026-12-12T22:20Z",
    "Angela Hill",
    "Shanelle Dyer",
+   "1",
    "",
-   "",
-   "UFC 335, stråvikt"
+   "UFC 335, stråvikt, enhälligt domslut"
   ],
   [
    "2026-12-12T22:40Z",
@@ -435,33 +435,33 @@
    "2026-12-13T02:20Z",
    "King Green",
    "Jared Gordon",
+   "2",
    "",
-   "",
-   "UFC 335, catchweight"
+   "UFC 335, catchweight, enhälligt domslut"
   ],
   [
    "2026-12-13T02:40Z",
    "Brandon Moreno",
    "Charles Johnson",
+   "1",
    "",
-   "",
-   "UFC 335, flugvikt"
+   "UFC 335, flugvikt, enhälligt domslut"
   ],
   [
    "2026-12-13T03:00Z",
    "Alex Pereira",
    "Sergei Pavlovich",
+   "1",
    "",
-   "",
-   "UFC 335, tungvikt"
+   "UFC 335, tungvikt, KO i rond 2"
   ],
   [
    "2026-12-13T03:20Z",
    "Charles Oliveira",
    "Diego Lopes",
+   "2",
    "",
-   "",
-   "UFC 335, titelmatch, lättvikt"
+   "UFC 335, huvudmatch, lättvikt, KO i rond 1"
   ]
  ]
 }

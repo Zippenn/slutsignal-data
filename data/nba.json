@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:20+01:00",
+ "updated": "2026-12-13T08:30+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com",
  "cols": [
   "V",
@@ -13,7 +13,7 @@
      "PHI",
      "Philadelphia 76ers",
      18,
-     7
+     8
     ],
     [
      "BOS",
@@ -24,7 +24,7 @@
     [
      "MIA",
      "Miami Heat",
-     15,
+     16,
      8
     ],
     [
@@ -36,20 +36,20 @@
     [
      "ATL",
      "Atlanta Hawks",
-     14,
+     15,
      9
+    ],
+    [
+     "ORL",
+     "Orlando Magic",
+     12,
+     11
     ],
     [
      "NYK",
      "New York Knicks",
      13,
-     11
-    ],
-    [
-     "ORL",
-     "Orlando Magic",
-     11,
-     11
+     12
     ],
     [
      "TOR",
@@ -61,7 +61,7 @@
      "CLE",
      "Cleveland Cavaliers",
      10,
-     14
+     15
     ],
     [
      "CHI",
@@ -79,7 +79,7 @@
      "WAS",
      "Washington Wizards",
      9,
-     15
+     16
     ],
     [
      "BKN",
@@ -90,14 +90,14 @@
     [
      "CHA",
      "Charlotte Hornets",
-     5,
+     6,
      17
     ],
     [
      "MIL",
      "Milwaukee Bucks",
      5,
-     20
+     21
     ]
    ]
   },
@@ -125,20 +125,26 @@
     [
      "MIN",
      "Minnesota Timberwolves",
-     18,
+     19,
      7
     ],
     [
      "MEM",
      "Memphis Grizzlies",
-     16,
+     17,
      9
     ],
     [
      "POR",
      "Portland Trail Blazers",
      15,
-     9
+     10
+    ],
+    [
+     "GSW",
+     "Golden State Warriors",
+     14,
+     10
     ],
     [
      "DAL",
@@ -147,15 +153,9 @@
      10
     ],
     [
-     "GSW",
-     "Golden State Warriors",
-     13,
-     10
-    ],
-    [
      "DEN",
      "Denver Nuggets",
-     12,
+     13,
      10
     ],
     [
@@ -168,7 +168,7 @@
      "PHX",
      "Phoenix Suns",
      10,
-     13
+     14
     ],
     [
      "NOP",
@@ -180,7 +180,7 @@
      "UTA",
      "Utah Jazz",
      7,
-     18
+     19
     ],
     [
      "LAC",
@@ -232,14 +232,14 @@
   "2026-12-11T03:00Z SAC MIN 109-106",
   "2026-12-11T03:30Z LAC HOU 113-127",
   "2026-12-12T01:00Z BOS SAS 94-84 ; NBA Cup, final i Indianapolis. Boston vann cupen, räknas inte i tabellen",
-  "2026-12-12T22:00Z MEM MIL",
-  "2026-12-13T00:00Z WAS CHA",
-  "2026-12-13T00:30Z PHI ORL",
-  "2026-12-13T01:00Z CLE GSW",
-  "2026-12-13T01:30Z MIA NYK",
-  "2026-12-13T02:00Z PHX MIN",
-  "2026-12-13T02:30Z UTA DEN",
-  "2026-12-13T03:00Z POR ATL",
+  "2026-12-12T22:00Z MEM MIL 136-103",
+  "2026-12-13T00:00Z WAS CHA 90-96",
+  "2026-12-13T00:30Z PHI ORL 100-118",
+  "2026-12-13T01:00Z CLE GSW 106-116",
+  "2026-12-13T01:30Z MIA NYK 104-98",
+  "2026-12-13T02:00Z PHX MIN 119-131",
+  "2026-12-13T02:30Z UTA DEN 123-137",
+  "2026-12-13T03:00Z POR ATL 114-121",
   "2026-12-13T20:00Z BKN BOS",
   "2026-12-13T20:30Z OKC TOR",
   "2026-12-13T22:00Z IND DET",
