@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T19:15+01:00",
- "source": "tabellen.se, SVT Text",
+ "updated": "2026-12-14T08:05+01:00",
+ "source": "tabellen.se, SVT Text, handbollsligan.se",
  "cols": [
   "V",
   "O",
@@ -13,7 +13,7 @@
     [
      "SAV",
      "Sävehof",
-     10,
+     11,
      1,
      2
     ],
@@ -21,8 +21,15 @@
      "KRI",
      "Kristianstad",
      10,
-     1,
+     2,
      3
+    ],
+    [
+     "HAM",
+     "Hammarby",
+     9,
+     2,
+     4
     ],
     [
      "OVH",
@@ -30,13 +37,6 @@
      7,
      5,
      3
-    ],
-    [
-     "HAM",
-     "Hammarby",
-     8,
-     2,
-     4
     ],
     [
      "YIF",
@@ -50,14 +50,7 @@
      "Amo",
      8,
      1,
-     5
-    ],
-    [
-     "MAL",
-     "HK Malmö",
-     7,
-     3,
-     4
+     6
     ],
     [
      "SKO",
@@ -70,8 +63,15 @@
      "AHK",
      "Alingsås",
      8,
-     0,
+     1,
      6
+    ],
+    [
+     "MAL",
+     "HK Malmö",
+     7,
+     3,
+     5
     ],
     [
      "KAR",
@@ -126,9 +126,9 @@
   "2026-12-11T18:00Z HAL KAR 22-29",
   "2026-12-11T18:00Z SKO OVH 29-29",
   "2026-12-12T15:00Z LUG ONN 39-36",
-  "2026-12-13T15:15Z AMO SAV",
-  "2026-12-13T15:15Z MAL HAM",
-  "2026-12-13T16:00Z AHK KRI",
+  "2026-12-13T15:15Z AMO SAV 26-30",
+  "2026-12-13T15:15Z MAL HAM 32-40",
+  "2026-12-13T16:00Z AHK KRI 25-25",
   "2026-12-16T18:00Z ONN AHK",
   "2026-12-16T18:00Z AMO LUG",
   "2026-12-16T18:00Z HAL YIF"
