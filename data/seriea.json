@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:45+01:00",
+ "updated": "2026-12-14T20:40+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
@@ -172,7 +172,7 @@
   "2026-12-13T14:00Z INT TOR 3-3",
   "2026-12-13T17:00Z PAR FIO 1-0",
   "2026-12-13T19:45Z NAP ACM 1-1",
-  "2026-12-14T17:30Z ATA GEN",
+  "2026-12-14T17:30Z ATA GEN 3-0",
   "2026-12-14T19:45Z JUV MON",
   "2026-12-18T17:30Z FRO LAZ",
   "2026-12-18T19:45Z LEC INT",
