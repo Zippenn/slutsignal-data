@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T00:30+01:00",
- "source": "sportbibeln.se, langd.se, skidskytte.se, Wikipedia",
- "note": "Ställningen är efter sprintarna i Le Grand-Bornand den 11 december och räknar inte lördagens jaktstarter. Helgen avslutas med masstarter på söndag den 13 december.",
+ "updated": "2026-12-15T00:01+01:00",
+ "source": "sportbibeln.se, langd.se, skidskytte.se, Wikipedia, tvmatchen.nu",
+ "note": "Ställningen är efter sprintarna i Le Grand-Bornand den 11 december och räknar inte helgens jaktstarter och masstarter. Världscupen tar juluppehåll och fortsätter i Pokljuka den 2 januari.",
  "tables": [
   {
    "name": "Världscupen damer",
@@ -129,13 +129,6 @@
    "name": "Kommande tävlingar",
    "rows": [
     [
-     "2026-12-13",
-     "2026-12-13",
-     "Masstart damer och herrar",
-     "Le Grand-Bornand",
-     ""
-    ],
-    [
      "2027-01-02",
      "2027-01-03",
      "Världscup",
@@ -196,6 +189,20 @@
   {
    "name": "Senaste vinnare",
    "rows": [
+    [
+     "2026-12-13",
+     "2026-12-13",
+     "Masstart, damer",
+     "Le Grand-Bornand",
+     "Lou Jeanmonnot"
+    ],
+    [
+     "2026-12-13",
+     "2026-12-13",
+     "Masstart, herrar",
+     "Le Grand-Bornand",
+     "Martin Uldal"
+    ],
     [
      "2026-12-12",
      "2026-12-12",
