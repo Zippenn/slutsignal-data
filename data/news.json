@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-13T23:42+01:00",
+ "updated": "2026-12-14T07:55+01:00",
  "articles": [
+  {
+   "id": "bulls-rockets-skrallen",
+   "date": "2026-12-14T07:55+01:00",
+   "league": "nba",
+   "title": "Bulls skrällde mot Houston – trepoängarna avgjorde",
+   "lead": "Chicago Bulls slog Houston Rockets med 115–107 trots att Rockets var storfavoriter. Bulls satte 15 trepoängare mot Houstons fem, och sex spelare gjorde tio poäng eller mer.",
+   "fig": [
+    "15–5",
+    "trepoängare, Chicago mot Houston"
+   ],
+   "teams": [
+    "nba:CHI",
+    "nba:HOU"
+   ],
+   "video": "https://youtu.be/MIrxpgtt1iQ",
+   "body": [
+    "Houston kom till Chicago som ett av ligans bästa lag, och spelbolagen gav Bulls ungefär 25 procents chans. Men hemmalaget ledde med två poäng i halvtid och med en poäng inför sista perioden.",
+    "Där avgjordes det. Bulls vann fjärde perioden med 25–18 och höll Rockets borta från en sista chans.",
+    "Skillnaden låg i skyttet bakom linjen. Chicago satte 15 av 40 trepoängsförsök, medan Houston bara träffade 5 av 29. Bulls vann också returerna med 40–35, trots att laget tappade bollen 20 gånger.",
+    "Ingen Bulls-spelare stack ut, men laget hade bredd. Jordan Hawkins gjorde 19 poäng, Matas Buzelis och Isaac Okoro 18 var, Nic Claxton 15, Buddy Hield 14 och Tre Jones 11. Josh Giddey delade ut 11 assist och Jalen Smith tog 10 returer.",
+    "För Houston var Amen Thompson bäst med 31 poäng och 7 returer. Kevin Durant gjorde 26 poäng och Alperen Şengün var nära en triple-double med 18 poäng, 8 returer och 11 assist."
+   ],
+   "sources": [
+    [
+     "Matchstatistik (Flashscore)",
+     ""
+    ],
+    [
+     "Höjdpunkter på YouTube",
+     "https://youtu.be/MIrxpgtt1iQ"
+    ]
+   ]
+  },
   {
    "id": "next-gen-finals-2026-final",
    "date": "2026-12-13T23:42+01:00",
