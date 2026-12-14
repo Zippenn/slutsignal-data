@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T23:45+01:00",
- "source": "Sportradar, fixturedownload.com, skysports.com",
+ "updated": "2026-12-15T00:35+01:00",
+ "source": "Sportradar, fixturedownload.com, skysports.com, espn.com",
  "cols": [
   "V",
   "O",
@@ -105,7 +105,7 @@
      "ESP",
      "Espanyol",
      4,
-     5,
+     6,
      6
     ],
     [
@@ -119,7 +119,7 @@
      "RCC",
      "Celta Vigo",
      2,
-     7,
+     8,
      6
     ],
     [
@@ -173,7 +173,7 @@
   "2026-12-13T15:15Z DEP ATH 1-1",
   "2026-12-13T17:30Z RSO GET 2-0",
   "2026-12-13T20:00Z RMA OSA 5-0",
-  "2026-12-14T20:00Z ESP RCC",
+  "2026-12-14T20:00Z ESP RCC 1-1 ; Ilaix Moriba kvitterade sent för Celta",
   "2026-12-19T13:00Z SEV RAC",
   "2026-12-19T15:15Z VCF ESP",
   "2026-12-19T17:30Z OSA VIL",
