@@ -1,55 +1,55 @@
 {
- "updated": "2026-12-13T21:05+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, handbollsligan.se, etusuora.com",
+ "updated": "2026-12-14T21:10+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
    [
-    "Martin Ødegaard",
-    "Arsenal",
-    "Två mål när Arsenal vann med 4–1 mot Bournemouth i Premier League i dag"
-   ],
-   [
     "Raphinha",
     "Barcelona",
-    "Mål mot Manchester City i Champions League, 21 mål på 15 matcher leder La Ligas skytteliga"
+    "Mål i 6–0 mot Málaga i lördags, 22 mål på 16 matcher leder La Liga"
+   ],
+   [
+    "Martin Ødegaard",
+    "Arsenal",
+    "Två mål när Arsenal vann med 4–1 mot Bournemouth i söndags"
+   ],
+   [
+    "Peter Ratkov",
+    "Levante",
+    "Hattrick i 3–3 mot Alavés i La Liga i lördags"
+   ],
+   [
+    "Erling Haaland",
+    "Manchester City",
+    "13 mål på 15 matcher, leder Premier Leagues skytteliga"
    ],
    [
     "Kylian Mbappé",
     "Real Madrid",
     "Två mål när Real vann med 4–2 borta mot Arsenal i Champions League i onsdags"
-   ],
-   [
-    "Erling Haaland",
-    "Manchester City",
-    "12 mål i Premier League och 6 i Champions League"
-   ],
-   [
-    "Patrik Schick",
-    "Leverkusen",
-    "13 mål på 12 matcher, leder Bundesligas skytteliga"
    ]
   ],
   "Ishockey": [
    [
     "Brandon Montour",
     "Seattle Kraken",
-    "5 mål och 3 assist på 4 matcher, veckans första stjärna i NHL"
+    "5 mål och 3 assist på 4 matcher, NHL:s första stjärna förra veckan"
+   ],
+   [
+    "Cutter Gauthier",
+    "Anaheim Ducks",
+    "28 mål på 34 matcher, ett från ledningen i NHL:s skytteliga"
    ],
    [
     "Nico Hischier",
     "New Jersey Devils",
-    "Hattrick när New Jersey vann med 7–1 mot Detroit i veckan"
+    "Hattrick när New Jersey vann med 7–1 mot Detroit förra veckan"
    ],
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "Två mål i Buffalo i veckan, 74 poäng på 35 matcher leder NHL:s poängliga"
-   ],
-   [
-    "Cole Hutson",
-    "Washington Capitals",
-    "Två mål när Washington vann med 6–3 i Seattle natten till fredag"
+    "74 poäng på 35 matcher, leder NHL:s poängliga"
    ],
    [
     "Oscar Lindberg",
@@ -108,34 +108,34 @@
    [
     "Joe Burrow",
     "Cincinnati Bengals",
-    "3 542 passningsyards och 30 touchdowns, flest i NFL"
+    "3 759 passningsyards och 30 touchdowns, flest i NFL"
    ]
   ],
   "Handboll": [
    [
     "Mathias Mark Pedersen",
     "Amo",
-    "119 mål på 14 matcher, leder Handbollsligans skytteliga"
+    "128 mål på 15 matcher, leder Handbollsligans skytteliga"
    ],
    [
     "Måns Fredriksson",
     "Önnered",
-    "113 mål på 14 matcher"
+    "122 mål på 15 matcher"
    ],
    [
     "Colin Tønnesen",
     "HK Malmö",
-    "111 mål på 14 matcher"
+    "119 mål på 15 matcher"
    ],
    [
     "Sebastian Durlanu",
     "Sävehof",
-    "102 mål på 12 matcher"
+    "110 mål på 13 matcher"
    ],
    [
     "Thilo Knutzen",
     "HK Malmö",
-    "85 mål på 14 matcher"
+    "89 mål på 15 matcher"
    ]
   ],
   "Innebandy": [
@@ -169,27 +169,27 @@
    [
     "Linn Svahn",
     "Sverige",
-    "Vann sprinten i Davos i går och tvåa i masstarten i dag, leder världscupen"
+    "Vann sprinten i Davos i lördags och tvåa i masstarten i söndags, leder världscupen"
    ],
    [
     "Viktoria Carl",
     "Tyskland",
-    "Vann 5 km masstart i fri stil i Davos i dag"
+    "Vann 5 km masstart i fri stil i Davos i söndags"
    ],
    [
     "Antoine Cyr",
     "Kanada",
-    "Vann 5 km masstart i fri stil i Davos i dag"
+    "Vann 5 km masstart i fri stil i Davos i söndags"
    ],
    [
     "Lars Heggen",
     "Norge",
-    "Vann sprinten i Davos i går, tvåa i herrarnas världscup"
+    "Vann sprinten i Davos i lördags, tvåa i herrarnas världscup"
    ],
    [
     "Johannes Høsflot Klæbo",
     "Norge",
-    "Tvåa i sprinten i Davos i går, leder herrarnas världscup"
+    "Tvåa i sprinten i Davos i lördags, leder herrarnas världscup"
    ]
   ]
  }

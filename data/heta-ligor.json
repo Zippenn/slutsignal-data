@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-13T21:05+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NBA.com och NFL-lagens sidor",
+ "updated": "2026-12-14T21:10+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
    [
     "Martin Ødegaard",
     "Arsenal",
-    "Två mål när Arsenal vann med 4–1 mot Bournemouth i dag"
+    "Två mål när Arsenal vann med 4–1 mot Bournemouth i söndags"
    ],
    [
     "Erling Haaland",
     "Manchester City",
-    "12 mål på 14 matcher, flest mål i ligan"
+    "13 mål på 15 matcher, flest mål i ligan"
+   ],
+   [
+    "Alexander Isak",
+    "Liverpool",
+    "7 mål på 14 matcher"
    ],
    [
     "Dominic Calvert-Lewin",
     "Leeds United",
-    "7 mål på 14 matcher"
-   ],
-   [
-    "Thierno Barry",
-    "Everton",
-    "7 mål på 14 matcher"
+    "7 mål på 15 matcher"
    ],
    [
     "Declan Rice",
@@ -34,27 +34,27 @@
    [
     "Raphinha",
     "Barcelona",
-    "21 mål på 15 matcher, flest mål i ligan"
+    "Mål i 6–0 mot Málaga i lördags, 22 mål på 16 matcher, flest i ligan"
+   ],
+   [
+    "Fermín López",
+    "Barcelona",
+    "Två mål mot Málaga i lördags, 10 mål och 6 assist på 14 matcher"
+   ],
+   [
+    "Peter Ratkov",
+    "Levante",
+    "Hattrick i 3–3 mot Alavés i lördags"
+   ],
+   [
+    "Lamine Yamal",
+    "Barcelona",
+    "11 assist och 12 mål på 15 matcher, flest assist i ligan"
    ],
    [
     "Kylian Mbappé",
     "Real Madrid",
     "14 mål på 16 matcher"
-   ],
-   [
-    "Lamine Yamal",
-    "Barcelona",
-    "12 mål på 15 matcher"
-   ],
-   [
-    "Yassir Zabiri",
-    "Racing Santander",
-    "12 mål på 15 matcher"
-   ],
-   [
-    "Ante Budimir",
-    "Osasuna",
-    "10 mål på 15 matcher"
    ]
   ],
   "bundesliga": [
@@ -64,14 +64,14 @@
     "13 mål på 12 matcher, flest mål i ligan"
    ],
    [
+    "Felix Nmecha",
+    "Borussia Dortmund",
+    "Mål när Dortmund vann med 4–2 mot Augsburg i lördags, 7 mål i ligan"
+   ],
+   [
     "Niclas Füllkrug",
     "Werder Bremen",
     "11 mål på 12 matcher"
-   ],
-   [
-    "Phillip Tietz",
-    "Mainz",
-    "8 mål på 12 matcher"
    ],
    [
     "Harry Kane",
@@ -81,7 +81,7 @@
    [
     "Younes Ebnoutalib",
     "Eintracht Frankfurt",
-    "7 mål på 12 matcher"
+    "8 mål på 13 matcher"
    ]
   ],
   "seriea": [
@@ -103,7 +103,7 @@
    [
     "Mattia Zaccagni",
     "Lazio",
-    "7 assist på 12 matcher, flest assist i ligan"
+    "7 assist på 12 matcher, delar ledningen i assistligan"
    ],
    [
     "Marcus Thuram",
@@ -118,24 +118,24 @@
     "11 mål på 10 matcher, flest mål i ligan"
    ],
    [
+    "Florian Thauvin",
+    "Lens",
+    "9 assist på 14 matcher, flest assist i ligan"
+   ],
+   [
     "Amine Gouiri",
     "Marseille",
-    "9 mål på 13 matcher"
+    "9 mål och 4 assist på 13 matcher"
    ],
    [
     "Lassine Sinayoko",
     "Paris FC",
-    "9 mål på 12 matcher"
-   ],
-   [
-    "Florian Thauvin",
-    "Lens",
-    "8 assist på 13 matcher, flest assist i ligan"
+    "9 mål och 5 assist på 13 matcher"
    ],
    [
     "Elye Wahi",
     "Nice",
-    "9 mål på 12 matcher"
+    "9 mål på 13 matcher"
    ]
   ],
   "eredivisie": [
@@ -331,17 +331,17 @@
    [
     "Brandon Montour",
     "Seattle Kraken",
-    "5 mål och 3 assist på 4 matcher, veckans första stjärna i NHL"
+    "5 mål och 3 assist på 4 matcher, NHL:s första stjärna förra veckan"
    ],
    [
-    "Jack Hughes",
-    "New Jersey Devils",
-    "Veckans andra stjärna i NHL"
+    "Cutter Gauthier",
+    "Anaheim Ducks",
+    "28 mål på 34 matcher, ett från ledningen i skytteligan"
    ],
    [
     "Cole Hutson",
     "Washington Capitals",
-    "2 mål och 5 assist på 3 matcher, bästa rookie med 26 poäng"
+    "2 mål och 5 assist på 3 matcher, NHL:s tredje stjärna förra veckan"
    ],
    [
     "Connor McDavid",
@@ -351,7 +351,7 @@
    [
     "Leon Draisaitl",
     "Edmonton Oilers",
-    "59 poäng (29+30) på 35 matcher"
+    "59 poäng (29+30) på 35 matcher, flest mål i ligan"
    ]
   ],
   "nba": [
@@ -385,7 +385,12 @@
    [
     "Jordan Ivy-Curry",
     "Borås",
-    "22,2 poäng, 4,1 returer och 6,0 assist per match, flest poäng per match"
+    "22,1 poäng, 4,1 returer och 6,1 assist per match, flest poäng per match"
+   ],
+   [
+    "Charles Barton",
+    "Högsbo",
+    "21,6 poäng, 2,1 returer och 7,4 assist per match"
    ],
    [
     "Stan Okoye",
@@ -396,11 +401,6 @@
     "Jalen Leach",
     "BC Luleå",
     "20,2 poäng, 3,4 returer och 3,4 assist per match"
-   ],
-   [
-    "Charles Barton",
-    "Högsbo",
-    "19,8 poäng, 2,1 returer och 6,9 assist per match"
    ],
    [
     "Gustav Hansson",
@@ -466,27 +466,27 @@
    [
     "Mathias Mark Pedersen",
     "Amo",
-    "119 mål på 14 matcher, flest mål i ligan"
+    "128 mål på 15 matcher, flest mål i ligan"
    ],
    [
     "Måns Fredriksson",
     "Önnered",
-    "113 mål på 14 matcher"
+    "122 mål på 15 matcher"
    ],
    [
     "Colin Tønnesen",
     "HK Malmö",
-    "111 mål på 14 matcher"
+    "119 mål på 15 matcher"
    ],
    [
     "Sebastian Durlanu",
     "Sävehof",
-    "102 mål på 12 matcher"
+    "110 mål på 13 matcher"
    ],
    [
     "Thilo Knutzen",
     "HK Malmö",
-    "85 mål på 14 matcher"
+    "89 mål på 15 matcher"
    ]
   ],
   "ssl": [
@@ -530,7 +530,7 @@
    [
     "Joe Burrow",
     "Cincinnati Bengals",
-    "3 542 passningsyards och 30 touchdowns, flest passningsyards"
+    "3 759 passningsyards och 30 touchdowns på 13 matcher, flest i ligan"
    ],
    [
     "Jahmyr Gibbs",
