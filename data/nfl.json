@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:45+01:00",
+ "updated": "2026-12-14T01:10+01:00",
  "source": "Sportradar, cbssports.com, espn.com",
  "cols": [
   "V",
@@ -28,14 +28,14 @@
      "NYJ",
      "New York Jets",
      4,
-     8,
+     9,
      0
     ],
     [
      "MIA",
      "Miami Dolphins",
      1,
-     11,
+     12,
      0
     ]
    ]
@@ -44,15 +44,15 @@
    "name": "AFC North",
    "rows": [
     [
-     "PIT",
-     "Pittsburgh Steelers",
-     8,
+     "CIN",
+     "Cincinnati Bengals",
+     9,
      4,
      0
     ],
     [
-     "CIN",
-     "Cincinnati Bengals",
+     "PIT",
+     "Pittsburgh Steelers",
      8,
      4,
      0
@@ -68,7 +68,7 @@
      "BAL",
      "Baltimore Ravens",
      4,
-     8,
+     9,
      0
     ]
    ]
@@ -87,7 +87,7 @@
      "HOU",
      "Houston Texans",
      5,
-     7,
+     8,
      0
     ],
     [
@@ -112,7 +112,7 @@
     [
      "DEN",
      "Denver Broncos",
-     9,
+     10,
      3,
      0
     ],
@@ -120,7 +120,7 @@
      "KC",
      "Kansas City Chiefs",
      9,
-     3,
+     4,
      0
     ],
     [
@@ -152,7 +152,7 @@
     [
      "WAS",
      "Washington Commanders",
-     5,
+     6,
      6,
      1
     ],
@@ -178,7 +178,7 @@
     [
      "CHI",
      "Chicago Bears",
-     10,
+     11,
      2,
      0
     ],
@@ -211,14 +211,14 @@
     [
      "CAR",
      "Carolina Panthers",
-     6,
+     7,
      6,
      0
     ],
     [
      "TB",
      "Tampa Bay Buccaneers",
-     4,
+     5,
      8,
      0
     ],
@@ -226,7 +226,7 @@
      "NO",
      "New Orleans Saints",
      3,
-     9,
+     10,
      0
     ],
     [
@@ -290,14 +290,14 @@
   "2026-12-07T01:20Z PIT HOU 13-10",
   "2026-12-08T01:15Z SEA DAL 36-10",
   "2026-12-11T01:15Z NE MIN 9-10",
-  "2026-12-13T18:00Z BAL TB",
-  "2026-12-13T18:00Z CIN KC",
-  "2026-12-13T18:00Z WAS HOU",
+  "2026-12-13T18:00Z BAL TB 32-33",
+  "2026-12-13T18:00Z CIN KC 30-20",
+  "2026-12-13T18:00Z WAS HOU 22-19 OT",
   "2026-12-13T18:00Z CLE ATL 27-13",
-  "2026-12-13T18:00Z NYJ DEN",
-  "2026-12-13T18:00Z MIA CHI",
+  "2026-12-13T18:00Z NYJ DEN 22-24",
+  "2026-12-13T18:00Z MIA CHI 23-29",
   "2026-12-13T18:00Z PHI IND 0-27",
-  "2026-12-13T18:00Z CAR NO",
+  "2026-12-13T18:00Z CAR NO 52-35",
   "2026-12-13T18:00Z DET TEN 31-24",
   "2026-12-13T21:05Z LV LAC",
   "2026-12-13T21:25Z SEA NYG",

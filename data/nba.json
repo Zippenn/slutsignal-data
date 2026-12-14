@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:30+01:00",
+ "updated": "2026-12-14T01:10+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com",
  "cols": [
   "V",
@@ -18,7 +18,7 @@
     [
      "BOS",
      "Boston Celtics",
-     16,
+     17,
      8
     ],
     [
@@ -55,7 +55,7 @@
      "TOR",
      "Toronto Raptors",
      10,
-     13
+     14
     ],
     [
      "CLE",
@@ -85,7 +85,7 @@
      "BKN",
      "Brooklyn Nets",
      8,
-     15
+     16
     ],
     [
      "CHA",
@@ -161,7 +161,7 @@
     [
      "OKC",
      "Oklahoma City Thunder",
-     12,
+     13,
      12
     ],
     [
@@ -240,8 +240,8 @@
   "2026-12-13T02:00Z PHX MIN 119-131",
   "2026-12-13T02:30Z UTA DEN 123-137",
   "2026-12-13T03:00Z POR ATL 114-121",
-  "2026-12-13T20:00Z BKN BOS",
-  "2026-12-13T20:30Z OKC TOR",
+  "2026-12-13T20:00Z BKN BOS 105-115",
+  "2026-12-13T20:30Z OKC TOR 116-110",
   "2026-12-13T22:00Z IND DET",
   "2026-12-13T23:00Z CHI HOU",
   "2026-12-14T00:00Z SAS LAC",
