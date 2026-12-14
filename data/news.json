@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-14T08:05+01:00",
+ "updated": "2026-12-14T08:15+01:00",
  "articles": [
+  {
+   "id": "pelicans-kings-41-poang",
+   "date": "2026-12-14T08:15+01:00",
+   "league": "nba",
+   "title": "Pelicans avgjorde med 41 poäng i andra kvarten – Acuff gjorde 36 i förlust",
+   "lead": "New Orleans vann med 122–110 i Sacramento efter en andra kvart som slutade 41–27. Kings Acuff Jr. var matchens poängkung med 36 poäng.",
+   "fig": [
+    "41",
+    "Pelicans poäng i andra kvarten"
+   ],
+   "teams": [
+    "nba:NOP",
+    "nba:SAC"
+   ],
+   "body": [
+    "Första kvarten slutade 27–27, men sedan lossnade det för Pelicans. I andra kvarten satte laget 15 av 24 skott och 10 av 14 straffkast, och gick till halvtid med 68–54.",
+    "Sacramento kom aldrig riktigt ikapp. Tredje kvarten slutade 24–24, och även om Kings vann den sista med 32–30 räckte det inte.",
+    "Acuff Jr. gjorde 36 poäng, 5 returer och 5 assist för Kings. Zach LaVine hade 20 poäng och 8 returer och Maxime Raynaud 16.",
+    "Hos Pelicans gjorde M. Porter 28 poäng och Zion Williamson 23. Derik Queen och Yves Missi tog 10 returer var, och laget vann returkampen med 49–44. Kings drog på sig 29 fouls, vilket gav Pelicans 34 straffkast."
+   ],
+   "sources": [
+    [
+     "Matchstatistik (Flashscore)",
+     ""
+    ]
+   ]
+  },
   {
    "id": "spurs-clippers-wembanyama-46",
    "date": "2026-12-14T08:05+01:00",
