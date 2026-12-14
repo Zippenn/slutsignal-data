@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T10:30+01:00",
- "source": "sportbibeln.se, langd.se",
- "note": "Ställningen efter Trondheim den 6 december. Nästa tävlingar i Davos 11–13 december, säsongen avslutas i Ulricehamn 21 mars.",
+ "updated": "2026-12-14T06:55+01:00",
+ "source": "hurbra.se, etusuora.com",
+ "note": "Ställningen gäller efter sprinten i Davos 12 december; källan har ännu inte räknat in masstarterna 13 december. Nästa tävling är Tour de Ski 1–10 januari, säsongen avslutas i Ulricehamn 21 mars.",
  "tables": [
   {
    "name": "Världscupen damer",
@@ -14,7 +14,7 @@
     [
      "Linn Svahn",
      "Sverige",
-     634
+     744
     ],
     [
      "Frida Karlsson",
@@ -24,12 +24,27 @@
     [
      "Moa Ilar",
      "Sverige",
-     452
+     467
+    ],
+    [
+     "Gina del Rio",
+     "Andorra",
+     414
     ],
     [
      "Ebba Andersson",
      "Sverige",
      384
+    ],
+    [
+     "Maja Dahlqvist",
+     "Sverige",
+     347
+    ],
+    [
+     "Tiril Udnes Weng",
+     "Norge",
+     342
     ],
     [
      "Heidi Weng",
@@ -42,24 +57,9 @@
      316
     ],
     [
-     "Gina del Rio",
-     "Andorra",
-     311
-    ],
-    [
-     "Tiril Udnes Weng",
-     "Norge",
-     296
-    ],
-    [
-     "Maja Dahlqvist",
-     "Sverige",
-     272
-    ],
-    [
-     "Eva Ingebrigtsen",
-     "Norge",
-     253
+     "Iris de Martin Pinter",
+     "Italien",
+     289
     ]
    ]
   },
@@ -74,12 +74,12 @@
     [
      "Johannes Høsflot Klæbo",
      "Norge",
-     631
+     729
     ],
     [
      "Lars Heggen",
      "Norge",
-     419
+     534
     ],
     [
      "Martin Løwstrøm Nyenget",
@@ -87,19 +87,24 @@
      410
     ],
     [
-     "Emil Iversen",
-     "Norge",
-     355
+     "Davide Graz",
+     "Italien",
+     396
+    ],
+    [
+     "Gus Schumacher",
+     "USA",
+     382
     ],
     [
      "Harald Østberg Amundsen",
      "Norge",
-     313
+     365
     ],
     [
-     "Davide Graz",
-     "Italien",
-     311
+     "Emil Iversen",
+     "Norge",
+     355
     ],
     [
      "Andreas Fjorden Ree",
@@ -107,19 +112,14 @@
      305
     ],
     [
-     "Gus Schumacher",
-     "USA",
-     292
+     "Martino Carollo",
+     "Italien",
+     284
     ],
     [
      "Mattis Stenshagen",
      "Norge",
      283
-    ],
-    [
-     "Théo Schely",
-     "Frankrike",
-     251
     ]
    ]
   },
@@ -134,27 +134,27 @@
     [
      "Linn Svahn",
      "Sverige",
-     230
-    ],
-    [
-     "Maja Dahlqvist",
-     "Sverige",
-     190
-    ],
-    [
-     "Johanna Hagström",
-     "Sverige",
-     176
+     340
     ],
     [
      "Gina del Rio",
      "Andorra",
-     173
+     276
     ],
     [
-     "Kristine Stavås Skistad",
+     "Maja Dahlqvist",
+     "Sverige",
+     265
+    ],
+    [
+     "Johanna Hagström",
+     "Sverige",
+     234
+    ],
+    [
+     "Helene Ekrheim Haugen",
      "Norge",
-     167
+     215
     ]
    ]
   },
@@ -167,29 +167,29 @@
    ],
    "rows": [
     [
-     "Johannes Høsflot Klæbo",
-     "Norge",
-     203
-    ],
-    [
      "Lars Heggen",
      "Norge",
-     191
+     306
     ],
     [
-     "Jules Chappaz",
-     "Frankrike",
-     151
-    ],
-    [
-     "Harald Østberg Amundsen",
+     "Johannes Høsflot Klæbo",
      "Norge",
-     144
+     301
     ],
     [
      "Valerio Grond",
      "Schweiz",
-     143
+     223
+    ],
+    [
+     "Lucas Chanavat",
+     "Frankrike",
+     204
+    ],
+    [
+     "Harald Østberg Amundsen",
+     "Norge",
+     196
     ]
    ]
   },
@@ -269,13 +269,6 @@
    "name": "Kommande tävlingar",
    "rows": [
     [
-     "2026-12-11",
-     "2026-12-13",
-     "Teamsprint, sprint och 5 km masstart (fri)",
-     "Davos",
-     ""
-    ],
-    [
      "2027-01-01",
      "2027-01-10",
      "Tour de Ski",
@@ -329,6 +322,48 @@
   {
    "name": "Senaste vinnare",
    "rows": [
+    [
+     "2026-12-13",
+     "2026-12-13",
+     "5 km masstart fri stil, damer",
+     "Davos",
+     "Victoria Carl"
+    ],
+    [
+     "2026-12-13",
+     "2026-12-13",
+     "5 km masstart fri stil, herrar",
+     "Davos",
+     "Antoine Cyr"
+    ],
+    [
+     "2026-12-12",
+     "2026-12-12",
+     "Sprint fri stil, damer",
+     "Davos",
+     "Linn Svahn"
+    ],
+    [
+     "2026-12-12",
+     "2026-12-12",
+     "Sprint fri stil, herrar",
+     "Davos",
+     "Lars Heggen"
+    ],
+    [
+     "2026-12-11",
+     "2026-12-11",
+     "Teamsprint fri stil, damer",
+     "Davos",
+     "Sverige (Maja Dahlqvist, Linn Svahn)"
+    ],
+    [
+     "2026-12-11",
+     "2026-12-11",
+     "Teamsprint fri stil, herrar",
+     "Davos",
+     "Norge (Lars Heggen, Johannes Høsflot Klæbo)"
+    ],
     [
      "2026-12-06",
      "2026-12-06",
@@ -398,20 +433,6 @@
      "Sprint klassiskt, herrar",
      "Ruka",
      "Oskar Opstad Vike"
-    ],
-    [
-     "2026-11-27",
-     "2026-11-27",
-     "10 km klassiskt, damer",
-     "Ruka",
-     "Ebba Andersson"
-    ],
-    [
-     "2026-11-27",
-     "2026-11-27",
-     "10 km klassiskt, herrar",
-     "Ruka",
-     "Martin Løwstrøm Nyenget"
     ]
    ]
   }
