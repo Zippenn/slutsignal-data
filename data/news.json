@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-14T07:55+01:00",
+ "updated": "2026-12-14T08:05+01:00",
  "articles": [
+  {
+   "id": "spurs-clippers-wembanyama-46",
+   "date": "2026-12-14T08:05+01:00",
+   "league": "nba",
+   "title": "Wembanyama gjorde 46 när Spurs vände 21 poängs underläge",
+   "lead": "San Antonio låg under med 15–36 efter första perioden men vann ändå med 111–106 efter förlängning mot Clippers. Victor Wembanyama gjorde 46 poäng, 15 returer och 8 assist.",
+   "fig": [
+    "46",
+    "poäng av Victor Wembanyama"
+   ],
+   "teams": [
+    "nba:SAS",
+    "nba:LAC"
+   ],
+   "video": "https://youtu.be/u-mTwezJZws",
+   "body": [
+    "Clippers startade i ett tempo som Spurs inte hängde med i. Gästerna satte 13 av 19 skott i första perioden, varav sex trepoängare, och ledde med 36–15. Spurs träffade bara 5 av 22.",
+    "Vändningen kom efter paus. I tredje perioden vann San Antonio med 26–15, och Clippers träffade bara 6 av 26 skott och inga trepoängare alls. I fjärde perioden missade Clippers sex av sju straffkast, och matchen gick till förlängning vid 97–97.",
+    "Där var Spurs klart bäst. Laget satte sex av åtta skott, och förlängningen slutade 14–9.",
+    "Victor Wembanyama var överallt med 46 poäng, 15 returer och 8 assist. Stephon Castle bidrog med 17 poäng, 6 returer och 6 assist, och Gillespie gjorde också 17. Devin Vassell hade 12.",
+    "För Clippers gjorde Darius Garland 28 poäng och 7 assist och Brandon Ingram 22. Laget har nu bara fem segrar på 24 matcher, medan Spurs har 21 vinster."
+   ],
+   "sources": [
+    [
+     "Matchstatistik (Flashscore)",
+     ""
+    ],
+    [
+     "Höjdpunkter på YouTube",
+     "https://youtu.be/u-mTwezJZws"
+    ]
+   ]
+  },
   {
    "id": "bulls-rockets-skrallen",
    "date": "2026-12-14T07:55+01:00",
