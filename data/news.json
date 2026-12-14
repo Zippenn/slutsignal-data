@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-14T08:15+01:00",
+ "updated": "2026-12-14T14:45+01:00",
  "articles": [
+  {
+   "id": "helgens-sport-14-dec",
+   "date": "2026-12-14T14:45+01:00",
+   "league": "nfl",
+   "title": "Bills vände 7–23 mot Packers – Allen avgjorde med 24 sekunder kvar",
+   "lead": "Buffalo vann Sunday Night Football med 40–37 i Green Bay. I Premier League krossade Aston Villa Coventry med 6–0, och Tre Kronor avslutade året med två raka segrar i Zürich.",
+   "fig": [
+    "40–37",
+    "Bills mot Packers"
+   ],
+   "teams": [
+    "nfl:BUF",
+    "nfl:GB",
+    "nhl:TB",
+    "nhl:STL",
+    "nba:NOP",
+    "nba:SAC",
+    "epl:AVL",
+    "epl:COV",
+    "epl:ARS",
+    "epl:CRY"
+   ],
+   "body": [
+    "Green Bay såg ut att ha matchen i sin hand. Efter Jordan Loves 38-yardspass till Matthew Golden ledde Packers med 23–7 i andra perioden. Buffalo vann andra halvlek med 27–14 och matchen med 40–37.",
+    "Josh Allen kastade 28 av 34 passningar för 256 yards och fyra touchdowns. Med 24 sekunder kvar bar han själv in segermålet från en yard. James Cook III bidrog med 96 rushing-yards och två touchdowns.",
+    "Love var felfri för Packers med 282 yards, tre TD-passningar och ingen interception. Golden fångade två av dem.",
+    "Övriga NFL-resultat på söndagen: Raiders–Chargers 18–41, Seahawks–Giants 38–10, 49ers–Rams 27–12, Panthers–Saints 52–35, Eagles–Colts 0–27, Ravens–Buccaneers 32–33, Bengals–Chiefs 30–20, Lions–Titans 31–24, Browns–Falcons 27–13, Commanders–Texans 22–19, Dolphins–Bears 23–29 och Jets–Broncos 22–24. Omgången avslutas med Jaguars–Steelers natten till tisdag kl. 02.15.",
+    "I NHL var Tampa Bay nattens mest målglada lag med 7–2 borta mot St. Louis. Anaheim vann med 4–3 i Toronto och Rangers slog Columbus med 2–1. Tidigare på söndagen vann Carolina med 4–1 mot Boston.",
+    "I NBA vann New Orleans med 122–110 i Sacramento, Chicago slog Houston med 115–107 och San Antonio vann med 111–106 efter förlängning mot Clippers. Indiana slog Detroit med 122–108, Oklahoma City besegrade Toronto med 116–110 och Boston vann med 115–105 i Brooklyn.",
+    "Aston Villa tog helgens största seger i Premier League med 6–0 borta mot Coventry. Arsenal slog Bournemouth med 4–1, medan Manchester United föll med 1–2 mot Crystal Palace. Brighton vann med 2–1 mot Everton och Sunderland–Nottingham Forest slutade 2–2.",
+    "På lördagen spelade Manchester City och Chelsea 3–3, Liverpool och Leeds 0–0, och Newcastle vann med 3–0 i Ipswich. Brentford vann med 2–0 mot Fulham. Omgången avslutas ikväll kl. 21.00 med Hull–Tottenham.",
+    "SHL hade uppehåll medan Tre Kronor spelade Swiss Hockey Games i Zürich. Premiären mot Schweiz förlorades med 2–5. Sedan höll Filip Larsson nollan när Finland besegrades med 3–0, och i söndagens avslutning slog Sverige Tjeckien med 4–1, med Jacob Peterson som tvåmålsskytt. Sverige slutade tvåa i turneringen."
+   ],
+   "sources": [
+    [
+     "Resultat och matchstatistik (Sportradar)",
+     ""
+    ],
+    [
+     "Tvmatchen.nu: Sverige slog Finland med 3-0",
+     "https://www.tvmatchen.nu/sport/ishockey/sverige-finland-resultat-swiss-hockey-games-2026/"
+    ],
+    [
+     "Tvmatchen.nu: Sverige slog Tjeckien med 4-1",
+     "https://www.tvmatchen.nu/sport/ishockey/sverige-tjeckien-resultat-swiss-hockey-games-2026/"
+    ],
+    [
+     "VMhockey.se: Tre Kronor besegrade Tjeckien",
+     "https://vmhockey.se/tre-kronor-besegrade-tjeckien-med-4-1-i-swiss-ice-hockey-games-2026/"
+    ],
+    [
+     "Flashscore: Schweiz–Sverige i Zürich",
+     "https://www.flashscore.com/news/hockey-swiss-ice-hockey-games-stunning-second-period-takes-switzerland-past-sweden-in-zurich-opener/nJZ139ld/"
+    ]
+   ]
+  },
   {
    "id": "pelicans-kings-41-poang",
    "date": "2026-12-14T08:15+01:00",
