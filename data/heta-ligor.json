@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T21:10+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner",
+ "updated": "2026-12-15T21:10+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner, fantacalcio/lifestyleblog.it, focalnews.org",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -86,24 +86,24 @@
   ],
   "seriea": [
    [
+    "Mattia Zaccagni",
+    "Lazio",
+    "Avgörande straff när Lazio vann derbyt mot Roma med 2–1 i söndags, 7 assist i ligan"
+   ],
+   [
+    "Tijjani Noslin",
+    "Lazio",
+    "Mål i derbyt mot Roma i söndags, 7 mål och 5 assist på 14 matcher"
+   ],
+   [
     "Donyell Malen",
     "Roma",
-    "13 mål på 13 matcher, flest mål i ligan"
+    "Mål i derbyt mot Lazio i söndags, 14 mål på 14 matcher, flest i ligan"
    ],
    [
     "Gustavo Varela",
     "Monza",
     "12 mål på 13 matcher"
-   ],
-   [
-    "Nikola Krstovic",
-    "Atalanta",
-    "9 mål på 14 matcher"
-   ],
-   [
-    "Mattia Zaccagni",
-    "Lazio",
-    "7 assist på 12 matcher, delar ledningen i assistligan"
    ],
    [
     "Marcus Thuram",
@@ -346,12 +346,12 @@
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "74 poäng (21+53) på 35 matcher, leder poängligan"
+    "75 poäng (22+53) på 36 matcher, leder poängligan"
    ],
    [
     "Leon Draisaitl",
     "Edmonton Oilers",
-    "59 poäng (29+30) på 35 matcher, flest mål i ligan"
+    "60 poäng (29+31) på 36 matcher, flest mål i ligan"
    ]
   ],
   "nba": [
@@ -373,12 +373,12 @@
    [
     "Shai Gilgeous-Alexander",
     "Oklahoma City Thunder",
-    "31,3 poäng, 4,3 returer och 5,3 assist per match"
+    "31,3 poäng, 4,2 returer och 5,2 assist per match"
    ],
    [
     "Victor Wembanyama",
     "San Antonio Spurs",
-    "31,6 poäng, 12,3 returer och 3,0 assist per match"
+    "32,2 poäng, 12,4 returer och 3,3 assist per match, tvåa i poängligan"
    ]
   ],
   "basketligan": [
@@ -412,7 +412,12 @@
    [
     "Jake Hall",
     "New Mexico",
-    "27,0 poäng, 3,8 returer och 2,3 assist per match, flest poäng per match"
+    "27,3 poäng, 3,8 returer och 2,3 assist per match, flest poäng per match"
+   ],
+   [
+    "Dior Johnson",
+    "UCF Knights",
+    "27,0 poäng, 4,1 returer och 2,9 assist per match"
    ],
    [
     "Paulius Murauskas",
@@ -420,14 +425,9 @@
     "26,4 poäng, 9,6 returer och 2,8 assist per match"
    ],
    [
-    "Dior Johnson",
-    "UCF Knights",
-    "26,0 poäng, 4,0 returer och 2,8 assist per match"
-   ],
-   [
     "Larry Johnson",
     "McNeese",
-    "24,6 poäng, 3,5 returer och 3,5 assist per match"
+    "25,1 poäng, 3,4 returer och 3,6 assist per match"
    ],
    [
     "Zyree Collins",
@@ -439,27 +439,27 @@
    [
     "Mia Pauldo",
     "Rutgers Scarlet Knights",
-    "22,2 poäng per match (289 på 13), flest poäng"
+    "310 poäng på 14 matcher (22,1 per match), flest poäng"
    ],
    [
     "Hannah Hidalgo",
     "Notre Dame Fighting Irish",
-    "26,8 poäng per match (268 på 10)"
-   ],
-   [
-    "Kaylene Smikle",
-    "Tennessee Lady Volunteers",
-    "21,8 poäng per match (262 på 12)"
-   ],
-   [
-    "Mikayla Blakes",
-    "Vanderbilt Commodores",
-    "20,7 poäng per match (248 på 12)"
+    "26,9 poäng per match (296 på 11)"
    ],
    [
     "Jaloni Cambridge",
     "Ohio State Buckeyes",
-    "22,5 poäng per match (247 på 11)"
+    "23,1 poäng per match (277 på 12)"
+   ],
+   [
+    "Kaylene Smikle",
+    "Tennessee Lady Volunteers",
+    "21,2 poäng per match (275 på 13)"
+   ],
+   [
+    "Sarah Strong",
+    "UConn Huskies",
+    "22,5 poäng per match (270 på 12)"
    ]
   ],
   "handbollsligan": [
@@ -518,6 +518,11 @@
   ],
   "nfl": [
    [
+    "Jaxon Smith-Njigba",
+    "Seattle Seahawks",
+    "7 mottagningar för 171 yards och 3 touchdowns mot Giants i söndags, flest mottagningsyards"
+   ],
+   [
     "Justin Jefferson",
     "Minnesota Vikings",
     "13 mottagningar för 219 yards och en touchdown, karriärrekord"
@@ -536,11 +541,6 @@
     "Jahmyr Gibbs",
     "Detroit Lions",
     "1 337 yards på marken och 17 touchdowns, flest yards på marken"
-   ],
-   [
-    "Jaxon Smith-Njigba",
-    "Seattle Seahawks",
-    "88 mottagningar för 1 377 yards och 11 touchdowns, flest mottagningsyards"
    ]
   ],
   "ncaaf": [

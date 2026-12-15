@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T21:10+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com",
+ "updated": "2026-12-15T21:10+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com, fantacalcio/lifestyleblog.it, focalnews.org",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -49,7 +49,7 @@
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "74 poäng på 35 matcher, leder NHL:s poängliga"
+    "75 poäng på 36 matcher, leder NHL:s poängliga"
    ],
    [
     "Oscar Lindberg",
@@ -76,7 +76,7 @@
    [
     "Victor Wembanyama",
     "San Antonio Spurs",
-    "31,6 poäng och 12,3 returer per match"
+    "32,2 poäng och 12,4 returer per match, tvåa i NBA:s poängliga"
    ],
    [
     "Shai Gilgeous-Alexander",
@@ -85,6 +85,11 @@
    ]
   ],
   "Amerikansk fotboll": [
+   [
+    "Jaxon Smith-Njigba",
+    "Seattle Seahawks",
+    "3 touchdowns och 171 yards mot Giants i söndags, 1 548 mottagningsyards leder NFL"
+   ],
    [
     "Justin Jefferson",
     "Minnesota Vikings",
@@ -99,11 +104,6 @@
     "Jaylon Johnson",
     "Chicago Bears",
     "Två interceptions och en sack, veckans defensiva spelare i NFC"
-   ],
-   [
-    "Ja'Marr Chase",
-    "Cincinnati Bengals",
-    "12 mottagningar för 172 yards"
    ],
    [
     "Joe Burrow",
