@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-14T14:45+01:00",
+ "updated": "2026-12-15T01:55+01:00",
  "articles": [
+  {
+   "id": "hull-tottenham-2-0",
+   "date": "2026-12-15T01:55+01:00",
+   "league": "epl",
+   "game": "epl:HUL-TOT:2026-12-14",
+   "title": "Hull fällde Tottenham – två tidiga mål räckte hela vägen",
+   "lead": "Nykomlingen Hull City slog Tottenham med 2–0 på MKM Stadium i måndagens avslutande Premier League-match. Segern lyfte Hull upp på sjätteplatsen.",
+   "fig": [
+    "2–0",
+    "Hulls första seger mot Spurs på över 18 år"
+   ],
+   "teams": [
+    "epl:HUL",
+    "epl:TOT"
+   ],
+   "body": [
+    "Matchen var i praktiken avgjord efter drygt 20 minuter. I den tionde minuten slog Matt Crooks in ett inlägg som Spurs målvakt Antonín Kinsky styrde in i eget mål.",
+    "Elva minuter senare blev det straff när Mohammed Kudus tog bollen med handen. Oli McBurnie, tillbaka efter avstängning, rullade in 2–0 mitt i mål när Kinsky kastade sig åt höger.",
+    "Tottenham hade mest boll och flest avslut resten av kvällen, men Hulls målvakt Konstantinos Tzolakis stod emot. Han räddade bland annat ett lågt skott från Dominic Solanke och tippade en nick från Micky van de Ven i ribban.",
+    "McBurnie byttes ut efter 56 minuter, något som kan bli en oro inför nästa omgång. Hull är fortfarande obesegrat på hemmaplan och har gått fem matcher i rad utan förlust under Sergej Jakirović.",
+    "På lördag väntar Manchester City för Hull, medan Roberto De Zerbis Tottenham reser till Liverpool."
+   ],
+   "sources": [
+    [
+     "101 Great Goals",
+     "https://www.101greatgoals.com/football/premier-league/hull-tottenham-report-result-goals-mcburnie-goal/"
+    ],
+    [
+     "NerdSports",
+     "https://nerdsports.com/2026/12/14/hull-city-tottenham-premier-league-report/"
+    ]
+   ]
+  },
+  {
+   "id": "juventus-monza-1-2",
+   "date": "2026-12-15T01:55+01:00",
+   "league": "seriea",
+   "game": "seriea:JUV-MON:2026-12-14",
+   "title": "Monza vände sent i Turin – Juventus föll mot nykomlingen",
+   "lead": "Juventus ledde med 1–0 men förlorade med 1–2 hemma mot Monza efter två mål under de sista kvarten. Ett självmål av Federico Gatti avgjorde.",
+   "fig": [
+    "0,16",
+    "Monzas förväntade mål (xG) – ändå vann de"
+   ],
+   "teams": [
+    "seriea:JUV",
+    "seriea:MON"
+   ],
+   "body": [
+    "Nick Woltemade gav Juventus ledningen i den 35:e minuten. Weston McKennie vann bollen och spelade fram tysken, som placerade in den under Monzas målvakt Demba Thiam.",
+    "Juventus hade chansen att döda matchen runt timmen, men Jhon Lucumí missade från nära håll efter en frispark från Teun Koopmeiners. Den missen kom att kosta dyrt.",
+    "Med 13 minuter kvar kvitterade Idrissa Touré. Matteo Pessina slog in från vänster, Andrea Carboni skarvade och Touré volleyade in vid bortre stolpen. I 87:e minuten styrde Gatti in Patrick Cutrones låga inlägg i eget mål.",
+    "Monza hade bara fem avslut på hela matchen. Segern bröt en svit på fyra raka ligaförluster mot Juventus och var Monzas första två raka segrar i Serie A sedan mars 2024. Nykomlingen har nu fem poäng ner till nedflyttningsstrecket.",
+    "För Luciano Spallettis Juventus var det ett missat tillfälle att ta sig in bland de sex främsta. Laget ligger kvar på 24 poäng, och nästa match är borta mot Roma."
+   ],
+   "sources": [
+    [
+     "beIN Sports",
+     "https://www.beinsports.com/en-us/soccer/serie-a/articles/juventus-1-2-monza-toure-stunner-sparks-late-comeback-2026-12-14"
+    ]
+   ]
+  },
   {
    "id": "helgens-sport-14-dec",
    "date": "2026-12-14T14:45+01:00",
