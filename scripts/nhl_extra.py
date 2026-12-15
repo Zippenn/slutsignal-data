@@ -64,8 +64,8 @@ def main():
     for k, v in old.items():
         if k.rsplit(":", 1)[-1] >= cutoff:
             m[k] = v
-    # NHL:s dagar följer nordamerikansk tid, så titta på igår, idag och imorgon
-    for d in (-1, 0, 1):
+    # NHL:s dagar följer nordamerikansk tid, så titta några dagar bakåt och på imorgon
+    for d in (-3, -2, -1, 0, 1):
         day = (now + timedelta(days=d)).strftime("%Y-%m-%d")
         try:
             games = get(f"/score/{day}").get("games", [])
