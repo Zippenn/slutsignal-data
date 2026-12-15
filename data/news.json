@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-15T03:55+01:00",
+ "updated": "2026-12-15T04:46+01:00",
  "articles": [
+  {
+   "id": "pistons-nets-randle-buzzer",
+   "date": "2026-12-15T04:46+01:00",
+   "league": "nba",
+   "game": "nba:DET-BKN:2026-12-15",
+   "title": "Randle sänkte Detroit på sista sekunden – Nets vann 108–106",
+   "lead": "Detroit kvitterade med 1,8 sekunder kvar, men Julius Randle hann svara. Hans vändande hoppskott vid slutsignalen gav Brooklyn Nets segern i Little Caesars Arena.",
+   "fig": [
+    "108–106",
+    "Randles skott vid slutsignalen avgjorde"
+   ],
+   "teams": [
+    "nba:DET",
+    "nba:BKN"
+   ],
+   "body": [
+    "Brooklyn såg ut att ha kontroll när Egor Demin satte ett hoppskott från drygt sex meter till 106–102. Men Detroit gav inte upp: en foul före inspelet gav Isaiah Joe ett straffkast, och Daniss Jenkins följde upp med en trepoängare som kvitterade till 106–106 med 1,8 sekunder kvar att spela.",
+    "På det sista anfallet hittade Demin Randle, som vände upp och träffade med ett fadeaway-skott precis när tiden gick ut. Randle slutade på 25 poäng och 11 returer – hans andra dubbel-dubbel för säsongen – och har nu gjort minst 25 poäng tre matcher i rad.",
+    "Matchen var jämn hela vägen. Det stod 52–52 i halvtid, och Detroit ledde 81–77 efter en stark tredje period. Noah Clowney, som gjorde 21 poäng, tog tillbaka ledningen åt Brooklyn med en dunk knappt två minuter före slutet. Mikel Brown Jr. bidrog med 22 poäng och 8 assist.",
+    "Jenkins blev Detroits bäste poänggörare med 21. För Pistons fortsätter den tunga perioden: laget har bara vunnit fem av elva matcher sedan inledningen 10–4. Brooklyn har i stället vunnit fyra av de senaste fem. Båda lagen spelar igen på onsdag – Nets hemma mot Dallas, Pistons hemma mot Phoenix."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nba/articles/julius-randles-turnaround-jumper-buzzer-025626200.html"
+    ],
+    [
+     "NBC Sports",
+     "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/randle-knocks-down-game-winner-vs-detroit"
+    ]
+   ]
+  },
+  {
+   "id": "flyers-panthers-straffar-couturier",
+   "date": "2026-12-15T04:46+01:00",
+   "league": "nhl",
+   "game": "nhl:PHI-FLA:2026-12-15",
+   "title": "Flyers tappade 3–0 men vann i åttonde straffrundan",
+   "lead": "Philadelphia Flyers släppte en ledning på tre mål mot Florida Panthers men räddades av Joseph Woll i straffläggningen. Sean Couturier avgjorde i den åttonde rundan.",
+   "fig": [
+    "4–3",
+    "Flyers vann efter straffar – Woll stoppade 7 av 8"
+   ],
+   "teams": [
+    "nhl:PHI",
+    "nhl:FLA"
+   ],
+   "body": [
+    "Flyers byggde upp en ledning med 3–0 under de två första perioderna. Matvei Michkov öppnade i första perioden med sitt 15:e mål för säsongen – flest i laget – efter ett väggspel med Simon Benoit. Trevor Zegras ökade i powerplay i andra perioden och Owen Tippett gjorde 3–0 på ett friläge.",
+    "Florida svarade direkt efter Tippetts mål när Lars Eller reducerade på ett långskott. I tredje perioden tog Panthers över helt: Sam Bennett gjorde 3–2 på en lös puck vid stolpen och Seth Jones kvitterade i powerplay från blålinjen mitt i perioden. Från mitten av andra perioden och genom förlängningen sköt Florida 24–2 i skott.",
+    "Att Flyers ändå tog extrapoängen var Joseph Wolls förtjänst. Målvakten gjorde 29 räddningar under ordinarie tid och förlängning och stoppade sedan sju av åtta straffar. Brady Tkachuk var den ende Panthers-spelaren som lyckades, medan Tippett och till sist Couturier i åttonde omgången satte sina.",
+    "Michkovs mål fick extra uppmärksamhet eftersom han pekade mot Brad Marchand när han firade, efter att Marchand tidigare skrivit en numera raderad kommentar om honom på Instagram. Flyers har nu vunnit två raka och tar emot New York Rangers på onsdag, medan Florida, som hade vunnit tre i rad, avslutar sin bortaresa i Boston på tisdag."
+   ],
+   "sources": [
+    [
+     "WSVN 7News (AP)",
+     "https://wsvn.com/sports/florida-panthers/michkov-and-couturier-send-flyers-past-panthers-4-3-after-squandering-3-goal-lead/"
+    ],
+    [
+     "Florida Hockey Now",
+     "https://floridahockeynow.com/philadelphia-flyers-4-florida-panthers-3-8-round-shootout-game-summary-recap-dec-14-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "canadiens-oilers-ekholm-1000",
+   "date": "2026-12-15T04:46+01:00",
+   "league": "nhl",
+   "game": "nhl:MTL-EDM:2026-12-15",
+   "title": "Montreal bröt Edmontons segersvit – Ekholm firade 1 000 matcher med förlust",
+   "lead": "Montreal Canadiens vann med 4–1 och stoppade Edmonton Oilers efter sju raka segrar. För Mattias Ekholm blev jubileumsmatchen nummer 1 000 i NHL en tung kväll.",
+   "fig": [
+    "1 000",
+    "NHL-matcher för Mattias Ekholm"
+   ],
+   "teams": [
+    "nhl:MTL",
+    "nhl:EDM"
+   ],
+   "body": [
+    "Matchen avgjordes i stort sett i första perioden. Noah Dobson gav Montreal ledningen när hans skott från blålinjen letade sig förbi Devon Levi, men Connor McDavid kvitterade två minuter senare på framspelning av Leon Draisaitl. Därefter tog Edmontons utvisningar över – Dylan Larkin och Juraj Slafkovsky gjorde båda mål i powerplay före första pausen.",
+    "I andra perioden kom avgörandet med svensk inblandning: Oliver Kapanen tog pucken från Mattias Ekholm och avslutade ett passningsspel med Larkin och Alex Newhook till 4–1. Larkin slutade på ett mål och två assist och har nu gjort mål fyra matcher i rad.",
+    "Ekholm fick stående ovationer i Bell Centre i slutet av första perioden för sin 1 000:e NHL-match. Montreals målvakt Jakub Dobes stoppade 19 skott, medan Levi räddade 16 i Edmontons mål.",
+    "Förlusten var Edmontons första sedan den 27 november och avslutade en bortaresa på fem matcher. Oilers ligger på 24-8-4 och tar emot Dallas på torsdag. Montreal, som förlorade nio av tio innan de två senaste segrarna, åker till Buffalo på fredag."
+   ],
+   "sources": [
+    [
+     "Global News (The Canadian Press)",
+     "https://globalnews.ca/news/12192810/larkin-has-three-points-canadiens-down-oilers-4-1/"
+    ],
+    [
+     "CTV News",
+     "https://www.ctvnews.ca/montreal/article/montreal-canadiens-defeat-edmonton-oilers-4-1/"
+    ]
+   ]
+  },
   {
    "id": "senators-sabres-helenius-forlangning",
    "date": "2026-12-15T03:55+01:00",
