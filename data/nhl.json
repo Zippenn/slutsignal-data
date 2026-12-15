@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:35+01:00",
+ "updated": "2026-12-15T08:40+01:00",
  "source": "cbssports.com, hockey-reference.com, AP, thescore.com",
  "cols": [
   "V",
@@ -22,7 +22,7 @@
      "Florida Panthers",
      20,
      10,
-     3
+     4
     ],
     [
      "TB",
@@ -34,7 +34,7 @@
     [
      "MTL",
      "Montreal Canadiens",
-     16,
+     17,
      12,
      6
     ],
@@ -107,6 +107,13 @@
      0
     ],
     [
+     "PHI",
+     "Philadelphia Flyers",
+     12,
+     17,
+     6
+    ],
+    [
      "CBJ",
      "Columbus Blue Jackets",
      14,
@@ -119,13 +126,6 @@
      13,
      18,
      2
-    ],
-    [
-     "PHI",
-     "Philadelphia Flyers",
-     11,
-     17,
-     6
     ]
    ]
   },
@@ -144,7 +144,7 @@
      "Colorado Avalanche",
      20,
      9,
-     3
+     4
     ],
     [
      "DAL",
@@ -163,7 +163,7 @@
     [
      "UTA",
      "Utah Mammoth",
-     18,
+     19,
      13,
      3
     ],
@@ -197,7 +197,7 @@
      "EDM",
      "Edmonton Oilers",
      24,
-     7,
+     8,
      4
     ],
     [
@@ -217,7 +217,7 @@
     [
      "SJ",
      "San Jose Sharks",
-     15,
+     16,
      18,
      3
     ],
@@ -246,7 +246,7 @@
      "VAN",
      "Vancouver Canucks",
      7,
-     26,
+     27,
      2
     ]
    ]
@@ -309,10 +309,10 @@
   "2026-12-14T00:00Z TOR ANA 3-4 ; Leo Carlsson avgjorde med sitt andra mål",
   "2026-12-14T01:00Z STL TB 2-7 ; Brayden Point två mål och två assist",
   "2026-12-14T19:00Z OTT BUF 3-4 OT ; Konsta Helenius avgjorde i förlängningen",
-  "2026-12-15T00:00Z PHI FLA",
-  "2026-12-15T00:30Z MTL EDM",
-  "2026-12-15T02:00Z COL UTA",
-  "2026-12-15T03:00Z SJ VAN",
+  "2026-12-15T00:00Z PHI FLA 4-3 OT ; Avgjort på straffar",
+  "2026-12-15T00:30Z MTL EDM 4-1",
+  "2026-12-15T02:00Z COL UTA 2-3 OT",
+  "2026-12-15T03:00Z SJ VAN 5-2",
   "2026-12-16T00:00Z BOS FLA",
   "2026-12-16T00:00Z BUF CGY",
   "2026-12-16T00:00Z CBJ CAR",
