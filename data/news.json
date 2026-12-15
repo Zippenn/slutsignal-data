@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-15T01:55+01:00",
+ "updated": "2026-12-15T03:55+01:00",
  "articles": [
+  {
+   "id": "senators-sabres-helenius-forlangning",
+   "date": "2026-12-15T03:55+01:00",
+   "league": "nhl",
+   "game": "nhl:OTT-BUF:2026-12-15",
+   "title": "Buffalo vände 0–2 i Ottawa – Helenius avgjorde i förlängningen",
+   "lead": "Buffalo Sabres låg under med två mål efter en mardrömsstart men vann till slut med 4–3 efter förlängning borta mot Ottawa Senators. Rasmus Dahlin startade vändningen och Konsta Helenius satte det avgörande målet.",
+   "fig": [
+    "4–3",
+    "Buffalo vann efter förlängning trots 0–2-underläge"
+   ],
+   "teams": [
+    "nhl:OTT",
+    "nhl:BUF"
+   ],
+   "body": [
+    "Ottawa tog ett snabbt grepp om matchen i Canadian Tire Centre. Claude Giroux gav hemmalaget ledningen efter 6.31 i första perioden, och bara 15 sekunder senare utnyttjade Tim Stützle en förlorad puck av Buffalo och gjorde 2–0.",
+    "Vändningen inleddes av Rasmus Dahlin, som drygt tre minuter in i andra perioden reducerade med ett slagskott från blålinjen. Stützle svarade med sitt andra mål för kvällen, men Zach Benson slog till i numerärt underläge strax före andra pausen och höll Buffalo kvar i matchen.",
+    "Med knappt sju minuter kvar av ordinarie tid kvitterade Jack Quinn till 3–3 på passning från Benson. I förlängningen behövdes bara drygt två minuter innan Konsta Helenius skott letade sig in bakom Samuel Ersson i Ottawamålet.",
+    "Ersson stoppade 15 skott för Ottawa, medan Colten Ellis räddade 18 för Buffalo. Inget av lagen lyckades göra mål i powerplay – Buffalo hade sex chanser och Ottawa fem.",
+    "Buffalo har nu vunnit två raka matcher och tar emot Calgary på tisdag. Ottawa har förlorat sina två senaste matcher efter förlängning men har ändå tagit poäng i sex raka."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://nhl.com/news/buffalo-sabres-ottawa-senators-game-recap-december-14-2026"
+    ]
+   ]
+  },
   {
    "id": "hull-tottenham-2-0",
    "date": "2026-12-15T01:55+01:00",
