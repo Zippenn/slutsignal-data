@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:55+01:00",
- "source": "Sportradar, cricinfo.com, cricketnews.com",
+ "updated": "2026-12-15T16:05+01:00",
+ "source": "Sportradar, cricinfo.com, cricketnews.com, khaleejtimes.com",
  "note": "Landskamper och större turneringar. Testmatcher spelas över flera dagar.",
  "tables": [],
  "bouts": [
@@ -57,8 +57,8 @@
    "Australien",
    "Nya Zeeland",
    "",
-   "pågår",
-   "Testmatch, Australien 379/10, Nya Zeeland 148/2 efter dag 2"
+   "",
+   "Testmatch i Perth, slutade oavgjort. Australien 379/10 och 307/6, Nya Zeeland 480/10"
   ],
   [
    "2026-12-09T03:15Z",

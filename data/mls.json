@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T08:30+01:00",
+ "updated": "2026-12-15T16:05+01:00",
  "source": "Sportradar, mlssoccer.com, ESPN",
- "note": "Grundserien är klar och slutspelet pågår. MLS Cup-finalen spelas mellan New England och Vancouver. New England slog Charlotte med 2–0 och Vancouver slog St. Louis med 2–0 i semifinalerna.",
+ "note": "Grundserien är klar och slutspelet pågår. MLS Cup-finalen mellan Vancouver och New England spelas i Vancouver natten till lördag den 19 december. New England slog Charlotte med 2–0 och Vancouver slog St. Louis med 2–0 i semifinalerna.",
  "cols": [
   "V",
   "O",
@@ -11,41 +11,221 @@
   {
    "name": "Eastern Conference",
    "rows": [
-    ["NSH","Nashville SC",23,8,3],
-    ["MIA","Inter Miami",16,12,6],
-    ["NE","New England Revolution",18,4,12],
-    ["CHI","Chicago Fire",16,7,11],
-    ["CLT","Charlotte FC",15,9,10],
-    ["PHI","Philadelphia Union",14,8,12],
-    ["CLB","Columbus Crew",14,5,15],
-    ["ORL","Orlando City",13,7,14],
-    ["CIN","FC Cincinnati",12,10,12],
-    ["RBNY","New York Red Bulls",12,6,16],
-    ["NYC","New York City FC",10,12,12],
-    ["TOR","Toronto FC",9,12,13],
-    ["ATL","Atlanta United",9,6,19],
-    ["DC","DC United",7,12,15],
-    ["MTL","CF Montréal",6,8,20]
+    [
+     "NSH",
+     "Nashville SC",
+     23,
+     8,
+     3
+    ],
+    [
+     "MIA",
+     "Inter Miami",
+     16,
+     12,
+     6
+    ],
+    [
+     "NE",
+     "New England Revolution",
+     18,
+     4,
+     12
+    ],
+    [
+     "CHI",
+     "Chicago Fire",
+     16,
+     7,
+     11
+    ],
+    [
+     "CLT",
+     "Charlotte FC",
+     15,
+     9,
+     10
+    ],
+    [
+     "PHI",
+     "Philadelphia Union",
+     14,
+     8,
+     12
+    ],
+    [
+     "CLB",
+     "Columbus Crew",
+     14,
+     5,
+     15
+    ],
+    [
+     "ORL",
+     "Orlando City",
+     13,
+     7,
+     14
+    ],
+    [
+     "CIN",
+     "FC Cincinnati",
+     12,
+     10,
+     12
+    ],
+    [
+     "RBNY",
+     "New York Red Bulls",
+     12,
+     6,
+     16
+    ],
+    [
+     "NYC",
+     "New York City FC",
+     10,
+     12,
+     12
+    ],
+    [
+     "TOR",
+     "Toronto FC",
+     9,
+     12,
+     13
+    ],
+    [
+     "ATL",
+     "Atlanta United",
+     9,
+     6,
+     19
+    ],
+    [
+     "DC",
+     "DC United",
+     7,
+     12,
+     15
+    ],
+    [
+     "MTL",
+     "CF Montréal",
+     6,
+     8,
+     20
+    ]
    ]
   },
   {
    "name": "Western Conference",
    "rows": [
-    ["VAN","Vancouver Whitecaps",19,7,8],
-    ["DAL","FC Dallas",16,10,8],
-    ["STL","St. Louis City",15,9,10],
-    ["SJ","San Jose Earthquakes",14,10,10],
-    ["HOU","Houston Dynamo",14,9,11],
-    ["LAFC","Los Angeles FC",12,11,11],
-    ["POR","Portland Timbers",13,7,14],
-    ["SEA","Seattle Sounders",12,10,12],
-    ["RSL","Real Salt Lake",13,6,15],
-    ["MIN","Minnesota United",11,11,12],
-    ["LA","LA Galaxy",11,11,12],
-    ["COL","Colorado Rapids",12,7,15],
-    ["SD","San Diego FC",9,11,14],
-    ["ATX","Austin FC",8,10,16],
-    ["SKC","Sporting Kansas City",7,5,22]
+    [
+     "VAN",
+     "Vancouver Whitecaps",
+     19,
+     7,
+     8
+    ],
+    [
+     "DAL",
+     "FC Dallas",
+     16,
+     10,
+     8
+    ],
+    [
+     "STL",
+     "St. Louis City",
+     15,
+     9,
+     10
+    ],
+    [
+     "SJ",
+     "San Jose Earthquakes",
+     14,
+     10,
+     10
+    ],
+    [
+     "HOU",
+     "Houston Dynamo",
+     14,
+     9,
+     11
+    ],
+    [
+     "LAFC",
+     "Los Angeles FC",
+     12,
+     11,
+     11
+    ],
+    [
+     "POR",
+     "Portland Timbers",
+     13,
+     7,
+     14
+    ],
+    [
+     "SEA",
+     "Seattle Sounders",
+     12,
+     10,
+     12
+    ],
+    [
+     "RSL",
+     "Real Salt Lake",
+     13,
+     6,
+     15
+    ],
+    [
+     "MIN",
+     "Minnesota United",
+     11,
+     11,
+     12
+    ],
+    [
+     "LA",
+     "LA Galaxy",
+     11,
+     11,
+     12
+    ],
+    [
+     "COL",
+     "Colorado Rapids",
+     12,
+     7,
+     15
+    ],
+    [
+     "SD",
+     "San Diego FC",
+     9,
+     11,
+     14
+    ],
+    [
+     "ATX",
+     "Austin FC",
+     8,
+     10,
+     16
+    ],
+    [
+     "SKC",
+     "Sporting Kansas City",
+     7,
+     5,
+     22
+    ]
    ]
   }
  ],
@@ -64,6 +244,7 @@
   "2026-12-06T20:30Z DAL STL 0-2 ; Kvartsfinal",
   "2026-12-06T23:30Z VAN SJ 4-2 ; Kvartsfinal",
   "2026-12-12T23:30Z NE CLT 2-0 ; Semifinal",
-  "2026-12-13T02:00Z VAN STL 2-0 ; Semifinal, Brian White gjorde båda målen"
+  "2026-12-13T02:00Z VAN STL 2-0 ; Semifinal, Brian White gjorde båda målen",
+  "2026-12-19T02:00Z VAN NE ; MLS Cup-final på BC Place"
  ]
 }
