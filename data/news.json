@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-15T04:46+01:00",
+ "updated": "2026-12-15T05:50+01:00",
  "articles": [
+  {
+   "id": "grizzlies-warriors-coward-44",
+   "date": "2026-12-15T05:50+01:00",
+   "league": "nba",
+   "game": "nba:MEM-GSW:2026-12-15",
+   "title": "Coward öste in 44 – vann poängduellen mot Curry",
+   "lead": "Cedric Coward gjorde karriärbästa 44 poäng när Memphis slog Golden State med 135–129. Stephen Curry svarade med 40 poäng och klättrade samtidigt i NBA:s historiska poängliga.",
+   "fig": [
+    "44",
+    "poäng för Cedric Coward – nytt personbästa"
+   ],
+   "teams": [
+    "nba:MEM",
+    "nba:GSW"
+   ],
+   "body": [
+    "Det blev en ren skyttefest i Memphis. Båda lagen träffade över hälften av sina skott i första halvlek, och Curry stod ensam för 15 raka Warriors-poäng i första perioden för att hålla gästerna kvar i matchen. Grizzlies gick ändå till paus med 67–63.",
+    "Andraårsspelaren Coward hade redan 23 poäng i halvtid och fortsatte i samma stil efter vilan. Han slutade på 16 träffar av 26 försök, varav fyra av tio från trepoängslinjen. Jerami Grant bidrog med 18 poäng och Isaiah Stewart med 15 poäng och 8 returer.",
+    "Andra halvlek blev fysisk med tre tekniska fouls. Memphis ledde med 121–109 när knappt sex minuter återstod, men Golden State gjorde det jämnt på slutet sedan De'Anthony Melton satt fyra trepoängare i slutminuterna. Melton gjorde 12 av sina 15 poäng i sista perioden.",
+    "Curry, 38, sköt 8 av 14 från distans och nådde 26 940 poäng i karriären. Därmed gick han förbi DeMar DeRozan och upp på 16:e plats genom tiderna. Sedan han kom tillbaka från en bristning i sneda magmuskeln snittar han 33,5 poäng per match, men detta var Warriors första förlust i den perioden.",
+    "Grizzlies tog sin tredje seger på fyra matcher och tar emot Miami på onsdag. Warriors fortsätter sin bortaturné i Indiana samma kväll."
+   ],
+   "sources": [
+    [
+     "TSN/AP",
+     "https://www.tsn.ca/nba/article/coward-scores-career-high-44-as-grizzlies-overcome-currys-40-and-beat-warriors/"
+    ]
+   ]
+  },
+  {
+   "id": "rockets-knicks-bridges-30",
+   "date": "2026-12-15T05:50+01:00",
+   "league": "nba",
+   "game": "nba:HOU-NYK:2026-12-15",
+   "title": "Bridges säsongsbästa när Knicks vann i Houston – Udoka utvisad",
+   "lead": "Mikal Bridges gjorde 30 poäng och New York vann med 113–107 i Houston. Rockets tränare Ime Udoka fick lämna matchen redan i andra perioden.",
+   "fig": [
+    "10/46",
+    "Houstons träffar från trepoängslinjen"
+   ],
+   "teams": [
+    "nba:HOU",
+    "nba:NYK"
+   ],
+   "body": [
+    "Houston saknade Alperen Sengun, som var magsjuk, och Fred VanVleet, som inte spelar två dagar i rad efter sin knäoperation. Tidigt i andra perioden blev det ännu tunnare på bänken: Ime Udoka fick två tekniska fouls för att ha skällt på domarna och visades ut.",
+    "Knicks byggde upp en ledning på 92–79 inför sista perioden. Rockets knappade in till fem poäng med ungefär fyra minuter kvar, men en felpassning från Steven Adams gav Bridges ett enkelt lay-up. Jalen Brunson ökade sedan på med en trepoängare, och Bridges stängde matchen med två dunkar i sista minuten.",
+    "Bridges sänkte sex av tio trepoängsförsök på väg mot sina 30 poäng. Landry Shamet gav 19 poäng från bänken med fem trepoängare, och Karl-Anthony Towns noterades för 17 poäng och 13 returer.",
+    "För Houston gjorde Kevin Durant 27 poäng och Amen Thompson 26 poäng och 17 returer. Laget sköt däremot bara 22 procent från distans, och Jabari Smith Jr. satte ett av elva försök. Det var Rockets andra raka förlust efter en vinstsvit på sju matcher.",
+    "För Knicks var det bara andra segern på åtta matcher. Laget möter New Orleans på onsdag, medan Houston tar emot Milwaukee."
+   ],
+   "sources": [
+    [
+     "AP via Infonews",
+     "https://infonews.ca/news/8010749/mikal-bridges-scores-season-best-30-points-as-the-knicks-beat-the-rockets-113-107/"
+    ]
+   ]
+  },
   {
    "id": "pistons-nets-randle-buzzer",
    "date": "2026-12-15T04:46+01:00",
