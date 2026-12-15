@@ -1,6 +1,103 @@
 {
- "updated": "2026-12-15T05:50+01:00",
+ "updated": "2026-12-15T06:47+01:00",
  "articles": [
+  {
+   "id": "avalanche-mammoth-guenther-forlangning",
+   "date": "2026-12-15T06:47+01:00",
+   "league": "nhl",
+   "game": "nhl:COL-UTA:2026-12-15",
+   "title": "Guenther avgjorde i förlängningen – Utah vann i Denver",
+   "lead": "Dylan Guenther sköt Utah Mammoth till 3–2 mot Colorado Avalanche efter 1.39 av förlängningen. Det var Utahs hundrade seger i klubbens historia.",
+   "fig": [
+    "1.39",
+    "in i förlängningen kom Guenthers segermål"
+   ],
+   "teams": [
+    "nhl:COL",
+    "nhl:UTA"
+   ],
+   "body": [
+    "Utah tog kommandot i Denver genom backen Dmitri Simashev, som stod för lagets båda mål under ordinarie tid. Colorado fick in en reducering genom Devon Toews sent i andra perioden.",
+    "Hemmalaget kom tillbaka i tredje perioden. Brock Nelson kvitterade till 2–2 med 5.50 kvar att spela och skickade matchen till förlängning.",
+    "Där räckte det med drygt en och en halv minut. Guenther tog emot pucken och direktsköt den förbi Scott Wedgewood i Colorados mål. Guenther hade dessutom en målgivande passning tidigare i matchen.",
+    "Karel Vejmelka gjorde 20 räddningar för Utah och har nu vunnit sju av sina åtta senaste starter. Wedgewood räddade 14 skott i andra änden. Hos Utah spelade 41-årige Brent Burns sin 1 612:e NHL-match och tangerade därmed Ray Bourque på 13:e plats genom tiderna.",
+    "Lagen möts nästa gång i Winter Classic utomhus i Salt Lake City på nyårsafton."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nhl/articles/dylan-guenther-scores-ot-mammoth-051036945.html"
+    ],
+    [
+     "VAVEL",
+     "https://www.vavel.com/en-us/nhl/2026/12/14/1283788-mammoth-vs-avalanche-live-score-updates-stats-and-nhl-play-by-play.html"
+    ]
+   ]
+  },
+  {
+   "id": "sharks-canucks-stenberg-smith",
+   "date": "2026-12-15T06:47+01:00",
+   "league": "nhl",
+   "game": "nhl:SJ-VAN:2026-12-15",
+   "title": "Stenberg målskytt när Sharks körde över Vancouver",
+   "lead": "Svenske Ivar Stenberg gjorde sitt 14:e mål för säsongen när San Jose vann med 5–2 hemma mot Vancouver. Will Smith blev tvåmålsskytt.",
+   "fig": [
+    "14",
+    "mål för Ivar Stenberg den här säsongen"
+   ],
+   "teams": [
+    "nhl:SJ",
+    "nhl:VAN"
+   ],
+   "body": [
+    "Sharks fick en drömstart när backen Luca Cagnoni satte 1–0 med ett långskott redan efter 1.50. Luke Schenn kvitterade för Vancouver med sitt första mål för säsongen, men Will Smith gav hemmalaget ledningen igen 47 sekunder före första pausen.",
+    "I andra perioden utökade Ivar Stenberg till 3–1 efter förarbete av Macklin Celebrini, som slutade på två assist. Smith gjorde sedan sitt andra mål för kvällen i spel fem mot tre i tredje perioden och har nu poäng i fem raka matcher.",
+    "Svensken Elias Pettersson reducerade för Canucks i powerplay med knappt tre minuter kvar, men före detta Canucks-spelaren Kiefer Sherwood satte punkt med ett mål i tom kasse 40 sekunder före slutsignalen.",
+    "Yaroslav Askarov räddade 29 skott för San Jose, medan Kevin Lankinen släppte in fyra mål på 23 skott. Vancouver har bara sju segrar på 36 matcher den här säsongen."
+   ],
+   "sources": [
+    [
+     "Castlegar News (Canadian Press)",
+     "https://castlegarnews.com/2026/12/14/smith-tallies-2-as-san-jose-sharks-dump-vancouver-canucks-5-2/"
+    ],
+    [
+     "VAVEL",
+     "https://www.vavel.com/en-us/nhl/2026/12/14/1283789-canucks-vs-sharks-live-score-updates-stats-and-nhl-play-by-play.html"
+    ]
+   ]
+  },
+  {
+   "id": "lakers-pelicans-reaves-31",
+   "date": "2026-12-15T06:47+01:00",
+   "league": "nba",
+   "game": "nba:LAL-NOP:2026-12-15",
+   "title": "Reaves bar Lakers utan Doncic – starkt slutkvarter fällde Pelicans",
+   "lead": "Austin Reaves gjorde 31 poäng och tio assist när Los Angeles Lakers slog New Orleans med 111–103. Luka Doncic stod över med en vadskada.",
+   "fig": [
+    "32–22",
+    "vann Lakers sista perioden med"
+   ],
+   "teams": [
+    "nba:LAL",
+    "nba:NOP"
+   ],
+   "body": [
+    "Matchen var jämn i tre perioder och New Orleans gick in i den sista med 81–79. Där tog Lakers över och vann kvarten med tio poäng, medan Pelicans missade sina fyra sista skott under slutminuten.",
+    "Med Doncic borta fick Reaves ta ansvaret och svarade med matchens högsta poängskörd. Quentin Grimes bidrog med 19 poäng och fem trepoängare, och Walker Kessler noterade en dubbel-dubbel med 10 poäng, 10 returer och sex blockar.",
+    "Lakers var överlägsna i omställningsspelet och vann snabbattackerna med hela 28–2. Båda lagen slarvade dock med bollen: Lakers gjorde 19 bolltapp och Pelicans 17.",
+    "Zion Williamson gjorde 24 poäng och Jalen Green 21 för New Orleans, som har 8 segrar och 19 förluster. Lakers har nu 19 segrar på 25 matcher."
+   ],
+   "sources": [
+    [
+     "KPLC (AP)",
+     "https://www.kplctv.com/2026/12/15/lakers-handle-pelicans-without-doncic-111-103/"
+    ],
+    [
+     "NerdSports",
+     "https://nerdsports.com/2026/12/14/lakers-pelicans-reaves-game-recap/"
+    ]
+   ]
+  },
   {
    "id": "grizzlies-warriors-coward-44",
    "date": "2026-12-15T05:50+01:00",
