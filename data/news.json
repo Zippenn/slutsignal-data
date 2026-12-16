@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-16T07:05+01:00",
+ "updated": "2026-12-16T07:15+01:00",
  "articles": [
+  {
+   "id": "man-city-bradford-ligacupen-5-0",
+   "date": "2026-12-16T07:15+01:00",
+   "league": "epl",
+   "title": "Cherki styrde när City körde över Bradford – klart för semifinal i ligacupen",
+   "lead": "Manchester City vann kvartsfinalen i ligacupen mot League One-laget Bradford City med 5–0 på Etihad. Rayan Cherki låg bakom de första målen och utsågs till matchens bäste spelare.",
+   "fig": [
+    "5–0",
+    "City är klart för sin 15:e semifinal i ligacupen"
+   ],
+   "teams": [
+    "epl:MCI"
+   ],
+   "body": [
+    "Enzo Maresca gjorde åtta ändringar i startelvan och vilade bland andra Erling Haaland, Gianluigi Donnarumma och Jérémy Doku. Det märktes knappast. Efter tre minuter nickade Nico O'Reilly in 1–0 efter en hörna från Rayan Cherki.",
+    "Bradford fick det ännu tyngre när Matthew Pennington visades ut tidigt i första halvlek för en taktisk fällning på Antoine Semenyo. Rico Lewis ökade till 2–0 efter drygt halvtimmen.",
+    "Efter paus avgjorde City på sex minuter. Rayan Aït-Nouri gjorde 3–0, Cherki satte själv 4–0 med en lobb och ett skott från Semenyo styrdes in av Bradfords Macaulay Gillesphey till 5–0. Matchen sågs av 46 208 åskådare.",
+    "City har vunnit ligacupen nio gånger. Lottningen av semifinalerna görs på torsdag, efter att Liverpool–Bournemouth, Crystal Palace–Sunderland och Fleetwood–Everton har spelats. Närmast väntar Hull hemma i Premier League på lördag."
+   ],
+   "sources": [
+    [
+     "Manchester City",
+     "https://mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953"
+    ]
+   ]
+  },
   {
    "id": "sabres-flames-thompson-forlangning",
    "date": "2026-12-16T07:05+01:00",
