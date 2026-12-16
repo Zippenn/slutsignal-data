@@ -1,6 +1,103 @@
 {
- "updated": "2026-12-16T03:46+01:00",
+ "updated": "2026-12-16T04:52+01:00",
  "articles": [
+  {
+   "id": "bruins-panthers-peterka-markstrom",
+   "date": "2026-12-16T04:52+01:00",
+   "league": "nhl",
+   "game": "nhl:BOS-FLA:2026-12-16",
+   "title": "Peterka avgjorde med tre sekunder kvar – Markströms svit bröts",
+   "lead": "Boston vände 1–3 till 4–3 mot Florida Panthers och JJ Peterka satte segermålet när förlängningen nästan var slut. Därmed tog Jacob Markströms segersvit slut efter åtta matcher.",
+   "fig": [
+    "8",
+    "raka segrar hade Markström innan Boston bröt sviten"
+   ],
+   "teams": [
+    "nhl:BOS",
+    "nhl:FLA"
+   ],
+   "body": [
+    "Florida såg ut att ha kontroll i Boston. Sam Reinhart gav gästerna ledningen i powerplay redan efter två minuter, Matthew Poitras kvitterade, och Sandis Vilmanis gjorde 2–1 strax innan första pausen. När Brady Tkachuk ökade till 3–1 i början av tredje perioden var Panthers två mål från en ny seger.",
+    "Bruins svarade med två mål på sju minuter. Charlie McAvoy reducerade i powerplay, och Jonathan Aspirot kvitterade till 3–3 med drygt sex minuter kvar av ordinarie tid. Florida begärde granskning för målvaktsinterferens men målet stod sig.",
+    "I förlängningen höll det på att bli straffar, men med bara tre sekunder kvar på klockan satte Peterka 4–3. Jeremy Swayman räddade 28 skott för Boston, medan Markström tog 32 i förlusten.",
+    "För svensken innebar förlusten att en fin period fick ett slut. Med en nionde raka seger hade Markström tangerat Roberto Luongos klubbrekord. Hans åtta raka vinster är nu den näst längsta sviten av en målvakt i Floridas historia.",
+    "Boston hade förlorat tre av sina fyra senaste matcher och spelade fortfarande utan skadade David Pastrnak. Florida har trots förlusten bara en förlust i ordinarie tid på sina åtta senaste matcher."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nhl/articles/jj-peterkas-goal-closing-seconds-030759386.html"
+    ],
+    [
+     "Florida Hockey Now",
+     "https://floridahockeynow.com/boston-bruins-4-florida-panthers-3-ot-game-summary-recap-dec-15-2026-peterka-wins-it/"
+    ]
+   ]
+  },
+  {
+   "id": "wild-mapleleafs-coleman-forlangning",
+   "date": "2026-12-16T04:52+01:00",
+   "league": "nhl",
+   "game": "nhl:MIN-TOR:2026-12-16",
+   "title": "Wild kvitterade sent och vann i förlängningen – 44 skott mot Toronto",
+   "lead": "Minnesota Wild dominerade skottstatistiken med 44–14 men behövde ett sent mål av Ryan Hartman för att rädda matchen. Blake Coleman avgjorde sedan till 3–2 i förlängningen.",
+   "fig": [
+    "44–14",
+    "i skott till Minnesota"
+   ],
+   "teams": [
+    "nhl:MIN",
+    "nhl:TOR"
+   ],
+   "body": [
+    "Hartman gav Minnesota en snabb ledning efter en dryg minut, men Toronto vände matchen redan i första perioden. John Tavares kvitterade och Easton Cowan gjorde 2–1 med mindre än tre minuter kvar av perioden.",
+    "Därefter var det i stort sett bara ett lag på isen. Wild sköt skott efter skott mot Anthony Stolarz, som höll Toronto kvar i ledning i över 40 minuter. Först med 1.27 kvar av tredje perioden lyckades Hartman ta sig förbi honom igen, framspelad av Matt Boldy och Brock Faber.",
+    "I förlängningen avgjorde Coleman på egen hand efter 4.17. Stolarz slutade på 41 räddningar och var huvudskälet till att Toronto ändå fick med sig en poäng från Minnesota.",
+    "Svenske Jesper Wallstedt fick inte särskilt mycket att göra i Minnesotas mål. Han mötte bara 14 skott och räddade tolv av dem."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/nhl/scores/2026020544"
+    ],
+    [
+     "Star Tribune",
+     "https://www.startribune.com/minnesota-wild-toronto-maple-leafs-score-today-live-quinn-hughes-stats-kirill-kaprizov-injury-update/601918917"
+    ]
+   ]
+  },
+  {
+   "id": "cavaliers-spurs-wembanyama-39",
+   "date": "2026-12-16T04:52+01:00",
+   "league": "nba",
+   "game": "nba:CLE-SAS:2026-12-16",
+   "title": "Wembanyama gjorde 39 – Spurs bröt Clevelands grepp",
+   "lead": "Victor Wembanyama stod för 39 poäng och 12 returer när ligaledande San Antonio vann med 117–113 i Cleveland. Det var Spurs första seger mot Cavaliers sedan december 2022.",
+   "fig": [
+    "39",
+    "poäng av Wembanyama"
+   ],
+   "teams": [
+    "nba:CLE",
+    "nba:SAS"
+   ],
+   "body": [
+    "San Antonio kom till Ohio med NBA:s bästa facit och fyra raka segrar, men också utan De'Aaron Fox och Keldon Johnson som båda är borta med hamstringsskador. Cleveland hade å sin sida förlorat sju av sina åtta senaste matcher.",
+    "Matchen var jämn hela vägen. Efter 34–34 i första perioden byggde Spurs en ledning före paus, Cavaliers vann tredje perioden med fyra poäng, och i slutminuterna skilde bara ett par poäng. San Antonio höll undan och vann fjärde perioden med 28–26.",
+    "Wembanyama var matchens dominant med 39 poäng och 12 returer. Stephon Castle styrde spelet med 14 assists. För Cleveland gjorde James Harden 24 poäng och nio assists, medan Jarrett Allen tog 12 returer.",
+    "Segern bröt en svit på sju raka Cleveland-segrar i lagens inbördes möten och var San Antonios femte raka. Cavaliers fortsätter samtidigt att leta efter svar på sin dåliga form på hemmaplan."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.ph/nba/game?gameId=401910115"
+    ],
+    [
+     "Jox FM",
+     "https://www.joxfm.com/2026/12/14/cavaliers-grasping-for-answers-as-league-best-spurs-roll-into-town/"
+    ]
+   ]
+  },
   {
    "id": "devils-rangers-zibanejad-segermal",
    "date": "2026-12-16T03:46+01:00",
