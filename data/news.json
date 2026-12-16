@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-15T06:47+01:00",
+ "updated": "2026-12-16T03:46+01:00",
  "articles": [
+  {
+   "id": "devils-rangers-zibanejad-segermal",
+   "date": "2026-12-16T03:46+01:00",
+   "league": "nhl",
+   "game": "nhl:NJ-NYR:2026-12-16",
+   "title": "Zibanejad sänkte Devils i sista minuten – vinstsviten bruten",
+   "lead": "Mika Zibanejad avgjorde till 3–2 för New York Rangers med bara sekunder kvar av tredje perioden. Därmed tog New Jersey Devils svit på tio raka segrar slut.",
+   "fig": [
+    "10",
+    "raka segrar hade Devils innan Rangers vände matchen"
+   ],
+   "teams": [
+    "nhl:NJ",
+    "nhl:NYR"
+   ],
+   "body": [
+    "Devils såg ut att vara på väg mot sin elfte raka seger i Newark. Declan Chisholm och Arseny Gritsyuk gav hemmalaget 2–0 med en minut emellan tidigt i första perioden.",
+    "Rangers tog över spelet från andra perioden och sköt 17 skott mot Connor Hellebuyck där, utan att lyckas göra mål. Vändningen kom i tredje. Alexis Lafrenière reducerade efter förarbete av Zibanejad, och Tye Kartye kvitterade till 2–2 när drygt sju minuter återstod.",
+    "Med 19.47 spelat i perioden slog svensken till. Zibanejad, framspelad av Lafrenière och Adam Fox, satte sitt elfte mål för säsongen och avgjorde. Han noterades därmed för två poäng.",
+    "Rangers vann skotten med 31–21. Joonas Korpisalo gjorde 19 räddningar i Rangers mål, medan Hellebuyck stoppade 28 skott. Devils leder ändå säsongens inbördes möten med 2–1 efter storsegrar med 7–1 och 9–2 tidigare i höst."
+   ],
+   "sources": [
+    [
+     "New Jersey Hockey Now",
+     "https://newjerseyhockeynow.com/devils-rangers-zibanejad-recap/"
+    ],
+    [
+     "VAVEL",
+     "https://www.vavel.com/en-us/nhl/2026/12/15/1283904-rangers-vs-devils-live-score-updates-stats-and-nhl-play-by-play.html"
+    ]
+   ]
+  },
+  {
+   "id": "penguins-lightning-rakell-karlsson",
+   "date": "2026-12-16T03:46+01:00",
+   "league": "nhl",
+   "game": "nhl:PIT-TB:2026-12-16",
+   "title": "Svensk kraft när Pittsburgh körde över Tampa Bay",
+   "lead": "Rickard Rakell och Erik Karlsson gjorde varsitt mål när Pittsburgh Penguins slog Tampa Bay Lightning med 5–2. Det var lagens andra möte på fyra dagar.",
+   "fig": [
+    "2",
+    "poäng var för Erik Karlsson, som också gjorde 5–2 i tom kasse"
+   ],
+   "teams": [
+    "nhl:PIT",
+    "nhl:TB"
+   ],
+   "body": [
+    "Pittsburgh tog greppet tidigt. Bryan Rust gav hemmalaget ledningen efter förarbete av Sidney Crosby, och Samuel Girard gjorde 2–0 innan första perioden var slut.",
+    "Andrei Vasilevskiy byttes ut efter första perioden och ersattes av svenske Dennis Hildeby. Penguins fortsatte ändå att göra mål: Benjamin Kindel ökade på, och Rakell styrde in 4–0 i powerplay med Karlsson och Evgeni Malkin som passningsläggare.",
+    "Tampa Bay svarade genom Charle-Edouard D'Astous i andra perioden och Gage Goncalves tidigt i den tredje. Närmare än så kom inte gästerna. När Lightning tagit ut målvakten satte Karlsson 5–2 i tom bur på passning av Crosby och Spencer Stastney.",
+    "Arturs Silovs stod för Pittsburgh. Lagen möttes även i lördags i Tampa, då Penguins vann med 2–1 efter straffar. Tampa Bay saknade Nikita Kucherov i matchen."
+   ],
+   "sources": [
+    [
+     "CBS Sports",
+     "https://www.cbssports.com/nhl/gametracker/boxscore/NHL_20261215_TB@PIT/"
+    ],
+    [
+     "VAVEL",
+     "https://www.vavel.com/en-us/nhl/2026/12/15/1283905-lightning-vs-penguins-live-score-updates-stats-and-nhl-play-by-play-15-12-2026.html"
+    ]
+   ]
+  },
   {
    "id": "avalanche-mammoth-guenther-forlangning",
    "date": "2026-12-15T06:47+01:00",
