@@ -1,6 +1,162 @@
 {
- "updated": "2026-12-16T23:20+01:00",
+ "updated": "2026-12-16T23:50+01:00",
  "articles": [
+  {
+   "id": "savehof-skovde-36-30-serieledning",
+   "date": "2026-12-16T23:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:SAV-SKO:2026-12-16",
+   "title": "Sävehof höll undan mot Skövde och stärkte greppet om toppen",
+   "lead": "Serieledarna Sävehof besegrade Skövde med 36–30 på hemmaplan och tog sin tolfte seger för säsongen.",
+   "fig": [
+    "36–30",
+    "Sävehofs tolfte seger i serien"
+   ],
+   "teams": [
+    "handbollsligan:SAV",
+    "handbollsligan:SKO"
+   ],
+   "body": [
+    "Sävehof gjorde 36 mål mot Skövde och vann med sex måls marginal. Segern betyder att göteborgslaget har 25 poäng och fortsatt toppar Handbollsligan, en poäng före Kristianstad.",
+    "Skövde blir kvar på 17 poäng och ligger i mitten av tabellen, åtta poäng bakom ledarna."
+   ],
+   "sources": [
+    [
+     "SVT Text 354",
+     "https://www.svt.se/text-tv/354"
+    ]
+   ]
+  },
+  {
+   "id": "kristianstad-skanela-30-28",
+   "date": "2026-12-16T23:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:KRI-SKA:2026-12-16",
+   "title": "Kristianstad fick slita för två poäng mot Skånela",
+   "lead": "Kristianstad vann med 30–28 hemma mot bottenlaget Skånela, men marginalen blev bara två mål.",
+   "fig": [
+    "30–28",
+    "Två måls marginal mot ett bottenlag"
+   ],
+   "teams": [
+    "handbollsligan:KRI",
+    "handbollsligan:SKA"
+   ],
+   "body": [
+    "Skånela, som bara vunnit tre matcher hittills, höll jämna steg längre än väntat. Till slut drog Kristianstad ändå ifrån tillräckligt för att vinna med två mål.",
+    "Med segern har Kristianstad 24 poäng och jagar Sävehof på en poängs avstånd. Skånela ligger näst sist med 6 poäng."
+   ],
+   "sources": [
+    [
+     "SVT Text 354",
+     "https://www.svt.se/text-tv/354"
+    ]
+   ]
+  },
+  {
+   "id": "hammarby-karlskrona-25-31-bortaseger",
+   "date": "2026-12-16T23:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:HAM-KAR:2026-12-16",
+   "title": "Karlskrona tog skalpen av Hammarby på bortaplan",
+   "lead": "Karlskrona vann med 31–25 borta mot Hammarby, som är trea i serien.",
+   "fig": [
+    "25–31",
+    "Karlskronas bortaseger mot tabelltrean"
+   ],
+   "teams": [
+    "handbollsligan:HAM",
+    "handbollsligan:KAR"
+   ],
+   "body": [
+    "Hammarby hade 40 mål mot HK Malmö i förra omgången men fick det betydligt tyngre i kväll. Karlskrona vann med sex mål och tog en av omgångens mer överraskande segrar.",
+    "Karlskrona har nu 13 poäng och ligger tia. Hammarby är kvar på tredjeplatsen med 20 poäng, men avståndet till klungan med 19 poäng bakom är bara en poäng."
+   ],
+   "sources": [
+    [
+     "SVT Text 354",
+     "https://www.svt.se/text-tv/354"
+    ]
+   ]
+  },
+  {
+   "id": "amo-lugi-40-28-malfest",
+   "date": "2026-12-16T23:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:AMO-LUG:2026-12-16",
+   "title": "Amo passerade 40 mål när Lugi kördes över",
+   "lead": "Amo krossade Lugi med 40–28 och gjorde tolv mål mer än gästerna från Lund.",
+   "fig": [
+    "40–28",
+    "Amo vann med tolv mål"
+   ],
+   "teams": [
+    "handbollsligan:AMO",
+    "handbollsligan:LUG"
+   ],
+   "body": [
+    "Amo studsade tillbaka efter förlusten mot Sävehof i söndags och gjorde 40 mål mot Lugi. Segern lyfter laget till 19 poäng, i en klunga med Ystad, Alingsås och OV Helsingborg.",
+    "Lugi, som slog Önnered i förra omgången, är kvar på 7 poäng och ligger trea från slutet."
+   ],
+   "sources": [
+    [
+     "SVT Text 354",
+     "https://www.svt.se/text-tv/354"
+    ]
+   ]
+  },
+  {
+   "id": "hallby-ystad-24-28",
+   "date": "2026-12-16T23:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:HAL-YIF:2026-12-16",
+   "title": "Ystad vann i Jönköping – Hallby fortsatt sist",
+   "lead": "Ystads IF besegrade jumbon Hallby med 28–24 på bortaplan.",
+   "fig": [
+    "24–28",
+    "Ystads bortaseger mot jumbon"
+   ],
+   "teams": [
+    "handbollsligan:HAL",
+    "handbollsligan:YIF"
+   ],
+   "body": [
+    "Ystad gjorde 28 mål och vann med fyra mål borta mot Hallby. Därmed har Ystad 19 poäng och är med i den täta klungan bakom de tre bästa lagen.",
+    "Hallby har bara vunnit en match och ligger sist i serien med 3 poäng."
+   ],
+   "sources": [
+    [
+     "SVT Text 354",
+     "https://www.svt.se/text-tv/354"
+    ]
+   ]
+  },
+  {
+   "id": "onnered-alingsas-23-32",
+   "date": "2026-12-16T23:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:ONN-AHK:2026-12-16",
+   "title": "Alingsås vann klart borta mot Önnered",
+   "lead": "Alingsås besegrade Önnered med 32–23 och tog två viktiga poäng i kampen om de övre platserna.",
+   "fig": [
+    "23–32",
+    "Alingsås vann med nio mål"
+   ],
+   "teams": [
+    "handbollsligan:ONN",
+    "handbollsligan:AHK"
+   ],
+   "body": [
+    "Efter oavgjort 25–25 mot Kristianstad i söndags tog Alingsås full pott på bortaplan i Göteborg. Nio måls seger gav laget 19 poäng.",
+    "Önnered har 10 poäng och ligger elva i tabellen."
+   ],
+   "sources": [
+    [
+     "SVT Text 354",
+     "https://www.svt.se/text-tv/354"
+    ]
+   ]
+  },
   {
    "id": "liverpool-bournemouth-ligacupen-munoz",
    "date": "2026-12-16T23:20+01:00",
