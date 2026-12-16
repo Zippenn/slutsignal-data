@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-16T23:50+01:00",
+ "updated": "2026-12-17T00:51+01:00",
  "articles": [
+  {
+   "id": "kalmar-mora-3-5-trojkaos",
+   "date": "2026-12-17T00:51+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:KAL-MIK:2026-12-16",
+   "title": "Tröjkaos och skräll – Mora fällde serieledaren Kalmar",
+   "lead": "Matchen började tretton minuter sent sedan domarna tyckt att lagens tröjor var för lika. När pucken väl släpptes var Mora snabbast och vann med 5–3 i Kalmar.",
+   "fig": [
+    "5–3",
+    "Moras bortaseger mot serieledaren"
+   ],
+   "teams": [
+    "hockeyallsvenskan:KAL",
+    "hockeyallsvenskan:MIK"
+   ],
+   "body": [
+    "Starten i Kalmar sköts upp eftersom båda lagen ställde upp i röda tröjor som domarna ansåg var för lika. Mora gick in och bytte, men kom tillbaka med bara nya vita strumpor – och när Kalmar svarade med att göra likadant var förväxlingsrisken lika stor som förut. Till slut kom matchen igång 19.13.",
+    "Mora tog ledningen redan i första minuten och gick till första pausen med 2–0. Plato reducerade i powerplay tidigt i mittperioden, men gästerna svarade direkt genom Larsson och sedan Loa Milfors i powerplay till 4–1.",
+    "Ihs Wozniak gav Kalmar hopp med två mål i tredje perioden, men däremellan hade Isak Salqvist gjort 5–2 och därmed var Moras seger i praktiken säkrad. Förlusten bröt Kalmars segersvit på hemmaplan.",
+    "Kalmar ligger trots förlusten kvar överst i tabellen, men Mora tar viktiga poäng i en jämn mittenstrid där laget nu är nia."
+   ],
+   "sources": [
+    [
+     "HockeyNews",
+     "https://hockeynews.se/nyheter/forsenad-matchstart-alla-behovde-byta-om"
+    ]
+   ]
+  },
+  {
+   "id": "sodertalje-vasteras-2-4-svit-bruten",
+   "date": "2026-12-17T00:51+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:SSK-VIK:2026-12-16",
+   "title": "Västerås bröt förlustsviten – vann borta mot topplaget Södertälje",
+   "lead": "Efter åtta raka förluster tog Västerås till slut en seger, och det mot ett av seriens bästa lag. Fabian Hellström och Carl Jakobsson gjorde två mål var i 4–2-segern.",
+   "fig": [
+    "8",
+    "raka förluster innan Västerås vann igen"
+   ],
+   "teams": [
+    "hockeyallsvenskan:SSK",
+    "hockeyallsvenskan:VIK"
+   ],
+   "body": [
+    "Västerås hade inte vunnit sedan den 18 november när laget klev ut i Södertälje. Hemmalaget tog ledningen genom Jonatan Lundgren, men innan första perioden var slut hade gästerna vänt till 2–1 genom Carl Jakobsson och Fabian Hellström i powerplay.",
+    "Hellström utökade till 3–1 i mittperioden. Ludvig Söderberg reducerade två minuter senare, men i tredje perioden fastställde Jakobsson slutresultatet med sitt andra mål för kvällen, även det i numerärt överläge.",
+    "Målvakten Oliver Håkansson räddade 91,7 procent av skotten, och Västerås vann även skottstatistiken med 29–24.",
+    "För Södertälje var det andra raka förlusten efter den långa segersviten som bröts mot AIK. Laget är kvar på tredje plats. Västerås ligger näst sist, men har nu sex poäng ner till jumbon Visby/Roma."
+   ],
+   "sources": [
+    [
+     "HockeyNews",
+     "https://hockeynews.se/nyheter/vasteras-brot-mardromssviten-skrallde-mot-topplaget"
+    ]
+   ]
+  },
+  {
+   "id": "visby-leksand-2-4-zackrisson",
+   "date": "2026-12-17T00:51+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:VRH-LIF:2026-12-16",
+   "title": "Leksand vände på Gotland – Zackrisson fick tre poäng",
+   "lead": "Visby/Roma tog ledningen, men Leksand svarade med fyra raka mål och vann med 4–2. Tre av gästernas mål kom i powerplay.",
+   "fig": [
+    "3",
+    "Leksandmål i powerplay"
+   ],
+   "teams": [
+    "hockeyallsvenskan:VRH",
+    "hockeyallsvenskan:LIF"
+   ],
+   "body": [
+    "Janne Peltonen gav jumbon Visby/Roma ledningen i första perioden, men Oskar Lang kvitterade i powerplay. I mittperioden tog Leksand över genom August Lissel, också han i powerplay, och Tyler Kelleher. Patrik Zackrisson gjorde 4–1 i tredje perioden och noterades dessutom för två assists.",
+    "John Dahlström reducerade sent för hemmalaget. Leksand vann därmed andra matchen i rad och har lika många poäng som fyran Oskarshamn, med två matcher mindre spelade. Visby/Roma ligger kvar sist."
+   ],
+   "sources": [
+    [
+     "HockeyNews",
+     "https://hockeynews.se/nyheter/leksand-vande-pa-on-tog-andra-raka"
+    ]
+   ]
+  },
+  {
+   "id": "karlskoga-oskarshamn-2-5",
+   "date": "2026-12-17T00:51+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:BIK-IKO:2026-12-16",
+   "title": "Oskarshamn vann klart i Karlskoga",
+   "lead": "Oskarshamn låg under efter två minuter men vann till slut med 5–2 borta mot BIK Karlskoga.",
+   "fig": [
+    "5–2",
+    "IKO:s bortaseger"
+   ],
+   "teams": [
+    "hockeyallsvenskan:BIK",
+    "hockeyallsvenskan:IKO"
+   ],
+   "body": [
+    "Olvestad gav Karlskoga ledningen tidigt, men Oskarshamn vände före första pausen. Efter att Golder kvitterat till 2–2 i powerplay drog gästerna ifrån med två mål på kort tid i mittperioden, och 5–2 kom i tom bur i slutminuten.",
+    "Lagets poängkung Joel Svensson, som har 41 poäng och närmar sig seriens poängrekord, gick den här gången poänglös. Oskarshamn är fyra i tabellen, medan Karlskoga ligger sjua."
+   ],
+   "sources": [
+    [
+     "HockeyNews",
+     "https://hockeynews.se/nyheter/ikos-poangkung-pa-vag-mot-rekord-skiter-jag-fullstandigt-i"
+    ]
+   ]
+  },
+  {
+   "id": "ostersund-almtuna-2-5-pecirep",
+   "date": "2026-12-17T00:51+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:OIK-AIS:2026-12-16",
+   "title": "17-åring öppnade målskyttet när Almtuna vann i Östersund",
+   "lead": "William Pecirep gjorde sitt första mål i Hockeyallsvenskan och satte igång Almtunas 5–2-seger borta mot Östersund.",
+   "fig": [
+    "31–16",
+    "Almtunas övertag i skott"
+   ],
+   "teams": [
+    "hockeyallsvenskan:OIK",
+    "hockeyallsvenskan:AIS"
+   ],
+   "body": [
+    "Den 17-årige forwarden William Pecirep gav Almtuna ledningen i första perioden, och en minut senare gjorde Osmanis 2–0 i powerplay. Östersund reducerade två gånger, men Almtuna svarade varje gång och vann alla tre perioderna.",
+    "Gästerna dominerade skottstatistiken med 31–16, och målvakten Tim Forslund räddade drygt 93 procent. Almtuna är tia i tabellen, två poäng bakom Mora, medan Östersund ligger åtta."
+   ],
+   "sources": [
+    [
+     "HockeyNews",
+     "https://hockeynews.se/nyheter/17-arige-slog-till-forsta-malet-i-hockeyallsvenskan"
+    ]
+   ]
+  },
   {
    "id": "savehof-skovde-36-30-serieledning",
    "date": "2026-12-16T23:50+01:00",
