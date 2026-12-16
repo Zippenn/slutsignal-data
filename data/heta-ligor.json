@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T21:10+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner, fantacalcio/lifestyleblog.it, focalnews.org",
+ "updated": "2026-12-16T21:10+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -140,6 +140,11 @@
   ],
   "eredivisie": [
    [
+    "Ricardo Pepi",
+    "PSV Eindhoven",
+    "Hattrick när PSV vann med 4–1 mot Telstar i söndags"
+   ],
+   [
     "Thom van Bergen",
     "Groningen",
     "10 mål på 15 matcher, flest mål i ligan"
@@ -158,11 +163,6 @@
     "Oscar Gloukh",
     "Ajax",
     "8 assist på 15 matcher, flest assist i ligan"
-   ],
-   [
-    "Wout Weghorst",
-    "Twente",
-    "9 mål på 15 matcher"
    ]
   ],
   "ucl": [
@@ -366,14 +366,14 @@
     "27,0 poäng, 8,3 returer och 8,0 assist per match, veckans spelare i väst"
    ],
    [
+    "Jayson Tatum",
+    "Boston Celtics",
+    "Cup-MVP när Boston vann NBA Cup, 14 poäng, 18 returer och 7 assist i finalen"
+   ],
+   [
     "Luka Doncic",
     "Los Angeles Lakers",
     "35,9 poäng, 6,8 returer och 7,9 assist per match, flest poäng per match"
-   ],
-   [
-    "Shai Gilgeous-Alexander",
-    "Oklahoma City Thunder",
-    "31,3 poäng, 4,2 returer och 5,2 assist per match"
    ],
    [
     "Victor Wembanyama",
@@ -385,7 +385,7 @@
    [
     "Jordan Ivy-Curry",
     "Borås",
-    "22,1 poäng, 4,1 returer och 6,1 assist per match, flest poäng per match"
+    "22,8 poäng, 3,9 returer och 5,9 assist per match, flest poäng per match"
    ],
    [
     "Charles Barton",
@@ -400,12 +400,12 @@
    [
     "Jalen Leach",
     "BC Luleå",
-    "20,2 poäng, 3,4 returer och 3,4 assist per match"
+    "19,6 poäng, 3,3 returer och 3,3 assist per match"
    ],
    [
-    "Gustav Hansson",
-    "Jämtland",
-    "19,3 poäng, 3,5 returer och 6,1 assist per match"
+    "Ali Ali Youssouf",
+    "Södertälje Kings",
+    "19,5 poäng, 5,2 returer och 2,9 assist per match"
    ]
   ],
   "ncaam": [

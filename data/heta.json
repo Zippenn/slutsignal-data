@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T21:10+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com, fantacalcio/lifestyleblog.it, focalnews.org",
+ "updated": "2026-12-16T21:10+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -69,6 +69,11 @@
     "27,0 poäng, 8,3 returer och 8,0 assist per match, veckans spelare i väst"
    ],
    [
+    "Jayson Tatum",
+    "Boston Celtics",
+    "Cup-MVP när Boston vann NBA Cup, 14 poäng, 18 returer och 7 assist i finalen"
+   ],
+   [
     "Luka Dončić",
     "Los Angeles Lakers",
     "35,9 poäng per match, flest i NBA"
@@ -77,11 +82,6 @@
     "Victor Wembanyama",
     "San Antonio Spurs",
     "32,2 poäng och 12,4 returer per match, tvåa i NBA:s poängliga"
-   ],
-   [
-    "Shai Gilgeous-Alexander",
-    "Oklahoma City Thunder",
-    "31,3 poäng per match, trea i NBA:s poängliga"
    ]
   ],
   "Amerikansk fotboll": [
