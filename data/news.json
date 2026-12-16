@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-16T06:46+01:00",
+ "updated": "2026-12-16T07:05+01:00",
  "articles": [
+  {
+   "id": "sabres-flames-thompson-forlangning",
+   "date": "2026-12-16T07:05+01:00",
+   "league": "nhl",
+   "game": "nhl:BUF-CGY:2026-12-16",
+   "title": "Calgary kvitterade med fyra sekunder kvar – Thompson avgjorde ändå",
+   "lead": "Buffalo såg ut att ha kontroll med 3–1 sent i tredje perioden, men Calgary tvingade fram förlängning på sista sekunderna. Där satte Tage Thompson 4–3 med assist av Rasmus Dahlin.",
+   "fig": [
+    "4–3 OT",
+    "Thompsons avgörande kom med knappt två minuter kvar av förlängningen"
+   ],
+   "teams": [
+    "nhl:BUF",
+    "nhl:CGY"
+   ],
+   "body": [
+    "Jason Zucker gav Buffalo ledningen i första perioden och Josh Norris ökade till 2–0 i slutet av den andra. Zucker gjorde sedan sitt andra mål för kvällen och 3–1 med drygt sex minuter kvar av ordinarie tid.",
+    "Calgary vägrade ge upp. Yegor Sharangovich hade reducerat tidigare i perioden, Joel Farabee gjorde 3–2 med knappt fyra minuter kvar och med bara fyra sekunder på klockan kvitterade Aydar Suniev till 3–3.",
+    "I förlängningen var det Tage Thompson som fick sista ordet. Rasmus Dahlin stod för passningen och fick därmed två assist under kvällen, och Ukko-Pekka Luukkonen räddade 28 av 31 skott i Buffalos mål."
+   ],
+   "sources": []
+  },
+  {
+   "id": "hurricanes-blake-stankoven-krossade-columbus",
+   "date": "2026-12-16T07:05+01:00",
+   "league": "nhl",
+   "game": "nhl:CBJ-CAR:2026-12-16",
+   "title": "Carolina gjorde åtta mål i Columbus – Blake och Stankoven fyra poäng var",
+   "lead": "Carolina Hurricanes vann med 8–2 på bortaplan. Jackson Blake och Logan Stankoven gjorde fyra poäng var, och redan efter första perioden stod det 4–2.",
+   "fig": [
+    "8–2",
+    "Carolina gjorde mål på 8 av 28 skott"
+   ],
+   "teams": [
+    "nhl:CBJ",
+    "nhl:CAR"
+   ],
+   "body": [
+    "Matchen var avgjord tidigt. Jackson Blake, Nikolaj Ehlers, Jaccob Slavin och Logan Stankoven gjorde mål i första perioden. Columbus svarade med två mål, genom Damon Severson och Luca Del Bel Belluz, där svenske Isac Lundeström hade en assist på det senare.",
+    "I andra perioden fortsatte Carolina med mål av K'Andre Miller och Seth Jarvis. Columbus bytte målvakt, men det hjälpte inte. Sebastian Aho och Blake, med sitt andra mål för kvällen, gjorde mål i tredje perioden.",
+    "Blake slutade på två mål och två assist, och Stankoven på ett mål och tre assist. Taylor Hall hade två assist. Pyotr Kochetkov räddade 14 av 16 skott i Carolinas mål. Carolina har nu vunnit båda mötena med Columbus och Boston den här veckan med 4–1 eller mer."
+   ],
+   "sources": []
+  },
+  {
+   "id": "red-wings-postava-nolla-arvidsson",
+   "date": "2026-12-16T07:05+01:00",
+   "league": "nhl",
+   "game": "nhl:DET-LA:2026-12-16",
+   "title": "Postava höll nollan och Arvidsson avgjorde – svenskt avtryck i Detroits seger",
+   "lead": "Detroit Red Wings besegrade Los Angeles Kings med 3–0. Alla mål kom i andra perioden, och Viktor Arvidsson och Lucas Raymond gjorde två poäng var.",
+   "fig": [
+    "30",
+    "räddningar av Michal Postava – en nolla"
+   ],
+   "teams": [
+    "nhl:DET",
+    "nhl:LA"
+   ],
+   "body": [
+    "Efter en mållös första period avgjorde Detroit på knappt sju minuter i den andra. Viktor Arvidsson gjorde 1–0 i powerplay på passningar från Alex DeBrincat och Lucas Raymond. Emmitt Finnie och Justin Faulk ökade sedan till 3–0.",
+    "Arvidsson slutade på ett mål och en assist, och Raymond hade två assist. Simon Edvinsson spelade fram till Finnies mål.",
+    "Los Angeles sköt 30 skott men fick inte in något. Michal Postava räddade alla och utsågs till matchens första stjärna. I Los Angeles sköt Adrian Kempe fyra skott utan att lyckas göra mål."
+   ],
+   "sources": []
+  },
   {
    "id": "stars-capitals-ovechkin-avsked",
    "date": "2026-12-16T06:46+01:00",
