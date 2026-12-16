@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-16T08:47+01:00",
+ "updated": "2026-12-16T23:20+01:00",
  "articles": [
+  {
+   "id": "liverpool-bournemouth-ligacupen-munoz",
+   "date": "2026-12-16T23:20+01:00",
+   "league": "epl",
+   "title": "Muñoz dubbel när unga Liverpool tog sig till semifinal – Bournemouth reducerade sent",
+   "lead": "Liverpool vann ligacupens kvartsfinal mot Bournemouth med 4–2 på Anfield. Víctor Muñoz gjorde två mål, och efter 58 minuter ledde hemmalaget med 4–0.",
+   "fig": [
+    "4–2",
+    "Liverpool gjorde fyra mål på 22 minuter"
+   ],
+   "teams": [
+    "epl:LFC",
+    "epl:BOU"
+   ],
+   "body": [
+    "James McConnell öppnade målskyttet i 36:e minuten med sitt första mål för klubben, framspelad av Víctor Muñoz. Fyra minuter senare var det tvärtom: McConnell spelade fram och Muñoz gick ensam mot målvakten och gjorde 2–0.",
+    "Muñoz satte sitt andra mål fem minuter efter paus på passning av Alexis Mac Allister. Sedan dribblade Trey Nyoni sig igenom Bournemouths försvar och gjorde 4–0 efter 58 minuter.",
+    "Bournemouth gav inte upp. Bafodé Diakité reducerade i 62:a minuten och inhopparen Amine Adli gjorde 4–2 en dryg kvart före slutet, men närmare än så kom gästerna inte.",
+    "För Liverpool-tränaren Andoni Iraola blev mötet med hans gamla klubb lyckat. Liverpool är klart för semifinal tillsammans med Manchester City och Crystal Palace, och lottningen görs på torsdag."
+   ],
+   "sources": [
+    [
+     "This Is Anfield",
+     "https://www.thisisanfield.com/2026/12/liverpool-4-2-bournemouth-magic-munoz-as-reds-reach-semi-final/"
+    ],
+    [
+     "TNT Sports",
+     "https://www.tntsports.co.uk/football/league-cup/2026-2027/liverpool-bournemouth_mtc21876933/live-commentary.shtml"
+    ]
+   ]
+  },
+  {
+   "id": "crystal-palace-sunderland-timber-ligacupen",
+   "date": "2026-12-16T23:20+01:00",
+   "league": "epl",
+   "title": "Timbers första mål för Palace sköt laget till semifinal",
+   "lead": "Crystal Palace vann med 1–0 mot Sunderland i ligacupens kvartsfinal på Selhurst Park. Quinten Timber avgjorde strax före paus, och Palace har nu vunnit två matcher i rad för första gången sedan september.",
+   "fig": [
+    "42'",
+    "Timbers mål – hans första i Palace-tröjan"
+   ],
+   "teams": [
+    "epl:CRY",
+    "epl:SUN"
+   ],
+   "body": [
+    "Thomas Frank gjorde nio ändringar i laget och petade bland andra Jean-Philippe Mateta. Matchen startade i högt tempo: Dean Henderson räddade ett skott från Tymur Tutierov med fingertopparna, och Eddie Nketiah träffade stolpen efter en styrning.",
+    "I 42:a minuten höll Nketiah upp bollen och lade den till Quinten Timber, som direkt sköt in 1–0 förbi Sunderlands målvakt Melker Ellborg. Det var mittfältarens första mål för klubben.",
+    "Sunderland trodde sig ha kvitterat efter 56 minuter, men Jules Ahokas mål dömdes bort för offside. Ellborg höll gästerna kvar i matchen med flera räddningar, men det räckte inte. Frank fick samtidigt sin första nolla som Palace-tränare.",
+    "Lagen möts igen redan på söndag, då i Premier League på Stadium of Light i en viktig match i bottenstriden."
+   ],
+   "sources": [
+    [
+     "Sky Sports",
+     "https://www.skysports.com/football/news/13624375/crystal-palace-1-0-sunderland-quinten-timber-fires-eagles-into-carabao-cup-semi-finals-as-thomas-franks-side-earn-back-to-back-wins"
+    ]
+   ]
+  },
   {
    "id": "magic-sixers-suggs-black-133-101",
    "date": "2026-12-16T08:47+01:00",
