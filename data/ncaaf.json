@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T11:50+01:00",
- "source": "Sportradar, slutspelskommitténs seedning 6 december, ESPN",
+ "updated": "2026-12-16T04:10+01:00",
+ "source": "Sportradar, slutspelskommitténs seedning 6 december, ESPN, news9.com",
  "note": "Grundserien är klar. Tolv lag spelar slutspel från 18 december, de fyra högst seedade går direkt till kvartsfinal. Finalen är 25 januari.",
  "toplist": {
   "name": "Slutspelets seedning",
@@ -723,7 +723,7 @@
     [
      "TLSA",
      "Tulsa Golden Hurricane",
-     7,
+     8,
      5,
      4,
      4
@@ -1104,7 +1104,7 @@
      "KENN",
      "Kennesaw State Owls",
      6,
-     6,
+     7,
      5,
      3
     ],
@@ -1200,7 +1200,7 @@
   "2026-12-06T01:00Z UTSA UNT 39-38 ; Final i American",
   "2026-12-06T01:00Z IND UCLA 31-21 ; Final i Big Ten",
   "2026-12-12T20:00Z ARMY NAVY 27-24",
-  "2026-12-15T22:30Z TLSA KENN ; Salute to Veterans Bowl",
+  "2026-12-15T22:30Z TLSA KENN 29-23 ; Salute to Veterans Bowl. Tulsa avgjorde med 14 sekunder kvar",
   "2026-12-16T02:00Z UNT BUFF ; Frisco Football Classic",
   "2026-12-17T00:30Z FRES USA ; San Juan Bowl",
   "2026-12-18T16:00Z FAU CONN ; Boca Raton Bowl",
