@@ -1,6 +1,414 @@
 {
- "updated": "2026-12-16T07:20+01:00",
+ "updated": "2026-12-16T07:49+01:00",
  "articles": [
+  {
+   "id": "davos-mannheim-mattinen-semifinal",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "chl",
+   "game": "chl:DAV-MAN:2026-12-15",
+   "title": "Mattinen sköt Mannheim till semifinal med 71 sekunder kvar",
+   "lead": "Adler Mannheim vann även returen i Davos, 3–2, och är för första gången klart för semifinal i Champions Hockey League. Avgörandet kom från Nicolas Mattinen i slutminuten.",
+   "fig": [
+    "7–3",
+    "Mannheims totala målskillnad efter två matcher"
+   ],
+   "teams": [
+    "chl:DAV",
+    "chl:MAN"
+   ],
+   "body": [
+    "Med en tydlig ledning från första mötet behövde Mannheim inte ta några risker i Schweiz. Första perioden blev mållös innan Matthias Plachta gav tyskarna ledningen. Patrick Brown utökade senare i numerärt underläge, ungefär elva minuter före slutet.",
+    "Davos svarade genom Brendan Lemieux och svensken Rasmus Asplund och kvitterade matchen, men det räckte inte långt i dubbelmötet. När hemmalaget plockade ut målvakten Luca Hollenstein för en extra utespelare slog Mattinen till och avgjorde till 3–2 med 71 sekunder kvar.",
+    "I semifinalen väntar ett helt tyskt möte med Eisbären Berlin. Matcherna spelas i januari."
+   ],
+   "sources": [
+    [
+     "Hockeyweb",
+     "https://www.hockeyweb.de/chl/eisb%C3%A4ren-berlin-und-adler-mannheim-erreichen-chl-halbfinale-k%C3%B6lner-haie-sind-raus-115978"
+    ]
+   ]
+  },
+  {
+   "id": "koln-frolunda-semifinal-fagemo-clark",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "chl",
+   "game": "chl:KOL-FHC:2026-12-15",
+   "title": "Frölunda vände i Köln – regerande mästarna klara för semifinal",
+   "lead": "Trots sju frånvarande spelare vann Frölunda med 3–2 inför över 12 000 åskådare i Köln. Samuel Fagemo och Graeme Clark vände matchen, och i semifinalen väntar Skellefteå.",
+   "fig": [
+    "9–4",
+    "Frölundas totala målskillnad i kvartsfinalen"
+   ],
+   "teams": [
+    "chl:KOL",
+    "chl:FHC"
+   ],
+   "body": [
+    "Frölunda hade med sig en 6–2-seger från Göteborg och kunde i princip bara missa semifinalen med en riktigt stor förlust. Köln tog ändå tag i matchen och sköt 12 skott mot gästernas fem i första perioden.",
+    "Göteborgarna tog ledningen, men Valtteri Kemiläinen kvitterade strax före första pausen. Louis-Marc Aubry gav sedan Köln ledningen med 2–1 i powerplay. Efter två raka utvisningar för hemmalaget vände Frölunda på matchen genom mål av Fagemo och Clark.",
+    "Köln var nära att kvittera i slutsekunderna. Nio sekunder före slutsignalen sköt Kemiläinen från blålinjen, och en styrning gick strax över ribban. Lars Johansson stod i Frölundas mål.",
+    "Frölunda saknade sju spelare men höll ändå sitt facit intakt. Klubben har aldrig åkt ur en CHL-kvartsfinal och har fem titlar från sex finaler.",
+    "Semifinalen mot Skellefteå blir ett helsvenskt möte. Det första mötet spelas den 12–13 januari och returen veckan efter. Finalen avgörs den 23 februari."
+   ],
+   "sources": [
+    [
+     "Hockeyweb",
+     "https://www.hockeyweb.de/chl/eisb%C3%A4ren-berlin-und-adler-mannheim-erreichen-chl-halbfinale-k%C3%B6lner-haie-sind-raus-115978"
+    ],
+    [
+     "Göteborgs-Posten",
+     "https://www.gp.se/sport/ishockey/frolunda/frolunda-till-semi-med-sju-spelare-borta.b99125e1-a673-5181-8365-8e957b98f43f"
+    ],
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/koln-frolunda-chl-retur-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "lulea-nassjo-62-87-forsta-hemmaforlust",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "basketligan",
+   "game": "basketligan:LUL-NAS:2026-12-15",
+   "title": "Nässjö körde över Luleå – hemmalagets första förlust i egen hall",
+   "lead": "BC Luleå ledde efter första perioden men föll till slut med 62–87 mot Nässjö. Det var Luleås första hemmaförlust för säsongen.",
+   "fig": [
+    "25",
+    "poängs förlust för Luleå"
+   ],
+   "teams": [
+    "basketligan:LUL",
+    "basketligan:NAS"
+   ],
+   "body": [
+    "Luleå startade bra och ledde med 22–15 efter den första perioden. Därefter tog Nässjö över helt och vann de resterande tre perioderna med 72–40 sammanlagt.",
+    "Luleå ligger kvar på fjärde plats med 11 vinster och 5 förluster. Nässjö har nu 7 vinster och 9 förluster och är sjua i tabellen."
+   ],
+   "sources": [
+    [
+     "Norrbottens-Kuriren",
+     "https://www.nsd.se/sport/basket/artikel/storforlust-for-bc-lulea-mot-nassjo-basket/r9m56vol"
+    ]
+   ]
+  },
+  {
+   "id": "boras-sloga-89-93-friberg",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "basketligan",
+   "game": "basketligan:BOR-SLO:2026-12-15",
+   "title": "Sloga vände i sista perioden och vann i Borås",
+   "lead": "Sloga Uppsala vann med 93–89 i Borås. Lukas Friberg gjorde 26 poäng för gästerna, medan Jordan Ivy-Curry gjorde 35 för hemmalaget.",
+   "fig": [
+    "35",
+    "poäng av Borås Jordan Ivy-Curry"
+   ],
+   "teams": [
+    "basketligan:BOR",
+    "basketligan:SLO"
+   ],
+   "body": [
+    "Borås ledde med 50–46 i halvtid, men Sloga tog över under tredje perioden och var före med 75–73 inför den sista. Där vann gästerna med 18–16 och höll undan.",
+    "Ivy-Curry stod för en stor del av Borås poäng, och Jalen Lake bidrog med 17. Hos Sloga följde Niklas Larsson och Dalton Gayman upp Friberg med 18 respektive 17 poäng.",
+    "Borås är kvar på femte plats och Sloga på nionde. Borås nästa match är mot Norrköping Dolphins på fredag."
+   ],
+   "sources": [
+    [
+     "Göteborgs-Posten",
+     "https://www.gp.se/sport/tuff-match-slutade-med-forlust-for-boras-basket-mot-sloga-uppsala.52d4b0f1-e090-59d1-922a-50aaffef17ed"
+    ]
+   ]
+  },
+  {
+   "id": "jamtland-uppsala-116-89",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "basketligan",
+   "game": "basketligan:JAM-UPP:2026-12-15",
+   "title": "Jämtland passerade 110 poäng mot Uppsala",
+   "lead": "Jämtland Basket vann hemma mot Uppsala Basket med 116–89. Segern var lagets trettonde för säsongen.",
+   "fig": [
+    "116",
+    "poäng av Jämtland"
+   ],
+   "teams": [
+    "basketligan:JAM",
+    "basketligan:UPP"
+   ],
+   "body": [
+    "Jämtland har nu 13 vinster och bara 3 förluster. Laget har lika många vinster som serieledande Södertälje men har spelat en match mindre.",
+    "Uppsala har 8 vinster och 9 förluster och ligger på sjätte plats i Basketligan."
+   ],
+   "sources": []
+  },
+  {
+   "id": "sodertalje-norrkoping-86-87",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "basketligan",
+   "game": "basketligan:SOD-NOR:2026-12-15",
+   "title": "Norrköping vann toppmötet i Södertälje med ett poäng",
+   "lead": "Norrköping Dolphins vann med 87–86 borta mot Södertälje Kings i en match mellan två av de tre bästa lagen i tabellen.",
+   "fig": [
+    "87–86",
+    "Norrköpings seger i Södertälje"
+   ],
+   "teams": [
+    "basketligan:SOD",
+    "basketligan:NOR"
+   ],
+   "body": [
+    "Södertälje är fortfarande etta med 13 vinster och 4 förluster, men Jämtland har lika många vinster och en match mindre spelad.",
+    "Norrköping har nu 12 vinster och 4 förluster. Laget ligger trea och är bara en vinst bakom de två lagen i toppen."
+   ],
+   "sources": []
+  },
+  {
+   "id": "skelleftea-fribourg-4-0-lampinen-nolla",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "chl",
+   "game": "chl:SKE-FRI:2026-12-15",
+   "title": "Skellefteå klart för semifinal – 7–0 totalt mot Fribourg",
+   "lead": "Skellefteå vann även returen mot Fribourg-Gottéron, 4–0, och går vidare med 7–0 sammanlagt. Jani Lampinen höll nollan, och Arvid Lundberg nådde 100 CHL-matcher.",
+   "fig": [
+    "7–0",
+    "Skellefteås totala målskillnad i kvartsfinalen"
+   ],
+   "teams": [
+    "chl:SKE",
+    "chl:FRI"
+   ],
+   "body": [
+    "Efter 3–0 i Schweiz fanns det inte mycket kvar att spela för, och Skellefteå tog bort all spänning direkt. Jonathan Pudas gjorde 1–0 efter 54 sekunder, och Rasmus Bergqvist ökade på i första perioden.",
+    "Mikkel Aagaard gjorde 3–0 i andra perioden, och Zeb Forsfjäll satte slutresultatet i den tredje. Fribourg gjorde inte ett enda mål på två matcher i kvartsfinalen.",
+    "Lampinen höll nollan i sin första tävlingsmatch med nollan för Skellefteå. Lundberg blev bara den andra spelaren i turneringens historia att nå 100 matcher.",
+    "I semifinalen väntar Frölunda. Det blir därmed svenskt lag i CHL-finalen den 23 februari."
+   ],
+   "sources": [
+    [
+     "Hockeynews.se",
+     "https://hockeynews.se/nyheter/skelleftea-krossade-fribourg-i-backens-jubileum"
+    ]
+   ]
+  },
+  {
+   "id": "pardubice-berlin-7-4-eisbaren-semifinal",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "chl",
+   "game": "chl:PAR-EBB:2026-12-15",
+   "title": "Berlin låg under med 0–5 men tog sig ändå till semifinal",
+   "lead": "Pardubice vann med 7–4 och ledde dubbelmötet en bit in i matchen. Eisbären Berlin tog sig tillbaka och gick vidare med 11–10 totalt, för första gången till en CHL-semifinal.",
+   "fig": [
+    "11–10",
+    "Berlins totala målskillnad"
+   ],
+   "teams": [
+    "chl:PAR",
+    "chl:EBB"
+   ],
+   "body": [
+    "Berlin hade vunnit första mötet med 7–3, men fördelen försvann snabbt i Tjeckien. Martin Kaut och Jan Mandat gav Pardubice två snabba mål, och Patrik Poulíček gjorde 3–0 innan första perioden var slut.",
+    "I början av andra perioden gjorde Mandat sitt andra mål och Miguel Tourigny 5–0 i powerplay. Pardubice ledde därmed dubbelmötet. Jonas Neffin byttes ut i Berlins mål mot Jack LaFontaine.",
+    "Frederik Tiffels gav Berlin ett första mål, och i tredje perioden gjorde Riley Damiani, Eric Hördler i numerärt underläge och Leo Foudy mål. Pardubice fick in två mål till, genom Jan Košťálek och Jáchym Kondelík, men det räckte inte för att vända dubbelmötet.",
+    "Malcolm Subban stod hela matchen för Pardubice. Berlin möter Adler Mannheim i en helt tysk semifinal i januari."
+   ],
+   "sources": [
+    [
+     "Eishockey News",
+     "https://www.eishockeynews.de/artikel/nach-0-5-rueckstand-eisbaeren-machen-in-pardubice-halbfinal-einzug-perfekt-1281357"
+    ],
+    [
+     "Hockeyweb",
+     "https://www.hockeyweb.de/chl/eisb%C3%A4ren-berlin-und-adler-mannheim-erreichen-chl-halbfinale-k%C3%B6lner-haie-sind-raus-115978"
+    ]
+   ]
+  },
+  {
+   "id": "jazz-timberwolves-lamelo-ball-29",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "nba",
+   "game": "nba:UTA-MIN:2026-12-15",
+   "title": "LaMelo Ball tillbaka med 29 poäng – Gobert stoppade Jazz",
+   "lead": "LaMelo Ball var tillbaka efter sju matcher borta med en stukad fotled och gjorde 29 poäng när Minnesota vann med 119–115 i Salt Lake City. Rudy Gobert blockerade Lauri Markkanen i sista minuten.",
+   "fig": [
+    "29",
+    "poäng av LaMelo Ball i comebacken"
+   ],
+   "teams": [
+    "nba:UTA",
+    "nba:MIN"
+   ],
+   "body": [
+    "Minnesota låg aldrig under. Ball sänkte två raka treor i en 18–6-period som gav 57–38 sent i andra perioden. Jaden McDaniels gjorde 21 poäng, 14 returer och 7 assist, och Bones Hyland 20 poäng.",
+    "Utah kom ändå tillbaka. Keyonte George gjorde 25 poäng, och hans trea med 2.43 kvar minskade till ett poäng. Gobert och McDaniels gav Minnesota 115–110, och Gobert stoppade sedan Markkanen när han försökte kvittera. Ball avgjorde med två straffkast 4,3 sekunder före slutet.",
+    "Jaren Jackson Jr. spelade för första gången sedan oktober efter en skada i knät och gjorde 13 poäng på 17 minuter. Jazz rookie Darryn Peterson fick däremot gå av i andra perioden med en skada i ljumsken."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/lamelo-ball-scores-29-return-ankle-sprain-timberwolves-138931053"
+    ]
+   ]
+  },
+  {
+   "id": "suns-hawks-booker-gillespie",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "nba",
+   "game": "nba:PHX-ATL:2026-12-15",
+   "title": "Booker och Gillespie bröt Phoenix förlustsvit",
+   "lead": "Devin Booker gjorde 33 poäng och Collin Gillespie 25 när Phoenix Suns slog Atlanta med 124–106. Suns förlustsvit stannade därmed på tre matcher.",
+   "fig": [
+    "7 av 11",
+    "treor av Collin Gillespie"
+   ],
+   "teams": [
+    "nba:PHX",
+    "nba:ATL"
+   ],
+   "body": [
+    "Booker gjorde 16 poäng redan i första perioden och träffade 12 av 21 skott. Phoenix ledde med 64–58 i halvtid och avgjorde sedan i tredje perioden, där laget träffade 70 procent av skotten och gick upp till 101–81. Alla fem i startfemman gjorde tvåsiffrigt.",
+    "Gillespie fick dock gå av med 3.39 kvar efter att ha skadat höger fotled. Segern var Phoenix första sedan Dejounte Murray kom till laget.",
+    "Atlanta spelade utan Jalen Johnson, som har stukat fotleden och väntas vara borta i 10–14 dagar. Onyeka Okongwu, Kingston Flemings och Aaron Wiggins gjorde 18 poäng var."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/booker-scores-33-points-suns-snap-3-game-138931144"
+    ]
+   ]
+  },
+  {
+   "id": "jaguars-steelers-27-9-regn",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "nfl",
+   "game": "nfl:JAC-PIT:2026-12-15",
+   "title": "Jaguars slog Steelers i regnet – nära att vinna divisionen",
+   "lead": "Jacksonville vann med 27–9 mot Pittsburgh på Monday Night Football efter starkt löpspel och ett försvar som inte släppte in någon touchdown. Med en seger i Houston på söndag vinner Jaguars AFC South igen.",
+   "fig": [
+    "0",
+    "touchdowns för Pittsburgh"
+   ],
+   "teams": [
+    "nfl:JAC",
+    "nfl:PIT"
+   ],
+   "body": [
+    "Jacksonville hade inte gjort touchdown på 13 drives i rad innan laget fick ihop två raka i andra perioden. J.K. Dobbins, som skrev på samma dag, gjorde den första på en löpning från åtta yards i sin första match för klubben. Bhayshul Tuten, som var tillbaka efter två matcher borta, gjorde den andra.",
+    "Tuten och Dobbins sprang tillsammans för 126 yards mot ligans bästa försvar mot löpspel. Trevor Lawrence kastade för 175 yards och hittade Jakobi Meyers för den sista touchdownen med 8.15 kvar. Efter matchen var han dock under utredning för hjärnskakning.",
+    "Försvaret avgjorde. Travon Walker gjorde två sacks och Josh Hines-Allen en, och Pittsburgh stoppades tre gånger på fjärde försök. Travis Hunter fångade en passning efter en dykning i fjärde perioden, vilket i praktiken avgjorde matchen.",
+    "För Steelers var det första gången som Mason Rudolph inte ledde laget till en touchdown sedan han ersatte Aaron Rodgers. Förlusten bröt en vinstsvit på sex matcher och kostade förstaplatsen i AFC North.",
+    "Jaguars har nu 9 vinster och 4 förluster. Vinner laget i Houston blir det två raka divisionstitlar för första gången sedan 1998–99."
+   ],
+   "sources": [
+    [
+     "WSLS (AP)",
+     "https://www.wsls.com/sports/2026/12/15/jaguars-lean-on-ground-game-and-defense-to-beat-steelers-27-9-in-a-steady-rain/"
+    ]
+   ]
+  },
+  {
+   "id": "bulls-heat-giannis-trippeldubbel",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "nba",
+   "game": "nba:CHI-MIA:2026-12-15",
+   "title": "Heat höll undan i Chicago efter att ha lett med 24",
+   "lead": "Giannis Antetokounmpo gjorde en trippeldubbel med 28 poäng, 14 returer och 10 assist, och Bam Adebayo 30 poäng när Miami vann med 125–120. Chicago kom ifatt till två poäng innan Heat avgjorde.",
+   "fig": [
+    "47–24",
+    "Heats andra period"
+   ],
+   "teams": [
+    "nba:CHI",
+    "nba:MIA"
+   ],
+   "body": [
+    "Miami tog kontrollen i andra perioden och ledde som mest med 83–59. Klay Thompson gjorde elva av sina 14 poäng i den perioden.",
+    "Chicago gav inte upp. Norman Powell gjorde 34 poäng, säsongsbästa, och Tre Jones minskade till 118–116 med drygt tre minuter kvar. Isaac Okoro gjorde senare 122–120, men Adebayo sänkte en trea med 1.14 kvar.",
+    "Det var Antetokounmpos tredje trippeldubbel för Miami. Heat förlorade sina fyra första matcher men har nu 17 vinster och 8 förluster. Bara två lag har tidigare gjort samma sak efter en sådan start."
+   ],
+   "sources": [
+    [
+     "WSVN (AP)",
+     "https://wsvn.com/sports/miami-heat/heat-beat-bulls-125-120/"
+    ]
+   ]
+  },
+  {
+   "id": "mavericks-bucks-flagg-35",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "nba",
+   "game": "nba:DAL-MIL:2026-12-15",
+   "title": "Flagg tog över i tredje perioden – Dallas slog Milwaukee för första gången sedan 2022",
+   "lead": "Cooper Flagg gjorde 35 poäng och 11 assist när Dallas vann med 119–104 utan Kyrie Irving. Milwaukee har nu förlorat fyra raka.",
+   "fig": [
+    "17",
+    "poäng av Flagg i tredje perioden"
+   ],
+   "teams": [
+    "nba:DAL",
+    "nba:MIL"
+   ],
+   "body": [
+    "Milwaukee ledde med 52–48 i halvtid, men tredje perioden ändrade matchen. Dallas vann den med 40–24, och Flagg sköt 7 av 9 och gjorde 17 poäng under perioden. Zaccharie Risacher gjorde 18 poäng.",
+    "Irving var borta efter att ha brutit tummen. Dallas har nu vunnit två raka och avslutat en svit på åtta raka förluster mot Bucks. Mot slutet av matchen blev P.J. Washington och Milwaukees Ryan Rollins utvisade efter ett bråk under korgen. Rollins hade gjort 24 poäng.",
+    "Bucks har 5 vinster och 22 förluster och ligger sist i den östra konferensen."
+   ],
+   "sources": [
+    [
+     "Spectrum News (AP)",
+     "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/12/15/mavericks-beat-the-bucks-119-104"
+    ]
+   ]
+  },
+  {
+   "id": "celtics-wizards-scheierman-134-103",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "nba",
+   "game": "nba:BOS-WAS:2026-12-15",
+   "title": "Celtics vann stort mot Washington utan Tatum",
+   "lead": "Baylor Scheierman gjorde 25 poäng och 14 returer från bänken när Boston slog Washington med 134–103. Celtics hade 23 treor och leder den östra konferensen.",
+   "fig": [
+    "23",
+    "treor av Boston"
+   ],
+   "teams": [
+    "nba:BOS",
+    "nba:WAS"
+   ],
+   "body": [
+    "Boston spelade sin första hemmamatch på tolv dagar och låg aldrig under. Ledningen var som mest 33 poäng i andra halvlek. Derrick White gjorde 23 poäng och 9 assist. Jayson Tatum och Mitchell Robinson vilade efter bortaresan, och Payton Pritchard var borta av personliga skäl.",
+    "Hos Washington gjorde Anthony Davis 25 poäng och 13 returer. AJ Dybantsa, som var förstaval i draften och kommer från Brockton i Massachusetts, gjorde 15 poäng på 5 av 17 skott. Lagen möts igen i Boston på onsdag."
+   ],
+   "sources": [
+    [
+     "Boston 25 News (AP)",
+     "https://www.boston25news.com/news/local/baylor-scheierman-scores-25-celtics-roll-past-wizards-134-103-spoil-aj-dybantsas-return/AHT4DUQN7FCHLF37P3A46UH6WY/"
+    ]
+   ]
+  },
+  {
+   "id": "hornets-raptors-miller-23",
+   "date": "2026-12-16T07:49+01:00",
+   "league": "nba",
+   "game": "nba:CHA-TOR:2026-12-15",
+   "title": "Hornets sköt 16 treor och vann två raka för första gången sedan oktober",
+   "lead": "Brandon Miller gjorde 23 poäng när Charlotte slog Toronto med 110–99. Hornets har inte vunnit två matcher i rad sedan oktober.",
+   "fig": [
+    "16–8",
+    "i treor till Charlotte"
+   ],
+   "teams": [
+    "nba:CHA",
+    "nba:TOR"
+   ],
+   "body": [
+    "Miller gjorde inga poäng i första perioden men 13 i den andra. Coby White gjorde 21 och Moussa Diabaté tog 16 returer. Bänken stod för nio av lagets treor.",
+    "Scottie Barnes gjorde 29 poäng för Toronto, som spelade utan RJ Barrett och Kawhi Leonard. Raptors har förlorat två raka, medan Charlotte har 7 vinster och 17 förluster."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/brandon-miller-scores-23-hornets-beat-raptors-110-138929546"
+    ]
+   ]
+  },
   {
    "id": "espanyol-celta-swedberg-moriba",
    "date": "2026-12-16T07:20+01:00",
