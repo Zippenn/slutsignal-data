@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-16T07:49+01:00",
+ "updated": "2026-12-16T08:25+01:00",
  "articles": [
+  {
+   "id": "nuggets-blazers-jokic-30-bank-44",
+   "date": "2026-12-16T08:25+01:00",
+   "league": "nba",
+   "game": "nba:POR-DEN:2026-12-16",
+   "title": "Jokić gjorde 30 och bänken 44 – Denver höll undan i Portland",
+   "lead": "Denver Nuggets vann med 120–111 i Portland. Nikola Jokić gjorde 30 poäng, och Denver ledde som mest med 24 innan Portland knappade in i sista perioden.",
+   "fig": [
+    "44",
+    "poäng från Denvers bänk, mot 29 för Portland"
+   ],
+   "teams": [
+    "nba:POR",
+    "nba:DEN"
+   ],
+   "body": [
+    "Portland vann första perioden med 26–24, men sedan tog Denver över. Gästerna vann andra perioden med 32–19 och ledde med 56–45 i halvtid. Efter tre perioder var ledningen 17 poäng.",
+    "Nikola Jokić slutade på 30 poäng, sex assist och fem returer, varav elva poäng på straffkast. Jamal Murray gjorde 20 och DeMar DeRozan 17 från bänken. Marvin Bagley III satte alla sina fyra skott och gjorde tio poäng.",
+    "Portland vann sista perioden med 38–30 men kom aldrig riktigt nära. Deni Avdija gjorde 25 poäng, varav 14 på straffkast, och Ja Morant gjorde 21. Donovan Clingan gick ut med sex fouls efter 13 poäng och åtta returer.",
+    "Matchen var hård med totalt 58 fouls och en utvisning i vardera laget. Denver tog 14 bollar och gjorde 25 poäng på Portlands bollförluster."
+   ],
+   "sources": []
+  },
   {
    "id": "davos-mannheim-mattinen-semifinal",
    "date": "2026-12-16T07:49+01:00",
