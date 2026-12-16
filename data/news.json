@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T07:15+01:00",
+ "updated": "2026-12-16T07:20+01:00",
  "articles": [
+  {
+   "id": "espanyol-celta-swedberg-moriba",
+   "date": "2026-12-16T07:20+01:00",
+   "league": "laliga",
+   "game": "laliga:ESP-RCC:2026-12-14",
+   "title": "Swedberg spelade fram – Celta räddade poäng sent mot Espanyol",
+   "lead": "Espanyol ledde i nästan 70 minuter men fick nöja sig med 1–1 mot Celta Vigo. Inhopparen Ilaix Moriba kvitterade i 84:e minuten på passning från svenske Williot Swedberg.",
+   "fig": [
+    "21–13",
+    "avslut till Espanyol, som ändå bara fick en poäng"
+   ],
+   "teams": [
+    "laliga:ESP",
+    "laliga:RCC"
+   ],
+   "body": [
+    "Espanyol tog ledningen i 16:e minuten genom Javier Hernández efter förarbete av Roberto Fernández. Hemmalaget skapade mest i matchen med 21 avslut och elva hörnor, men fick inte in något andramål.",
+    "Celta-tränaren bytte in Williot Swedberg i 62:a minuten och Ilaix Moriba strax före slutet. Det lönade sig. Med sex minuter kvar spelade Swedberg fram Moriba, som gjorde 1–1.",
+    "Slutminuterna blev hetsiga. Celtas Aleix Febas fick sitt andra gula kort i övertiden och blev utvisad, men det hann inte påverka resultatet."
+   ],
+   "sources": []
+  },
+  {
+   "id": "atalanta-genoa-3-0-elmas-krstovic",
+   "date": "2026-12-16T07:20+01:00",
+   "league": "seriea",
+   "game": "seriea:ATA-GEN:2026-12-14",
+   "title": "Atalanta stängde matchen mot Genoa – tre mål och nolla i Bergamo",
+   "lead": "Atalanta vann med 3–0 hemma mot Genoa. Eljif Elmas och Nikola Krstović gjorde målen i ordinarie tid, och inhopparen Gianluca Scamacca satte punkt i övertiden.",
+   "fig": [
+    "3–0",
+    "Atalanta sköt sju skott på mål, Genoa fyra"
+   ],
+   "teams": [
+    "seriea:ATA",
+    "seriea:GEN"
+   ],
+   "body": [
+    "Matchen var jämn i bollinnehav, men Atalanta var farligast. Eljif Elmas gav hemmalaget ledningen i 28:e minuten, och tio minuter in i andra halvlek ökade Nikola Krstović till 2–0.",
+    "Genoa försökte med bland andra Stephan El Shaarawy från bänken men skapade för lite. I andra minuten av övertiden gjorde Gianluca Scamacca 3–0, bara några minuter efter att han kommit in, på passning av Jon Rowe.",
+    "Marco Sportiello höll nollan i Atalantas mål."
+   ],
+   "sources": []
+  },
   {
    "id": "man-city-bradford-ligacupen-5-0",
    "date": "2026-12-16T07:15+01:00",
