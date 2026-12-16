@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-16T05:58+01:00",
+ "updated": "2026-12-16T06:46+01:00",
  "articles": [
+  {
+   "id": "stars-capitals-ovechkin-avsked",
+   "date": "2026-12-16T06:46+01:00",
+   "league": "nhl",
+   "game": "nhl:DAL-WSH:2026-12-16",
+   "title": "Ovechkin avgjorde i sitt sista besök i Dallas – Capitals skrev klubbhistoria",
+   "lead": "Alex Ovechkin satte det matchavgörande målet när Washington vann med 3–1 borta mot Dallas. Segern var lagets femte raka på bortaplan, något klubben aldrig tidigare klarat under en och samma bortaturné.",
+   "fig": [
+    "932",
+    "mål i NHL för Ovechkin efter kvällens segermål"
+   ],
+   "teams": [
+    "nhl:DAL",
+    "nhl:WSH"
+   ],
+   "body": [
+    "Dallas tog ledningen i powerplay när Mikko Rantanen slog till efter 12.07 av första perioden. Det var finländarens 17:e mål för säsongen, och han har nu gjort poäng i åtta raka matcher.",
+    "Washington vände i mittperioden. Aliaksei Protas kvitterade redan efter två minuter, och efter 9.40 sköt Ovechkin 2–1 på passning från Dylan Strome. För ryssen var det säsongens tredje mål och nummer 932 i karriären, i det som beskrivits som hans sista NHL-match i Dallas under avskedsturnén.",
+    "Cole Hutson stängde matchen med 3–1 i tredje perioden. Den unge backen har nu gjort poäng i tio raka matcher och toppar ligans backar med 14 mål. Logan Thompson räddade 23 av 24 skott, medan Jake Oettinger stod för 19 räddningar i Dallas mål.",
+    "Matchen var sista anhalt på en sexmatchersturné som inleddes med förlust i Edmonton. Därefter har Washington vunnit fem raka, och laget har bara släppt in ett mål på de två senaste matcherna. Dallas tre raka segrar bröts. Capitals tar emot Detroit på torsdag."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/hutson-stretches-point-streak-to-10-games-as-capitals-win-fifth-288bcd"
+    ],
+    [
+     "Russian Machine Never Breaks",
+     "https://russianmachineneverbreaks.com/2026/12/16/capitals-finish-off-dominant-road-trip-rare-two-points-against-jake-oettinger-dallas-stars/"
+    ]
+   ]
+  },
+  {
+   "id": "mammoth-islanders-horvat-forlangning",
+   "date": "2026-12-16T06:46+01:00",
+   "league": "nhl",
+   "game": "nhl:UTA-NYI:2026-12-16",
+   "title": "Horvat tvåmålsskytt när Islanders bröt den tunga sviten",
+   "lead": "Bo Horvat kvitterade i tredje perioden och avgjorde sedan i förlängningen när New York Islanders vann med 3–2 i Salt Lake City. Svenskarna Victor Eklund och Emil Heineman stod båda för assist.",
+   "fig": [
+    "2",
+    "skott på mål för Horvat – båda gick in"
+   ],
+   "teams": [
+    "nhl:UTA",
+    "nhl:NYI"
+   ],
+   "body": [
+    "Islanders kom till Utah efter fyra raka förluster, samtliga med ett mål. Det började ändå bra: Brayden Schenn gav gästerna ledningen efter bara 1.24, med Victor Eklund som passningsläggare.",
+    "Utah svarade i andra perioden. Anders Lee kvitterade tidigt i perioden, och Nick Schmaltz sköt Mammoth i ledning med drygt tre minuter kvar av mittakten.",
+    "I tredje perioden tog Horvat över. Han kvitterade till 2–2 efter 8.56, och efter 3.05 av förlängningen satte han segermålet på framspel från Matthew Schaefer och Emil Heineman. Horvat sköt bara två gånger på mål under kvällen och fick in båda.",
+    "Ilya Sorokin räddade 27 av 29 skott för Islanders, medan Sebastian Cossa tog 24 räddningar i Utahs mål. Mammoth hade vunnit tre raka matcher före förlusten."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/horvat-scores-on-both-his-shots-as-islanders-beat-mammoth-in-15c8d7"
+    ]
+   ]
+  },
+  {
+   "id": "predators-kraken-storseger",
+   "date": "2026-12-16T06:46+01:00",
+   "league": "nhl",
+   "game": "nhl:NSH-SEA:2026-12-16",
+   "title": "Kraken körde över Nashville – Larsson bröt målnollan",
+   "lead": "Seattle vann med 8–2 i Nashville och bröt en förlustsvit på tre matcher. Matty Beniers och Jordan Eberle gjorde fyra poäng var, och Adam Larsson satte sitt första mål för säsongen.",
+   "fig": [
+    "8",
+    "mål för Seattle i Nashville"
+   ],
+   "teams": [
+    "nhl:NSH",
+    "nhl:SEA"
+   ],
+   "body": [
+    "Nashville tog ledningen redan efter 1.08 genom Ryan O'Reilly, men svaret kom snabbt. Svenske backen Adam Larsson kvitterade 82 sekunder senare med sitt första mål för säsongen, och Vince Dunn gav Seattle ledningen före första pausen.",
+    "I andra perioden slog Eberle till två gånger och tog Kraken till 4–1. Jonathan Marchessault reducerade i powerplay, men närmare än så kom inte Predators.",
+    "Tredje perioden blev en uppvisning. Bobby McMann och Matthew Wood gjorde mål med 41 sekunders mellanrum, och Beniers satte två till. Efter Beniers första mål i perioden byttes Juuse Saros ut, med 20 räddningar på 27 skott.",
+    "Beniers fick sin första fyrapoängsmatch i NHL, och Eberle leder nu Seattles skytteliga med tolv mål. Wood har gjort mål i två raka möten med Nashville, klubben som bytte bort honom till Seattle i november. Philipp Grubauer räddade 30 skott."
+   ],
+   "sources": [
+    [
+     "Seattle Sports",
+     "https://sports.mynorthwest.com/nhl/seattle-kraken/eberle-beniers-post-4-point-games-as-kraken-rout-predators-8-2"
+    ]
+   ]
+  },
   {
    "id": "blues-jets-bjorck-straffar",
    "date": "2026-12-16T05:58+01:00",
