@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16T08:25+01:00",
+ "updated": "2026-12-16T08:47+01:00",
  "articles": [
+  {
+   "id": "magic-sixers-suggs-black-133-101",
+   "date": "2026-12-16T08:47+01:00",
+   "league": "nba",
+   "game": "nba:ORL-PHI:2026-12-15",
+   "title": "Suggs och Black delade på 52 poäng – Orlando krossade Philadelphia",
+   "lead": "Orlando Magic vann med 133–101 hemma mot Philadelphia 76ers. Jalen Suggs och Anthony Black gjorde 26 poäng var, och Sixers förlorade sin fjärde raka match.",
+   "fig": [
+    "49–25",
+    "Orlandos övertag i returer"
+   ],
+   "teams": [
+    "nba:ORL",
+    "nba:PHI"
+   ],
+   "body": [
+    "Philadelphia började bäst och ledde 17–16 i första perioden, men sedan tog Orlando över. Hemmalaget ledde med 68–52 i halvtid och drog ifrån ytterligare i tredje perioden, som slutade 101–75.",
+    "Jalen Suggs gjorde säsongsbästa 26 poäng och fick ihop tio returer, sju assist och tre steals. 14 av poängen kom i tredje perioden. Anthony Black gjorde också 26 poäng och åtta assist från bänken, Desmond Bane 18 och Goga Bitadze säsongsbästa 16. Orlando spelade utan Franz Wagner, som stukade vänster fotled i lördagens vinst i Philadelphia.",
+    "Magic satte 19 treor på 41 försök, vilket tangerade lagets säsongsrekord, och de 133 poängen var säsongens högsta. Laget har nu vunnit sex av sina sju senaste matcher.",
+    "Joel Embiid gjorde 26 poäng och nio returer för Philadelphia, Tyrese Maxey 15 och LeBron James 14. Sixers förlorade sin fjärde raka match, vilket är säsongens längsta förlustsvit. Med 18–9 tappade laget förstaplatsen i Eastern Conference till Boston och Miami. Orlando ligger på 13–11."
+   ],
+   "sources": [
+    [
+     "WGAL/AP",
+     "https://www.wgal.com/article/orlando-magic-jalen-suggs-26-76ers-133-101-win/74703087"
+    ],
+    [
+     "NBA.com",
+     "https://www.nba.com/sixers/news/sixers-fall-to-magic-drop-season-series-in-orlando"
+    ]
+   ]
+  },
   {
    "id": "nuggets-blazers-jokic-30-bank-44",
    "date": "2026-12-16T08:25+01:00",
