@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16T04:52+01:00",
+ "updated": "2026-12-16T05:58+01:00",
  "articles": [
+  {
+   "id": "blues-jets-bjorck-straffar",
+   "date": "2026-12-16T05:58+01:00",
+   "league": "nhl",
+   "game": "nhl:STL-WPG:2026-12-16",
+   "title": "Björck ensam målskytt i straffläggningen – Jets vann i St. Louis",
+   "lead": "18-årige svensken Viggo Björck satte den enda straffen när Winnipeg vann med 2–1 mot St. Louis. Stuart Skinner räddade en straff i förlängningen och höll Jets kvar i matchen.",
+   "fig": [
+    "34",
+    "räddningar av Skinner under ordinarie tid och förlängning"
+   ],
+   "teams": [
+    "nhl:STL",
+    "nhl:WPG"
+   ],
+   "body": [
+    "Matchen i St. Louis var mållös i över 28 minuter. Alex Iafallo bröt dödläget för Winnipeg efter 8.14 av andra perioden, men Jonatan Berggren kvitterade för Blues fem minuter senare. Fler mål än så blev det inte under 65 minuters spel.",
+    "Det närmaste ett avgörande var med drygt tolv sekunder kvar av förlängningen. Dylan Holloway tilldömdes straffslag sedan Josh Morrissey ansetts ha stört honom på ett friläge, men Skinner stoppade försöket med benskyddet. Tidigare hade Dylan Samberg räddat Jets genom att svepa undan en puck som var på väg att glida över mållinjen.",
+    "I straffläggningen var det Björck som klev fram i tredje omgången. Det var hans första straff i NHL, och han satte den förbi Joel Hofer. Skinner stod emot alla tre försök från Blues och slutade matchen med 34 räddningar.",
+    "Björck, född 2008 i Stockholm, valdes som nummer åtta i NHL-draften i somras efter en säsong i Djurgården. Segern var Winnipegs tredje på fyra matcher, medan St. Louis nu har förlorat fyra raka."
+   ],
+   "sources": [
+    [
+     "TSN",
+     "https://tsn.ca/nhl/article/bjorck-scores-lone-goal-in-shootout-as-jets-slip-blues-2-1"
+    ],
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/bjorck-beats-hofer-in-shootout-as-skinner-makes-34-saves-for-76631d"
+    ]
+   ]
+  },
   {
    "id": "bruins-panthers-peterka-markstrom",
    "date": "2026-12-16T04:52+01:00",
