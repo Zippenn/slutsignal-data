@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-17T23:20+01:00",
+ "updated": "2026-12-17T23:50+01:00",
  "articles": [
+  {
+   "id": "lhc-djurgarden-1-2-hakanson-ater",
+   "date": "2026-12-17T23:50+01:00",
+   "league": "shl",
+   "game": "shl:LHC-DIF:2026-12-17",
+   "title": "Håkanson tillbaka i Linköping – och vann med Djurgården",
+   "lead": "Mikael Håkansons återkomst till Saab Arena slutade med en bortaseger. Djurgården dominerade länge och höll undan med 2–1.",
+   "fig": [
+    "20–2",
+    "i skott till Djurgården i matchens första halva"
+   ],
+   "teams": [
+    "shl:LHC",
+    "shl:DIF"
+   ],
+   "body": [
+    "Kvällens match i Linköping hade en extra krydda. Mikael Håkanson fick lämna Linköping efter förra säsongen och tog senare över Djurgården när Robert Kimby lämnade huvudtränarposten. Nu stod han i bortabåset i sin gamla hemmaarena.",
+    "Hans nya lag fick en perfekt start. Joe Snively gav Djurgården ledningen redan i första minuten, och Hugo Blixt ökade till 2–0 i andra perioden. Gästerna styrde spelet så tydligt att skotten var 20–2 efter halva matchen, och det var mycket tack vare Waltteri Ignatjew i Linköpingsmålet som det inte stod mer.",
+    "Samu Tuomaala reducerade för hemmalaget, men tredje perioden blev mållös och Djurgården kunde ta med sig tre poäng hem efter landslagsuppehållet.",
+    "Segern är välkommen för Djurgården, som ligger i den nedre halvan av tabellen. För Linköping, som tillhör bottengänget, fortsätter jakten på poäng när Örebro kommer på besök på lördag."
+   ],
+   "sources": [
+    [
+     "Hockeysverige",
+     "https://hockeysverige.se/shl/mikael-hakanson-vann-med-djurgarden-i-linkoping-a3Agr1r9SIlt/"
+    ]
+   ]
+  },
+  {
+   "id": "lulea-frolunda-3-2-tvaan-foll",
+   "date": "2026-12-17T23:50+01:00",
+   "league": "shl",
+   "game": "shl:LHF-FHC:2026-12-17",
+   "title": "Luleå fällde Frölunda i Coop Norrbotten Arena",
+   "lead": "Frölunda, tvåa i SHL, åkte på en 2–3-förlust i Luleå när serien drog igång efter uppehållet.",
+   "fig": [
+    "3–2",
+    "Luleås seger mot Frölunda"
+   ],
+   "teams": [
+    "shl:LHF",
+    "shl:FHC"
+   ],
+   "body": [
+    "Luleå tog en skalp på hemmaplan och slog Frölunda med 3–2. Enligt Norrbottens-Kuriren var det Granberg som gav hemmalaget ledningen, och norrbottningarna höll sedan undan till slutsignalen.",
+    "Segern är värdefull för Luleå, som låg tia i tabellen före matchen. För Frölunda innebär förlusten att avståndet upp till serieledande Färjestad växer, eftersom värmlänningarna samtidigt vann sin match mot Örebro.",
+    "Luleå tar emot Växjö på lördag, medan Frölunda reser till Jönköping för att möta HV71."
+   ],
+   "sources": [
+    [
+     "Norrbottens-Kuriren",
+     "https://www.nsd.se/sport/ishockey/artikel/lulea-hockey-i-ledning-mot-frolunda-efter-mal-av-granberg/lzdo242r"
+    ],
+    [
+     "Flashscore",
+     "https://www.flashscore.se/match/ishockey/frolunda-pAG4OqEE/lulea-0QhOwF1e/"
+    ]
+   ]
+  },
+  {
+   "id": "hv71-brynas-1-4-hagg-lindblom",
+   "date": "2026-12-17T23:50+01:00",
+   "league": "shl",
+   "game": "shl:HV-BIF:2026-12-17",
+   "title": "Två snabba mål räckte långt för Brynäs i Jönköping",
+   "lead": "Robert Hägg och Oskar Lindblom slog till med 33 sekunders mellanrum, och Brynäs vann till slut med 4–1 mot jumbon HV71.",
+   "fig": [
+    "33",
+    "sekunder mellan Brynäs två första mål"
+   ],
+   "teams": [
+    "shl:HV",
+    "shl:BIF"
+   ],
+   "body": [
+    "Brynäs tog kommandot i Husqvarna Garden på kort tid. Robert Hägg sköt 1–0 efter 8.20, framspelad av Axel Rindell och Linus Ölund, och bara en halv minut senare gjorde Oskar Lindblom 2–0.",
+    "Gävlelaget utökade till 3–0 efter drygt 55 minuter. HV71 fick ett tröstmål, men Brynäs satte även slutsiffrorna 4–1.",
+    "Det var Brynäs fjärde seger på de fem senaste matcherna och laget ligger femma i tabellen. HV71 är fortsatt sist i SHL. På lördag tar Brynäs emot serieledaren Färjestad i utomhusmatchen i Tierp, medan HV71 får besök av Frölunda."
+   ],
+   "sources": [
+    [
+     "Göteborgs-Posten",
+     "https://www.gp.se/sport/brynas-vann-borta-mot-hv71.b0b9ef8a-f045-546d-9cb4-ef1d9abc49a4"
+    ]
+   ]
+  },
+  {
+   "id": "skelleftea-vaxjo-4-2-bergqvist",
+   "date": "2026-12-17T23:50+01:00",
+   "league": "shl",
+   "game": "shl:SKE-VLH:2026-12-17",
+   "title": "Skellefteå drog ifrån i tredje – tredje raka segern",
+   "lead": "Efter jämnt spel i två perioder avgjorde Skellefteå mot Växjö med två mål i tredje och vann med 4–2.",
+   "fig": [
+    "3",
+    "raka SHL-segrar för Skellefteå"
+   ],
+   "teams": [
+    "shl:SKE",
+    "shl:VLH"
+   ],
+   "body": [
+    "Andreas Johnson öppnade målskyttet för Skellefteå, men Kalle Kratz kvitterade för Växjö. Hemmalaget svarade dock direkt – Mikkel Aagaard gav Skellefteå ledningen igen mindre än en minut efter kvitteringen.",
+    "I tredje perioden slog Zeb Forsfjäll till med 3–1 efter drygt två minuter. Eemeli Suomi höll Växjö kvar i matchen med ett powerplaymål, men Rasmus Bergqvist fastställde 4–2 runt sju minuter in i perioden. Bergqvist stod för ett mål och en assist.",
+    "Skellefteå ligger trea i SHL efter sin tredje raka seger, Växjö är sjua. På lördag möts Malmö och Skellefteå i Malmö Arena, medan Växjö gästar Luleå."
+   ],
+   "sources": [
+    [
+     "Göteborgs-Posten",
+     "https://www.gp.se/sport/skelleftea-aik-tog-tredje-raka-segern.434fdaf4-4225-5ed3-aa84-b932cd8b8bb1"
+    ],
+    [
+     "Hockeynews",
+     "https://hockeynews.se/nyheter/skelleftea-besegrade-spoket-ryckte-ifran-i-tredje-perioden"
+    ]
+   ]
+  },
+  {
+   "id": "bjorkloven-rogle-3-2-holl-undan",
+   "date": "2026-12-17T23:50+01:00",
+   "league": "shl",
+   "game": "shl:IFB-RBK:2026-12-17",
+   "title": "Björklöven byggde 3–0 – och klarade Rögles rusning",
+   "lead": "Björklöven var på väg mot en säker seger mot Rögle, men fick kämpa in i det sista för att behålla 3–2.",
+   "fig": [
+    "3–0",
+    "Björklövens ledning inför tredje perioden"
+   ],
+   "teams": [
+    "shl:IFB",
+    "shl:RBK"
+   ],
+   "body": [
+    "Alba gav Björklöven ledningen i första perioden, och i andra kom två mål till. Tellström gjorde 2–0, och Killinen ökade till 3–0 bara sekunder innan perioden tog slut.",
+    "Rögle vägrade ge upp. Horký reducerade tidigt i tredje och Dennis Everberg gjorde 3–2 med 7.31 kvar att spela, men umeålaget höll undan.",
+    "Tre poäng är guld värda för Björklöven, som ligger i tabellens nedre del. Rögle tappade i stället mark i mittenstriden. På lördag gästar Björklöven Timrå, medan Rögle möter Djurgården på bortaplan."
+   ],
+   "sources": [
+    [
+     "Sofascore",
+     "https://www.sofascore.com/sv/ice-hockey/match/rogle-bk-if-bjorkloven/XzbsiAb"
+    ]
+   ]
+  },
   {
    "id": "fleetwood-everton-ligacupen-barry",
    "date": "2026-12-17T23:20+01:00",
