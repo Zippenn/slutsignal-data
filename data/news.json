@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-17T00:51+01:00",
+ "updated": "2026-12-17T04:50+01:00",
  "articles": [
+  {
+   "id": "nybro-aik-6-5-sex-raka",
+   "date": "2026-12-17T04:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:NYB-AIK:2026-12-16",
+   "title": "Från 0–3 till seger – Nybro svarade med sex raka mål mot AIK",
+   "lead": "AIK var på väg mot en enkel kväll i Nybro efter 3–0 på elva minuter. Sedan vände allt, och hemmalaget vann till slut med 6–5.",
+   "fig": [
+    "6",
+    "raka Nybromål efter 0–3"
+   ],
+   "teams": [
+    "hockeyallsvenskan:NYB",
+    "hockeyallsvenskan:AIK"
+   ],
+   "body": [
+    "AIK inledde starkt borta mot Nybro. Grönlund gav gästerna ledningen efter drygt tre minuter, Boije ökade före nio minuter spelade och Scott Pooley gjorde 3–0 efter 11.13.",
+    "Därefter tog Nybro över helt. Hemmalaget gjorde sex mål i rad och vände underläget till en klar ledning. AIK kom tillbaka och reducerade två gånger sent i matchen, men kvitteringen uteblev.",
+    "Lagkaptenen Joakim Rohdin sa efteråt till TV4 att det var oerhört skönt att laget lyckades reda ut matchen.",
+    "För AIK var förlusten dyr. Med seger hade laget kunnat gå upp i serieledning, nu ligger stockholmarna kvar som tvåa bakom Kalmar – som samtidigt föll hemma mot Mora. Nybro tar tre värdefulla poäng i botten av tabellen, där laget ligger elva."
+   ],
+   "sources": [
+    [
+     "Headtopics/TV4",
+     "https://se.headtopics.com/news/aik-kollapsade-mot-bottenlaget-90804631"
+    ]
+   ]
+  },
+  {
+   "id": "modo-vimmerby-3-2-tieksola",
+   "date": "2026-12-17T04:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:MODO-VIM:2026-12-16",
+   "title": "Tieksola inblandad i alla mål när Modo bröt förlustsviten",
+   "lead": "Efter tre raka förluster fick Modo äntligen vinna igen. Tuukka Tieksola låg bakom alla tre målen i 3–2-segern mot Vimmerby.",
+   "fig": [
+    "3",
+    "Tieksolas poäng (1+2)"
+   ],
+   "teams": [
+    "hockeyallsvenskan:MODO",
+    "hockeyallsvenskan:VIM"
+   ],
+   "body": [
+    "Vimmerby tog ledningen två gånger i Hägglunds Arena. H. Karlsson gav gästerna 1–0 i första perioden, men C. Mattsson kvitterade i powerplay en minut senare. I andra perioden gjorde L. Westberg 2–1 för Vimmerby innan Tieksola själv satte 2–2.",
+    "Avgörandet kom i mitten av tredje perioden när Erik Jinesjö Karlsson gjorde 3–2 på passning från bland andra Tieksola, som därmed stod för ett mål och två assist. Philip Törnqvist fick dessutom sin första poäng i Modotröjan genom en assist på 2–2-målet.",
+    "Segern håller kvar Modo på sjätte plats i tabellen, medan Vimmerby fortsatt ligger tolva."
+   ],
+   "sources": [
+    [
+     "HockeyNews",
+     "https://hockeynews.se/nyheter/modo-brot-forlustsviten-nyforvarvet-inblandad-i-allt"
+    ]
+   ]
+  },
   {
    "id": "kalmar-mora-3-5-trojkaos",
    "date": "2026-12-17T00:51+01:00",
