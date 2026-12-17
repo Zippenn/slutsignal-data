@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T21:10+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker",
+ "updated": "2026-12-17T21:05+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker, Eurohoops, sportstatistik.nu, hockey-reference.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -277,27 +277,27 @@
    [
     "Tyler Kelleher",
     "Leksand",
-    "44 poäng (22+22) på 26 matcher, leder poängligan"
+    "46 poäng (23+23) på 27 matcher, leder poängligan"
    ],
    [
     "Joel Svensson",
     "Oskarshamn",
-    "41 poäng (22+19) på 29 matcher"
+    "41 poäng (22+19) på 30 matcher"
    ],
    [
     "Calle Karlsson",
     "Oskarshamn",
-    "34 poäng (17+17) på 29 matcher"
+    "37 poäng (18+19) på 30 matcher"
    ],
    [
     "Scott Pooley",
     "AIK",
-    "32 poäng (16+16) på 28 matcher"
+    "36 poäng (17+19) på 29 matcher"
    ],
    [
-    "Hugo Lejon",
-    "Vimmerby",
-    "28 poäng (11+17) på 25 matcher"
+    "Åke Stakkestad",
+    "Leksand",
+    "29 poäng (9+20) på 25 matcher"
    ]
   ],
   "chl": [
@@ -336,7 +336,7 @@
    [
     "Cutter Gauthier",
     "Anaheim Ducks",
-    "28 mål på 34 matcher, ett från ledningen i skytteligan"
+    "29 mål på 35 matcher, delar ledningen i skytteligan med Draisaitl"
    ],
    [
     "Cole Hutson",
@@ -351,10 +351,20 @@
    [
     "Leon Draisaitl",
     "Edmonton Oilers",
-    "60 poäng (29+31) på 36 matcher, flest mål i ligan"
+    "60 poäng (29+31) på 36 matcher, delar ledningen i skytteligan"
    ]
   ],
   "nba": [
+   [
+    "Victor Wembanyama",
+    "San Antonio Spurs",
+    "46 poäng, 15 returer och 8 assist när Spurs slog Clippers efter förlängning i helgen"
+   ],
+   [
+    "Cedric Coward",
+    "Memphis Grizzlies",
+    "44 poäng, karriärrekord, när Memphis slog Golden State med 135–129"
+   ],
    [
     "Franz Wagner",
     "Orlando Magic",
@@ -369,16 +379,6 @@
     "Jayson Tatum",
     "Boston Celtics",
     "Cup-MVP när Boston vann NBA Cup, 14 poäng, 18 returer och 7 assist i finalen"
-   ],
-   [
-    "Luka Doncic",
-    "Los Angeles Lakers",
-    "35,9 poäng, 6,8 returer och 7,9 assist per match, flest poäng per match"
-   ],
-   [
-    "Victor Wembanyama",
-    "San Antonio Spurs",
-    "32,2 poäng, 12,4 returer och 3,3 assist per match, tvåa i poängligan"
    ]
   ],
   "basketligan": [

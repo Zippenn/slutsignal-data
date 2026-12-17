@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T21:10+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker",
+ "updated": "2026-12-17T21:05+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker, Eurohoops, sportstatistik.nu",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -39,7 +39,7 @@
    [
     "Cutter Gauthier",
     "Anaheim Ducks",
-    "28 mål på 34 matcher, ett från ledningen i NHL:s skytteliga"
+    "29 mål på 35 matcher, delar ledningen i NHL:s skytteliga"
    ],
    [
     "Nico Hischier",
@@ -59,6 +59,11 @@
   ],
   "Basket": [
    [
+    "Victor Wembanyama",
+    "San Antonio Spurs",
+    "46 poäng, 15 returer och 8 assist när Spurs slog Clippers efter förlängning i helgen"
+   ],
+   [
     "Franz Wagner",
     "Orlando Magic",
     "31,5 poäng, 9,5 returer och 6,5 assist per match, veckans spelare i öst"
@@ -77,11 +82,6 @@
     "Luka Dončić",
     "Los Angeles Lakers",
     "35,9 poäng per match, flest i NBA"
-   ],
-   [
-    "Victor Wembanyama",
-    "San Antonio Spurs",
-    "32,2 poäng och 12,4 returer per match, tvåa i NBA:s poängliga"
    ]
   ],
   "Amerikansk fotboll": [
