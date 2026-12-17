@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T00:40+01:00",
- "source": "hockeytabeller.se, tabellen.se, hurbra.se",
+ "updated": "2026-12-17T04:35+01:00",
+ "source": "hockeyallsvenskan.se, hockeynews.se, hockeytabeller.se",
  "cols": [
   "V",
   "ÖV",
@@ -25,7 +25,7 @@
      15,
      6,
      2,
-     5
+     6
     ],
     [
      "SSK",
@@ -54,7 +54,7 @@
     [
      "MODO",
      "MoDo",
-     11,
+     12,
      6,
      2,
      8
@@ -94,7 +94,7 @@
     [
      "NYB",
      "Nybro",
-     8,
+     9,
      2,
      2,
      16
@@ -105,7 +105,7 @@
      6,
      3,
      5,
-     13
+     14
     ],
     [
      "VIK",
@@ -127,10 +127,6 @@
   }
  ],
  "games": [
-  "2026-12-06T13:00Z KAL OIK 6-1",
-  "2026-12-06T13:00Z AIK AIS 3-2 OT",
-  "2026-12-06T15:30Z NYB BIK 2-3",
-  "2026-12-06T16:00Z VRH VIK 5-2",
   "2026-12-08T18:00Z VRH OIK 4-7",
   "2026-12-09T18:00Z SSK KAL 5-2",
   "2026-12-09T18:00Z MIK AIK 4-5 OT",
@@ -146,10 +142,10 @@
   "2026-12-12T17:00Z LIF BIK 5-2",
   "2026-12-16T18:00Z KAL MIK 3-5",
   "2026-12-16T18:00Z VRH LIF 2-4",
-  "2026-12-16T18:00Z MODO VIM",
+  "2026-12-16T18:00Z MODO VIM 3-2",
   "2026-12-16T18:00Z SSK VIK 2-4",
   "2026-12-16T18:00Z BIK IKO 2-5",
-  "2026-12-16T18:00Z NYB AIK",
+  "2026-12-16T18:00Z NYB AIK 6-5",
   "2026-12-16T18:00Z OIK AIS 2-5",
   "2026-12-18T17:00Z IKO LIF",
   "2026-12-18T18:00Z OIK NYB",
