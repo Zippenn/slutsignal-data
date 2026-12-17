@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-17T22:50+01:00",
+ "updated": "2026-12-17T23:20+01:00",
  "articles": [
+  {
+   "id": "fleetwood-everton-ligacupen-barry",
+   "date": "2026-12-17T23:20+01:00",
+   "league": "epl",
+   "title": "Barry dubbel när Everton satte stopp för Fleetwoods sagolopp",
+   "lead": "Everton vann ligacupens kvartsfinal mot League Two-laget Fleetwood Town med 4–0 och är i en inhemsk cupsemifinal för första gången på tio år. Thierno Barry gjorde två mål.",
+   "fig": [
+    "4–0",
+    "Evertons första cupsemifinal på tio år"
+   ],
+   "teams": [
+    "epl:EVE"
+   ],
+   "body": [
+    "Fleetwood hade redan slagit ut både Sheffield United och Arsenal, men mot Everton tog sagan slut. James Tarkowski bröt dödläget i 26:e minuten när han sköt in bollen från nära håll efter en fast situation.",
+    "Efter paus avgjorde Everton snabbt. Thierno Barry styrde in James Garners inlägg till 2–0 i 49:e minuten och satte sitt andra mål sex minuter senare efter en kontring som Kiernan Dewsbury-Hall startade. I slutminuterna slog Jack Grealish en djupledsboll till Tyrique George, som gjorde 4–0.",
+    "Fleetwood hade sina chanser. Jordan Pickford stoppade Aaron Loupalo-Bi när han var fri, och inhopparen Andy Cannon missade ett bra läge att reducera. Everton dominerade ändå med 70 procent bollinnehav och 17 avslut mot sex. Tränaren David Moyes var avstängd och satt inte vid sidlinjen.",
+    "Semifinalerna är klara: Everton, Manchester City, Liverpool och Crystal Palace. Lottningen görs i kväll, och semifinalerna spelas i två möten med första matcherna i januari och returerna i början av februari."
+   ],
+   "sources": [
+    [
+     "GOAL",
+     "https://www.goal.com/en-ca/news/thierno-barry-double-fires-everton-4-0-carabao-cup-win-fleetwood-town-end-10-year-semi-final-wait/blt95ac67737bf4526c"
+    ],
+    [
+     "Manchester City",
+     "https://www.mancity.com/news/mens/carabao-cup-2026-27-semi-final-draw-explainer-63932855"
+    ]
+   ]
+  },
   {
    "id": "farjestad-orebro-5-1-lodin",
    "date": "2026-12-17T22:50+01:00",
