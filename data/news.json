@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-17T07:55+01:00",
+ "updated": "2026-12-17T22:50+01:00",
  "articles": [
+  {
+   "id": "farjestad-orebro-5-1-lodin",
+   "date": "2026-12-17T22:50+01:00",
+   "league": "shl",
+   "game": "shl:FBK-ORE:2026-12-17",
+   "title": "Färjestad vände mot Örebro – fem raka mål efter uppehållet",
+   "lead": "Örebro tog ledningen, men serieledaren svarade med fem mål i följd och vann toppmötet med 5–1 i Karlstad.",
+   "fig": [
+    "58",
+    "poäng för Färjestad efter 23 matcher"
+   ],
+   "teams": [
+    "shl:FBK",
+    "shl:ORE"
+   ],
+   "body": [
+    "SHL drog i gång igen efter landslagsuppehållet med ett möte mellan ettan och fyran, och det var gästerna från Örebro som tog första stöten. Wojciech Stachowiak gav laget ledningen i första perioden.",
+    "Sedan tog Färjestad över. Hemmalaget gjorde tre mål i rad och vände till 3–1, innan Viktor Lodin ökade till 4–1 en bit in i andra perioden. Petteri Lindbohm satte slutsiffrorna 5–1 knappt fem minuter in i tredje. Lodin slutade på ett mål och två assist.",
+    "Segern ger Färjestad 58 poäng på 23 matcher, och avståndet ned till fyran Örebro, som står kvar på 41 poäng efter 24 matcher, växer till 17 poäng. Värmlänningarna har vunnit fyra av sina fem senaste matcher.",
+    "På lördag väntar utomhushockey för serieledaren, när Färjestad möter Brynäs i Tierp. Örebro reser samma dag till Linköping."
+   ],
+   "sources": [
+    [
+     "Göteborgs-Posten",
+     "https://www.gp.se/sport/seger-for-farjestad-mot-orebro-hockey-i-shl.e370be6b-b874-5577-b780-bcf5c7c7138c"
+    ]
+   ]
+  },
   {
    "id": "flyers-rangers-barkey-michkov",
    "date": "2026-12-17T07:55+01:00",
