@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-17T23:50+01:00",
+ "updated": "2026-12-18T00:48+01:00",
  "articles": [
+  {
+   "id": "timra-malmo-3-2-paajarvi-100",
+   "date": "2026-12-18T00:48+01:00",
+   "league": "shl",
+   "game": "shl:TIK-MIF:2026-12-17",
+   "title": "Timrå avgjorde i första perioden – Pääjärvi nådde 100 SHL-poäng",
+   "lead": "Timrå gjorde tre mål i första perioden och höll sedan undan mot Malmö. Hemmalaget vann med 3–2 efter en mållös tredje period.",
+   "fig": [
+    "100",
+    "SHL-poäng för Magnus Pääjärvi efter kvällen"
+   ],
+   "teams": [
+    "shl:TIK",
+    "shl:MIF"
+   ],
+   "body": [
+    "Det tog bara 37 sekunder innan Dylan McLaughlin hade gett Timrå ledningen, men Malmö svarade nästan direkt genom Peter Diliberatore. Sedan tog hemmalaget över. Didrik Strömberg gjorde 2–1 och Magnus Pääjärvi 3–1, ett mål som granskades på video innan det godkändes.",
+    "För Pääjärvi blev kvällen extra minnesvärd. Han gick in i matchen med 98 poäng i SHL och nådde 100 under kvällen.",
+    "Malmö kom närmare i andra perioden när Jonathan Myrenberg reducerade till 3–2. Gästerna tog ut målvakten i slutet, men tredje perioden blev mållös och Timrå höll undan.",
+    "Segern lyfter Timrå till 29 poäng och nionde plats, medan Malmö ligger kvar på den övre halvan av tabellen. På lördag tar Timrå emot Björklöven, samtidigt som Malmö får besök av Skellefteå."
+   ],
+   "sources": [
+    [
+     "Hockeynews",
+     "https://hockeynews.se/nyheter/paajarvi-nadde-milstolpen-i-timras-seger"
+    ],
+    [
+     "GP",
+     "https://www.gp.se/sport/timra-ik-knep-segern-i-malmassigt-jamn-match-mot-malmo.0d4ee04c-1f8c-5ddc-a4e4-32cb6f52d38f"
+    ]
+   ]
+  },
   {
    "id": "lhc-djurgarden-1-2-hakanson-ater",
    "date": "2026-12-17T23:50+01:00",
