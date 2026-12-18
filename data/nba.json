@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T07:40+01:00",
- "source": "basketball-reference.com, nba.com, cbssports.com",
+ "updated": "2026-12-18T04:15+01:00",
+ "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com",
  "cols": [
   "V",
   "F"
@@ -18,7 +18,7 @@
     [
      "PHI",
      "Philadelphia 76ers",
-     18,
+     19,
      9
     ],
     [
@@ -61,7 +61,7 @@
      "IND",
      "Indiana Pacers",
      11,
-     15
+     16
     ],
     [
      "CLE",
@@ -137,14 +137,14 @@
     [
      "POR",
      "Portland Trail Blazers",
-     15,
+     16,
      10
     ],
     [
      "DAL",
      "Dallas Mavericks",
      15,
-     10
+     11
     ],
     [
      "DEN",
@@ -198,15 +198,6 @@
   }
  ],
  "games": [
-  "2026-12-06T00:30Z DET BOS 103-117 ; NBA Cup, kvartsfinal",
-  "2026-12-06T03:00Z POR MEM 88-102 ; NBA Cup, kvartsfinal",
-  "2026-12-06T20:30Z HOU PHX 121-110",
-  "2026-12-06T22:00Z UTA MIL 136-109",
-  "2026-12-06T23:00Z NYK WAS 112-115",
-  "2026-12-06T23:00Z CLE ORL 105-118",
-  "2026-12-07T00:00Z OKC LAL 113-117",
-  "2026-12-07T00:00Z MIN LAC 105-104",
-  "2026-12-07T02:00Z DEN SAC 115-102",
   "2026-12-08T00:00Z IND MIA 138-110",
   "2026-12-08T00:30Z TOR CHA 117-111",
   "2026-12-08T01:00Z NOP GSW 119-120",
@@ -267,8 +258,8 @@
   "2026-12-17T01:00Z OKC SAC 113-102",
   "2026-12-17T01:30Z HOU MIL 122-111",
   "2026-12-17T02:30Z MIN LAL 118-121",
-  "2026-12-18T00:00Z IND POR",
-  "2026-12-18T00:00Z PHI DAL",
+  "2026-12-18T00:00Z IND POR 100-108",
+  "2026-12-18T00:00Z PHI DAL 111-108",
   "2026-12-18T02:00Z DEN ATL",
   "2026-12-19T00:00Z CHA OKC",
   "2026-12-19T00:00Z MIA LAC",
