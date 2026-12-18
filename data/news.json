@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-18T04:55+01:00",
+ "updated": "2026-12-18T08:50+01:00",
  "articles": [
+  {
+   "id": "ovh-malmo-32-34-tonnesen",
+   "date": "2026-12-18T08:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:OVH-MAL:2026-12-17",
+   "title": "Tønnesen tiomålsskytt när Malmö bröt Helsingborgs obesegrade svit",
+   "lead": "HK Malmö vann med 34–32 borta mot OV Helsingborg. Colin Tønnesen svarade för tio av gästernas mål.",
+   "fig": [
+    "10",
+    "mål av Colin Tønnesen"
+   ],
+   "teams": [
+    "handbollsligan:OVH",
+    "handbollsligan:MAL"
+   ],
+   "body": [
+    "OV Helsingborg hade gått åtta matcher i rad utan förlust, men den sviten tog slut mot skånerivalen. Malmö vann med två mål och har nu slagit Helsingborg fyra gånger i rad. Colin Tønnesen var bäst i målprotokollet med tio fullträffar, och Amin Bouzguenda bidrog med sex.",
+    "Hos hemmalaget var spridningen stor: Alvin Lindvall och Max Pedersen gjorde fem mål var, och ytterligare tre spelare nådde fyra.",
+    "Segern ger Malmö 19 poäng, lika många som Helsingborg. Tabellen är tät: Ystad, Amo och Alingsås har också 19 poäng, och Hammarby på tredje plats bara en poäng mer."
+   ],
+   "sources": [
+    [
+     "GP/TT",
+     "https://www.gp.se/sport/tio-mal-av-colin-toennesen-nar-malmo-slog-ov-helsingborg.8fda6fcd-28de-5127-8289-8d75dc08567e"
+    ]
+   ]
+  },
   {
    "id": "sixers-mavs-111-108-flagg-trippel",
    "date": "2026-12-18T04:55+01:00",
