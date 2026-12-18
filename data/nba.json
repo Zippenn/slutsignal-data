@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:15+01:00",
+ "updated": "2026-12-18T17:40+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com",
  "cols": [
   "V",
@@ -30,7 +30,7 @@
     [
      "ATL",
      "Atlanta Hawks",
-     15,
+     16,
      10
     ],
     [
@@ -150,7 +150,7 @@
      "DEN",
      "Denver Nuggets",
      13,
-     10
+     11
     ],
     [
      "GSW",
@@ -260,7 +260,7 @@
   "2026-12-17T02:30Z MIN LAL 118-121",
   "2026-12-18T00:00Z IND POR 100-108",
   "2026-12-18T00:00Z PHI DAL 111-108",
-  "2026-12-18T02:00Z DEN ATL",
+  "2026-12-18T02:00Z DEN ATL 115-122",
   "2026-12-19T00:00Z CHA OKC",
   "2026-12-19T00:00Z MIA LAC",
   "2026-12-19T00:00Z WAS NYK",

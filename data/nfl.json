@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:40+01:00",
+ "updated": "2026-12-18T17:40+01:00",
  "source": "Sportradar, cbssports.com, espn.com",
  "cols": [
   "V",
@@ -134,7 +134,7 @@
      "LAC",
      "Los Angeles Chargers",
      2,
-     11,
+     12,
      0
     ]
    ]
@@ -244,7 +244,7 @@
     [
      "SF",
      "San Francisco 49ers",
-     12,
+     13,
      1,
      0
     ],
@@ -304,7 +304,7 @@
   "2026-12-13T21:25Z SF LA 27-12",
   "2026-12-14T01:20Z GB BUF 37-40 ; Bills vände 17 poängs underläge, Josh Allen fem touchdowns",
   "2026-12-15T01:15Z JAC PIT 27-9 ; Jaguars vann i regnet tack vare löpspel och försvar",
-  "2026-12-18T01:15Z LAC SF",
+  "2026-12-18T01:15Z LAC SF 21-31",
   "2026-12-19T22:00Z PHI SEA",
   "2026-12-20T01:20Z BUF CHI",
   "2026-12-20T18:00Z PIT BAL",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:15+01:00",
+ "updated": "2026-12-18T17:40+01:00",
  "source": "cbssports.com, hockey-reference.com, AP, vavel.com, yahoo.com",
  "cols": [
   "V",
@@ -56,7 +56,7 @@
      "TOR",
      "Toronto Maple Leafs",
      12,
-     17,
+     18,
      6
     ],
     [
@@ -75,13 +75,13 @@
      "CAR",
      "Carolina Hurricanes",
      26,
-     4,
+     5,
      3
     ],
     [
      "NJ",
      "New Jersey Devils",
-     25,
+     26,
      9,
      0
     ],
@@ -147,18 +147,18 @@
      4
     ],
     [
+     "UTA",
+     "Utah Mammoth",
+     20,
+     13,
+     4
+    ],
+    [
      "DAL",
      "Dallas Stars",
      20,
-     10,
+     11,
      2
-    ],
-    [
-     "UTA",
-     "Utah Mammoth",
-     19,
-     13,
-     4
     ],
     [
      "NSH",
@@ -196,7 +196,7 @@
     [
      "EDM",
      "Edmonton Oilers",
-     24,
+     25,
      8,
      4
     ],
@@ -326,9 +326,9 @@
   "2026-12-18T00:00Z PIT LA 2-3 OT ; Erik Haula avgjorde i förlängningen",
   "2026-12-18T00:00Z TB CGY 4-3 OT ; Tampa Bay vände och Zemgus Girgensons avgjorde i förlängningen",
   "2026-12-18T00:00Z WSH DET 1-4 ; Washingtons segersvit bröts efter fem raka",
-  "2026-12-18T00:30Z NJ TOR",
-  "2026-12-18T01:00Z EDM DAL",
-  "2026-12-18T02:00Z UTA CAR",
+  "2026-12-18T00:30Z NJ TOR 2-1",
+  "2026-12-18T01:00Z EDM DAL 5-1 ; Draisaitl två mål och två assist",
+  "2026-12-18T02:00Z UTA CAR 1-0 ; Vejmelka 29 räddningar, Carolinas segersvit bröts",
   "2026-12-18T18:00Z OTT CHI",
   "2026-12-19T00:00Z NYR NSH",
   "2026-12-19T00:00Z PHI DET",
