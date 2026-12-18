@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-18T08:50+01:00",
+ "updated": "2026-12-18T13:40+01:00",
  "articles": [
+  {
+   "id": "stenberg-celebrini-slar-gretzky-kurri-rekord",
+   "date": "2026-12-18T13:40+01:00",
+   "league": "nhl",
+   "title": "Stenberg och Celebrini slog Gretzkys och Kurris rekord",
+   "lead": "Ivar Stenberg och Macklin Celebrini har tagit sig in i NHL:s historieböcker. San Jose-duon är de första lagkamraterna som är 20 år eller yngre att samtidigt ha poäng i elva raka matcher, och de slog därmed ett rekord som Wayne Gretzky och Jari Kurri satte 1981.",
+   "fig": [
+    "11",
+    "raka matcher med poäng för både Stenberg och Celebrini"
+   ],
+   "teams": [
+    "nhl:SJ",
+    "nhl:VGK"
+   ],
+   "body": [
+    "Rekordet föll natten mot torsdag svensk tid, när San Jose vann med 4–3 efter straffar borta mot Vegas Golden Knights. Både Stenberg och Celebrini noterades för poäng redan i första perioden, och i straffläggningen satte de varsin straff.",
+    "Tidigare i veckan tangerade duon rekordet med tio raka matcher. Det hade Gretzky och Kurri i Edmonton satt våren 1981, och fram till den här säsongen var de den enda duon i den åldersgruppen som nått tvåsiffrigt.",
+    "Under sviten har Celebrini gjort 20 poäng, fem mål och 15 assist. Stenberg har 15 poäng, sex mål och nio assist, och har dessutom gjort flera poäng i var och en av de senaste tre matcherna. I Vegas hade 19-åringen från Stenungsund två assist utöver sin straff.",
+    "Själv tog Stenberg rekordet med ett leende. Han kallade det coolt och skämtade om att det ”förmodligen” blir första och sista gången han slår ett Gretzky-rekord.",
+    "San Jose har vunnit fyra av sina sex senaste matcher, mycket tack vare de två unga stjärnorna."
+   ],
+   "sources": [
+    [
+     "Hockeysverige",
+     "https://hockeysverige.se/nhl/ivar-stenberg-slar-wayne-gretzkys-rekord-aiv2h1j9uATF/"
+    ],
+    [
+     "The Hockey News",
+     "https://thehockeynews.com/nhl/san-jose-sharks/latest-news/stenberg-celebrini-break-long-standing-record"
+    ]
+   ]
+  },
   {
    "id": "ovh-malmo-32-34-tonnesen",
    "date": "2026-12-18T08:50+01:00",
