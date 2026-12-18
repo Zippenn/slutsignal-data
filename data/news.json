@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-18T23:50+01:00",
+ "updated": "2026-12-19T00:50+01:00",
  "articles": [
+  {
+   "id": "lecce-inter-barella-dubbel",
+   "date": "2026-12-19T00:50+01:00",
+   "league": "seriea",
+   "game": "seriea:LEC-INT:2026-12-18",
+   "title": "Barella dubbel när Inter körde över Lecce – avståndet till Lazio krympte",
+   "lead": "Inter vann med 5–1 borta mot Lecce och tog sin första seger efter två raka oavgjorda. Nicolò Barella gjorde två mål före paus.",
+   "fig": [
+    "5",
+    "Inters mål på Via del Mare"
+   ],
+   "teams": [
+    "seriea:LEC",
+    "seriea:INT"
+   ],
+   "body": [
+    "Inter tog snabbt kommandot i Lecce. Francesco Pio Esposito öppnade målskyttet efter en kvart vid bortre stolpen, och bara två minuter senare lobbade Nicolò Barella in 2–0 över Lecces målvakt efter en passning från Federico Dimarco. Barella fick sitt andra mål före paus, framspelad av Lautaro Martínez. Lecce hade dessförinnan haft en chans genom ett ribbskott.",
+    "Hemmalaget piggnade till efter att inhopparen N'Dri kommit in i halvlek. Han spelade fram Geubbels till 1–3 efter 56 minuter, och Inters målvakt Provedel fick göra flera viktiga räddningar. Men Marcus Thuram utnyttjade en miss i Lecces försvar och gjorde 4–1 på pass av Esposito, innan Bonny fastställde slutresultatet med sju minuter kvar.",
+    "Inter hade släppt in sju mål på de två föregående matcherna, båda oavgjorda, men svarade nu med en klar seger. Laget har 34 poäng och ligger fem poäng bakom serieledande Lazio. Lecce har förlorat sex av sina åtta senaste matcher och ligger kvar på 13 poäng i den nedre delen av tabellen."
+   ],
+   "sources": [
+    [
+     "Goal.com",
+     "https://www.goal.com/it/notizie/lecce-inter-risultato-voti-pagelle-marcatori-tabellino-cronaca/bltae62c9b4fa7bdac8"
+    ],
+    [
+     "Eurosport",
+     "https://www.eurosport.it/calcio/serie-a/2026-2027/lecce-inter-1-5-francesco-pio-esposito-la-doppietta-di-barella-marcus-thuram-e-bonny-riportano-i-nerazzurri-meneghini-a-5-dalla-lazio-capolista_sto23365847/story.shtml"
+    ]
+   ]
+  },
+  {
+   "id": "bayern-werder-diaz-upamecano",
+   "date": "2026-12-19T00:50+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:BMU-SVW:2026-12-18",
+   "title": "Díaz och Upamecano bröt Bayerns svacka mot Werder",
+   "lead": "Bayern München slog Werder Bremen med 2–0 på fredagskvällen efter två raka förluster. Luis Díaz och Dayot Upamecano gjorde målen.",
+   "fig": [
+    "2",
+    "raka förluster innan segern"
+   ],
+   "teams": [
+    "bundesliga:BMU",
+    "bundesliga:SVW"
+   ],
+   "body": [
+    "Luis Díaz gav Bayern ledningen efter 13 minuter. Han tog emot bollen från Alphonso Davies, dribblade sig förbi flera Bremenförsvarare och placerade in den i den korta hörnan. Minuten innan hade Lennart Karl träffat målramen. Werders målvakt Karl Hein höll sitt lag kvar i matchen med två räddningar på Serge Gnabry, som startade som anfallare för första gången sedan skadan.",
+    "Bremen fick också sina chanser på kontringar. Justin Njinmah tog sig fri före paus men stoppades av Jonas Urbig, och Urbig räddade även ett avslut från Ludovit Reis i slutskedet. Avgörandet kom efter 66 minuter när Dayot Upamecano nickade in 2–0 vid bortre stolpen efter en hörna.",
+    "Bayern hade förlorat mot Slavia Prag i Champions League och mot Hoffenheim i ligan, men tar sig nu förbi Leverkusen och upp på andraplatsen med 29 poäng, en poäng bakom Dortmund som har en match mindre spelad. Werder ligger kvar på 19 poäng och har bara tagit en poäng på de fyra senaste ligamatcherna."
+   ],
+   "sources": [
+    [
+     "Sportschau",
+     "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html"
+    ]
+   ]
+  },
   {
    "id": "senators-blackhawks-dusseldorf-moore",
    "date": "2026-12-18T23:50+01:00",
