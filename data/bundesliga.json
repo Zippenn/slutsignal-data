@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:45+01:00",
+ "updated": "2026-12-19T00:05+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
@@ -18,6 +18,13 @@
      1
     ],
     [
+     "BMU",
+     "Bayern München",
+     8,
+     5,
+     1
+    ],
+    [
      "LEV",
      "Bayer Leverkusen",
      9,
@@ -30,13 +37,6 @@
      8,
      3,
      2
-    ],
-    [
-     "BMU",
-     "Bayern München",
-     7,
-     5,
-     1
     ],
     [
      "RBL",
@@ -57,7 +57,7 @@
      "Werder Bremen",
      5,
      4,
-     4
+     5
     ],
     [
      "SVE",
@@ -158,7 +158,7 @@
   "2026-12-13T14:30Z M05 SCF 1-4",
   "2026-12-13T16:30Z TSG BMU 3-1",
   "2026-12-13T18:30Z SVW LEV 0-3",
-  "2026-12-18T19:30Z BMU SVW",
+  "2026-12-18T19:30Z BMU SVW 2-0",
   "2026-12-19T14:30Z SVE HSV",
   "2026-12-19T14:30Z M05 KOE",
   "2026-12-19T14:30Z FCA PAD",
