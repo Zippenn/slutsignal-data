@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:05+01:00",
+ "updated": "2026-12-18T21:05+01:00",
  "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, Irish Examiner, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker, Eurohoops, sportstatistik.nu, hockey-reference.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
@@ -54,7 +54,7 @@
    [
     "Kylian Mbappé",
     "Real Madrid",
-    "14 mål på 16 matcher"
+    "15 mål på 17 matcher, tvåa i skytteligan"
    ]
   ],
   "bundesliga": [
@@ -248,29 +248,29 @@
   ],
   "shl": [
    [
-    "Oscar Lindberg",
-    "Skellefteå",
-    "27 poäng (9+18) på 22 matcher, leder poängligan"
-   ],
-   [
     "Viktor Lodin",
     "Färjestad",
-    "25 poäng (12+13) på 22 matcher"
+    "28 poäng (13+15) på 23 matcher, delar ledningen i poängligan"
    ],
    [
-    "Lukas Elvenes",
-    "Växjö",
-    "22 poäng (4+18) på 18 matcher"
+    "Oscar Lindberg",
+    "Skellefteå",
+    "28 poäng (9+19) på 23 matcher, delar ledningen i poängligan"
    ],
    [
     "Rickard Hugg",
     "Skellefteå",
-    "21 poäng (9+12) på 22 matcher"
+    "22 poäng (9+13) på 23 matcher"
    ],
    [
-    "Fredrik Olofsson",
-    "Rögle",
-    "21 poäng (5+16) på 23 matcher"
+    "Lukas Elvenes",
+    "Växjö",
+    "22 poäng (4+18) på 19 matcher"
+   ],
+   [
+    "Jacob Peterson",
+    "Frölunda",
+    "21 poäng (9+12) på 26 matcher"
    ]
   ],
   "hockeyallsvenskan": [
