@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-18T17:55+01:00",
+ "updated": "2026-12-18T20:50+01:00",
  "articles": [
+  {
+   "id": "oskarshamn-leksand-6-0-karlsson-hattrick",
+   "date": "2026-12-18T20:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:IKO-LIF:2026-12-18",
+   "title": "Karlsson hattrick och Vuorio nollade – Oskarshamn körde över Leksand",
+   "lead": "IK Oskarshamn vann med 6–0 hemma mot Leksand på fredagskvällen. Calle Karlsson gjorde sitt första hattrick i Hockeyallsvenskan och Emil Vuorio höll nollan.",
+   "fig": [
+    "6–0",
+    "två mål i varje period"
+   ],
+   "teams": [
+    "hockeyallsvenskan:IKO",
+    "hockeyallsvenskan:LIF"
+   ],
+   "body": [
+    "Oskarshamn tog kommandot i första perioden. Filip Sveningsson öppnade målskyttet efter ungefär fem minuter, och Calle Karlsson ökade till 2–0 i powerplay med drygt fem minuter kvar av perioden. Leksand hade sitt läge men träffade stolpen.",
+    "Andra perioden började på bästa tänkbara sätt för hemmalaget: Karlsson gjorde 3–0 redan efter åtta sekunder. Matt Brown fastställde 4–0 halvvägs in i perioden.",
+    "I tredje perioden fortsatte det i samma stil. Sveningsson gjorde sitt andra för kvällen och Karlsson fullbordade sitt hattrick med 6–0 efter drygt tre och en halv minut. Bakom laget stod Emil Vuorio för 41 räddningar och sin första nolla för säsongen.",
+    "Segern var Oskarshamns åttonde på de tio senaste matcherna och en revansch efter förra mötet, som Leksand vann med 4–3. Enligt tabellen har lagen nu lika många poäng, med Oskarshamn på fjärde plats före Leksand – som dock har två matcher mindre spelade.",
+    "Härnäst väntar ett juluppehåll för IKO, som spelar borta mot Västerås den 27 december och sedan hemma mot Nybro två dagar senare."
+   ],
+   "sources": [
+    [
+     "Oskarshamns-Nytt",
+     "https://www.oskarshamns-nytt.se/lilla-julafton-ik-oskarshamn-korde-over-leksand/"
+    ],
+    [
+     "GP",
+     "https://www.gp.se/sport/storseger-for-oskarshamn-pa-hemmaplan-mot-leksand.1950aa13-615a-5797-beab-488e08e036a1"
+    ]
+   ]
+  },
   {
    "id": "mammoth-hurricanes-vejmelka-nolla",
    "date": "2026-12-18T17:55+01:00",
