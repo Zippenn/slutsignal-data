@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-18T13:40+01:00",
+ "updated": "2026-12-18T17:55+01:00",
  "articles": [
+  {
+   "id": "mammoth-hurricanes-vejmelka-nolla",
+   "date": "2026-12-18T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:UTA-CAR:2026-12-18",
+   "title": "Vejmelka stängde dörren – Cooleys mål bröt Carolinas segersvit",
+   "lead": "Utah slog serieledande Carolina med 1–0 i Salt Lake City. Karel Vejmelka räddade 29 skott och Logan Cooley gjorde matchens enda mål i powerplay.",
+   "fig": [
+    "4",
+    "Vejmelkas nollor den här säsongen – personbästa"
+   ],
+   "teams": [
+    "nhl:UTA",
+    "nhl:CAR"
+   ],
+   "body": [
+    "Avgörandet kom efter 5.25 av andra perioden, när Logan Cooley petade in pucken bakom Brandon Bussi i numerärt överläge. Det var hans 18:e mål för säsongen. Clayton Keller noterades samtidigt för sin 20:e powerplay-assist, och bara Connor McDavid har fler i ligan.",
+    "Resten av kvällen handlade om Karel Vejmelka. Tjecken stoppade alla 29 skott från de regerande mästarna och tog sin fjärde nolla för säsongen, flest i hans karriär. I andra änden höll Bussi också bra nivå med 27 räddningar.",
+    "För Carolina tog en svit på fem raka segrar slut, och det var bara lagets fjärde bortaförlust hittills. Hurricanes toppar ändå Metropolitan. Utah har vunnit fyra av de fem senaste och ligger trea i Central. Lagen spelar igen redan i helgen – Carolina i Colorado, Utah i Edmonton."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/vejmelka-makes-29-saves-4th-shutout-season-mammoth-139028255"
+    ]
+   ]
+  },
+  {
+   "id": "nuggets-hawks-alexander-walker-32",
+   "date": "2026-12-18T17:55+01:00",
+   "league": "nba",
+   "game": "nba:DEN-ATL:2026-12-18",
+   "title": "Hawks hämtade upp 19 poäng – Alexander-Walker sänkte Denver",
+   "lead": "Atlanta låg under med 19 poäng i andra quarter men vann med 122–115 i Denver. Nickeil Alexander-Walker gjorde 32 poäng.",
+   "fig": [
+    "100–79",
+    "Atlantas övertag i matchen efter första quarter"
+   ],
+   "teams": [
+    "nba:DEN",
+    "nba:ATL"
+   ],
+   "body": [
+    "Nuggets ledde med 62–43 i andra perioden och drog ifrån till 17 poäng igen i den tredje. Men Atlanta kom ikapp till 91–91 inför sista quartern och öppnade den med en 15–5-rusch.",
+    "Alexander-Walker stod för de avgörande slagen: ett fyrpoängsspel med 4.44 kvar och en stepback-trea som gav 120–112 med drygt en minut att spela. Rookien Kingston Flemings bidrog med 19 poäng för ett Hawks som saknade CJ McCollum.",
+    "Jamal Murray gjorde 33 poäng och 10 assist för Denver, och Nikola Jokic var nära en trippel-dubbel med 29 poäng, 10 returer och 9 assist – men också 10 bollförluster, tangerat personsämsta. Nuggets, som dagen innan bytt bort Aaron Gordon till Clippers, tappade bollen 18 gånger och släppte till 18 offensiva returer.",
+    "Atlanta avslutade därmed sin västturné med seger och är fyra i öst. Denver ligger åtta i väst."
+   ],
+   "sources": [
+    [
+     "Denver7 (AP)",
+     "https://www.denver7.com/sports/nuggets/alexander-walker-scores-32-hawks-rally-to-beat-nuggets-122-115"
+    ]
+   ]
+  },
+  {
+   "id": "chargers-49ers-purdy-13-1",
+   "date": "2026-12-18T17:55+01:00",
+   "league": "nfl",
+   "game": "nfl:LAC-SF:2026-12-18",
+   "title": "Purdy tre touchdownpass – 49ers fortsätter rulla mot 13–1",
+   "lead": "San Francisco vann med 31–21 mot Chargers på SoFi Stadium och tog sjunde raka segern. Brock Purdy kastade för 327 yards och tre touchdowns.",
+   "fig": [
+    "13–1",
+    "49ers facit – tredje bästa starten i klubbens historia"
+   ],
+   "teams": [
+    "nfl:LAC",
+    "nfl:SF"
+   ],
+   "body": [
+    "Christian McCaffrey satte tonen redan på första drivet med ett 50-yards touchdown, och efter Kaelon Blacks löpning och passningar från Purdy till George Kittle och Kyle Juszczyk stod det 28–7 i tredje perioden. Ett field goal av Eddy Pineiro gjorde 31–7.",
+    "Purdy slutade på 24 av 33 passningar. Han har nu 32 touchdownpass för säsongen, nytt personbästa och fyra från Steve Youngs klubbrekord från 1998. Kvällen var ändå inte felfri: en interception bröt hans svit utan bortkastade bollar och han tappade bollen i en sack. Lagets svit med poäng på 49 raka besök i red zone tog också slut.",
+    "Chargers kom tillbaka på slutet med Justin Herberts touchdownpass till Derius Davis och ett blockerat field goal som Donte Jackson sprang tillbaka 54 yards. Herbert kastade för 291 yards och två touchdowns men sackades fyra gånger.",
+    "För 49ers, redan klara vinnare av NFC West, väntar Kansas City den 27 december. Chargers står på 2–12, har förlorat alla sju hemmamatcher och är utslagna från slutspelet."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/brock-purdy-throws-3-tds-49ers-beat-chargers-139028073"
+    ]
+   ]
+  },
+  {
+   "id": "oilers-stars-draisaitl-mcdavid",
+   "date": "2026-12-18T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:EDM-DAL:2026-12-18",
+   "title": "Draisaitl och McDavid delade på sju poäng när Oilers körde över Dallas",
+   "lead": "Edmonton vann med 5–1 hemma mot Dallas. Leon Draisaitl gjorde två mål och två assist, Connor McDavid två mål och en assist.",
+   "fig": [
+    "8 av 9",
+    "Oilers segrar i de senaste nio matcherna"
+   ],
+   "teams": [
+    "nhl:EDM",
+    "nhl:DAL"
+   ],
+   "body": [
+    "Owen Michaels svarade för Oilers femte mål, och Evan Bouchard låg bakom två av dem. Jason Robertson gjorde Dallas enda mål, medan Devon Levi räddade 21 skott i Edmontonmålet.",
+    "Draisaitl har nu 31 mål och leder skytteligan – det är nionde säsongen i rad han når 30. McDavid förlängde sin poängsvit till 13 matcher och toppar poängligan med 78 poäng. Oilers leder Pacific och har vunnit 20 av 24 matcher när laget gjort första målet. Dallas har förlorat två raka och ligger fyra i Central."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/mcdavid-draisaitl-score-oilers-5-1-romp-stars-139027660"
+    ]
+   ]
+  },
+  {
+   "id": "devils-leafs-hellebuyck-2-1",
+   "date": "2026-12-18T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:NJ-TOR:2026-12-18",
+   "title": "Hellebuyck höll Leafs borta – Devils svarade direkt efter bruten svit",
+   "lead": "New Jersey slog Toronto med 2–1 i Newark, två dagar efter att tiomatcherssviten tagit slut. Connor Hellebuyck släppte bara in ett mål – med fyra sekunder kvar.",
+   "fig": [
+    "21–21",
+    "Skotten i en jämn match"
+   ],
+   "teams": [
+    "nhl:NJ",
+    "nhl:TOR"
+   ],
+   "body": [
+    "Nico Hischier gav Devils ledningen redan efter 3.22 med sitt 18:e mål, och Connor Brown gjorde 2–0 i mitten av andra perioden. Hellebuyck räddade 20 skott och fick bara se Kirill Marchenko reducera med fyra sekunder kvar av matchen.",
+    "Devils, som förlorade mot Rangers i tisdags, är tvåa i Metropolitan och har vunnit 15 av 19 hemmamatcher. Toronto fortsätter att halka efter i Atlantic och har nu förlorat tre raka."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/nhl/game/_/gameId/401892948/maple-leafs-devils"
+    ]
+   ]
+  },
   {
    "id": "stenberg-celebrini-slar-gretzky-kurri-rekord",
    "date": "2026-12-18T13:40+01:00",
