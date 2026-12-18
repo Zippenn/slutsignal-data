@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-18T20:50+01:00",
+ "updated": "2026-12-18T23:50+01:00",
  "articles": [
+  {
+   "id": "senators-blackhawks-dusseldorf-moore",
+   "date": "2026-12-18T23:50+01:00",
+   "league": "nhl",
+   "game": "nhl:OTT-CHI:2026-12-18",
+   "title": "Chicago bröt förlustsviten i Düsseldorf – Moore dubbel när Stützles hemkomst gick i stöpet",
+   "lead": "Chicago Blackhawks vann premiären av NHL:s Global Series i Tyskland med 5–1 mot Ottawa. Oliver Moore gjorde två mål och Drew Commesso stoppade 22 skott.",
+   "fig": [
+    "4",
+    "Chicagos mål i tredje perioden"
+   ],
+   "teams": [
+    "nhl:OTT",
+    "nhl:CHI"
+   ],
+   "body": [
+    "Inför fullsatta läktare i PSD Bank Dome tog Chicago ledningen sent i första perioden. Anton Frondells skott studsade ut från sargen bakom målet och Tyler Bertuzzi kunde sätta pucken i ett tomt mål. Ottawa trodde sig ha kvitterat tidigt i andra perioden genom Nikolas Matinpalo, men Chicago begärde videogranskning och målet underkändes för offside.",
+    "I tredje perioden lossnade det helt för Blackhawks. Oliver Moore styrde in Frank Nazars passning efter 1.30, och Artyom Levshunov gjorde 3–0 med ett direktskott. Svensken Andre Burakovsky, som spelade i Chicago förra säsongen, reducerade för Ottawa, men Moore satte sitt andra mål i tom bur och Teuvo Teravainen fastställde slutresultatet en sekund före slutsignalen. Det var Moores första tvåmålsmatch i NHL och hans första mål sedan mitten av november.",
+    "Linus Ullmark räddade 25 skott i Ottawas mål innan han fick lämna plats för en extra utespelare. För tyske stjärnan Tim Stützle, som växte upp i Viersen bara ett par mil från Düsseldorf, blev hemkomsten tung – han lämnade isen poänglös efter tre skott på nästan 19 minuter.",
+    "Segern bröt en svit på sex raka förluster för Chicago, som under den perioden släppt in 30 mål och bara gjort åtta. Ottawa hade tagit poäng i sex raka matcher men toppar fortfarande Atlantic. Lagen möts igen i Düsseldorf på söndag."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026"
+    ],
+    [
+     "AP via infonews.ca",
+     "https://infonews.ca/news/8013986/moores-2-goals-power-blackhawks-to-a-5-1-win-over-senators-in-germany-snapping-a-6-game-skid/"
+    ]
+   ]
+  },
   {
    "id": "oskarshamn-leksand-6-0-karlsson-hattrick",
    "date": "2026-12-18T20:50+01:00",
