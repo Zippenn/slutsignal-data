@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T09:45+01:00",
+ "updated": "2026-12-18T06:50+01:00",
  "source": "sportsmole.co.uk, uefa.com, report.az",
- "note": "Ligaspelet avgörs med omgång 6 den 17 december. Topp åtta går direkt till åttondelsfinal, plats 9–24 till playoff i februari.",
+ "note": "Ligaspelet är klart. Topp åtta (Monaco, Freiburg, Atalanta, Lugano, Sint-Truiden, Brighton, Trabzonspor, Twente) är klara för åttondelsfinal. Plats 9–24 möts i playoff 18 och 25 februari, lottning i januari. Plats 25–36 är utslagna.",
  "cols": [
   "V",
   "O",
@@ -16,326 +16,326 @@
     [
      "MON",
      "Monaco",
-     4,
+     5,
      1,
      0,
-     12,
+     18,
      5
+    ],
+    [
+     "SCF",
+     "Freiburg",
+     5,
+     0,
+     1,
+     11,
+     7
+    ],
+    [
+     "ATA",
+     "Atalanta",
+     4,
+     1,
+     1,
+     17,
+     7
+    ],
+    [
+     "LUG",
+     "Lugano",
+     4,
+     1,
+     1,
+     14,
+     7
     ],
     [
      "STV",
      "Sint-Truiden",
      4,
      1,
-     0,
+     1,
      8,
-     1
+     3
+    ],
+    [
+     "BHA",
+     "Brighton",
+     3,
+     3,
+     0,
+     12,
+     3
     ],
     [
      "TRA",
      "Trabzonspor",
      4,
      0,
-     1,
-     10,
-     4
-    ],
-    [
-     "SCF",
-     "Freiburg",
-     4,
-     0,
-     1,
-     8,
-     7
-    ],
-    [
-     "BHA",
-     "Brighton",
-     3,
      2,
-     0,
      11,
-     2
-    ],
-    [
-     "ATA",
-     "Atalanta",
-     3,
-     1,
-     1,
-     13,
-     7
-    ],
-    [
-     "LUG",
-     "Lugano",
-     3,
-     1,
-     1,
-     12,
-     7
-    ],
-    [
-     "UCR",
-     "Universitatea Craiova",
-     3,
-     1,
-     1,
-     9,
      6
     ],
     [
-     "BRN",
-     "Brann",
-     3,
-     1,
-     1,
-     9,
-     7
-    ],
-    [
-     "AJA",
-     "Ajax",
-     3,
+     "TWE",
+     "Twente",
+     4,
      0,
      2,
-     13,
+     10,
+     5
+    ],
+    [
+     "FCN",
+     "Nordsjælland",
+     3,
+     2,
+     1,
+     15,
+     8
+    ],
+    [
+     "FCK",
+     "FC Köpenhamn",
+     3,
+     2,
+     1,
+     11,
+     6
+    ],
+    [
+     "RSB",
+     "Röda Stjärnan",
+     3,
+     2,
+     1,
+     10,
+     8
+    ],
+    [
+     "GNT",
+     "Gent",
+     3,
+     2,
+     1,
+     7,
      5
     ],
     [
      "PAO",
      "Panathinaikos",
      3,
-     0,
-     2,
-     12,
-     8
-    ],
-    [
-     "TWE",
-     "Twente",
-     3,
-     0,
-     2,
-     9,
-     5
-    ],
-    [
-     "FCN",
-     "Nordsjælland",
-     2,
-     2,
      1,
-     10,
-     7
-    ],
-    [
-     "AGF",
-     "AGF",
      2,
-     2,
-     1,
-     6,
-     3
-    ],
-    [
-     "FCK",
-     "FC Köpenhamn",
-     2,
-     2,
-     1,
-     8,
-     6
-    ],
-    [
-     "RSB",
-     "Röda Stjärnan",
-     2,
-     2,
-     1,
-     8,
-     7
-    ],
-    [
-     "EGN",
-     "Egnatia",
-     2,
-     2,
-     1,
-     7,
-     6
-    ],
-    [
-     "GNT",
-     "Gent",
-     2,
-     2,
-     1,
-     5,
-     5
+     13,
+     9
     ],
     [
      "BRG",
      "Braga",
-     2,
+     3,
      1,
      2,
-     6,
-     4
+     10,
+     6
     ],
     [
-     "MJA",
-     "Mjällby",
-     2,
+     "UCR",
+     "Universitatea Craiova",
+     3,
      1,
      2,
-     5,
+     9,
+     9
+    ],
+    [
+     "BRN",
+     "Brann",
+     3,
+     1,
+     2,
+     9,
+     9
+    ],
+    [
+     "AJA",
+     "Ajax",
+     3,
+     0,
+     3,
+     14,
+     7
+    ],
+    [
+     "AGF",
+     "AGF",
+     2,
+     3,
+     1,
+     6,
      3
     ],
     [
      "FCM",
      "Midtjylland",
      2,
-     1,
+     2,
      2,
      8,
      8
     ],
     [
-     "HAJ",
-     "Hajduk Split",
-     2,
-     0,
-     3,
-     3,
-     8
-    ],
-    [
      "JAB",
      "Jablonec",
-     1,
      2,
      2,
-     5,
+     2,
+     6,
      6
     ],
     [
-     "KAI",
-     "Kairat",
-     1,
+     "EGN",
+     "Egnatia",
      2,
      2,
-     4,
+     2,
+     9,
      10
+    ],
+    [
+     "CSK",
+     "CSKA Sofia",
+     2,
+     1,
+     3,
+     10,
+     9
     ],
     [
      "GET",
      "Getafe",
+     2,
      1,
+     3,
+     9,
+     10
+    ],
+    [
+     "HEA",
+     "Hearts",
+     2,
      1,
      3,
      7,
      9
     ],
     [
-     "CSK",
-     "CSKA Sofia",
-     1,
+     "MJA",
+     "Mjällby",
+     2,
      1,
      3,
-     6,
+     5,
+     7
+    ],
+    [
+     "HAJ",
+     "Hajduk Split",
+     2,
+     1,
+     3,
+     3,
      8
+    ],
+    [
+     "RIG",
+     "Riga",
+     1,
+     3,
+     2,
+     10,
+     11
+    ],
+    [
+     "KAI",
+     "Kairat",
+     1,
+     2,
+     3,
+     4,
+     11
     ],
     [
      "IBE",
      "Iberia Tbilisi",
      1,
      1,
+     4,
      3,
-     3,
-     6
+     7
     ],
     [
-     "HEA",
-     "Hearts",
+     "IES",
+     "Inter Escaldes",
      1,
      1,
-     3,
+     4,
      5,
-     9
+     11
     ],
     [
      "PAF",
      "Pafos",
      1,
      1,
-     3,
      4,
-     9
-    ],
-    [
-     "BOR",
-     "Borac Banja Luka",
-     1,
-     0,
      4,
-     5,
-     8
+     11
     ],
     [
      "THU",
      "Thun",
      1,
      0,
-     4,
      5,
-     10
+     6,
+     14
     ],
     [
-     "IES",
-     "Inter Escaldes",
+     "BOR",
+     "Borac Banja Luka",
      1,
      0,
-     4,
      5,
-     11
-    ],
-    [
-     "RIG",
-     "Riga",
-     0,
-     3,
-     2,
-     4,
-     11
-    ],
-    [
-     "LRI",
-     "Lincoln Red Imps",
-     1,
-     0,
-     4,
-     4,
-     12
+     5,
+     14
     ],
     [
      "KAU",
      "Kauno Žalgiris",
      1,
      0,
+     5,
      4,
+     17
+    ],
+    [
+     "LRI",
+     "Lincoln Red Imps",
+     1,
+     0,
+     5,
      4,
-     14
+     18
     ],
     [
      "KUP",
      "KuPS",
      0,
      1,
-     4,
-     2,
-     11
+     5,
+     3,
+     16
     ]
    ]
   }
@@ -359,23 +359,23 @@
   "2026-12-10T20:00Z THU GNT 2-3",
   "2026-12-10T20:00Z MJA PAF 0-1",
   "2026-12-10T20:00Z EGN KAU 3-1",
-  "2026-12-17T20:00Z AJA GET",
-  "2026-12-17T20:00Z MON LRI",
-  "2026-12-17T20:00Z ATA MJA",
-  "2026-12-17T20:00Z LUG STV",
-  "2026-12-17T20:00Z FCM HAJ",
-  "2026-12-17T20:00Z FCN KUP",
-  "2026-12-17T20:00Z TWE KAI",
-  "2026-12-17T20:00Z BOR RIG",
-  "2026-12-17T20:00Z RSB TRA",
-  "2026-12-17T20:00Z JAB IBE",
-  "2026-12-17T20:00Z KAU SCF",
-  "2026-12-17T20:00Z IES AGF",
-  "2026-12-17T20:00Z GNT BRN",
-  "2026-12-17T20:00Z PAF HEA",
-  "2026-12-17T20:00Z PAO BHA",
-  "2026-12-17T20:00Z CSK THU",
-  "2026-12-17T20:00Z BRG EGN",
-  "2026-12-17T20:00Z UCR FCK"
+  "2026-12-17T20:00Z AJA GET 1-2",
+  "2026-12-17T20:00Z MON LRI 6-0",
+  "2026-12-17T20:00Z ATA MJA 4-0",
+  "2026-12-17T20:00Z LUG STV 2-0",
+  "2026-12-17T20:00Z FCM HAJ 0-0",
+  "2026-12-17T20:00Z FCN KUP 5-1",
+  "2026-12-17T20:00Z TWE KAI 1-0",
+  "2026-12-17T20:00Z BOR RIG 0-6",
+  "2026-12-17T20:00Z RSB TRA 2-1",
+  "2026-12-17T20:00Z JAB IBE 1-0",
+  "2026-12-17T20:00Z KAU SCF 0-3",
+  "2026-12-17T20:00Z IES AGF 0-0",
+  "2026-12-17T20:00Z GNT BRN 2-0",
+  "2026-12-17T20:00Z PAF HEA 0-2",
+  "2026-12-17T20:00Z PAO BHA 1-1",
+  "2026-12-17T20:00Z CSK THU 4-1",
+  "2026-12-17T20:00Z BRG EGN 4-2",
+  "2026-12-17T20:00Z UCR FCK 0-3"
  ]
 }
