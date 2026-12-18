@@ -1,6 +1,202 @@
 {
- "updated": "2026-12-18T00:48+01:00",
+ "updated": "2026-12-18T04:55+01:00",
  "articles": [
+  {
+   "id": "sixers-mavs-111-108-flagg-trippel",
+   "date": "2026-12-18T04:55+01:00",
+   "league": "nba",
+   "game": "nba:PHI-DAL:2026-12-18",
+   "title": "Flaggs första trippel-dubbel räckte inte – Maxey och Embiid bröt Sixers svit",
+   "lead": "Philadelphia vann med 111–108 hemma mot Dallas och bröt en förlustsvit på fyra matcher. Tyrese Maxey gjorde 31 poäng och Joel Embiid 30.",
+   "fig": [
+    "19-13-13",
+    "Cooper Flaggs första trippel-dubbel i NBA"
+   ],
+   "teams": [
+    "nba:PHI",
+    "nba:DAL"
+   ],
+   "body": [
+    "Sixers hade äntligen hela sin tänkta startfemma på planen för första gången sedan den 10 november, sedan Jaylen Brown kommit tillbaka efter åtta missade matcher med en hamstringskada. Det märktes i anfallet: Maxey och Embiid stod för 61 av lagets poäng, och LeBron James bidrog med 21.",
+    "Hemmalaget ledde större delen av andra halvlek. Embiid gav Philadelphia en femmålsledning i tredje perioden med en tvåhandsdunk efter en bollvinst, och Dallas fick jaga resten av kvällen.",
+    "Jakten leddes av Cooper Flagg. Den 19-årige stjärnan noterade 19 poäng, 13 returer och 13 assist – hans första trippel-dubbel i karriären – och blev därmed bara den sjätte tonåringen i NBA:s historia med en sådan. Hans sista framspelning, en lobb till Daniel Gafford, reducerade till 108–106 med 14 sekunder kvar. Baksidan av matchen: tio bollförluster. Santi Aldama var Dallas bästa poänggörare med 23.",
+    "Segern tar Philadelphia till 19 vinster och 9 förluster, tvåa i Eastern Conference bakom Boston. Dallas står på 15–11 och ligger sjua i väst. Mavericks tar emot Chicago på lördag."
+   ],
+   "sources": [
+    [
+     "CBS Philadelphia (AP)",
+     "https://www.cbsnews.com/philadelphia/news/mavericks-vs-76ers-game-score/"
+    ]
+   ]
+  },
+  {
+   "id": "lightning-flames-girgensons-ot",
+   "date": "2026-12-18T04:55+01:00",
+   "league": "nhl",
+   "game": "nhl:TB-CGY:2026-12-18",
+   "title": "Cirelli kvitterade med 55 sekunder kvar – Girgensons fullbordade Tampas vändning",
+   "lead": "Tampa Bay låg under med 1–3 i tredje perioden men vann till slut med 4–3 efter förlängning mot Calgary. Zemgus Girgensons avgjorde och bröt lagets långa förlustsvit på hemmais.",
+   "fig": [
+    "0-5-2",
+    "Tampas facit i de sju hemmamatcherna före kvällens seger"
+   ],
+   "teams": [
+    "nhl:TB",
+    "nhl:CGY"
+   ],
+   "body": [
+    "Jake Guentzel gav Lightning ledningen i första perioden, men Calgary tog över i den andra. Martin Pospisil kvitterade, svenske Mikael Backlund gjorde 2–1 efter ett två-mot-ett-läge tillsammans med Adam Klapka, och Joel Farabee utökade till 3–1 en dryg minut före pausen.",
+    "Länge såg det ut att räcka för gästerna, som hade Dustin Wolf i storform i målet. Han räddade 38 skott. Men Sam O'Reilly styrde in en reducering mitt i tredje perioden, och med Tampa på jakt efter kvittering sköt Anthony Cirelli in 3–3 med 55,3 sekunder kvar av ordinarie tid.",
+    "I förlängningen dröjde det 3.38 innan Girgensons avgjorde. Nikita Kucherov gjorde comeback efter sju matcher borta med en överkroppsskada och noterades för en assist, medan Max Crozier hade två.",
+    "Segern var Tampas första på hemmaplan på åtta försök, och laget har nu vunnit 16 av 18 matcher när det gjort matchens första mål. Lightning är trea i Atlantic med 42 poäng. Calgary, som får ett poäng för förlängningen, ligger sexa i Pacific."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nhl/articles/girgensons-scores-overtime-lightning-rally-032953550.html"
+    ]
+   ]
+  },
+  {
+   "id": "red-wings-capitals-4-1-raymond",
+   "date": "2026-12-18T04:55+01:00",
+   "league": "nhl",
+   "game": "nhl:WSH-DET:2026-12-18",
+   "title": "Raymond och DeBrincat slog till direkt – Washingtons segersvit tog slut",
+   "lead": "Detroit vann med 4–1 borta mot Washington och satte stopp för Capitals fem raka segrar. Lucas Raymond gjorde ett av de två tidiga målen.",
+   "fig": [
+    "2–0",
+    "Detroits ledning efter 3.25 av första perioden"
+   ],
+   "teams": [
+    "nhl:WSH",
+    "nhl:DET"
+   ],
+   "body": [
+    "Alex DeBrincat gjorde mål på matchens allra första skott efter 1.18, och drygt två minuter senare dubblerade Lucas Raymond ledningen från nära håll. Det var svenskens 13:e mål för säsongen, och landsmannen Viktor Arvidsson fanns med bland assistgivarna.",
+    "Jordan Kyrou reducerade för Washington i andra perioden, men närmare än så kom inte hemmalaget. Aliaksei Protas träffade ribban sent i matchen, och i tredje perioden gjorde Michael Brandsegg-Nygard 3–1 innan Marco Kasper satte punkt i tom kasse.",
+    "Michal Postava räddade 23 skott i Detroits mål och har nu facit 3–0–1 i NHL. Logan Thompson stod för 19 räddningar i andra änden.",
+    "Red Wings har vunnit två raka efter en lång svacka men är fortfarande sist i Atlantic. Washington står på 36 poäng och är femma i Metropolitan."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nhl/articles/debrincat-raymond-score-early-red-024812866.html"
+    ],
+    [
+     "Detroit Free Press via Yahoo",
+     "https://sports.yahoo.com/nhl/articles/michal-postava-delivers-net-again-024801210.html"
+    ]
+   ]
+  },
+  {
+   "id": "bruins-blues-3-5-mctavish",
+   "date": "2026-12-18T04:55+01:00",
+   "league": "nhl",
+   "game": "nhl:BOS-STL:2026-12-18",
+   "title": "Tre mål på drygt åtta minuter – Blues bröt sviten i Boston",
+   "lead": "St. Louis gjorde tre mål tidigt i första perioden och vann med 5–3 i Boston. Därmed tog lagets fyra matcher långa förlustsvit slut.",
+   "fig": [
+    "5 av 14",
+    "Mål på skott mot Jeremy Swayman innan han byttes ut"
+   ],
+   "teams": [
+    "nhl:BOS",
+    "nhl:STL"
+   ],
+   "body": [
+    "Jake Neighbours, Mason McTavish och – i numerärt underläge – Alexey Toropchenko gav Blues en 3–0-ledning efter bara 8.20. Marat Khusnutdinov gjorde det till 4–0 tidigt i andra perioden, och när McTavish styrde in sitt andra för kvällen fick Jeremy Swayman lämna Bostons mål.",
+    "Bruins svarade genom Ross Johnston, Morgan Geekie och Sean Kuraly, men längre än så räckte inte upphämtningen. Joel Hofer räddade 28 skott för St. Louis. David Pastrnak gjorde comeback efter fyra missade matcher och fick en assist.",
+    "Boston har nu bara vunnit två av sina sex senaste matcher men är kvar på femte plats i Atlantic. Blues klättrar till 40 poäng i Central."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/st-louis-blues-boston-bruins-game-recap-december-17-2026"
+    ]
+   ]
+  },
+  {
+   "id": "blue-jackets-kraken-knies-ot",
+   "date": "2026-12-18T04:55+01:00",
+   "league": "nhl",
+   "game": "nhl:CBJ-SEA:2026-12-18",
+   "title": "Knies räddade hemmasegern efter Kakkos sena kvittering",
+   "lead": "Columbus vann med 4–3 efter förlängning mot Seattle och bröt en förlustsvit på tre matcher. Matthew Knies avgjorde med 65 sekunder kvar av förlängningen.",
+   "fig": [
+    "675",
+    "Matcher för Zach Werenski – näst flest i Columbus historia"
+   ],
+   "teams": [
+    "nhl:CBJ",
+    "nhl:SEA"
+   ],
+   "body": [
+    "Zach Werenskis skott från högra tekningscirkeln gav Columbus 3–2 i andra perioden, efter mål även av Luca Del Bel Belluz och Cole Sillinger. Seattle hade Ryan Winterton som tvåmålsskytt, och med målvakten utplockad kvitterade Kaapo Kakko 1.48 före slutet.",
+    "I förlängningen tog Knies emot en passning från Kent Johnson och avgjorde med en backhand. Philipp Grubauer räddade 33 skott för Kraken, som har förlorat sina tre senaste förlängningsmatcher. Cam Talbot svarade för 23 räddningar.",
+    "Columbus ligger trots segern kvar i botten av Metropolitan, medan Seattle tar ett poäng och ligger femma i Pacific. Kraken spelar i Pittsburgh redan på fredag."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nhl/articles/matthew-knies-scores-ot-blue-025952806.html"
+    ]
+   ]
+  },
+  {
+   "id": "penguins-kings-haula-ot",
+   "date": "2026-12-18T04:55+01:00",
+   "league": "nhl",
+   "game": "nhl:PIT-LA:2026-12-18",
+   "title": "Haula avgjorde i förlängningen – Murashovs 41 räddningar räckte inte",
+   "lead": "Los Angeles vann med 3–2 efter förlängning i Pittsburgh och bröt en förlustsvit på tre matcher. Erik Haula avgjorde på ett två-mot-ett-läge.",
+   "fig": [
+    "208",
+    "Mål i första perioder för Crosby – tangerar Lemieux klubbrekord"
+   ],
+   "teams": [
+    "nhl:PIT",
+    "nhl:LA"
+   ],
+   "body": [
+    "Sidney Crosby och Atley Calvert gav Penguins ledningen i första perioden, och Crosbys mål betydde att han nu delar klubbrekordet med Mario Lemieux för flest mål i matchens första period. Adrian Kempe svarade för Kings redan innan första pausen.",
+    "Sedan stängde Sergei Murashov länge. Pittsburghs målvakt räddade 41 skott, men med 7.01 kvar av ordinarie tid kvitterade Kevin Fiala. I förlängningen gick Haula och Artemi Panarin två mot en, och Haula avgjorde efter 4.45. Anton Forsberg hade kommit in i Kings mål efter att Darcy Kuemper skadats och höll nollan på de sex skott han mötte.",
+    "Kings är sjua i Pacific, medan Pittsburgh ligger kvar i botten av Metropolitan. Penguins tar emot Seattle på fredag."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nhl/articles/haula-scores-ot-kings-3-031541584.html"
+    ]
+   ]
+  },
+  {
+   "id": "pacers-blazers-100-108-morant",
+   "date": "2026-12-18T04:55+01:00",
+   "league": "nba",
+   "game": "nba:IND-POR:2026-12-18",
+   "title": "Morant och Avdija tog Portland ur svackan i Indianapolis",
+   "lead": "Portland vann med 108–100 borta mot Indiana och bröt en förlustsvit på fyra matcher. Deni Avdija gjorde 22 poäng och Ja Morant 21.",
+   "fig": [
+    "10 av 35",
+    "Indianas träffbild från trepoängslinjen"
+   ],
+   "teams": [
+    "nba:IND",
+    "nba:POR"
+   ],
+   "body": [
+    "Morant styrde spelet med 13 assist, Avdija tog 10 returer och Toumani Camara satte sex trepoängare. Portland vann returkampen med elva.",
+    "Indiana saknade Tyrese Haliburton, som skadade baksidan av låret dagen före, och hade svårt att hitta rätt utifrån. Aaron Nesmith gjorde 22 poäng och Ivica Zubac 16 poäng och 10 returer.",
+    "Portland är sexa i väst med 16 vinster och 10 förluster. Indiana har 11–16 och ligger nia i öst."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nba/articles/trail-blazers-beat-pacers-108-025047285.html"
+    ]
+   ]
+  },
   {
    "id": "timra-malmo-3-2-paajarvi-100",
    "date": "2026-12-18T00:48+01:00",
