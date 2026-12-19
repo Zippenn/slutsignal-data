@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-18T21:05+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Sportradar, Irish Examiner, sportstatistik.nu, etusuora.com, fantacalcio/lifestyleblog.it, focalnews.org, Flashscore, Yardbarker, Eurohoops, sportstatistik.nu",
+ "updated": "2026-12-19T21:10+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Yahoo Sports, theScore, Irish Times, NBC Sports Bay Area, Sportradar, sportstatistik.nu, etusuora.com, orebrokings.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
    [
-    "Raphinha",
-    "Barcelona",
-    "Mål i 6–0 mot Málaga i lördags, 22 mål på 16 matcher leder La Liga"
-   ],
-   [
-    "Martin Ødegaard",
-    "Arsenal",
-    "Två mål när Arsenal vann med 4–1 mot Bournemouth i söndags"
-   ],
-   [
-    "Peter Ratkov",
-    "Levante",
-    "Hattrick i 3–3 mot Alavés i La Liga i lördags"
-   ],
-   [
     "Erling Haaland",
     "Manchester City",
-    "13 mål på 15 matcher, leder Premier Leagues skytteliga"
+    "Två mål när City vann med 2–1 mot Hull i lördags, leder Premier Leagues skytteliga"
+   ],
+   [
+    "Patrik Schick",
+    "Bayer Leverkusen",
+    "Mål i 4–1 mot Frankfurt i lördags, 14 mål på 13 matcher leder Bundesliga"
    ],
    [
     "Kylian Mbappé",
     "Real Madrid",
-    "Två mål när Real vann med 4–2 borta mot Arsenal i Champions League i onsdags"
+    "Två mål borta mot Arsenal i onsdags, 8 mål i Champions League, flest i turneringen"
+   ],
+   [
+    "Raphinha",
+    "Barcelona",
+    "22 mål på 16 matcher, leder La Ligas skytteliga"
+   ],
+   [
+    "Dominic Calvert-Lewin",
+    "Leeds United",
+    "Två mål när Leeds vann med 3–0 mot Fulham i lördags"
    ]
   ],
   "Ishockey": [
@@ -59,9 +59,19 @@
   ],
   "Basket": [
    [
+    "Jalen Suggs",
+    "Orlando Magic",
+    "45 poäng, karriärrekord, 7 returer och 7 assist när Orlando slog Brooklyn med 101–97"
+   ],
+   [
+    "Luka Dončić",
+    "Los Angeles Lakers",
+    "42 poäng mot Minnesota, varav 31 i första perioden, Lakers-rekord, 36,1 poäng per match"
+   ],
+   [
     "Victor Wembanyama",
     "San Antonio Spurs",
-    "46 poäng, 15 returer och 8 assist när Spurs slog Clippers efter förlängning i helgen"
+    "46 poäng, 15 returer och 8 assist mot Clippers förra helgen, 32,2 poäng per match"
    ],
    [
     "Franz Wagner",
@@ -72,33 +82,23 @@
     "Alperen Sengun",
     "Houston Rockets",
     "27,0 poäng, 8,3 returer och 8,0 assist per match, veckans spelare i väst"
-   ],
-   [
-    "Jayson Tatum",
-    "Boston Celtics",
-    "Cup-MVP när Boston vann NBA Cup, 14 poäng, 18 returer och 7 assist i finalen"
-   ],
-   [
-    "Luka Dončić",
-    "Los Angeles Lakers",
-    "35,9 poäng per match, flest i NBA"
    ]
   ],
   "Amerikansk fotboll": [
    [
+    "Brock Purdy",
+    "San Francisco 49ers",
+    "327 passningsyards och 3 touchdowns när 49ers slog Chargers med 31–21 i torsdags"
+   ],
+   [
     "Jaxon Smith-Njigba",
     "Seattle Seahawks",
-    "3 touchdowns och 171 yards mot Giants i söndags, 1 548 mottagningsyards leder NFL"
+    "171 yards och 3 touchdowns mot Giants förra söndagen, flest mottagningsyards"
    ],
    [
     "Justin Jefferson",
     "Minnesota Vikings",
     "13 mottagningar för 219 yards och en touchdown, karriärrekord"
-   ],
-   [
-    "Shedeur Sanders",
-    "Cleveland Browns",
-    "209 yards och två touchdowns i 27–10 mot Cincinnati, veckans offensiva spelare i AFC"
    ],
    [
     "Jaylon Johnson",
@@ -108,7 +108,7 @@
    [
     "Joe Burrow",
     "Cincinnati Bengals",
-    "3 759 passningsyards och 30 touchdowns, flest i NFL"
+    "3 759 passningsyards och 30 touchdowns på 13 matcher, flest i ligan"
    ]
   ],
   "Handboll": [
@@ -142,7 +142,7 @@
    [
     "Arvid Äse",
     "Pixbo",
-    "32 poäng (20 mål) på 10 matcher, leder SSL:s poängliga"
+    "33 poäng (20 mål) på 11 matcher, leder SSL:s poängliga"
    ],
    [
     "Gabriel Kohonen",
@@ -152,7 +152,7 @@
    [
     "Malte Lundmark",
     "Falun",
-    "30 poäng och 21 mål, flest mål i SSL"
+    "30 poäng och 21 mål på 11 matcher, flest mål i SSL"
    ],
    [
     "Filip Eriksson",
@@ -169,27 +169,27 @@
    [
     "Linn Svahn",
     "Sverige",
-    "Vann sprinten i Davos i lördags och tvåa i masstarten i söndags, leder världscupen"
+    "Vann sprinten i Davos och tvåa i masstarten förra helgen, leder världscupen"
    ],
    [
     "Viktoria Carl",
     "Tyskland",
-    "Vann 5 km masstart i fri stil i Davos i söndags"
+    "Vann 5 km masstart i fri stil i Davos förra helgen"
    ],
    [
     "Antoine Cyr",
     "Kanada",
-    "Vann 5 km masstart i fri stil i Davos i söndags"
+    "Vann 5 km masstart i fri stil i Davos förra helgen"
    ],
    [
     "Lars Heggen",
     "Norge",
-    "Vann sprinten i Davos i lördags, tvåa i herrarnas världscup"
+    "Vann sprinten i Davos förra helgen, tvåa i herrarnas världscup"
    ],
    [
     "Johannes Høsflot Klæbo",
     "Norge",
-    "Tvåa i sprinten i Davos i lördags, leder herrarnas världscup"
+    "Tvåa i sprinten i Davos förra helgen, leder herrarnas världscup"
    ]
   ]
  }
