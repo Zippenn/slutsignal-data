@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-19T08:55+01:00",
+ "updated": "2026-12-19T16:50+01:00",
  "articles": [
+  {
+   "id": "brentford-newcastle-barnes-kelleher",
+   "date": "2026-12-19T16:50+01:00",
+   "league": "epl",
+   "game": "epl:BRE-NEW:2026-12-19",
+   "title": "Kelleher utvisad och Barnes dubbel – Newcastle vände och krossade Brentford",
+   "lead": "Brentford tog ledningen tidigt men fick spela med tio man i en timme efter att målvakten Caoimhín Kelleher visats ut. Newcastle vann till slut med 4–1, där Harvey Barnes gjorde två mål.",
+   "fig": [
+    "4–1",
+    "Newcastle gjorde tre mål på tio minuter efter paus"
+   ],
+   "teams": [
+    "epl:BRE",
+    "epl:NEW"
+   ],
+   "body": [
+    "Matchen började perfekt för hemmalaget. Dango Ouattara gav Brentford ledningen redan i fjärde minuten på Gtech Community Stadium.",
+    "Vändpunkten kom i 31:a minuten. Joelinton var fri mot mål när Kelleher fällde honom, och domaren visade ut Brentfords målvakt. Det var hans första röda kort i karriären. Hákon Valdimarsson fick gå in i målet, och bara tre minuter senare skruvade Harvey Barnes in en frispark i krysset till 1–1.",
+    "Efter paus avgjorde Newcastle snabbt. Joelinton nickade in 2–1 på ett inlägg från Barnes i 47:e minuten, Barnes satte själv 3–1 fyra minuter senare och Matías Fernández-Pardo gjorde 4–1 i 57:e minuten. Yoane Wissa fick sent ett mål bortdömt för offside.",
+    "Förlusten var Brentfords första på sex matcher, och laget har nu tappat poäng från ledning fler gånger än något annat lag i ligan den här säsongen. Newcastle har nu lika många poäng som Brentford, 25, inför resten av omgången."
+   ],
+   "sources": [
+    [
+     "Flashscore",
+     "https://www.flashscore.co.uk/news/football-premier-league-newcastle-run-riot-in-stunning-4-1-victory-after-brentford-s-kelleher-is-sent-off/bsycjh0L/"
+    ],
+    [
+     "VAVEL",
+     "https://www.vavel.com/en-us/soccer/2026/12/19/1284372-brentford-vs-newcastle-live-score-premier-league.html"
+    ]
+   ]
+  },
   {
    "id": "vegas-islanders-2-3-ot-barzal",
    "date": "2026-12-19T08:55+01:00",
