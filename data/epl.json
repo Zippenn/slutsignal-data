@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:35+01:00",
+ "updated": "2026-12-19T16:10+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
@@ -43,7 +43,14 @@
      "Brentford",
      6,
      7,
-     2
+     3
+    ],
+    [
+     "NEW",
+     "Newcastle",
+     7,
+     4,
+     5
     ],
     [
      "LEE",
@@ -69,13 +76,6 @@
     [
      "BOU",
      "Bournemouth",
-     6,
-     4,
-     5
-    ],
-    [
-     "NEW",
-     "Newcastle",
      6,
      4,
      5
@@ -174,7 +174,7 @@
   "2026-12-13T16:30Z COV AVL 0-6",
   "2026-12-13T19:00Z CRY MUN 2-1",
   "2026-12-14T20:00Z HUL TOT 2-0",
-  "2026-12-19T12:30Z BRE NEW",
+  "2026-12-19T12:30Z BRE NEW 1-4",
   "2026-12-19T15:00Z BOU COV",
   "2026-12-19T15:00Z LEE FUL",
   "2026-12-19T15:00Z MCI HUL",
