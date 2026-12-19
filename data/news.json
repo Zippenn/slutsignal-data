@@ -1,6 +1,244 @@
 {
- "updated": "2026-12-19T00:50+01:00",
+ "updated": "2026-12-19T04:55+01:00",
  "articles": [
+  {
+   "id": "mora-sodertalje-4-3-ot-hampus-larsson",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:MIK-SSK:2026-12-18",
+   "title": "Hampus Larsson sänkte Södertälje i förlängningen",
+   "lead": "Mora besegrade tabelltrean Södertälje med 4–3 efter förlängning. Hampus Larsson blev matchvinnare med sitt andra mål för kvällen.",
+   "fig": [
+    "4–3",
+    "Mora vann efter förlängning"
+   ],
+   "teams": [
+    "hockeyallsvenskan:MIK",
+    "hockeyallsvenskan:SSK"
+   ],
+   "body": [
+    "Det blev en jämn kväll i Mora, och matchen fick avgöras på övertid. Där slog Hampus Larsson till med sitt andra mål i matchen, och Mora tog därmed den extra poängen mot ett av seriens topplag.",
+    "Södertälje fick dessutom ett skadebekymmer. Nolan Stevens, som gjorde ett av lagets mål, lämnade matchen skadad.",
+    "SSK tar ändå med sig en poäng och ligger trea med 58 poäng, en bakom AIK. Mora är nia med 40 poäng och har en match mindre spelad än lagen närmast runt sig."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-18-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "norrkoping-boras-95-74",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "basketligan",
+   "game": "basketligan:NOR-BOR:2026-12-18",
+   "title": "Norrköping Dolphins rullade över Borås",
+   "lead": "Norrköping Dolphins vann klart mot Borås på hemmaplan, 95–74. Segern håller kvar Dolphins i toppstriden.",
+   "fig": [
+    "+21",
+    "Norrköpings segermarginal"
+   ],
+   "teams": [
+    "basketligan:NOR",
+    "basketligan:BOR"
+   ],
+   "body": [
+    "Norrköping Dolphins tog en övertygande hemmaseger mot Borås på fredagskvällen och vann med 21 poäng, 95–74.",
+    "Dolphins har nu 13 vinster och 4 förluster, samma facit som Södertälje Kings, och ligger strax bakom serieledande Jämtland. Borås är femma med 10 vinster och 8 förluster."
+   ],
+   "sources": [
+    [
+     "Flashscore",
+     "https://www.flashscore.com/match/basketball/boras-6LewNFrQ/norrkoping-dolphins-bNWZHDLg/"
+    ]
+   ]
+  },
+  {
+   "id": "aik-vasteras-3-5-ekholm-sent",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:AIK-VIK:2026-12-18",
+   "title": "Galen slutminut – Västerås stal segern mot AIK",
+   "lead": "AIK kvitterade med 53 sekunder kvar, men Västerås svarade direkt. Emil Ekholm gav gästerna ledningen 25 sekunder före slutsignalen och VIK vann till slut med 5–3.",
+   "fig": [
+    "0:25",
+    "kvar när Ekholm avgjorde"
+   ],
+   "teams": [
+    "hockeyallsvenskan:AIK",
+    "hockeyallsvenskan:VIK"
+   ],
+   "body": [
+    "Matchen i Stockholm fick ett dramatiskt slut. Daniel Ljungman kvitterade till 3–3 för AIK med 53 sekunder kvar, och allt pekade mot förlängning.",
+    "Men Västerås hade andra planer. Emil Ekholm sköt 4–3 med 25 sekunder kvar, och Felix Johansson fastställde slutresultatet i tom kasse.",
+    "För AIK var nyförvärvet George Diaco en ljuspunkt med ett mål och en assist. Förlusten gör att AIK ligger kvar tvåa med 59 poäng, tre bakom Kalmar.",
+    "För Västerås var segern viktig i bottenstriden. VIK är tolva med 32 poäng, en poäng bakom Nybro och två före Vimmerby."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-18-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "vimmerby-visby-roma-5-6-straffar",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:VIM-VRH:2026-12-18",
+   "title": "Bottenmötet gick till straffar – Visby/Roma tog extrapoängen",
+   "lead": "Vimmerby hämtade upp ett 3–5-underläge i tredje perioden mot Visby/Roma, men gästerna vann till slut med 6–5 efter straffar.",
+   "fig": [
+    "3–5",
+    "Vimmerbys underläge i tredje perioden"
+   ],
+   "teams": [
+    "hockeyallsvenskan:VIM",
+    "hockeyallsvenskan:VRH"
+   ],
+   "body": [
+    "Det blev en målrik kväll i mötet mellan seriens två bottenlag. Visby/Roma ledde med 5–3 i tredje perioden, men Vimmerby kom tillbaka och kvitterade.",
+    "Förlängningen gav inget avgörande, och i straffläggningen var Visby/Roma vassast.",
+    "Vimmerby tar en poäng och har nu 30, medan Visby/Roma når 25 poäng på jumboplatsen. Det skiljer fem poäng mellan lagen, och Vimmerby har en match mindre spelad."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-18-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "almtuna-kalmar-1-4-serieledarna",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:AIS-KAL:2026-12-18",
+   "title": "Kalmar drog ifrån i toppen efter seger i Uppsala",
+   "lead": "Serieledande Kalmar vann med 4–1 borta mot Almtuna. Fyra olika spelare stod för gästernas mål.",
+   "fig": [
+    "4",
+    "olika målskyttar för Kalmar"
+   ],
+   "teams": [
+    "hockeyallsvenskan:AIS",
+    "hockeyallsvenskan:KAL"
+   ],
+   "body": [
+    "Kalmar fortsätter att leda Hockeyallsvenskan. I Uppsala vann laget med 4–1, och målen fördelades på Valdemar Johansson, Jonathan Andersson, Henrik Nilsson och Elliot Ekmark.",
+    "Kalmar har nu 62 poäng och tre poängs försprång till AIK, som förlorade samma kväll. Almtuna ligger tia med 36 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-18-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "modo-karlskoga-4-2-berglund",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:MODO-BIK:2026-12-18",
+   "title": "Berglund sköt fram Modo mot Karlskoga",
+   "lead": "Modo slog BIK Karlskoga med 4–2. Victor Berglund gjorde det viktiga 3–2-målet i tredje perioden.",
+   "fig": [
+    "4–2",
+    "Modo vann hemma"
+   ],
+   "teams": [
+    "hockeyallsvenskan:MODO",
+    "hockeyallsvenskan:BIK"
+   ],
+   "body": [
+    "Matchen var jämn länge, men i tredje perioden sköt Victor Berglund Modo till 3–2. Hemmalaget kunde sedan utöka och vinna med 4–2.",
+    "Modo är fyra i tabellen med 53 poäng och har en match mindre spelad än de tre lagen ovanför. Karlskoga ligger sjua med 46 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-18-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "ostersund-nybro-5-0-proos",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:OIK-NYB:2026-12-18",
+   "title": "Proos i form när Östersund nollade Nybro",
+   "lead": "Östersund vann klart med 5–0 hemma mot Nybro. William Proos stod för två mål och en assist.",
+   "fig": [
+    "5–0",
+    "Östersunds hemmaseger"
+   ],
+   "teams": [
+    "hockeyallsvenskan:OIK",
+    "hockeyallsvenskan:NYB"
+   ],
+   "body": [
+    "Östersund släppte aldrig in Nybro i matchen och vann med 5–0. William Proos var en av de främsta på isen med tre poäng – två mål och en assist.",
+    "Segern tar Östersund till 45 poäng och åttonde plats, en poäng bakom Karlskoga. Nybro ligger elva med 33 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-18-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "pixbo-warberg-3-4-ot",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "ssl",
+   "game": "ssl:PIX-WAR:2026-12-18",
+   "title": "Warberg vann jämna mötet i Pixbo efter förlängning",
+   "lead": "Warberg tog två poäng i Göteborg efter 4–3 i förlängningen mot Pixbo. Nu har lagen lika många poäng.",
+   "fig": [
+    "12",
+    "poäng var för Pixbo och Warberg"
+   ],
+   "teams": [
+    "ssl:PIX",
+    "ssl:WAR"
+   ],
+   "body": [
+    "Inför matchen skilde bara en poäng mellan Pixbo och Warberg, och det syntes. Ordinarie tid räckte inte, och i förlängningen var det Warberg som avgjorde till 4–3.",
+    "Båda lagen har nu 12 poäng efter elva matcher. Pixbo är elva tack vare bättre målskillnad, Warberg tolva. Åttondeplatsen, den sista som ger plats i SM-slutspelet, ligger bara en poäng bort."
+   ],
+   "sources": [
+    [
+     "Hurbra.se",
+     "https://hurbra.se/ssl-innebandy-pa-tv-18-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "falun-nykvarn-8-5",
+   "date": "2026-12-19T04:55+01:00",
+   "league": "ssl",
+   "game": "ssl:FAL-NYK:2026-12-18",
+   "title": "Falun fortsätter obesegrat – åtta mål mot Nykvarn",
+   "lead": "IBF Falun vann med 8–5 hemma mot Nykvarn i första matchen efter VM-uppehållet. Falun har ännu inte förlorat i ordinarie tid den här säsongen.",
+   "fig": [
+    "8–5",
+    "Faluns hemmaseger"
+   ],
+   "teams": [
+    "ssl:FAL",
+    "ssl:NYK"
+   ],
+   "body": [
+    "Falun inledde omgång elva med en målrik seger mot Nykvarn i Uw-Tech Arena. Hemmalaget vann med 8–5 och har fortfarande inte förlorat någon seriematch i ordinarie speltid.",
+    "Falun har 26 poäng och ligger tvåa, en poäng bakom Storvreta som har en match mindre spelad. Nykvarn står kvar på 13 poäng."
+   ],
+   "sources": [
+    [
+     "Hurbra.se",
+     "https://hurbra.se/ssl-innebandy-pa-tv-18-december-2026/"
+    ]
+   ]
+  },
   {
    "id": "lecce-inter-barella-dubbel",
    "date": "2026-12-19T00:50+01:00",
