@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T20:35+01:00",
- "source": "hockeyallsvenskan.se, hockeynews.se, hockeytabeller.se",
+ "updated": "2026-12-19T04:06+01:00",
+ "source": "hockeyallsvenskan.se, hockeynews.se, hockeytabeller.se, tvmatchen.nu",
  "cols": [
   "V",
   "ÖV",
@@ -14,7 +14,7 @@
     [
      "KAL",
      "Kalmar",
-     17,
+     18,
      2,
      4,
      6
@@ -25,14 +25,30 @@
      15,
      6,
      2,
-     6
+     7
     ],
     [
      "SSK",
      "Södertälje",
      17,
      1,
-     4,
+     5,
+     7
+    ],
+    [
+     "MODO",
+     "MoDo",
+     13,
+     6,
+     2,
+     8
+    ],
+    [
+     "LIF",
+     "Leksand",
+     14,
+     3,
+     3,
      7
     ],
     [
@@ -44,33 +60,17 @@
      9
     ],
     [
-     "LIF",
-     "Leksand",
-     14,
-     3,
-     3,
-     7
-    ],
-    [
-     "MODO",
-     "MoDo",
-     12,
-     6,
-     2,
-     8
-    ],
-    [
      "BIK",
      "BIK Karlskoga",
      12,
      3,
      4,
-     11
+     12
     ],
     [
      "OIK",
      "Östersund",
-     9,
+     10,
      5,
      5,
      10
@@ -79,7 +79,7 @@
      "MIK",
      "Mora",
      10,
-     2,
+     3,
      4,
      12
     ],
@@ -89,7 +89,7 @@
      8,
      5,
      2,
-     14
+     15
     ],
     [
      "NYB",
@@ -97,6 +97,14 @@
      9,
      2,
      2,
+     17
+    ],
+    [
+     "VIK",
+     "Västerås",
+     8,
+     2,
+     4,
      16
     ],
     [
@@ -104,22 +112,14 @@
      "Vimmerby",
      6,
      3,
-     5,
+     6,
      14
-    ],
-    [
-     "VIK",
-     "Västerås",
-     7,
-     2,
-     4,
-     16
     ],
     [
      "VRH",
      "Visby/Roma",
      5,
-     3,
+     4,
      2,
      19
     ]
@@ -148,12 +148,12 @@
   "2026-12-16T18:00Z NYB AIK 6-5",
   "2026-12-16T18:00Z OIK AIS 2-5",
   "2026-12-18T17:00Z IKO LIF 6-0",
-  "2026-12-18T18:00Z OIK NYB",
-  "2026-12-18T18:00Z MODO BIK",
-  "2026-12-18T18:00Z AIS KAL",
-  "2026-12-18T18:00Z AIK VIK",
-  "2026-12-18T18:00Z VIM VRH",
-  "2026-12-18T19:30Z MIK SSK",
+  "2026-12-18T18:00Z OIK NYB 5-0",
+  "2026-12-18T18:00Z MODO BIK 4-2",
+  "2026-12-18T18:00Z AIS KAL 1-4",
+  "2026-12-18T18:00Z AIK VIK 3-5",
+  "2026-12-18T18:00Z VIM VRH 5-6 OT",
+  "2026-12-18T19:30Z MIK SSK 4-3 OT",
   "2026-12-19T17:00Z VIM LIF",
   "2026-12-19T17:00Z MODO NYB"
  ]
