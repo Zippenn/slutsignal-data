@@ -1,6 +1,265 @@
 {
- "updated": "2026-12-19T04:55+01:00",
+ "updated": "2026-12-19T08:55+01:00",
  "articles": [
+  {
+   "id": "vegas-islanders-2-3-ot-barzal",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:VGK-NYI:2026-12-19",
+   "title": "Barzal avgjorde i Las Vegas – Golden Knights förlorade igen efter full tid",
+   "lead": "Mathew Barzal satte 3–2 för Islanders efter 2.41 av förlängningen. Vegas har nu förlorat fyra raka.",
+   "fig": [
+    "36",
+    "räddningar av Ilya Sorokin"
+   ],
+   "teams": [
+    "nhl:VGK",
+    "nhl:NYI"
+   ],
+   "body": [
+    "Islanders avslutade bortaturnén med två poäng i T-Mobile Arena. Ilya Sorokin stod för 36 räddningar, och i förlängningen tog Mathew Barzal hand om avgörandet.",
+    "Quinn Finley gjorde mål och en assist, hans första två poäng i NHL. Emil Heineman stod för New Yorks andra mål, och backen Matthew Schaefer hade två assist. För Vegas gjorde Mitch Marner ett mål och en assist, medan Tomas Hertl gjorde lagets nionde mål i powerplay för säsongen. Carter Hart räddade 27 skott.",
+    "Segern lyfter Islanders till tredjeplatsen i Metropolitan med 39 poäng. Vegas har gått fyra matcher utan vinst och har förlorat nio gånger efter förlängning eller straffar, flest i ligan."
+   ],
+   "sources": [
+    [
+     "Yardbarker / Field Level Media",
+     "https://www.yardbarker.com/nhl/articles/nhl_roundup_sabres_win_fourth_straight_game_in_ot_in_comeback_fashion/s1_17050_44733656"
+    ]
+   ]
+  },
+  {
+   "id": "colorado-carolina-3-4-ot-gostisbehere",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:COL-CAR:2026-12-19",
+   "title": "Gostisbehere med 12,9 sekunder kvar – Carolina vann toppmötet i Denver",
+   "lead": "Cale Makar kvitterade med 17 sekunder kvar av ordinarie tid, men Shayne Gostisbehere fick sista ordet i förlängningen. Carolina vann med 4–3.",
+   "fig": [
+    "12,9",
+    "sekunder kvar av förlängningen"
+   ],
+   "teams": [
+    "nhl:COL",
+    "nhl:CAR"
+   ],
+   "body": [
+    "Två av ligans bästa lag bjöd på en dramatisk avslutning i Ball Arena. Carolina låg under med 2–1 efter två perioder, men vände och ledde med 3–2 tre minuter in i tredje perioden.",
+    "Colorado tog ut målvakten och fick kvitteringen i sex mot fyra. Cale Makar sköt 3–3 på powerplay när klockan visade 19.43 av tredje perioden, och matchen gick till förlängning.",
+    "Där räckte det nästan hela vägen ut. Med 12,9 sekunder kvar satte backen Shayne Gostisbehere avgörandet. Sebastian Aho hade ett mål och en assist för Carolina, Sean Walker och Jordan Staal gjorde de andra målen, och Pyotr Kochetkov räddade 32 skott.",
+    "För Colorado gjorde T.J. Hughes ett mål och en assist, och Devon Toews stod för ett mål. Scott Wedgewood räddade 30 skott. Avalanche har förlorat tre av fyra på hemmaserien, som avslutas på söndag.",
+    "Carolina leder Metropolitan på 57 poäng, fem före New Jersey. Colorado får en poäng och ligger tvåa i Central med 47, sju bakom Minnesota."
+   ],
+   "sources": [
+    [
+     "Yardbarker / Field Level Media",
+     "https://www.yardbarker.com/nhl/articles/nhl_roundup_sabres_win_fourth_straight_game_in_ot_in_comeback_fashion/s1_17050_44733656"
+    ],
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/carolina-hurricanes-colorado-avalanche-game-recap-december-18-2026"
+    ]
+   ]
+  },
+  {
+   "id": "minnesota-anaheim-3-2-shabanov",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:MIN-ANA:2026-12-19",
+   "title": "Shabanov fanns med vid alla tre målen när Wild höll undan mot Anaheim",
+   "lead": "Minnesota vann med 3–2 och tog sin tredje raka seger. Leo Carlsson gjorde ett av Anaheims mål.",
+   "fig": [
+    "3",
+    "assist av Maxim Shabanov"
+   ],
+   "teams": [
+    "nhl:MIN",
+    "nhl:ANA"
+   ],
+   "body": [
+    "Maxim Shabanov hade en finger med i samtliga Minnesotas mål i Saint Paul. Matt Boldy och Ryan Hartman gjorde ett mål och en assist var, och Joel Eriksson Ek stod för det tredje målet. Filip Gustavsson räddade 20 skott.",
+    "Anaheim fick sina mål av Nico Myatovic, hans första i NHL, och Leo Carlsson. Ville Husso gjorde 22 räddningar. Ducks hade vunnit två raka före matchen.",
+    "Wild toppar Central med 54 poäng. Anaheim är kvar på 37 poäng."
+   ],
+   "sources": [
+    [
+     "Yardbarker / Field Level Media",
+     "https://www.yardbarker.com/nhl/articles/nhl_roundup_sabres_win_fourth_straight_game_in_ot_in_comeback_fashion/s1_17050_44733656"
+    ]
+   ]
+  },
+  {
+   "id": "buffalo-montreal-4-3-ot-benson",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:BUF-MTL:2026-12-19",
+   "title": "Sabres vände igen – Benson avgjorde efter 13 sekunder",
+   "lead": "Buffalo hämtade upp två mål i tredje perioden mot Montreal. Zach Benson avgjorde direkt i förlängningen.",
+   "fig": [
+    "4",
+    "raka segrar i förlängning för Buffalo"
+   ],
+   "teams": [
+    "nhl:BUF",
+    "nhl:MTL"
+   ],
+   "body": [
+    "Buffalo låg under med två mål i tredje perioden men gav sig inte. Tage Thompson kvitterade med ungefär en minut kvar, och 13 sekunder in i förlängningen satte Zach Benson 4–3. Det var Sabres fjärde raka seger på övertid.",
+    "Rasmus Dahlin hade tre assist och Thompson totalt tre poäng. Jack Quinn och Zach Metsa gjorde Buffalos andra mål, och Colten Ellis räddade 23 skott. För Montreal gjorde Nick Suzuki, Cole Caufield och Oliver Kapanen mål, medan Jakub Dobes räddade 30 skott.",
+    "Lagens tre möten den här säsongen har alla slutat 4–3. Montreal, som hade vunnit två raka, tar med sig en poäng och har 40, en mer än Buffalo."
+   ],
+   "sources": [
+    [
+     "Yardbarker / Field Level Media",
+     "https://www.yardbarker.com/nhl/articles/nhl_roundup_sabres_win_fourth_straight_game_in_ot_in_comeback_fashion/s1_17050_44733656"
+    ]
+   ]
+  },
+  {
+   "id": "pittsburgh-seattle-5-4-ot-karlsson",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:PIT-SEA:2026-12-19",
+   "title": "Erik Karlsson matchhjälte – två mål och avgörandet i förlängningen",
+   "lead": "Erik Karlsson gjorde två mål, det sista efter 1.52 av förlängningen, när Pittsburgh slog Seattle med 5–4. Han noterades för tre poäng.",
+   "fig": [
+    "3",
+    "poäng för Erik Karlsson"
+   ],
+   "teams": [
+    "nhl:PIT",
+    "nhl:SEA"
+   ],
+   "body": [
+    "Den svenske backen klev fram i en målrik match i PPG Paints Arena. Erik Karlsson gjorde två mål och en assist, och när det behövdes som mest avgjorde han i förlängningen.",
+    "Rutger McGroarty och Tommy Novak gjorde ett mål och en assist var, och Hendrix Lapierre stod för Pittsburghs femte mål. Arturs Silovs räddade 30 skott.",
+    "Seattle hängde med hela vägen. Jordan Eberle gjorde två mål och en assist, Matty Beniers ett mål och två assist och Jacob Melanson ett mål. Kaapo Kakko hade två assist. Joel Daccord fick ta emot 40 skott och räddade 35.",
+    "Pittsburgh har vunnit fem av de sju senaste matcherna och har 33 poäng. För Seattle var det andra kvällen i rad som det blev förlust i förlängning – kvällen innan föll laget i Columbus. Kraken har 36 poäng."
+   ],
+   "sources": [
+    [
+     "Yardbarker / Field Level Media",
+     "https://www.yardbarker.com/nhl/articles/nhl_roundup_sabres_win_fourth_straight_game_in_ot_in_comeback_fashion/s1_17050_44733656"
+    ]
+   ]
+  },
+  {
+   "id": "philadelphia-detroit-5-2-barkey",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:PHI-DET:2026-12-19",
+   "title": "Barkey två mål och Zegras nådde 100 – Flyers fyra raka",
+   "lead": "Philadelphia slog Detroit med 5–2 och har nu vunnit fyra matcher i följd. Trevor Zegras gjorde sitt hundrade mål i NHL.",
+   "fig": [
+    "100",
+    "NHL-mål för Trevor Zegras"
+   ],
+   "teams": [
+    "nhl:PHI",
+    "nhl:DET"
+   ],
+   "body": [
+    "Denver Barkey gjorde två mål och en assist när Flyers avslutade hemmaserien med fyra segrar av fyra. Cole Knuble stod för tre assist, och Christian Dvorak och Tyson Foerster gjorde de andra målen. Zegras mål var hans hundrade i karriären.",
+    "Det var första gången sedan februari 2024 som Philadelphia vann fyra raka grundseriematcher, och första gången sedan 2008 som laget vann alla matcher på en hemmaserie med minst fyra matcher. Joseph Woll räddade 28 skott.",
+    "Detroit fick mål av J.T. Compher och Keegan Kolesar, som båda också hade en assist. Kirby Dach hade två assist och John Gibson räddade 16 skott. Red Wings är jumbo i Atlantic med 29 poäng, medan Flyers har 34."
+   ],
+   "sources": [
+    [
+     "Yardbarker / Field Level Media",
+     "https://www.yardbarker.com/nhl/articles/nhl_roundup_sabres_win_fourth_straight_game_in_ot_in_comeback_fashion/s1_17050_44733656"
+    ]
+   ]
+  },
+  {
+   "id": "rangers-nashville-1-5-saros",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:NYR-NSH:2026-12-19",
+   "title": "Nashville tog över i Madison Square Garden – Saros firade seger nummer 243",
+   "lead": "Predators vann med 5–1 mot Rangers. Filip Forsberg gav laget ledningen på powerplay sent i andra perioden.",
+   "fig": [
+    "0/4",
+    "Rangers i powerplay"
+   ],
+   "teams": [
+    "nhl:NYR",
+    "nhl:NSH"
+   ],
+   "body": [
+    "Filip Forsberg sköt 2–1 i powerplay sent i andra perioden, och sedan släppte Nashville aldrig greppet. Jack Drury, brorson till Rangers general manager Chris Drury, ökade efter 27 sekunder av tredje perioden. Mavrik Bourque gjorde ett mål i numerärt underläge och Steven Stamkos satte 5–1 i tom kasse.",
+    "Juuse Saros räddade 18 skott och tog sin 243:e seger i NHL. Rangers enda mål gjordes av Mika Zibanejad, som har gjort poäng i åtta raka matcher. Joonas Korpisalo räddade 18 skott.",
+    "New York misslyckades i alla fyra powerplay och har nu förlorat två raka. Nashville har 43 poäng och ligger fyra i Central, medan Rangers har 38."
+   ],
+   "sources": [
+    [
+     "Yardbarker / Field Level Media",
+     "https://www.yardbarker.com/nhl/articles/nhl_roundup_sabres_win_fourth_straight_game_in_ot_in_comeback_fashion/s1_17050_44733656"
+    ]
+   ]
+  },
+  {
+   "id": "hogsbo-sodertalje-86-78",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "basketligan",
+   "game": "basketligan:HOG-SOD:2026-12-18",
+   "title": "Jumbon Högsbo fällde Södertälje Kings",
+   "lead": "Högsbo, som ligger sist i tabellen, slog Södertälje Kings med 86–78 på hemmaplan.",
+   "fig": [
+    "86–78",
+    "Högsbo vann hemma"
+   ],
+   "teams": [
+    "basketligan:HOG",
+    "basketligan:SOD"
+   ],
+   "body": [
+    "Fredagens största överraskning i Basketligan stod Högsbo för. Laget, som bara hade två segrar inför kvällen, besegrade Södertälje Kings med åtta poäng.",
+    "Högsbo har nu 3 vinster och 14 förluster och är fortfarande sist. Södertälje tappade mark i toppen och ligger trea med 13 vinster och 5 förluster."
+   ],
+   "sources": []
+  },
+  {
+   "id": "nassjo-jamtland-77-74",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "basketligan",
+   "game": "basketligan:NAS-JAM:2026-12-18",
+   "title": "Nässjö stoppade serieledarna i jämn match",
+   "lead": "Nässjö vann med 77–74 hemma mot Jämtland. Förlusten gör att Jämtland och Norrköping nu har samma facit i toppen.",
+   "fig": [
+    "77–74",
+    "Nässjö vann mot serieledarna"
+   ],
+   "teams": [
+    "basketligan:NAS",
+    "basketligan:JAM"
+   ],
+   "body": [
+    "Det blev en tät match i Nässjö, men hemmalaget höll undan och vann med tre poäng mot serieledande Jämtland.",
+    "Jämtland har 13 vinster och 4 förluster, samma som Norrköping Dolphins. Nässjö är uppe på 8 vinster och 9 förluster och ligger sjua."
+   ],
+   "sources": []
+  },
+  {
+   "id": "umea-koping-91-88",
+   "date": "2026-12-19T08:55+01:00",
+   "league": "basketligan",
+   "game": "basketligan:UME-KOP:2026-12-18",
+   "title": "Umeå vann bottenmötet mot Köping",
+   "lead": "Umeå slog Köping Stars med 91–88 och knappade in på lagen ovanför i tabellen.",
+   "fig": [
+    "91–88",
+    "Umeå vann hemma"
+   ],
+   "teams": [
+    "basketligan:UME",
+    "basketligan:KOP"
+   ],
+   "body": [
+    "Två lag i nedre delen av tabellen möttes i Umeå, och hemmalaget drog det längsta strået i en jämn match som slutade 91–88.",
+    "Umeå har nu 4 vinster och 13 förluster och är tia. Köping är åtta med 5 vinster och 11 förluster, på samma nivå som Sloga Uppsala."
+   ],
+   "sources": []
+  },
   {
    "id": "mora-sodertalje-4-3-ot-hampus-larsson",
    "date": "2026-12-19T04:55+01:00",
