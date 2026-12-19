@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T23:10+01:00",
- "source": "cbssports.com, hockey-reference.com, AP, vavel.com, yahoo.com",
+ "updated": "2026-12-19T08:25+01:00",
+ "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr",
  "cols": [
   "V",
   "F",
@@ -35,7 +35,7 @@
      "MTL",
      "Montreal Canadiens",
      17,
-     12,
+     13,
      6
     ],
     [
@@ -48,7 +48,7 @@
     [
      "BUF",
      "Buffalo Sabres",
-     16,
+     17,
      13,
      5
     ],
@@ -63,7 +63,7 @@
      "DET",
      "Detroit Red Wings",
      12,
-     17,
+     18,
      5
     ]
    ]
@@ -74,7 +74,7 @@
     [
      "CAR",
      "Carolina Hurricanes",
-     26,
+     27,
      5,
      3
     ],
@@ -86,18 +86,18 @@
      0
     ],
     [
+     "NYI",
+     "New York Islanders",
+     16,
+     12,
+     7
+    ],
+    [
      "NYR",
      "New York Rangers",
      18,
-     15,
+     16,
      2
-    ],
-    [
-     "NYI",
-     "New York Islanders",
-     15,
-     12,
-     7
     ],
     [
      "WSH",
@@ -109,14 +109,14 @@
     [
      "PHI",
      "Philadelphia Flyers",
-     13,
+     14,
      17,
      6
     ],
     [
      "PIT",
      "Pittsburgh Penguins",
-     14,
+     15,
      18,
      3
     ],
@@ -135,7 +135,7 @@
     [
      "MIN",
      "Minnesota Wild",
-     23,
+     24,
      7,
      6
     ],
@@ -144,7 +144,7 @@
      "Colorado Avalanche",
      21,
      9,
-     4
+     5
     ],
     [
      "UTA",
@@ -154,18 +154,18 @@
      4
     ],
     [
+     "NSH",
+     "Nashville Predators",
+     18,
+     10,
+     7
+    ],
+    [
      "DAL",
      "Dallas Stars",
      20,
      11,
      2
-    ],
-    [
-     "NSH",
-     "Nashville Predators",
-     17,
-     10,
-     7
     ],
     [
      "STL",
@@ -205,13 +205,13 @@
      "Vegas Golden Knights",
      19,
      8,
-     8
+     9
     ],
     [
      "ANA",
      "Anaheim Ducks",
      17,
-     16,
+     17,
      3
     ],
     [
@@ -226,7 +226,7 @@
      "Seattle Kraken",
      15,
      13,
-     5
+     6
     ],
     [
      "CGY",
@@ -330,13 +330,13 @@
   "2026-12-18T01:00Z EDM DAL 5-1 ; Draisaitl två mål och två assist",
   "2026-12-18T02:00Z UTA CAR 1-0 ; Vejmelka 29 räddningar, Carolinas segersvit bröts",
   "2026-12-18T18:00Z OTT CHI 1-5 ; Spelad i Düsseldorf",
-  "2026-12-19T00:00Z NYR NSH",
-  "2026-12-19T00:00Z PHI DET",
-  "2026-12-19T00:00Z PIT SEA",
-  "2026-12-19T00:30Z BUF MTL",
-  "2026-12-19T01:00Z MIN ANA",
-  "2026-12-19T02:00Z COL CAR",
-  "2026-12-19T03:00Z VGK NYI",
+  "2026-12-19T00:00Z NYR NSH 1-5",
+  "2026-12-19T00:00Z PHI DET 5-2",
+  "2026-12-19T00:00Z PIT SEA 5-4 OT",
+  "2026-12-19T00:30Z BUF MTL 4-3",
+  "2026-12-19T01:00Z MIN ANA 3-2",
+  "2026-12-19T02:00Z COL CAR 3-4 OT",
+  "2026-12-19T03:00Z VGK NYI 2-3 OT",
   "2026-12-19T17:00Z NJ BOS",
   "2026-12-19T18:00Z FLA CGY",
   "2026-12-19T20:30Z EDM UTA",

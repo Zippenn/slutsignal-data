@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T04:06+01:00",
- "source": "tabellen.se, basketplus.se",
+ "updated": "2026-12-19T08:25+01:00",
+ "source": "tabellen.se, basketplus.se, eurobasket.com, sportytrader.com",
  "cols": [
   "V",
   "F"
@@ -13,12 +13,6 @@
      "JAM",
      "Jämtland",
      13,
-     3
-    ],
-    [
-     "SOD",
-     "Södertälje Kings",
-     13,
      4
     ],
     [
@@ -26,6 +20,12 @@
      "Norrköping Dolphins",
      13,
      4
+    ],
+    [
+     "SOD",
+     "Södertälje Kings",
+     13,
+     5
     ],
     [
      "LUL",
@@ -48,14 +48,14 @@
     [
      "NAS",
      "Nässjö",
-     7,
+     8,
      9
     ],
     [
      "KOP",
      "Köping Stars",
      5,
-     10
+     11
     ],
     [
      "SLO",
@@ -66,13 +66,13 @@
     [
      "UME",
      "Umeå",
-     3,
+     4,
      13
     ],
     [
      "HOG",
      "Högsbo",
-     2,
+     3,
      14
     ]
    ]
@@ -98,10 +98,10 @@
   "2026-12-15T18:04Z BOR SLO 89-93",
   "2026-12-15T18:04Z JAM UPP 116-89",
   "2026-12-15T18:04Z SOD NOR 86-87",
-  "2026-12-18T18:04Z HOG SOD",
-  "2026-12-18T18:04Z NAS JAM",
+  "2026-12-18T18:04Z HOG SOD 86-78",
+  "2026-12-18T18:04Z NAS JAM 77-74",
   "2026-12-18T18:04Z NOR BOR 95-74",
-  "2026-12-18T18:04Z UME KOP",
+  "2026-12-18T18:04Z UME KOP 91-88",
   "2026-12-19T16:04Z SLO LUL"
  ]
 }

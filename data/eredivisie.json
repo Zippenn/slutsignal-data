@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T08:05+01:00",
- "source": "sportsmole.co.uk, nos.nl, ziggo.nl, wanneerspeelt.nl, espn.com",
+ "updated": "2026-12-19T08:25+01:00",
+ "source": "sportsmole.co.uk, nos.nl, ziggo.nl, wanneerspeelt.nl, espn.com, footlive.com",
  "cols": [
   "V",
   "O",
@@ -139,6 +139,15 @@
      28
     ],
     [
+     "TEL",
+     "Telstar",
+     3,
+     5,
+     9,
+     23,
+     34
+    ],
+    [
      "SPA",
      "Sparta Rotterdam",
      3,
@@ -146,15 +155,6 @@
      8,
      24,
      39
-    ],
-    [
-     "TEL",
-     "Telstar",
-     2,
-     5,
-     9,
-     21,
-     34
     ],
     [
      "ADO",
@@ -170,9 +170,9 @@
      "Willem II",
      1,
      5,
-     10,
+     11,
      14,
-     43
+     45
     ]
    ]
   }
@@ -186,7 +186,7 @@
   "2026-12-13T13:30Z WIL ADO 0-0",
   "2026-12-13T15:45Z AZ NEC 0-1",
   "2026-12-13T19:00Z AJA CAM 2-1",
-  "2026-12-18T19:00Z TEL WIL",
+  "2026-12-18T19:00Z TEL WIL 2-0",
   "2026-12-19T15:30Z EXC AZ",
   "2026-12-19T17:45Z FOR SPA",
   "2026-12-19T20:00Z UTR HEE",
