@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-19T18:55+01:00",
+ "updated": "2026-12-19T23:50+01:00",
  "articles": [
+  {
+   "id": "panthers-flames-4-1-markstrom-600",
+   "date": "2026-12-19T23:50+01:00",
+   "league": "nhl",
+   "game": "nhl:FLA-CGY:2026-12-19",
+   "title": "Markström firade 600 matcher med seger – Panthers släckte Flames tidigt",
+   "lead": "Jacob Markström gjorde 30 räddningar i sin 600:e NHL-match när Florida slog Calgary med 4–1. Hemmalaget hade avgjort redan i första perioden.",
+   "fig": [
+    "600",
+    "NHL-matcher för Jacob Markström"
+   ],
+   "teams": [
+    "nhl:FLA",
+    "nhl:CGY"
+   ],
+   "body": [
+    "Florida Panthers tog kommandot direkt i eftermiddagsmatchen i Sunrise. Matthew Tkachuk gav laget ledningen efter 4.18 mot sin gamla klubb, och innan första perioden var slut hade Carter Verhaeghe och Sam Reinhart byggt på till 3–0.",
+    "Matvei Gridin reducerade för Calgary tidigt i andra perioden på passning av Jonathan Huberdeau, men Seth Jones återställde trefaldigt försprång med 4–1 en bit in i perioden. Calgary bytte målvakt under matchen, då Dustin Wolf ersatte startande Devin Cooley.",
+    "För svenske Jacob Markström blev det en minnesvärd kväll. Matchen var hans 600:e i NHL, och han svarade med 30 räddningar. Det var hans elfte vinst på de senaste tretton starterna – och det skedde i den klubb där han en gång gjorde NHL-debut, i januari 2011.",
+    "Brad Marchand fick ett matchstraff i tredje perioden. Panthers har nu vunnit nio av sina senaste tretton matcher och ligger tvåa i Atlantic bakom Ottawa, medan Calgary är kvar i den nedre halvan av Pacific."
+   ],
+   "sources": [
+    [
+     "Florida Hockey Now",
+     "https://floridahockeynow.com/florida-panthers-4-calgary-flames-1-dec-19-2026-sunrise-game-recap-summary/"
+    ]
+   ]
+  },
+  {
+   "id": "leipzig-dortmund-2-0-nkunku-nio-man",
+   "date": "2026-12-19T23:50+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:RBL-BVB:2026-12-19",
+   "title": "Nkunku sänkte nio man – Dortmund tappade serieledningen inför vinteruppehållet",
+   "lead": "Christopher Nkunku gjorde båda målen när RB Leipzig slog Borussia Dortmund med 2–0. Gästerna slutade med nio spelare och lämnade över tabelltoppen till Leverkusen.",
+   "fig": [
+    "2",
+    "röda kort för Dortmund"
+   ],
+   "teams": [
+    "bundesliga:RBL",
+    "bundesliga:BVB"
+   ],
+   "body": [
+    "Toppmötet i omgångens sista lördagsmatch fick en snabb start. Redan i tionde minuten satte Christopher Nkunku 1–0 för Leipzig efter förarbete av Antonio Nusa.",
+    "Dortmund fick sedan spela en man kort från den 36:e minuten. Waldemar Anton visades ut med rakt rött kort efter en VAR-granskning, sedan han träffat Nkunku i ansiktet med armbågen i en närkamp i straffområdet.",
+    "Med elva minuter kvar blev det ännu värre för gästerna. Julian Ryerson fick sitt andra gula kort för en avsiktlig hands, och två minuter senare stötte Nkunku till igen – den här gången på en djupledspassning från Christoph Baumgartner.",
+    "Förlusten var Dortmunds första på bortaplan i ligan den här säsongen. Laget har kvar 30 poäng men är inte längre etta – Bayer Leverkusen går in i uppehållet som serieledare. Leipzig klättrar till 25 poäng och är fortsatt obesegrat hemma mot Dortmund i ligan sex matcher i följd."
+   ],
+   "sources": [
+    [
+     "Flashscore",
+     "https://www.flashscoreusa.com/news/soccer-bundesliga-rb-leipzig-dortmund-report-19-12-2026/QuuKupDD/"
+    ],
+    [
+     "Tu Futbolero",
+     "https://www.tufutbolero.com/en/news/nkunku-scores-twice-as-rb-leipzig-beat-dortmund-2-0-in-top-9e06ea"
+    ]
+   ]
+  },
+  {
+   "id": "devils-bruins-5-2-powerplay",
+   "date": "2026-12-19T23:50+01:00",
+   "league": "nhl",
+   "game": "nhl:NJ-BOS:2026-12-19",
+   "title": "Devils vände och körde över Bruins i Newark",
+   "lead": "Boston tog ledningen i powerplay, men New Jersey svarade med fem mål och vann 5–2. Devils har nu besegrat Bruins två gånger på en vecka.",
+   "fig": [
+    "38",
+    "skott på mål för Devils"
+   ],
+   "teams": [
+    "nhl:NJ",
+    "nhl:BOS"
+   ],
+   "body": [
+    "JJ Peterka gav Bruins ledningen i powerplay redan efter 4.24 i Prudential Center. Sedan tog Devils över: Arseny Gritsyuk kvitterade och Nico Hischier styrde in 2–1 i powerplay innan första perioden var slut.",
+    "I andra perioden gjorde Mantha – i ännu ett powerplay – och Luke Hughes 3–1 och 4–1. Bostons Aspirot reducerade sent i tredje, men Jack Hughes satte punkt med ett mål i tom kasse med nio sekunder kvar. Bruins målvakt Michael DiPietro räddade 34 av 38 skott.",
+    "New Jersey ligger tvåa i Metropolitan bakom Carolina, medan Boston fortsätter att kämpa för en slutspelsplats i Atlantic."
+   ],
+   "sources": [
+    [
+     "NHL.com / Boston Bruins",
+     "https://www.nhl.com/bruins/news/bruins-fall-5-2-to-devils-got-to-try-to-take-the-positives"
+    ]
+   ]
+  },
   {
    "id": "vancouver-new-england-mls-cup-laborda",
    "date": "2026-12-19T18:55+01:00",
