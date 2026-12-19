@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T16:05+01:00",
+ "updated": "2026-12-19T18:45+01:00",
  "source": "Sportradar, mlssoccer.com, ESPN",
- "note": "Grundserien är klar och slutspelet pågår. MLS Cup-finalen mellan Vancouver och New England spelas i Vancouver natten till lördag den 19 december. New England slog Charlotte med 2–0 och Vancouver slog St. Louis med 2–0 i semifinalerna.",
+ "note": "Säsongen är färdigspelad. Vancouver vann MLS Cup-finalen mot New England med 1–0 på BC Place natten till lördag den 19 december. New England slog Charlotte med 2–0 och Vancouver slog St. Louis med 2–0 i semifinalerna.",
  "cols": [
   "V",
   "O",
@@ -245,6 +245,6 @@
   "2026-12-06T23:30Z VAN SJ 4-2 ; Kvartsfinal",
   "2026-12-12T23:30Z NE CLT 2-0 ; Semifinal",
   "2026-12-13T02:00Z VAN STL 2-0 ; Semifinal, Brian White gjorde båda målen",
-  "2026-12-19T02:00Z VAN NE ; MLS Cup-final på BC Place"
+  "2026-12-19T02:00Z VAN NE 1-0 ; MLS Cup-final på BC Place, Vancouver vann sin första titel"
  ]
 }
