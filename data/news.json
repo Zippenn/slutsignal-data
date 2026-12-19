@@ -1,6 +1,367 @@
 {
- "updated": "2026-12-19T16:50+01:00",
+ "updated": "2026-12-19T18:55+01:00",
  "articles": [
+  {
+   "id": "vancouver-new-england-mls-cup-laborda",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "mls",
+   "game": "mls:VAN-NE:2026-12-19",
+   "title": "Laborda gav Vancouver första MLS-titeln – New England föll i sin sjätte raka final",
+   "lead": "Vancouver Whitecaps är mästare i MLS för första gången. Inhopparen Mathías Laborda avgjorde finalen mot New England Revolution med matchens enda mål i 62:a minuten på BC Place.",
+   "fig": [
+    "1–0",
+    "Vancouvers första MLS Cup-titel"
+   ],
+   "teams": [
+    "mls:VAN",
+    "mls:NE"
+   ],
+   "body": [
+    "Finalen spelades inför 54 620 åskådare på ett utsålt BC Place, klubbens publikrekord under MLS-eran. Vancouver dominerade första halvlek och sköt 14 skott mot New Englands ett, men Revolution-målvakten Matt Turner höll nollan med sex räddningar – lika många som rekordet för en första halvlek i en MLS Cup-final.",
+    "Målet kom efter en omväg. Édier Ocampo fick en hjärnskakning i första halvlek och ersattes av Laborda, och i paus fick lagkaptenen Ryan Gauld kliva av på grund av sjukdom. Hans ersättare Emmanuel Sabbi blev den som spelade fram när Laborda, på Vancouvers åttonde avslut på mål, placerade in 1–0 med högerfoten nere i vänstra hörnet. Laborda utsågs också till finalens bästa spelare.",
+    "För tränaren Jesper Sørensen och ett lag där Thomas Müller varit en av profilerna blev titeln en revansch efter fjolårets final, som Vancouver förlorade med 3–1 mot Inter Miami. Laget vann västra konferensen i grundserien och gick in i finalen med sju raka segrar.",
+    "För New England fortsätter finalförbannelsen. Klubben, som varit med sedan ligans start 1996, har nu förlorat sex MLS Cup-finaler: 2002, 2005, 2006, 2007, 2014 och 2026.",
+    "Glädjen i Vancouver skuggas av oro kring klubbens framtid. Klubben är till salu och hyresavtalet för BC Place är under diskussion, och under matchen sjöng supportrarna ”Save the Whitecaps”."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+    ]
+   ]
+  },
+  {
+   "id": "grizzlies-rockets-sengun-131-104",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:MEM-HOU:2026-12-19",
+   "title": "Houston ledde från start till mål – Sengun styrde storseger i Memphis",
+   "lead": "Rockets vann med 131–104 i Memphis utan att någon gång ligga under. Alperen Sengun gjorde 25 poäng och 7 assist.",
+   "fig": [
+    "32",
+    "Houstons största ledning under kvällen"
+   ],
+   "teams": [
+    "nba:MEM",
+    "nba:HOU"
+   ],
+   "body": [
+    "Memphis missade 16 av sina första 17 skott och Houston var snabbt 18 poäng före. I paus stod det 67–49, och ledningen växte som mest till 32 poäng. Grizzlies tappade bollen 21 gånger, vilket Houston gjorde 34 poäng på.",
+    "Marcus Smart bidrog med 22 poäng, Kevin Durant och Amen Thompson med 16 vardera, medan Fred VanVleet stod för 7 assist och 5 steals. Cam Spencer var bäst i Memphis med 25 poäng, varav 22 efter paus.",
+    "Förlusten bröt Memphis svit på tre raka segrar. Houston har nu vunnit två i rad och ligger trea i väst med 21–7, medan Memphis är femma."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/sengun-25-points-assists-rockets-rout-grizzlies-131-139055039"
+    ]
+   ]
+  },
+  {
+   "id": "bucks-suns-booker-34",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:MIL-PHX:2026-12-19",
+   "title": "Booker sköt sönder Milwaukee – Bucks sjätte raka förlust",
+   "lead": "Devin Booker gjorde 34 poäng när Phoenix vann med 119–113 i Milwaukee. För Suns var det tredje raka segern.",
+   "fig": [
+    "5 av 6",
+    "Bookers treor i tredje perioden"
+   ],
+   "teams": [
+    "nba:MIL",
+    "nba:PHX"
+   ],
+   "body": [
+    "Efter en jämn första period (24–24) vann Phoenix den andra med 36–21 och ledde som mest med 19. Booker gjorde 19 poäng i tredje perioden. Miles Bridges noterade säsongsbästa 26 poäng och Khaman Maluach hade 14 poäng och 12 returer utan att missa ett skott.",
+    "Ett hårt skadedrabbat Milwaukee, utan bland andra Tyler Herro, Myles Turner och Caris LeVert, tog sig ändå ner till 117–113 genom en trea av AJ Green med 9,5 sekunder kvar. Bridges satte två straffar och spikade segern. Kel'el Ware var bäst i Bucks med 27 poäng.",
+    "Bucks har nu förlorat sex raka och ligger sist i öst med 5–24. Phoenix klättrar till 13–14."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/devin-booker-scores-34-suns-beat-short-handed-139055041"
+    ]
+   ]
+  },
+  {
+   "id": "timberwolves-lakers-doncic-42-reaves-35",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:MIN-LAL:2026-12-19",
+   "title": "77 poäng igen – Doncic och Reaves fällde Minnesota en gång till",
+   "lead": "Luka Doncic gjorde 42 poäng och Austin Reaves 35 när Lakers vann med 131–116 i Minneapolis. Duon kom upp i exakt samma siffror som i onsdagens seger mot samma motstånd.",
+   "fig": [
+    "77",
+    "Doncics och Reaves poäng tillsammans – i två raka matcher"
+   ],
+   "teams": [
+    "nba:MIN",
+    "nba:LAL"
+   ],
+   "body": [
+    "Doncic var osäker inför matchen på grund av en smäll på högra vaden men spelade och noterade 42 poäng, 11 assist och 7 returer. Reaves följde upp med 35 poäng. I onsdags vann Lakers med 121–118 mot Minnesota med precis samma poäng från de två.",
+    "Minnesota gick på en 21–3-rusch i tredje perioden och tog ledningen med 92–88. Lakers svarade med åtta raka poäng och ledde med 99–94 inför sista perioden, där Doncic gjorde 16 poäng och hemmalaget aldrig kom närmare än fyra.",
+    "LaMelo Ball gjorde 28 poäng för Timberwolves trots att foulproblem begränsade honom till runt tio minuter före paus. Jaden McDaniels hade 24 och Jonathan Kuminga 20. Anthony Edwards missade sin 25:e match efter en knäoperation.",
+    "Lakers har vunnit fem av sina sex senaste och ligger tvåa i väst med 21–6. Minnesota är fyra med 20–9."
+   ],
+   "sources": [
+    [
+     "KFGO (AP)",
+     "https://kfgo.com/2026/12/18/doncic-reaves-combine-for-77-points-again-in-lakers-131-116-win-over-timberwolves/"
+    ]
+   ]
+  },
+  {
+   "id": "pelicans-kings-sabonis-achiuwa",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:NOP-SAC:2026-12-19",
+   "title": "Sabonis och Achiuwa dubbel-dubblade – sällsynt seger för Kings",
+   "lead": "Sacramento vann med 123–112 borta mot New Orleans. Domantas Sabonis tog 18 returer och Zach LaVine gjorde 24 poäng.",
+   "fig": [
+    "18",
+    "returer för Domantas Sabonis"
+   ],
+   "teams": [
+    "nba:NOP",
+    "nba:SAC"
+   ],
+   "body": [
+    "Sabonis noterade 22 poäng och 18 returer, hans 17:e dubbel-dubbel för säsongen, och Precious Achiuwa hade 21 poäng och 11 returer. Rookien Darius Acuff Jr. gjorde 20 poäng. Pelicans tog ledningen med 57–56 strax före paus, men Emmanuel Sharp svarade direkt med en trea och Kings släppte sedan aldrig ledningen.",
+    "Michael Porter Jr. gjorde 24 poäng för New Orleans och Zion Williamson 20, varav 12 på lika många straffar. Trots segern har Sacramento fortfarande sämst facit i ligan med 4–22."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/achiuwa-sabonis-double-doubles-power-kings-123-112-139055471"
+    ]
+   ]
+  },
+  {
+   "id": "spurs-bulls-powell-24",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:SAS-CHI:2026-12-19",
+   "title": "Powell fällde serieledarna – Bulls bröt Spurs segersvit",
+   "lead": "Chicago vann med 111–107 i San Antonio och stoppade Spurs efter sex raka segrar. Norman Powell gjorde 24 poäng och fick sista ordet.",
+   "fig": [
+    "6",
+    "raka segrar för Spurs innan förlusten"
+   ],
+   "teams": [
+    "nba:SAS",
+    "nba:CHI"
+   ],
+   "body": [
+    "Spurs, som toppar västra konferensen, hade inte förlorat sedan den 30 november. Victor Wembanyama gjorde 28 poäng, 13 returer och 5 blockar, Dylan Harper 25 poäng och Stephon Castle 15 poäng och 10 assist.",
+    "Slutet blev dramatiskt. Harper gjorde sju raka poäng på 47 sekunder, bland annat efter en bollvinst mot Powell som han själv dunkade in, och kvitterade till 105–105 med ungefär en minut kvar. Powell svarade med sin fjärde trea för kvällen och stängde sedan matchen från straffinjen.",
+    "Tre Jones bidrog med 15 poäng från bänken, Isaac Okoro med 14 och Matas Buzelis med 12. Chicago satte 14 av 29 treor och vann poängen på snabba anfall med 24–12.",
+    "Spurs har fortfarande bäst facit i ligan, 23–6, medan Bulls går upp till 12–15."
+   ],
+   "sources": [
+    [
+     "Fox Sports (AP)",
+     "https://www.foxsports.com/articles/nba/powells-24-points-helps-bulls-hold-off-wembanyama-harper-for-111107-victory-to-snap-spurs-streak"
+    ]
+   ]
+  },
+  {
+   "id": "celtics-jazz-tatum-35-28-treor",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:BOS-UTA:2026-12-19",
+   "title": "28 treor och åtta raka – Tatum ledde Boston förbi Utah",
+   "lead": "Celtics vann med 144–129 mot Jazz och har nu åtta raka segrar. Jayson Tatum gjorde 35 poäng och 11 assist, och laget satte säsongsbästa 28 treor.",
+   "fig": [
+    "28",
+    "satta treor – en från NBA-rekordet"
+   ],
+   "teams": [
+    "nba:BOS",
+    "nba:UTA"
+   ],
+   "body": [
+    "Tatum gjorde 14 poäng i första perioden, som Boston avslutade med en 13–0-rusch där han låg bakom varje poäng. I paus ledde Celtics med 71–51, och som mest var ledningen 39 poäng.",
+    "Boston satte 28 av 57 trepoängsförsök, varav 8 av 10 i andra perioden. Laget var en stund uppe i 20 träffar på 24 försök men svalnade i slutet och missade chansen att tangera NBA-rekordet på 29, som Milwaukee och Memphis delar. Paul George gjorde 23 poäng och Payton Pritchard 16 i sin comeback efter tre matchers frånvaro när hans barn föddes.",
+    "Utah tappade bollen 20 gånger, vilket Boston gjorde 34 poäng på. Brice Sensabaugh gjorde 20 poäng och Ace Bailey 18. Jazz har nu förlorat fyra raka.",
+    "Celtics center Neemias Queta fick hjälpas av planen i andra perioden och spelade inte mer på grund av ett blåslaget högerknä. Boston toppar östra konferensen med 20–8."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/tatum-scores-35-celtics-hit-season-high-28-139054306"
+    ]
+   ]
+  },
+  {
+   "id": "nets-magic-suggs-45",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:BKN-ORL:2026-12-19",
+   "title": "Suggs karriärbästa 45 poäng bar ett decimerat Orlando",
+   "lead": "Jalen Suggs gjorde 45 poäng, flest av någon Magic-spelare den här säsongen, när Orlando vann med 101–97 i Brooklyn utan Paolo Banchero och Franz Wagner.",
+   "fig": [
+    "45",
+    "poäng för Jalen Suggs – nytt personbästa"
+   ],
+   "teams": [
+    "nba:BKN",
+    "nba:ORL"
+   ],
+   "body": [
+    "Suggs hade snittat 10,5 poäng inför matchen men satte 17 av 28 skott och fick även 7 returer och 7 assist. Han gjorde 19 poäng i andra perioden och 17 i den fjärde. Ingen annan i Orlando kom över 12 poäng.",
+    "Nets ledde med 56–53 i paus, och efter en tredje period med tre lägen av lika ställning gick Orlando in i sista perioden med 75–73. Day'Ron Sharpe kvitterade till 95–95 från straffinjen, men sedan missade Brooklyn sina fyra sista skott medan Suggs gjorde Orlandos sex sista poäng.",
+    "Julius Randle var bäst i Nets med 24 poäng och 9 returer, hans sjätte raka match med minst 24 poäng. Rookien Mikel Brown Jr. gjorde 20 poäng och blev den förste rookien i klubbens historia att sätta minst tre treor i fem raka matcher.",
+    "Orlando har nu vunnit elva raka matcher mot Brooklyn. Nets står på 9–18 och har bara vunnit två av tolv hemmamatcher."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/nets-no-answer-jalen-suggs-033600028.html"
+    ],
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/orlando-magic-defeat-brooklyn-nets-032434722.html"
+    ]
+   ]
+  },
+  {
+   "id": "pistons-cavaliers-thompson-18",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:DET-CLE:2026-12-19",
+   "title": "Detroit bröt förlustsviten – Cleveland fortsätter att rasa",
+   "lead": "Pistons vann med 118–109 mot Cavaliers och bröt en svit på tre raka förluster. Ausar Thompson gjorde 18 poäng och 13 returer.",
+   "fig": [
+    "9 av 11",
+    "Clevelands förluster sedan 23 november"
+   ],
+   "teams": [
+    "nba:DET",
+    "nba:CLE"
+   ],
+   "body": [
+    "Detroit, fortfarande utan Cade Cunningham som nu missat elva raka matcher, ledde med 27–25 efter första perioden och låg aldrig under därefter. Kevin Huerter gjorde 17 poäng från bänken och Dannis Jenkins 15 utan att missa ett skott. Cleveland knappade in till 66–63 tidigt i tredje perioden men kom aldrig närmare.",
+    "Donovan Mitchell gjorde matchens högsta 26 poäng för Cavaliers och Peyton Watson 17 från bänken, men laget satte bara 21 av 34 straffar. Cleveland står nu på 11–17, Detroit på 16–11."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/pistons-snap-3-game-skid-118-109-win-139055222"
+    ]
+   ]
+  },
+  {
+   "id": "raptors-warriors-quickley-30",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:TOR-GSW:2026-12-19",
+   "title": "Quickley säsongsbäst och Barrett avgjorde – Raptors bröt svackan",
+   "lead": "Immanuel Quickley gjorde 30 poäng och RJ Barrett satte den avgörande korgen med 51 sekunder kvar när Toronto slog Golden State med 115–112.",
+   "fig": [
+    "0 av 13",
+    "Warriors första skott i matchen"
+   ],
+   "teams": [
+    "nba:TOR",
+    "nba:GSW"
+   ],
+   "body": [
+    "Warriors missade sina 13 första skott och låg under med 33–20 efter första perioden, men öppnade den andra med en 17–2-rusch. Stephen Curry, tillbaka efter en inflammerad armbåge, gjorde alla sina 19 poäng efter paus och gick samtidigt förbi Hakeem Olajuwon och DeMar DeRozan till 15:e plats i NBA:s poängliga genom tiderna.",
+    "Toronto saknade Kawhi Leonard och Scottie Barnes, och Jakob Poeltl lämnade i paus med en sträckning i bålen. Barrett gjorde 19 poäng och Collin Murray-Boyles 17. Brandin Podziemski fick chansen att kvittera, men hans trea med två sekunder kvar gick inte i.",
+    "Raptors bröt därmed en svit på tre raka förluster, medan Warriors nu har förlorat tre i rad."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/quickley-scores-season-high-30-points-raptors-snap-139054134"
+    ]
+   ]
+  },
+  {
+   "id": "hornets-thunder-allen-28",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:CHA-OKC:2026-12-19",
+   "title": "23 treor och 59 bänkpoäng – Hornets tog fjärde raka segern mot Thunder",
+   "lead": "Charlotte slog Oklahoma City med 121–109 och tog säsongens första svit på fyra raka segrar. Grayson Allen gjorde säsongsbästa 28 poäng.",
+   "fig": [
+    "23",
+    "satta treor – säsongsbästa för Charlotte"
+   ],
+   "teams": [
+    "nba:CHA",
+    "nba:OKC"
+   ],
+   "body": [
+    "Hornets låg under med 15 poäng efter första perioden men vände med en rad treor i den andra och ledde 58–57 i paus. Laget vann tredje perioden med 38–29 och satte till slut 23 av 50 trepoängsförsök. Bänken stod för 59 poäng, med Ryan Kalkbrenner (16 poäng, 13 returer) i spetsen. Brandon Miller spelade inte efter paus på grund av symtom som liknade en hjärnskakning.",
+    "Jared McCain gjorde 23 poäng för Thunder, medan Shai Gilgeous-Alexander stannade på 20 poäng och bara satte 5 av 21 skott. Charlotte står nu på 9–17 och Oklahoma City på 14–13."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/nba/recap/_/gameId/401910133"
+    ],
+    [
+     "The Ticket",
+     "https://www.theticket.com/2026/12/18/hornets-get-huge-game-from-bench-top-thunder-to-extend-streak/"
+    ]
+   ]
+  },
+  {
+   "id": "heat-clippers-giannis-30-larsson",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:MIA-LAC:2026-12-19",
+   "title": "Antetokounmpo med 30 när Heat vände mot skadedrabbade Clippers",
+   "lead": "Giannis Antetokounmpo gjorde 30 poäng och 14 returer när Miami vann med 117–106 mot Los Angeles Clippers. Svensken Pelle Larsson bidrog med 18 poäng.",
+   "fig": [
+    "18",
+    "poäng för Pelle Larsson"
+   ],
+   "teams": [
+    "nba:MIA",
+    "nba:LAC"
+   ],
+   "body": [
+    "Miami låg under med tio poäng tidigt men ledde som mest med 23. Bam Adebayo noterade 18 poäng och 10 returer, och Klay Thompson satte fyra treor bland sina 14 poäng – nu fattas bara sju för att nå 3 000 i karriären. Tim Hardaway Jr. gjorde 14 i sin första match sedan 29 november.",
+    "Clippers förlorade båda sina startande forwards i första perioden. Isaiah Jackson och Brandon Ingram fick kliva av med smällar mot huvudet, båda efter situationer där Antetokounmpo var inblandad. Keaton Wagler gjorde 20 poäng från bänken och Darius Garland 16.",
+    "Miami är trea i öst med 18–9. Clippers har bara vunnit fem av 26 matcher."
+   ],
+   "sources": [
+    [
+     "CBS Miami (AP)",
+     "https://www.cbsnews.com/miami/news/heat-clippers-117-106-antetokounmpo-30-points-thompson-3000-three-pointers-ingram-jackson-hurt/"
+    ]
+   ]
+  },
+  {
+   "id": "wizards-knicks-george-blockering",
+   "date": "2026-12-19T18:55+01:00",
+   "league": "nba",
+   "game": "nba:WAS-NYK:2026-12-19",
+   "title": "Brunson brände straffarna – George stängde matchen för Washington",
+   "lead": "Wizards slog Knicks med 108–105 trots att Anthony Davis saknades. Kyshawn George avgjorde i slutsekunderna, både från straffinjen och i försvaret.",
+   "fig": [
+    "2",
+    "segrar mot Knicks för Washington i december"
+   ],
+   "teams": [
+    "nba:WAS",
+    "nba:NYK"
+   ],
+   "body": [
+    "Washington låg aldrig under. Ledningen var som störst 14 poäng i andra perioden, och Alex Sarrs trea tidigt i sista perioden gav 89–75. Knicks kom tillbaka till 104–101, men Jalen Brunson missade två straffar med 9,5 sekunder kvar. Han satte sedan en trea som minskade till ett poäng, men George satte två straffar med 2,2 sekunder kvar och blockerade Brunsons sista försök från hörnet.",
+    "George, AJ Dybantsa och Sarr gjorde 18 poäng var och Trae Young hade 13 poäng och 10 assist. Brunson gjorde 28 poäng och Karl-Anthony Towns 23 poäng och 15 returer för New York. Wizards står nu på 10–18, Knicks på 15–13."
+   ],
+   "sources": [
+    [
+     "ABC News (AP)",
+     "https://abcnews.com/Sports/wireStory/brunson-misfires-line-wizards-hold-108-105-win-139053731"
+    ]
+   ]
+  },
   {
    "id": "brentford-newcastle-barnes-kelleher",
    "date": "2026-12-19T16:50+01:00",
