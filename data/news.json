@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-20T08:55+01:00",
+ "updated": "2026-12-20T17:50+01:00",
  "articles": [
+  {
+   "id": "torino-cagliari-1-0-mandragora-straff",
+   "date": "2026-12-20T17:50+01:00",
+   "league": "seriea",
+   "game": "seriea:TOR-CAG:2026-12-20",
+   "title": "Mandragora bröt Torinos torka – första segern sedan oktober",
+   "lead": "Rolando Mandragora slog in en straff i första halvlek och det räckte för Torino mot Cagliari. Hemmalaget vann för första gången sedan den 23 oktober.",
+   "fig": [
+    "4",
+    "poäng för Cagliari på de tio senaste omgångarna"
+   ],
+   "teams": [
+    "seriea:TOR",
+    "seriea:CAG"
+   ],
+   "body": [
+    "Matchens enda mål kom från straffpunkten runt halvtimmen. Yerry Mina fällde Adams en bit från bollen, domaren Di Marco blåste straff och Mandragora satte den rakt fram medan Caprile kastade sig åt sidan. Caprile höll sedan Cagliari kvar i matchen med en viktig räddning före paus.",
+    "Torino fick bollen i nät igen efter paus genom Simeone, men målet dömdes bort för offside. I slutet tryckte gästerna på, men Perri stod pall och Torino höll nollan inför egen publik.",
+    "Segern lyfter Torino till 19 poäng, vilket laget avslutar kalenderåret med. Cagliari står kvar på 17 poäng och fortsätter att tappa – nästa match är hemma mot Genoa, medan Torino möter Venezia."
+   ],
+   "sources": [
+    [
+     "ANSA",
+     "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-per-il-torino-tre-punti-sotto-lalbero-battuto-il-cagliari_a391c17f-edc3-409c-8b05-20ba85d7c932.html"
+    ]
+   ]
+  },
+  {
+   "id": "venezia-monza-1-2-varela-tredje-raka",
+   "date": "2026-12-20T17:50+01:00",
+   "league": "seriea",
+   "game": "seriea:VEN-MON:2026-12-20",
+   "title": "Varela fullbordade vändningen – Monza tog tredje raka segern",
+   "lead": "Monza låg under i Venedig men vände till 2–1 genom Akinsemiro och Gustavo Varela. Venezia blir kvar nere i bottenstriden.",
+   "fig": [
+    "13",
+    "ligamål för Gustavo Varela den här säsongen"
+   ],
+   "teams": [
+    "seriea:VEN",
+    "seriea:MON"
+   ],
+   "body": [
+    "Venezia tog ledningen efter 21 minuter när Adams styrde in bollen efter ett inkast och en nick från Busio. Glädjen varade i sju minuter: Pessina missbedömde en passning i straffområdet och Akinsemiro sköt in sitt första mål i Serie A.",
+    "Varela avgjorde i 63:e minuten när bollen studsade fram till honom i boxen. Venezia fick bollen i nät två gånger till efter paus, men båda målen dömdes bort för offside, och i tilläggstiden räddade Monzas målvakt Thiam ett skott från nära håll.",
+    "Monza har nu vunnit tre raka efter Como och Juventus och klättrar till 19 poäng. Venezia ligger kvar på 11 poäng och på 18:e plats i tabellen."
+   ],
+   "sources": [
+    [
+     "Italpress",
+     "https://www.italpress.com/pagelle-voti-tabellino-venezia-monza-gol-marcatori/"
+    ]
+   ]
+  },
+  {
+   "id": "fiorentina-bologna-1-3-derby-dell-appennino",
+   "date": "2026-12-20T17:50+01:00",
+   "league": "seriea",
+   "game": "seriea:FIO-BFC:2026-12-20",
+   "title": "Bologna vände derbyt i regnet – Fiorentinas kris djupnar",
+   "lead": "Fiorentina tog ledningen men tappade allt efter en utvisning. Bologna vann Appenninderbyt med 3–1 i Florens.",
+   "fig": [
+    "4",
+    "förluster på Fiorentinas fem senaste matcher"
+   ],
+   "teams": [
+    "seriea:FIO",
+    "seriea:BFC"
+   ],
+   "body": [
+    "Hemmalaget började bäst. Pellegrino styrde in ett skott från Jimenez efter tolv minuter, hans sjunde mål för säsongen, och Atta träffade stolpen innan paus.",
+    "Matchen svängde direkt efter vilan. Matteo Darmian kvitterade i 51:a minuten med sitt första mål för Bologna, och tre minuter senare fick Oulai sitt andra gula kort för en tröjdragning. Med en man mer tog gästerna över: Piccoli satte en straff efter att Cambiaghi fällts och Odgaard skruvade in 3–1 i krysset tre minuter före slutsignalen.",
+    "Bologna når därmed 25 poäng, två bakom Juventus och Frosinone. Fiorentina står kvar på 12 poäng och ligger på 17:e plats."
+   ],
+   "sources": [
+    [
+     "Corriere dello Sport",
+     "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153430764/bologna_show_al_franchi_3-1_in_rimonta_alla_fiorentina_palladino_piega_vanoli"
+    ]
+   ]
+  },
+  {
+   "id": "roma-juventus-0-3-kolo-muani-woltemade",
+   "date": "2026-12-20T17:50+01:00",
+   "league": "seriea",
+   "game": "seriea:ROM-JUV:2026-12-19",
+   "title": "Juventus körde över Roma på Olimpico – tredje raka förlusten för hemmalaget",
+   "lead": "Juventus vann med 3–0 i Rom genom mål av Randal Kolo Muani, Nick Woltemade och Francisco Conceição. För Roma var det tredje raka förlusten i ligan.",
+   "fig": [
+    "3–0",
+    "Juventus seger borta mot Roma"
+   ],
+   "teams": [
+    "seriea:ROM",
+    "seriea:JUV"
+   ],
+   "body": [
+    "Toppmötet i Rom blev en uppvisning av bortalaget. Kolo Muani, Woltemade på straff och Conceição stod för målen när Juventus tog en av säsongens tydligaste segrar.",
+    "För Roma fortsätter den tunga perioden. Laget har nu förlorat tre ligamatcher i rad och bara gjort ett mål på de förlusterna, och skadeläget har gjort truppen tunn. Hemmapubliken visslade när domaren blåste av.",
+    "Juventus klättrar till 27 poäng och ligger sexa, sex poäng efter Roma och Como som delar fjärdeplatsen på 33 poäng.",
+    "Det betyder att kampen om Champions League-platserna har öppnats igen inför vinteruppehållet, med Juventus som det lag som har fått fart."
+   ],
+   "sources": [
+    [
+     "Matrix News",
+     "https://web.matrixnews.in/news/idcvl6ravfvoa/juventus-beat-roma-3-0-as-hosts-suffer-third-straight-serie-a-defeat"
+    ],
+    [
+     "Particle",
+     "https://particle.news/story/juventus-crushes-roma-3-0-as-serie-a-picture-shifts"
+    ]
+   ]
+  },
+  {
+   "id": "milan-como-1-1-pulisic-nico-paz",
+   "date": "2026-12-20T17:50+01:00",
+   "league": "seriea",
+   "game": "seriea:ACM-COM:2026-12-19",
+   "title": "Nico Paz svarade Pulisic – Milan tappade poäng igen mot Como",
+   "lead": "Christian Pulisic gav Milan ledningen med sitt 50:e mål för klubben, men Nico Paz kvitterade för Como. Milan har nu spelat 1–1 två matcher i rad.",
+   "fig": [
+    "50",
+    "mål för Milan för Christian Pulisic"
+   ],
+   "teams": [
+    "seriea:ACM",
+    "seriea:COM"
+   ],
+   "body": [
+    "Kvällen på San Siro började illa för Milan. Mario Gila fick bäras ut efter 27 minuter när vänsterknät vek sig i en duell med Caqueret. Hans ersättare Fikayo Tomori låg sedan bakom ledningsmålet: i 40:e minuten serverade han Pulisic, som nådde 50 mål i Milantröjan.",
+    "Como kom tillbaka efter en timme. Yan Couto hade varit på planen i två minuter när han slog in ett inlägg till bortre stolpen, där Nico Paz fanns på plats och kvitterade.",
+    "Milan trodde sig ha fått en straff i 79:e minuten, men VAR ändrade beslutet eftersom bollen tagit Chalobah på bröstet och inte armen. I tilläggstiden träffade Diego Moreira stolpen för Milan.",
+    "Oavgjort gör att Milan har 35 poäng på tredjeplatsen, sju bakom serieledande Lazio. Como har 33 poäng och delar fjärdeplatsen med Roma."
+   ],
+   "sources": [
+    [
+     "Yardbarker",
+     "https://www.yardbarker.com/soccer/articles/serie_a_milan_1_1_como_nico_paz_cancels_out_pulisic_after_gila_injury_scare/s1_17344_44735532"
+    ],
+    [
+     "AC Milan",
+     "https://www.acmilan.com/en/match-center/2026-27-serie-a-%E7%B1%B3%E5%85%B0%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8-%E7%A7%91%E8%8E%AB%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8-85sx8dq3k4h8e3dhyhuo2qplg"
+    ]
+   ]
+  },
   {
    "id": "bills-bears-34-28-allen-moore-afc-east",
    "date": "2026-12-20T08:55+01:00",
