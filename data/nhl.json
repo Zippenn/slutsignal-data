@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T18:11+01:00",
- "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com",
+ "updated": "2026-12-20T22:45+01:00",
+ "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com",
  "cols": [
   "V",
   "F",
@@ -42,7 +42,7 @@
      "BOS",
      "Boston Bruins",
      19,
-     14,
+     15,
      1
     ],
     [
@@ -109,7 +109,7 @@
     [
      "PHI",
      "Philadelphia Flyers",
-     14,
+     15,
      17,
      6
     ],
@@ -334,7 +334,7 @@
   "2026-12-20T00:00Z WPG DAL 4-2",
   "2026-12-20T00:00Z WSH STL 2-5",
   "2026-12-20T03:00Z VAN SJ 1-2",
-  "2026-12-20T18:00Z BOS PHI",
+  "2026-12-20T18:00Z BOS PHI 1-4 ; Noah Cates två mål, Flyers femte raka seger",
   "2026-12-20T22:00Z DET TB",
   "2026-12-20T23:00Z BUF LA",
   "2026-12-21T00:00Z EDM ANA",
