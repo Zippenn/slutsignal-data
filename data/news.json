@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-20T19:55+01:00",
+ "updated": "2026-12-20T22:45+01:00",
  "articles": [
+  {
+   "id": "schalke-gladbach-2-1-ayhan-904",
+   "date": "2026-12-20T22:45+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:SCH-BMG:2026-12-20",
+   "title": "Ayhan nickade in segern i 94:e minuten – Gladbach jumbo över jul",
+   "lead": "Mertcan Ayhan avgjorde med en nick på hörna på stopptid när Schalke slog Borussia Mönchengladbach med 2–1. Gladbach dominerade skottstatistiken men går in i vinteruppehållet sist i tabellen.",
+   "fig": [
+    "90+4",
+    "minuten då Ayhan avgjorde"
+   ],
+   "teams": [
+    "bundesliga:SCH",
+    "bundesliga:BMG"
+   ],
+   "body": [
+    "Hee-chan Hwang gav Schalke ledningen efter 29 minuter i bottenmötet i Gelsenkirchen. Gladbach-tränaren gjorde tre byten i halvtid, och fem minuter in i andra halvlek kvitterade Tim Kleindienst efter förarbete av Robin Hack.",
+    "Därefter var det mest gästerna som anföll. Vid 75 minuter stod skotten 19–5 till Gladbach, men Schalke-målvakten Loris Karius höll emot. Svenske Hugo Bolin missade ett bra läge en bit in i andra halvlek och Wael Mohya träffade stolpen i slutskedet.",
+    "I stället kom avgörandet åt andra hållet: på en hörna i fjärde tilläggsminuten steg Ayhan högst och nickade in 2–1.",
+    "Segern lyfter Schalke till kvalplatsen med 13 poäng efter 14 omgångar. Gladbach har bara en seger och sex poäng och övervintrar på sista plats."
+   ],
+   "sources": [
+    [
+     "Sportschau",
+     "https://www.sportschau.de/regional/wdr/wdr-904-schalke-feiert-last-minute-sieg-gegen-gladbach-100.html"
+    ]
+   ]
+  },
+  {
+   "id": "bruins-flyers-1-4-cates-kolosov",
+   "date": "2026-12-20T22:45+01:00",
+   "league": "nhl",
+   "game": "nhl:BOS-PHI:2026-12-20",
+   "title": "Cates sköt Flyers till femte raka – Kolosov stängde i Boston",
+   "lead": "Noah Cates gjorde två mål i första perioden när Philadelphia vann med 4–1 på TD Garden. Det var Flyers femte raka seger, medan Boston förlorade för tredje matchen i rad.",
+   "fig": [
+    "5",
+    "raka segrar för Flyers"
+   ],
+   "teams": [
+    "nhl:BOS",
+    "nhl:PHI"
+   ],
+   "body": [
+    "Flyers tog över direkt. Cates öppnade efter 7.57 när Porter Martones skott studsade på en back och föll ner framför honom i slottet, och knappt fem minuter senare petade han in en retur efter att Jeremy Swayman räddat Jamie Drysdales skott. Charlie McAvoy reducerade på framspel av Casey Mittelstadt, men skotten i första perioden var 13–5 till gästerna.",
+    "Christian Dvorak – målskytt i tre raka matcher – gjorde 3–1 med ett direktskott i andra perioden, och Michael Bunting satte 4–1 i tom bur.",
+    "Aleksei Kolosov gjorde säsongsdebut i Flyers-kassen och svarade för 23 räddningar. Det var hans första NHL-start sedan januari och första NHL-seger sedan april 2025; han kallades upp från farmarlaget efter att Dan Vladar hamnat på skadelistan. Swayman räddade 26 skott.",
+    "Philadelphia har inte vunnit fem raka sedan januari 2024 och står nu på 15–17–6. Boston, 19–15–1, har förlorat fem av sina sex senaste matcher."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/philadelphia-flyers-boston-bruins-game-recap-december-20-2026"
+    ]
+   ]
+  },
+  {
+   "id": "alaves-elche-2-0-martinez-boye",
+   "date": "2026-12-20T22:45+01:00",
+   "league": "laliga",
+   "game": "laliga:ALA-ELC:2026-12-20",
+   "title": "Alavés avslutade året starkt – Elche fast i botten",
+   "lead": "Toni Martínez och Lucas Boyé gjorde målen när Alavés besegrade Elche med 2–0 på Mendizorroza. Hemmalaget är nu obesegrat i åtta ligamatcher.",
+   "fig": [
+    "8",
+    "raka ligamatcher utan förlust för Alavés"
+   ],
+   "teams": [
+    "laliga:ALA",
+    "laliga:ELC"
+   ],
+   "body": [
+    "Efter en mållös första halvlek bröt Toni Martínez dödläget i 59:e minuten på passning från Abde Rebbach. Tolv minuter senare nickade Lucas Boyé in 2–0 på en frispark från Ángel Pérez. Reservmålvakten Adrián Rodríguez, inne för avstängde Sivera, höll nollan med två viktiga räddningar.",
+    "Quique Sánchez Flores lag går in i juluppehållet på 24 poäng och nionde plats. Elche har bara två segrar på 17 omgångar, står still på 12 poäng och ligger näst sist."
+   ],
+   "sources": [
+    [
+     "El GOLDigital",
+     "https://www.elgoldigital.com/futbol/alaves/alaves-elche-resultado-cronica-toni-martinez-boye-jornada-17"
+    ]
+   ]
+  },
+  {
+   "id": "genoa-udinese-0-2-zarraga-gueye",
+   "date": "2026-12-20T22:45+01:00",
+   "league": "seriea",
+   "game": "seriea:GEN-UDI:2026-12-20",
+   "title": "Udinese bröt bortatorkan i Genua",
+   "lead": "Oier Zarraga och Idrissa Gueye gjorde målen när Udinese vann med 2–0 mot Genoa. Det var lagets första bortaseger sedan slutet av augusti.",
+   "fig": [
+    "0–2",
+    "Udineses seger på Ferraris"
+   ],
+   "teams": [
+    "seriea:GEN",
+    "seriea:UDI"
+   ],
+   "body": [
+    "Matchen var mållös i över en timme innan Zarraga gav gästerna ledningen i 68:e minuten. Gueye fastställde slutresultatet nio minuter senare.",
+    "Segern är viktig för Udinese i bottenstriden: laget har nu 12 poäng men ligger fortfarande på 18:e plats. Genoa blir kvar på 17 poäng och 13:e plats."
+   ],
+   "sources": [
+    [
+     "Udinese Life",
+     "https://www.udinese-life.it/2026/12/20/genoa-udinese-0-2-2/"
+    ]
+   ]
+  },
   {
    "id": "union-hoffenheim-1-5-daghim-dubbel",
    "date": "2026-12-20T19:55+01:00",
