@@ -1,6 +1,386 @@
 {
- "updated": "2026-12-20T17:50+01:00",
+ "updated": "2026-12-20T18:55+01:00",
  "articles": [
+  {
+   "id": "chicago-ottawa-2-5-batherson-dusseldorf",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "nhl",
+   "game": "nhl:CHI-OTT:2026-12-20",
+   "title": "Batherson tog revansch i Düsseldorf – Ottawa delade Global Series",
+   "lead": "Drake Batherson gjorde två mål när Ottawa slog Chicago med 5–2 i den andra matchen i Tyskland. Linus Ullmark stod för 27 räddningar.",
+   "fig": [
+    "5–2",
+    "Ottawas seger i returmatchen i PSD Bank Dome"
+   ],
+   "teams": [
+    "nhl:CHI",
+    "nhl:OTT"
+   ],
+   "body": [
+    "Två dagar efter 1–5-förlusten i premiären svarade Ottawa med en kontrollerad seger. Jordan Spence öppnade målskyttet efter fem minuter, och knappt två minuter senare dubblade Batherson ledningen i powerplay. På den passningen noterades Jake Sanderson för sin 200:e poäng i NHL.",
+    "Michael Amadio gjorde 3–0 sent i andra perioden efter förarbete av svenske Fabian Zetterlund, och Batherson slog till igen tidigt i den tredje. Först därefter kom Chicago till skott på allvar: Sam Rinzel och Oliver Moore reducerade, men mer än så hann det inte bli.",
+    "Tim Stützle, som växte upp en halvtimmes bilresa från Düsseldorf, satte punkt med ett mål i tom kasse – hans 20:e för säsongen – och utsågs till matchens främste spelare. Linus Ullmark släppte bara in två av 29 skott, medan Drew Commesso gjorde 23 räddningar i Chicagos mål.",
+    "Ottawa fortsätter att toppa Atlantic-divisionen och står nu på 23 segrar, 9 förluster och 5 övertidsförluster. Chicago ligger kvar långt ner med 13–21–2."
+   ],
+   "sources": [
+    [
+     "TSN",
+     "https://www.tsn.ca/nhl/article/batherson-scores-twice-to-lead-senators-past-blackhawks-in-second-germany-game/"
+    ],
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/batherson-scores-twice-in-germany-as-sanderson-gets-200th-point-412075"
+    ]
+   ]
+  },
+  {
+   "id": "vancouver-sanjose-1-2-stenberg-celebrini-svit",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "nhl",
+   "game": "nhl:VAN-SJ:2026-12-20",
+   "title": "Stenberg och Celebrini skrev historia – Sharks vann fjärde raka",
+   "lead": "Ivar Stenberg gjorde sitt 15:e mål för säsongen när San Jose vann med 2–1 i Vancouver. Både han och Macklin Celebrini har nu poäng i tolv raka matcher.",
+   "fig": [
+    "12",
+    "raka matcher med poäng för både Stenberg och Celebrini"
+   ],
+   "teams": [
+    "nhl:VAN",
+    "nhl:SJ"
+   ],
+   "body": [
+    "Svenske Ivar Stenberg gav San Jose ledningen efter knappt tio minuter. Brendan Gallagher kvitterade i mitten av andra perioden, men 57 sekunder före andra pausen styrde Cam Lund in sitt första mål för säsongen – och det blev matchavgörande.",
+    "Vancouver trodde sig ha kvitterat igen i tredje perioden när Luke Schenn fick in pucken, men San Jose begärde coach's challenge och målet dömdes bort för målvaktsstörning.",
+    "Kvällen fick ett tråkigt inslag för Sharks när målvakten Yaroslav Askarov tvingades kliva av redan efter knappt fyra minuter med en skada i vänster hand. Alex Nedeljkovic tog över, gjorde 26 räddningar och tog sin 100:e seger i NHL. Leevi Merilainen räddade 19 skott för Vancouver.",
+    "Enligt NHL är Stenberg och Celebrini de första lagkamraterna på 20 år eller yngre i ligans historia som samtidigt har poängsviter på tolv matcher. Stenberg har 14 poäng i december – flest av en svenskfödd tonåring under en enskild månad i NHL.",
+    "San Jose har vunnit fyra raka och har nu 13 enmålssegrar, flest i ligan. Vancouver fortsätter att kämpa i botten med 7–29–2."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026"
+    ]
+   ]
+  },
+  {
+   "id": "nuggets-lakers-106-114-reaves-utan-doncic",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "nba",
+   "game": "nba:DEN-LAL:2026-12-20",
+   "title": "Lakers klarade sig utan Doncic – vände och vann i Denver",
+   "lead": "Austin Reaves gjorde 27 poäng när ett decimerat Lakers slog Denver med 114–106. Laget avslutade med en 11–2-rusch.",
+   "fig": [
+    "11–2",
+    "Lakers avslutning på matchen efter 100–103 under"
+   ],
+   "teams": [
+    "nba:DEN",
+    "nba:LAL"
+   ],
+   "body": [
+    "Luka Doncic saknades med en smäll på högervaden, men Lakers hittade andra vägar. Reaves hade 27 poäng och 8 assist, Quentin Grimes 25 poäng och Walker Kessler 12 poäng, 13 returer och 3 blockar.",
+    "Denver ledde med 103–100 när Christian Braun satte en trea med knappt fyra minuter kvar. Ziaire Williams svarade med den trea som gav Lakers ledningen, och därefter höll gästerna tätt bakåt. Jamal Murray gjorde 29 poäng och 10 assist för Denver, medan Nikola Jokic stannade på 18 poäng.",
+    "Segern var Lakers fjärde raka och laget har 22 vinster och 6 förluster. För Denver var det debut för Rui Hachimura, Derrick Jones Jr. och Kris Dunn efter bytet av Aaron Gordon till Clippers."
+   ],
+   "sources": [
+    [
+     "TalkBasket",
+     "https://www.talkbasket.net/235242-lakers-beat-nuggets-as-reaves-leads-short-handed-team"
+    ]
+   ]
+  },
+  {
+   "id": "mavericks-bulls-128-107-flagg-48",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "nba",
+   "game": "nba:DAL-CHI:2026-12-20",
+   "title": "Flagg sköt 48 poäng i sista matchen som tonåring",
+   "lead": "Cooper Flagg gjorde 48 poäng på 18 av 24 skott när Dallas körde över Chicago med 128–107. Prestationen gav honom en plats bredvid LeBron James i rekordböckerna.",
+   "fig": [
+    "48",
+    "poäng för Cooper Flagg på 33 minuter"
+   ],
+   "teams": [
+    "nba:DAL",
+    "nba:CHI"
+   ],
+   "body": [
+    "Dallas låg aldrig under. Flagg hade 25 poäng redan i paus och 36 efter tre perioder, och avslutade med 8 assist, 7 returer, 3 steals och 2 blockar. Det var hans sista match innan han fyller 20.",
+    "Enligt Dallas Sports Journal var det hans 20:e match med minst 30 poäng som tonåring, vilket tangerar LeBron James. Bara två gånger tidigare – 51 mot Orlando och 49 mot Charlotte – har han gjort fler poäng i en match.",
+    "Dallas dominerade i målområdet med 78–42 i poäng och vann returkampen med 50–35. Tre Jones gjorde 23 poäng från bänken för Chicago och Matas Buzelis 19.",
+    "Dallas har nu 16 vinster och 11 förluster och möter Golden State på tisdag."
+   ],
+   "sources": [
+    [
+     "Dallas Sports Journal",
+     "https://dallassportsjournal.com/dallas-mavericks-chicago-bulls-cooper-flagg-48-points-recap/"
+    ]
+   ]
+  },
+  {
+   "id": "hawks-magic-99-91-alexander-walker",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "nba",
+   "game": "nba:ATL-ORL:2026-12-20",
+   "title": "Alexander-Walker ledde Atlanta förbi Orlando",
+   "lead": "Nickeil Alexander-Walker gjorde 24 poäng när Atlanta slog Orlando med 99–91. Magic-centern Wendell Carter Jr. blev utvisad i fjärde perioden.",
+   "fig": [
+    "39",
+    "poäng för Atlanta i andra perioden"
+   ],
+   "teams": [
+    "nba:ATL",
+    "nba:ORL"
+   ],
+   "body": [
+    "Orlando ledde efter första perioden, men Atlanta vände med en stark andra period och gick till paus med 57–50. Magic kom nära flera gånger i slutet, men Alexander-Walker och Dyson Daniels – som hade 8 poäng, 9 returer, 7 assist och 4 steals – höll emot.",
+    "Carter fick sin andra tekniska varning efter en dust med Luguentz Dort och åkte ut med knappt fem minuter kvar. Desmond Bane gjorde 22 poäng för Orlando, som saknade Paolo Banchero och Franz Wagner. Atlanta har nu 17 vinster och 10 förluster."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/hawks-hold-off-magic-99-061520239.html"
+    ]
+   ]
+  },
+  {
+   "id": "hornets-blazers-108-119-ot-camara",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "nba",
+   "game": "nba:CHA-POR:2026-12-19",
+   "title": "Camara kvitterade med 3,3 sekunder kvar – och avgjorde i förlängningen",
+   "lead": "Toumani Camara räddade Portland till förlängning med en hörntrea och gjorde sedan åtta poäng i extraperioden. Blazers vann med 119–108 och bröt Charlottes segersvit.",
+   "fig": [
+    "13–2",
+    "Portlands övertag i förlängningen"
+   ],
+   "teams": [
+    "nba:CHA",
+    "nba:POR"
+   ],
+   "body": [
+    "Charlotte ledde med tolv poäng sent i tredje perioden och såg ut att ta femte raka segern när Naz Reid satte två straffar med åtta sekunder kvar. Men efter en timeout fick Ja Morant tag i en tippad inkastboll och hittade Camara i hörnet, som kvitterade med 3,3 sekunder kvar. Brandon Miller missade sitt försök vid slutsignalen.",
+    "I förlängningen var Portland överlägset. Camara öppnade med en trea och stängde matchen med en till – han satte totalt sju av 14 från distans och slutade på 23 poäng. Morant gjorde säsongsbästa 31 poäng och Deni Avdija var nära trippel-dubbel med 16 poäng, 12 returer och 9 assist.",
+    "Coby White gjorde 30 poäng för Charlotte och Reid 28. Portland vann returkampen med 56–36."
+   ],
+   "sources": [
+    [
+     "ABC News/AP",
+     "https://abcnews.com/Sports/wireStory/toumani-camaras-points-ot-trail-blazers-end-hornets-139067929"
+    ]
+   ]
+  },
+  {
+   "id": "barcelona-real-sociedad-3-0-raphinha-tio-man",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "laliga",
+   "game": "laliga:BAR-RSO:2026-12-19",
+   "title": "Raphinha slog till direkt – tiomanna-Barça drygade ut ledningen",
+   "lead": "Raphinha gjorde två mål på de första minuterna och Barcelona slog Real Sociedad med 3–0 trots att laget spelade en man kort i över en timme.",
+   "fig": [
+    "11",
+    "poängs ledning för Barcelona före Real Madrids match"
+   ],
+   "teams": [
+    "laliga:BAR",
+    "laliga:RSO"
+   ],
+   "body": [
+    "Matchen var knappt igång när Raphinha gav Barcelona ledningen efter 35 sekunder, och inom fem minuter hade brasilianaren gjort 2–0. Han står nu på 24 ligamål för säsongen.",
+    "Strax före paus fick Gerard Martín rött kort för en spark på Jon Gorrotxategi, som fick föras till sjukhus. Barcelona förlorade också målvakten Joan García efter en krock med Pau Cubarsí, och Dominik Livakovic fick hoppa in.",
+    "Trots underläget i antal ökade João Cancelo till 3–0 i 51:a minuten. Real Sociedad var närmast en reducering när Yangel Herrera träffade stolpen på övertid.",
+    "Barcelona har 17 segrar på 18 matcher och leder La Liga med 51 poäng, elva före Real Madrid som har en match mindre spelad."
+   ],
+   "sources": [
+    [
+     "Infobae/EFE",
+     "https://www.infobae.com/america/agencias/2026/12/19/cronica-del-fc-barcelona-real-sociedad-3-0/"
+    ]
+   ]
+  },
+  {
+   "id": "osasuna-villarreal-1-3-mikautadze",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "laliga",
+   "game": "laliga:OSA-VIL:2026-12-19",
+   "title": "Mikautadze sköt Villarreal till seger på El Sadar",
+   "lead": "Georges Mikautadze gjorde två mål på fem minuter när Villarreal vände och vann med 3–1 mot Osasuna.",
+   "fig": [
+    "3",
+    "mål på tre skott på mål för Villarreal enligt EFE"
+   ],
+   "teams": [
+    "laliga:OSA",
+    "laliga:VIL"
+   ],
+   "body": [
+    "Osasuna tog ledningen efter fem minuter genom Aimar, men Villarreal kvitterade bara fyra minuter senare med ett distansskott av Romero efter en hörna. Mikautadze lobbade sedan in 2–1 och gjorde 3–1 på inspel från Cardona strax därpå.",
+    "Osasuna fick två mål bortdömda och spelade med tio man efter att Boyomo fått rött kort i början av andra halvlek. Villarreal har nu 27 poäng och ligger sexa, medan Osasuna står kvar på 19."
+   ],
+   "sources": [
+    [
+     "Infobae/EFE",
+     "https://www.infobae.com/espana/agencias/2026/12/19/1-3-el-villarreal-asalta-el-sadar-y-se-afianza-en-la-lucha-por-europa/"
+    ]
+   ]
+  },
+  {
+   "id": "valencia-espanyol-0-2-mestalla",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "laliga",
+   "game": "laliga:VCF-ESP:2026-12-19",
+   "title": "Valencia fortfarande utan hemmaseger – Espanyol vann på Mestalla",
+   "lead": "Espanyol vann med 2–0 borta mot Valencia och är obesegrat i sju raka ligamatcher.",
+   "fig": [
+    "7",
+    "raka ligamatcher utan förlust för Espanyol"
+   ],
+   "teams": [
+    "laliga:VCF",
+    "laliga:ESP"
+   ],
+   "body": [
+    "Roberto Fernández gav Espanyol ledningen efter nio minuter och på tilläggstid i första halvlek gjorde José Copete självmål, som bekräftades efter VAR-granskning.",
+    "Valencia har ännu inte vunnit en hemmamatch den här säsongen och ligger kvar på 17 poäng. Espanyol klättrade till 21 poäng."
+   ],
+   "sources": [
+    [
+     "Las Voces del Pueblo",
+     "https://www.lasvocesdelpueblo.com/el-espanyol-asalta-mestalla-con-un-0-2-y-firma-siete-jornadas-sin-perder-en-liga/"
+    ]
+   ]
+  },
+  {
+   "id": "leverkusen-frankfurt-4-1-moreira",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:LEV-SGE:2026-12-19",
+   "title": "Moreira dubbelt när Leverkusen tog över serieledningen",
+   "lead": "Afonso Moreira gjorde två mål när Leverkusen slog tiomanna-Frankfurt med 4–1 i omgångens toppmöte.",
+   "fig": [
+    "31",
+    "poäng för Leverkusen i toppen av Bundesliga"
+   ],
+   "teams": [
+    "bundesliga:LEV",
+    "bundesliga:SGE"
+   ],
+   "body": [
+    "Moreira gav Leverkusen ledningen efter elva minuter på passning av Moussa Diaby. Frankfurt hade flera lägen i första halvlek men fick inte hål på hemmalaget.",
+    "Matchen vände på allvar efter en timme när Elias Baum fick rött kort för en fällning på Patrik Schick som sista man. Schick satte sedan en straff, Moreira gjorde sitt andra mål och efter Malik Pimpongs reducering fastställde Nathan Tella slutresultatet på tilläggstid.",
+    "Segern ger Leverkusen 31 poäng och förstaplatsen i tabellen, en poäng före Dortmund som förlorade mot Leipzig senare samma kväll."
+   ],
+   "sources": [
+    [
+     "Bundesliga.com",
+     "https://www.bundesliga.com/de/bundesliga/news/bayer-04-leverkusen-eintracht-frankfurt-spieltag-14-spielbericht-highlights-40490"
+    ]
+   ]
+  },
+  {
+   "id": "augsburg-paderborn-3-2-gregoritsch-300",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:FCA-PAD:2026-12-19",
+   "title": "Augsburg vände mot Paderborn i Gouweleeuws avskedsmatch",
+   "lead": "Augsburg låg under i paus men vann med 3–2 mot Paderborn. Michael Gregoritsch firade sin 300:e Bundesligamatch med ett mål.",
+   "fig": [
+    "4",
+    "segrar på fem matcher för Augsburg"
+   ],
+   "teams": [
+    "bundesliga:FCA",
+    "bundesliga:PAD"
+   ],
+   "body": [
+    "Steffen Tigges gav Paderborn ledningen efter 20 minuter. Efter paus kvitterade Gregoritsch, ett självmål av Jano ter Horst gav Augsburg ledningen och Alexis Claude-Maurice gjorde 3–1. Marvin Pieringer reducerade, men närmare än så kom inte gästerna.",
+    "Jeffrey Gouweleeuw fick spela de sista minuterna i sin sista Bundesligamatch. Augsburg är sexa med 21 poäng, medan Paderborn har förlorat tre raka och ligger 15:e med 13 poäng."
+   ],
+   "sources": [
+    [
+     "Sportschau",
+     "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html"
+    ]
+   ]
+  },
+  {
+   "id": "elversberg-hsv-1-1-onyeka",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:SVE-HSV:2026-12-19",
+   "title": "Onyeka svarade direkt – Elversberg och HSV delade",
+   "lead": "Elversberg och Hamburger SV spelade 1–1. Båda målen kom inom tre minuter i början av andra halvlek.",
+   "fig": [
+    "3",
+    "minuter mellan målen"
+   ],
+   "teams": [
+    "bundesliga:SVE",
+    "bundesliga:HSV"
+   ],
+   "body": [
+    "Albert Grønbæk gav HSV ledningen i 49:e minuten, men Francis Onyeka kvitterade för Elversberg tre minuter senare.",
+    "Poängen tar Elversberg till 20 poäng, medan Hamburg har 17."
+   ],
+   "sources": [
+    [
+     "Fussballnationalmannschaft.net",
+     "https://www.fussballnationalmannschaft.net/bundesliga-tabelle-ergebnisse-fussball-heute-14-spieltag-123358743.html"
+    ]
+   ]
+  },
+  {
+   "id": "mainz-koln-2-2-el-mala",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:M05-KOE:2026-12-19",
+   "title": "Mainz tappade tvåmålsledning mot Köln",
+   "lead": "Mainz ledde med 2–0 efter elva minuter men fick nöja sig med 2–2 mot Köln.",
+   "fig": [
+    "2–0",
+    "Mainz ledning efter elva minuter"
+   ],
+   "teams": [
+    "bundesliga:M05",
+    "bundesliga:KOE"
+   ],
+   "body": [
+    "Phillip Tietz och Stefan Posch gav Mainz en drömstart. Said El Mala reducerade efter 21 minuter och Sebastian Sebulonsen kvitterade i andra halvlek.",
+    "Båda lagen står nu på 17 poäng i mitten av tabellen."
+   ],
+   "sources": [
+    [
+     "Fussballnationalmannschaft.net",
+     "https://www.fussballnationalmannschaft.net/bundesliga-tabelle-ergebnisse-fussball-heute-14-spieltag-123358743.html"
+    ]
+   ]
+  },
+  {
+   "id": "sevilla-racing-4-0-ure-vargas",
+   "date": "2026-12-20T18:55+01:00",
+   "league": "laliga",
+   "game": "laliga:SEV-RAC:2026-12-19",
+   "title": "Sevilla avslutade året med storseger mot Racing",
+   "lead": "Sevilla slog Racing Santander med 4–0 och går in i det nya året på femte plats i La Liga.",
+   "fig": [
+    "23",
+    "avslut för Sevilla mot Racings 11"
+   ],
+   "teams": [
+    "laliga:SEV",
+    "laliga:RAC"
+   ],
+   "body": [
+    "Robbie Ure och Rubén Vargas gav Sevilla 2–0 före paus. Racings målvakt Julen Agirrezabala höll länge gästerna kvar, men sent i matchen slog Giorgi Kochorashvili och Marc Scuri – med sitt första mål för klubben – till.",
+    "Sevilla har 29 poäng, medan Racing står kvar på 21. Nästa ligamatch för Sevilla är mot Villarreal den 3 januari."
+   ],
+   "sources": [
+    [
+     "Dorsal 16",
+     "https://www.dorsal16.com/sevilla-fc-racing-de-santander-4-0-cronica-resultado/"
+    ]
+   ]
+  },
   {
    "id": "torino-cagliari-1-0-mandragora-straff",
    "date": "2026-12-20T17:50+01:00",
