@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:01+01:00",
+ "updated": "2026-12-21T00:35+01:00",
  "source": "Sportradar, cbssports.com, espn.com",
  "cols": [
   "V",
@@ -55,7 +55,7 @@
      "Pittsburgh Steelers",
      8,
      5,
-     0
+     1
     ],
     [
      "CLE",
@@ -69,7 +69,7 @@
      "Baltimore Ravens",
      4,
      9,
-     0
+     1
     ]
    ]
   },
@@ -304,7 +304,7 @@
   "2026-12-18T01:15Z LAC SF 21-31",
   "2026-12-19T22:00Z PHI SEA 17-25",
   "2026-12-20T01:20Z BUF CHI 34-28",
-  "2026-12-20T18:00Z PIT BAL",
+  "2026-12-20T18:00Z PIT BAL 13-13 OT",
   "2026-12-20T18:00Z WAS ATL 21-22",
   "2026-12-20T18:00Z CAR CIN 45-20",
   "2026-12-20T18:00Z NYG CLE 21-13",
