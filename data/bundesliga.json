@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:15+01:00",
+ "updated": "2026-12-20T19:35+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
@@ -165,7 +165,7 @@
   "2026-12-19T14:30Z LEV SGE 4-1",
   "2026-12-19T17:30Z RBL BVB 2-0",
   "2026-12-20T14:30Z SCF VFB 2-1",
-  "2026-12-20T16:30Z UNI TSG",
+  "2026-12-20T16:30Z UNI TSG 1-5",
   "2026-12-20T18:30Z SCH BMG"
  ]
 }
