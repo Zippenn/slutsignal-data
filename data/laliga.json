@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:15+01:00",
+ "updated": "2026-12-20T22:10+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, espn.com",
  "cols": [
   "V",
@@ -67,18 +67,18 @@
      4
     ],
     [
+     "ALA",
+     "Alavés",
+     6,
+     6,
+     5
+    ],
+    [
      "ESP",
      "Espanyol",
      5,
      6,
      6
-    ],
-    [
-     "ALA",
-     "Alavés",
-     5,
-     6,
-     5
     ],
     [
      "RAC",
@@ -141,7 +141,7 @@
      "Elche",
      2,
      6,
-     8
+     9
     ],
     [
      "MCF",
@@ -180,7 +180,7 @@
   "2026-12-19T20:00Z BAR RSO 3-0",
   "2026-12-20T13:00Z RVC MCF 3-2",
   "2026-12-20T15:15Z RCC ATM 0-2",
-  "2026-12-20T17:30Z ALA ELC",
+  "2026-12-20T17:30Z ALA ELC 2-0",
   "2026-12-20T17:30Z GET LEV",
   "2026-12-20T20:00Z DEP RMA",
   "2026-12-21T20:00Z ATH BET"
