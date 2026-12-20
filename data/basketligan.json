@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:25+01:00",
+ "updated": "2026-12-20T04:07+01:00",
  "source": "tabellen.se, basketplus.se, eurobasket.com, sportytrader.com",
  "cols": [
   "V",
@@ -30,7 +30,7 @@
     [
      "LUL",
      "BC Luleå",
-     11,
+     12,
      5
     ],
     [
@@ -61,7 +61,7 @@
      "SLO",
      "Sloga Uppsala",
      5,
-     11
+     12
     ],
     [
      "UME",
@@ -79,11 +79,6 @@
   }
  ],
  "games": [
-  "2026-12-04 BOR UME 101-74",
-  "2026-12-04 KOP LUL 86-88",
-  "2026-12-04 NAS HOG 88-71",
-  "2026-12-04 SLO JAM 103-118",
-  "2026-12-05 UPP SOD 94-93",
   "2026-12-08 BOR UPP 95-88",
   "2026-12-08 HOG NOR 65-92",
   "2026-12-08 KOP SOD 63-72",
@@ -102,6 +97,6 @@
   "2026-12-18T18:04Z NAS JAM 77-74",
   "2026-12-18T18:04Z NOR BOR 95-74",
   "2026-12-18T18:04Z UME KOP 91-88",
-  "2026-12-19T16:04Z SLO LUL"
+  "2026-12-19T16:04Z SLO LUL 78-83"
  ]
 }

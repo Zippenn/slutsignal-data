@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T04:06+01:00",
- "source": "innebandyplus.se, svt.se, ssl.se",
- "note": "Omgång 11 inleddes den 18 december, resten av omgången spelas lördagen den 19 december.",
+ "updated": "2026-12-20T04:07+01:00",
+ "source": "innebandyplus.se, svt.se, ssl.se, SVT Text",
+ "note": "Omgång 11 är färdigspelad. Serien gör juluppehåll och fortsätter den 26 december.",
  "cols": [
   "V",
   "ÖV",
@@ -17,12 +17,12 @@
     [
      "STO",
      "Storvreta",
-     7,
+     8,
      3,
      0,
      0,
-     73,
-     42
+     82,
+     46
     ],
     [
      "FAL",
@@ -39,40 +39,60 @@
      "Linköping",
      6,
      1,
-     1,
      2,
-     62,
-     42
+     2,
+     65,
+     46
     ],
     [
      "VAX",
      "Växjö",
      6,
-     0,
+     1,
      1,
      3,
-     73,
-     62
+     77,
+     65
     ],
     [
      "JON",
      "Jönköping",
      6,
      0,
-     1,
+     2,
      3,
-     64,
-     53
+     70,
+     60
     ],
     [
      "KAL",
      "Kalmarsund",
      4,
-     1,
+     2,
      1,
      4,
-     61,
-     50
+     68,
+     56
+    ],
+    [
+     "MUL",
+     "Mullsjö",
+     4,
+     1,
+     2,
+     4,
+     63,
+     66
+    ],
+    [
+     "DAL",
+     "Dalen",
+     4,
+     1,
+     2,
+     4,
+     73,
+     78
     ],
     [
      "NYK",
@@ -85,36 +105,6 @@
      56
     ],
     [
-     "MUL",
-     "Mullsjö",
-     3,
-     1,
-     2,
-     4,
-     54,
-     62
-    ],
-    [
-     "DAL",
-     "Dalen",
-     3,
-     1,
-     2,
-     4,
-     62,
-     73
-    ],
-    [
-     "LUN",
-     "Lund",
-     3,
-     1,
-     1,
-     5,
-     54,
-     61
-    ],
-    [
      "PIX",
      "Pixbo",
      3,
@@ -123,6 +113,16 @@
      5,
      63,
      71
+    ],
+    [
+     "LUN",
+     "Lund",
+     3,
+     1,
+     1,
+     6,
+     58,
+     70
     ],
     [
      "WAR",
@@ -140,9 +140,9 @@
      2,
      1,
      0,
-     7,
-     44,
-     78
+     8,
+     49,
+     89
     ],
     [
      "AIK",
@@ -150,9 +150,9 @@
      2,
      0,
      0,
-     8,
-     44,
-     73
+     9,
+     48,
+     82
     ]
    ]
   }
@@ -160,11 +160,11 @@
  "games": [
   "2026-12-18T17:30Z FAL NYK 8-5",
   "2026-12-18T18:00Z PIX WAR 3-4 OT",
-  "2026-12-19T12:00Z LUN MUL",
-  "2026-12-19T16:00Z AIK STO",
-  "2026-12-19T16:00Z VIS DAL",
-  "2026-12-19T16:30Z KAL JON",
-  "2026-12-19T17:00Z VAX LIN",
+  "2026-12-19T12:00Z LUN MUL 4-9",
+  "2026-12-19T16:00Z AIK STO 4-9",
+  "2026-12-19T16:00Z VIS DAL 5-11",
+  "2026-12-19T16:30Z KAL JON 7-6 OT",
+  "2026-12-19T17:00Z VAX LIN 4-3 OT",
   "2026-12-26T15:00Z FAL LUN",
   "2026-12-26T15:00Z DAL PIX",
   "2026-12-26T15:00Z JON AIK",

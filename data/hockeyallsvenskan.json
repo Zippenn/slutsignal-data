@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:06+01:00",
+ "updated": "2026-12-20T04:07+01:00",
  "source": "hockeyallsvenskan.se, hockeynews.se, hockeytabeller.se, tvmatchen.nu",
  "cols": [
   "V",
@@ -41,13 +41,13 @@
      13,
      6,
      2,
-     8
+     9
     ],
     [
      "LIF",
      "Leksand",
      14,
-     3,
+     4,
      3,
      7
     ],
@@ -94,7 +94,7 @@
     [
      "NYB",
      "Nybro",
-     9,
+     10,
      2,
      2,
      17
@@ -112,7 +112,7 @@
      "Vimmerby",
      6,
      3,
-     6,
+     7,
      14
     ],
     [
@@ -127,7 +127,6 @@
   }
  ],
  "games": [
-  "2026-12-08T18:00Z VRH OIK 4-7",
   "2026-12-09T18:00Z SSK KAL 5-2",
   "2026-12-09T18:00Z MIK AIK 4-5 OT",
   "2026-12-09T18:00Z VIK BIK 0-3",
@@ -154,7 +153,17 @@
   "2026-12-18T18:00Z AIK VIK 3-5",
   "2026-12-18T18:00Z VIM VRH 5-6 OT",
   "2026-12-18T19:30Z MIK SSK 4-3 OT",
-  "2026-12-19T17:00Z VIM LIF",
-  "2026-12-19T17:00Z MODO NYB"
+  "2026-12-19T17:00Z VIM LIF 2-3 OT",
+  "2026-12-19T17:00Z MODO NYB 3-5",
+  "2026-12-27T14:00Z NYB VRH",
+  "2026-12-27T14:00Z SSK AIS",
+  "2026-12-27T14:00Z VIK IKO",
+  "2026-12-27T17:00Z AIK LIF",
+  "2026-12-27T17:00Z KAL VIM",
+  "2026-12-27T17:00Z MODO OIK",
+  "2026-12-27T17:00Z MIK BIK",
+  "2026-12-29T18:00Z OIK MIK",
+  "2026-12-29T18:00Z AIS MODO",
+  "2026-12-29T18:00Z BIK KAL"
  ]
 }
