@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:40+01:00",
+  "updated": "2026-12-20T18:11+01:00",
   "source": "Sportradar, fixturedownload.com, skysports.com",
   "cols": [
     "V",
@@ -11,11 +11,18 @@
       "name": "",
       "rows": [
         [
+          "LEV",
+          "Bayer Leverkusen",
+          10,
+          1,
+          3
+        ],
+        [
           "BVB",
           "Borussia Dortmund",
           9,
           3,
-          1
+          2
         ],
         [
           "BMU",
@@ -23,13 +30,6 @@
           8,
           5,
           1
-        ],
-        [
-          "LEV",
-          "Bayer Leverkusen",
-          9,
-          1,
-          3
         ],
         [
           "SCF",
@@ -41,8 +41,15 @@
         [
           "RBL",
           "RB Leipzig",
-          7,
+          8,
           1,
+          5
+        ],
+        [
+          "FCA",
+          "Augsburg",
+          6,
+          3,
           5
         ],
         [
@@ -50,27 +57,20 @@
           "Eintracht Frankfurt",
           5,
           5,
-          3
+          4
+        ],
+        [
+          "SVE",
+          "Elversberg",
+          6,
+          2,
+          6
         ],
         [
           "SVW",
           "Werder Bremen",
           5,
           4,
-          5
-        ],
-        [
-          "SVE",
-          "Elversberg",
-          6,
-          1,
-          6
-        ],
-        [
-          "FCA",
-          "Augsburg",
-          5,
-          3,
           5
         ],
         [
@@ -84,21 +84,21 @@
           "KOE",
           "1. FC Köln",
           4,
-          4,
+          5,
           5
         ],
         [
           "M05",
           "Mainz",
           5,
-          1,
+          2,
           7
         ],
         [
           "HSV",
           "Hamburger SV",
           5,
-          1,
+          2,
           7
         ],
         [
@@ -113,7 +113,7 @@
           "Paderborn",
           3,
           4,
-          6
+          7
         ],
         [
           "SCH",
@@ -159,10 +159,10 @@
     "2026-12-13T16:30Z TSG BMU 3-1",
     "2026-12-13T18:30Z SVW LEV 0-3",
     "2026-12-18T19:30Z BMU SVW 2-0",
-    "2026-12-19T14:30Z SVE HSV",
-    "2026-12-19T14:30Z M05 KOE",
-    "2026-12-19T14:30Z FCA PAD",
-    "2026-12-19T14:30Z LEV SGE",
+    "2026-12-19T14:30Z SVE HSV 1-1",
+    "2026-12-19T14:30Z M05 KOE 2-2",
+    "2026-12-19T14:30Z FCA PAD 3-2",
+    "2026-12-19T14:30Z LEV SGE 4-1",
     "2026-12-19T17:30Z RBL BVB 2-0",
     "2026-12-20T14:30Z SCF VFB",
     "2026-12-20T16:30Z UNI TSG",

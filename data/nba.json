@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:45+01:00",
+ "updated": "2026-12-20T18:11+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com",
  "cols": [
   "V",
@@ -30,7 +30,7 @@
     [
      "ATL",
      "Atlanta Hawks",
-     16,
+     17,
      10
     ],
     [
@@ -40,22 +40,22 @@
      11
     ],
     [
-     "ORL",
-     "Orlando Magic",
-     14,
-     12
-    ],
-    [
      "NYK",
      "New York Knicks",
      15,
      13
     ],
     [
+     "ORL",
+     "Orlando Magic",
+     14,
+     13
+    ],
+    [
      "CHI",
      "Chicago Bulls",
      12,
-     15
+     16
     ],
     [
      "IND",
@@ -85,7 +85,7 @@
      "CHA",
      "Charlotte Hornets",
      9,
-     17
+     18
     ],
     [
      "BKN",
@@ -113,7 +113,7 @@
     [
      "LAL",
      "Los Angeles Lakers",
-     21,
+     22,
      6
     ],
     [
@@ -137,20 +137,20 @@
     [
      "POR",
      "Portland Trail Blazers",
-     16,
+     17,
      10
     ],
     [
      "DAL",
      "Dallas Mavericks",
-     15,
+     16,
      11
     ],
     [
      "DEN",
      "Denver Nuggets",
      13,
-     11
+     12
     ],
     [
      "GSW",
@@ -273,10 +273,10 @@
   "2026-12-19T01:00Z MIN LAL 116-131",
   "2026-12-19T01:00Z NOP SAC 112-123",
   "2026-12-19T01:00Z SAS CHI 107-111",
-  "2026-12-19T23:00Z CHA POR",
-  "2026-12-20T00:00Z ATL ORL",
-  "2026-12-20T01:00Z DAL CHI",
-  "2026-12-20T02:00Z DEN LAL",
+  "2026-12-19T23:00Z CHA POR 108-119 OT",
+  "2026-12-20T00:00Z ATL ORL 99-91",
+  "2026-12-20T01:00Z DAL CHI 128-107",
+  "2026-12-20T02:00Z DEN LAL 106-114",
   "2026-12-20T20:00Z BKN WAS",
   "2026-12-20T20:30Z TOR HOU",
   "2026-12-20T21:00Z MEM PHX",

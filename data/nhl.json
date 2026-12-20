@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:30+01:00",
+ "updated": "2026-12-20T18:11+01:00",
  "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com",
  "cols": [
   "V",
@@ -13,7 +13,7 @@
     [
      "OTT",
      "Ottawa Senators",
-     22,
+     23,
      9,
      5
     ],
@@ -185,7 +185,7 @@
      "CHI",
      "Chicago Blackhawks",
      12,
-     20,
+     21,
      2
     ]
    ]
@@ -208,17 +208,17 @@
      9
     ],
     [
+     "SJ",
+     "San Jose Sharks",
+     18,
+     18,
+     3
+    ],
+    [
      "ANA",
      "Anaheim Ducks",
      17,
      17,
-     3
-    ],
-    [
-     "SJ",
-     "San Jose Sharks",
-     17,
-     18,
      3
     ],
     [
@@ -246,7 +246,7 @@
      "VAN",
      "Vancouver Canucks",
      7,
-     28,
+     29,
      2
     ]
    ]
@@ -327,13 +327,13 @@
   "2026-12-19T17:00Z NJ BOS 5-2",
   "2026-12-19T18:00Z FLA CGY 4-1",
   "2026-12-19T20:30Z EDM UTA 3-2 OT",
-  "2026-12-20 CHI OTT",
+  "2026-12-20 CHI OTT 2-5 ; Drake Batherson två mål, Ottawa delade Global Series i Tyskland",
   "2026-12-20T00:00Z CBJ LA 6-5 OT ; Avgjort på straffar",
   "2026-12-20T00:00Z MIN MTL 3-4 OT",
   "2026-12-20T00:00Z TOR TB 1-5",
   "2026-12-20T00:00Z WPG DAL 4-2",
   "2026-12-20T00:00Z WSH STL 2-5",
-  "2026-12-20T03:00Z VAN SJ",
+  "2026-12-20T03:00Z VAN SJ 1-2",
   "2026-12-20T18:00Z BOS PHI",
   "2026-12-20T22:00Z DET TB",
   "2026-12-20T23:00Z BUF LA",
