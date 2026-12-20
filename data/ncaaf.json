@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T00:30+01:00",
+ "updated": "2026-12-20T08:30+01:00",
  "source": "Sportradar, slutspelskommitténs seedning 6 december, ESPN, news9.com, meangreensports.com, ABC News",
- "note": "Grundserien är klar. Tolv lag spelar slutspel från 18 december, de fyra högst seedade går direkt till kvartsfinal. Finalen är 25 januari.",
+ "note": "Grundserien är klar. BYU, Iowa och Texas har gått vidare från första omgången i slutspelet. Kvartsfinalerna spelas 30 december och 1 januari, finalen är 25 januari.",
  "toplist": {
   "name": "Slutspelets seedning",
   "short": "toppseedat i slutspelet",
@@ -42,7 +42,7 @@
     [
      "TEX",
      "Texas Longhorns",
-     10,
+     11,
      3,
      7,
      2
@@ -51,7 +51,7 @@
      "TENN",
      "Tennessee Volunteers",
      10,
-     2,
+     3,
      7,
      2
     ],
@@ -168,7 +168,7 @@
      "IND",
      "Indiana Hoosiers",
      11,
-     2,
+     3,
      7,
      2
     ],
@@ -183,7 +183,7 @@
     [
      "IOWA",
      "Iowa Hawkeyes",
-     10,
+     11,
      2,
      7,
      2
@@ -332,7 +332,7 @@
     [
      "BYU",
      "BYU Cougars",
-     10,
+     11,
      2,
      7,
      2
@@ -591,7 +591,7 @@
      "BSU",
      "Boise State Broncos",
      11,
-     2,
+     3,
      6,
      1
     ],
@@ -1205,9 +1205,12 @@
   "2026-12-17T00:30Z FRES USA 38-7 ; San Juan Bowl, den första bowlmatchen i Puerto Rico",
   "2026-12-18T16:00Z FAU CONN 17-42 ; Boca Raton Bowl",
   "2026-12-18T19:30Z ALA CIN 37-27 ; Gasparilla Bowl",
-  "2026-12-19T01:00Z BYU IND ; Slutspel, första omgången",
-  "2026-12-19T17:00Z TENN IOWA ; Slutspel, första omgången",
-  "2026-12-19T20:30Z TEX BSU ; Slutspel, första omgången",
-  "2026-12-20T00:30Z MIA TTU ; Slutspel, första omgången"
+  "2026-12-19T01:00Z BYU IND 31-21 ; Slutspel, första omgången",
+  "2026-12-19T17:00Z TENN IOWA 24-25 ; Slutspel, första omgången",
+  "2026-12-19T20:30Z TEX BSU 44-18 ; Slutspel, första omgången",
+  "2026-12-20T00:30Z MIA TTU ; Slutspel, första omgången",
+  "2027-01-01T17:00Z ND IOWA ; Slutspel, kvartsfinal i Cotton Bowl",
+  "2027-01-01T21:00Z UGA BYU ; Slutspel, kvartsfinal i Peach Bowl",
+  "2027-01-02T01:00Z WAKE TEX ; Slutspel, kvartsfinal i Rose Bowl"
  ]
 }
