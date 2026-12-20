@@ -1,6 +1,328 @@
 {
- "updated": "2026-12-20T04:50+01:00",
+ "updated": "2026-12-20T08:55+01:00",
  "articles": [
+  {
+   "id": "bills-bears-34-28-allen-moore-afc-east",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nfl",
+   "game": "nfl:BUF-CHI:2026-12-20",
+   "title": "Bills vände 14 poängs underläge – bröt Bears segersvit och säkrade divisionen",
+   "lead": "Buffalo låg under med två touchdowns men vann till slut med 34–28 mot Chicago. Josh Allen kastade fyra touchdownpassningar och Bills är klara som AFC East-mästare för sjätte gången på sju år.",
+   "fig": [
+    "12–2",
+    "Bills bästa start efter 14 matcher sedan 1991"
+   ],
+   "teams": [
+    "nfl:BUF",
+    "nfl:CHI"
+   ],
+   "body": [
+    "Mötet mellan två av ligans hetaste lag började i Chicagos favör. Kyle Monangai och D'Andre Swift sprang in var sin touchdown för Bears, och Buffalo fick bara ihop nio poäng före paus. Som mest skilde det 14 poäng till gästernas fördel.",
+    "Vändningen kom i andra halvlek. DJ Moore fångade en fyrayards touchdownpassning med 1.13 kvar av tredje perioden som gav Bills ledningen med 17–14, och därefter rullade hemmalagets anfall. Khalil Shakir och Keon Coleman fick också in bollen i målområdet, och Moore satte sin andra touchdown för kvällen. Han slutade på fem mottagningar för 130 yards.",
+    "Josh Allen hade 17 av 28 passningar komplett för 296 yards, fyra touchdowns och en interception – hans andra raka match med fyra touchdownpassningar. James Cook bar bollen för 115 yards, men hans rekordsvit på tolv raka matcher med rushing touchdown tog slut.",
+    "Caleb Williams gjorde sitt för att hålla Chicago kvar. Quarterbacken kastade för 391 yards, karriärbästa, och hittade Burden med 2.42 kvar så att Bears var nere på 31–28. Ben Johnsons försök med en onside kick trots tre sparade timeouts slog dock fel, och Tyler Bass spikade segern med ett 45-yards field goal 23 sekunder före slutet.",
+    "Därmed bröts Bears svit på åtta raka segrar, lagets första förlust sedan 11 oktober. Buffalo är klart för slutspel för åttonde året i rad, klubbrekord, och åker till Denver på fredag i en match där förstaseedningen i AFC står på spel. Chicago tar emot Green Bay samma dag."
+   ],
+   "sources": [
+    [
+     "CBS Chicago",
+     "https://www.cbsnews.com/chicago/news/buffalo-bills-rally-past-chicago-bears-34-28/"
+    ]
+   ]
+  },
+  {
+   "id": "toronto-tampa-1-5-hedman-hildeby",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:TOR-TB:2026-12-20",
+   "title": "Hedman tvåmålsskytt som forward – Hildeby stängde dörren mot gamla klubben",
+   "lead": "Victor Hedman gjorde två mål från en forwardsplats och Dennis Hildeby räddade 33 skott när Tampa Bay vann med 5–1 i Toronto. Det var Hildebys första möte med klubben som draftade honom.",
+   "fig": [
+    "33",
+    "räddningar av Dennis Hildeby"
+   ],
+   "teams": [
+    "nhl:TOR",
+    "nhl:TB"
+   ],
+   "body": [
+    "Två svenskar stod i centrum när Tampa Bay Lightning gick till Scotiabank Arena. Victor Hedman, som spelat forward de senaste fem matcherna på grund av lagets skadeläge, öppnade målskyttet efter 14.07 med ett slagskott från vänster tekningscirkel. I slutet av matchen tryckte han även in en retur framför mål till 4–1.",
+    "Dennis Hildeby hade en extra laddad kväll. Målvakten draftades av Toronto 2024 och spelade 26 matcher för klubben innan han trejdades till Tampa i somras i utbyte mot Nick Paul. Han tog 33 av 34 skott och stoppade bland annat John Tavares på ett friläge vid 0–0.",
+    "Nikita Kucherov stod för två mål och en assist. Han har nu fyra poäng på två matcher sedan han kom tillbaka från en skada som höll honom borta i sju matcher. Jake Guentzel gjorde 2–0 i powerplay och John Carlson noterades för två assist. Torontos enda mål gjordes av Darren Raddysh, tidigare Lightning-back, efter förarbete av Tavares.",
+    "Hedman har nu 819 poäng i karriären. Tampa Bay har tagit tre segrar på de fyra senaste matcherna och ligger trea i Atlantic, medan krisen fortsätter för Toronto som bara vunnit en av de åtta senaste och är näst sist i divisionen."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/tampa-bay-lightning-toronto-maple-leafs-game-recap-december-19-2026"
+    ]
+   ]
+  },
+  {
+   "id": "minnesota-montreal-3-4-ot-larkin-fowler",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:MIN-MTL:2026-12-20",
+   "title": "Fowler tog 42 skott – Montreal vann i Minnesota för första gången på 15 år",
+   "lead": "Dylan Larkin avgjorde efter 36 sekunders förlängning när Montreal slog Minnesota med 4–3. Det var klubbens första seger i Saint Paul sedan mars 2011.",
+   "fig": [
+    "15 år",
+    "sedan Montreal senast vann borta mot Minnesota"
+   ],
+   "teams": [
+    "nhl:MIN",
+    "nhl:MTL"
+   ],
+   "body": [
+    "Montreal ledde med 2–0 efter första perioden genom Cole Caufield och Nick Suzuki, vars inspel styrdes in bakom Jesper Wallstedt. Sedan tog Minnesota över och sköt hela 45 skott på mål, säsongsbästa för laget.",
+    "Kirill Kaprizov gjorde två mål, det andra i fem mot tre till 3–3 i tredje perioden efter att Joel Eriksson Ek vunnit tekningen. Däremellan hade Alex Newhook gett Canadiens ledningen igen. I förlängningen åkte Larkin själv igenom tre försvarare och satte segermålet.",
+    "Jacob Fowler räddade 42 skott för Montreal, medan Wallstedt fick 16 räddningar i Wilds mål. Lane Hutson blev med en assist förste back i klubbens historia med 90 poäng under ett kalenderår. Minnesota hade vunnit tolv raka hemmamatcher mot Canadiens, men leder ändå Central Division."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/montreal-canadiens-minnesota-wild-game-recap-december-19-2026"
+    ]
+   ]
+  },
+  {
+   "id": "winnipeg-dallas-4-2-iafallo-connor",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:WPG-DAL:2026-12-20",
+   "title": "Jets vände och sänkte Stars – tredje raka förlusten för Dallas",
+   "lead": "Winnipeg slog Dallas med 4–2 och har nu fyra segrar på fem matcher. Stars förlorade samtidigt Mikko Rantanen med en skada.",
+   "fig": [
+    "4–1",
+    "Jets facit de fem senaste matcherna"
+   ],
+   "teams": [
+    "nhl:WPG",
+    "nhl:DAL"
+   ],
+   "body": [
+    "Wyatt Johnston gav Dallas ledningen i powerplay, men Morgan Barron kvitterade i första perioden. I mitten av andra perioden avgjorde Jets på 51 sekunder: Kyle Connor sköt in 2–1 direkt på passning och Alex Iafallo styrde in ett skott från Dylan Samberg till 3–1. Johnston reducerade i tredje innan Gabriel Vilardi satte pucken i tom kasse.",
+    "Stuart Skinner lämnade Winnipegs mål efter två perioder på grund av sjukdom och ersattes av Nico Daws, som gjorde elva räddningar. Hos Dallas gick Rantanen av med en överkroppsskada, och svenske backen Nils Lundkvist klev av efter tre byten på grund av sjukdom. Lagen möts igen redan på söndag i Winnipeg."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/dallas-stars-winnipeg-jets-game-recap-december-19-2026"
+    ]
+   ]
+  },
+  {
+   "id": "washington-stlouis-2-5-holloway",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:WSH-STL:2026-12-20",
+   "title": "Holloway styrde in avgörandet – Blues drog ifrån sent i Washington",
+   "lead": "Dylan Holloway gav St. Louis ledningen med drygt tre minuter kvar och Blues vann till slut med 5–2 mot Capitals.",
+   "fig": [
+    "28",
+    "räddningar av Joel Hofer"
+   ],
+   "teams": [
+    "nhl:WSH",
+    "nhl:STL"
+   ],
+   "body": [
+    "Efter en mållös första period växlade lagen mål: Connor McMichael och Robert Thomas för Blues, Dylan Strome och Ryan Leonard för Washington. När Holloway styrde in 3–2 sent i tredje perioden brast det för hemmalaget, och Aleksanteri Kaskimaki och Alexey Toropchenko satte två mål i tom bur i slutminuterna.",
+    "Joel Hofer räddade 28 skott för St. Louis som har tagit poäng i tre raka matcher. Capitals har efter fem raka segrar nu förlorat två i rad."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/st-louis-blues-washington-capitals-game-recap-december-19-2026"
+    ]
+   ]
+  },
+  {
+   "id": "columbus-la-6-5-so-laferriere-hattrick",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:CBJ-LA:2026-12-20",
+   "title": "Laferriere hattrick räckte inte – Columbus vann målfest på straffar",
+   "lead": "Columbus vände 1–3 till 5–5 i tredje perioden och vann sedan straffläggningen mot Los Angeles. Kent Johnson gjorde det enda straffmålet.",
+   "fig": [
+    "4",
+    "Blue Jackets mål i tredje perioden"
+   ],
+   "teams": [
+    "nhl:CBJ",
+    "nhl:LA"
+   ],
+   "body": [
+    "Alex Laferriere gjorde sitt andra hattrick i karriären och Artemi Panarin noterades för fyra assist, men Kings tappade ändå segern. Columbus gick in i tredje perioden under med 1–3 och gjorde sedan fyra mål genom bland andra Damon Severson, Charlie Coyle och Cole Sillinger, som kvitterade till 5–5 med under fem minuter kvar.",
+    "I straffläggningen stoppade Jet Greaves samtliga tre Kings-skyttar, bland dem svenske Adrian Kempe, som tidigare noterats för två assist. Anton Forsberg räddade 26 skott i Los Angeles mål. Valeri Nichushkin hade fyra assist för Columbus, karriärbästa, och laget har nu vunnit åtta av nio matcher som gått till förlängning eller straffar."
+   ],
+   "sources": [
+    [
+     "AP via ABC News",
+     "https://abcnews.com/Sports/wireStory/blue-jackets-score-period-beat-kings-6-5-139068856"
+    ]
+   ]
+  },
+  {
+   "id": "eagles-seahawks-17-25-smith-njigba-rekord",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nfl",
+   "game": "nfl:PHI-SEA:2026-12-19",
+   "title": "Smith-Njigba slog klubbrekord när Seahawks vände i Philadelphia",
+   "lead": "Seattle vann med 25–17 borta mot Philadelphia och höll fast vid NFC:s sjunde slutspelsplats. Eagles är däremot utslagna ur slutspelsracet.",
+   "fig": [
+    "15",
+    "touchdowns för Jaxon Smith-Njigba i år – nytt klubbrekord"
+   ],
+   "teams": [
+    "nfl:PHI",
+    "nfl:SEA"
+   ],
+   "body": [
+    "Eagles ledde med 10–6 i halvtid och byggde på när Joe Milton hittade DeVonta Smith på en 73-yards touchdown. Seattle svarade med Jaxon Smith-Njigbas touchdown, hans femtonde för säsongen och flest någon Seahawks-spelare gjort under ett år, och tidigt i fjärde perioden gav Sam Darnolds passning till Cooper Kupp gästerna ledningen med 22–17.",
+    "Darnold avslutade med 21 av 28 för 221 yards och två touchdowns. Milton, som även sprang in en touchdown, lämnade matchen med en fotledsskada, och Saquon Barkley gick också av. Zach Ertz tangerade Harold Carmichaels klubbrekord med 589 mottagningar i grundserien.",
+    "Seattle står på 9–5 och möter Rams på juldagen. Philadelphia, 4–10, tar emot Houston på julafton utan något kvar att spela för."
+   ],
+   "sources": [
+    [
+     "NBC Sports",
+     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-beat-eagles-25-17-maintain-position-as-nfcs-no-7-seed"
+    ]
+   ]
+  },
+  {
+   "id": "edmonton-utah-3-2-ot-mcdavid-1300",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "nhl",
+   "game": "nhl:EDM-UTA:2026-12-19",
+   "title": "McDavid nådde 1 300 poäng – och avgjorde i förlängningen",
+   "lead": "Connor McDavid sköt Edmonton till 3–2-seger mot Utah efter 47 sekunders förlängning. Målet var hans 1 300:e poäng i NHL.",
+   "fig": [
+    "1 300",
+    "NHL-poäng för McDavid, på 832 matcher"
+   ],
+   "teams": [
+    "nhl:EDM",
+    "nhl:UTA"
+   ],
+   "body": [
+    "Oilers såg ut att ha kontroll med 2–0 efter mål av Mathieu Joseph och Evan Bouchard i powerplay, det senare på passning av McDavid. Men John Marino gjorde två mål i tredje perioden och tvingade fram förlängning.",
+    "Där behövdes knappt en minut. Leon Draisaitl spelade fram och McDavid drog till direkt från höger tekningscirkel förbi Karel Vejmelka. Målvakten Tristan Jarry fick en assist på den långa öppningspassningen.",
+    "McDavid är bara den tredje snabbaste att nå 1 300 poäng i ligans historia och den näst yngste. Han har nu 54 poäng i förlängningar, flest av alla genom tiderna, och 18 avgörande förlängningsmål, delad åttondeplats. Ingen har nått 80 poäng så tidigt under en säsong sedan Mario Lemieux och Jaromír Jágr 1995–96.",
+    "Lagkaptenen har nu poäng i 14 raka matcher. Edmonton har vunnit nio av sina tio senaste och toppar Pacific, medan Utah tog poäng för sjätte matchen i rad."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/oilers/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026-x9345"
+    ]
+   ]
+  },
+  {
+   "id": "liverpool-tottenham-2-1-gakpo",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "epl",
+   "game": "epl:LFC-TOT:2026-12-19",
+   "title": "Gakpo sänkte Spurs igen – Liverpool klättrade till tredje plats",
+   "lead": "Cody Gakpo gjorde båda målen när Liverpool slog Tottenham med 2–1 på Anfield. Segern lyfte laget till tredje plats, fem poäng bakom Arsenal.",
+   "fig": [
+    "2",
+    "mål av Cody Gakpo"
+   ],
+   "teams": [
+    "epl:LFC",
+    "epl:TOT"
+   ],
+   "body": [
+    "Tottenham kunde ha tagit ledningen redan i första minuten, men Dominic Solanke rullade sin chans utanför. I stället slog Liverpool till efter 37 minuter när Matheus Fernandes tappade bollen och Gakpo straffade gästerna.",
+    "James Maddison kvitterade tio minuter in i andra halvlek med en avslutning över Alisson. Spurs ville ha straff när Destiny Udogie föll efter kontakt med Bradley Barcola, men domaren vinkade bort det – och tre minuter senare nickade Gakpo in segermålet på Barcolas inlägg.",
+    "Liverpool spelade utan Virgil van Dijk men bröt en svit på två ligamatcher utan seger. Tottenham ligger kvar i mitten av tabellen."
+   ],
+   "sources": [
+    [
+     "Sky Sports",
+     "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
+    ]
+   ]
+  },
+  {
+   "id": "man-city-hull-2-1-haaland",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "epl",
+   "game": "epl:MCI-HUL:2026-12-19",
+   "title": "Haaland två gånger när City höll undan mot Hull",
+   "lead": "Erling Haaland gjorde båda målen när Manchester City slog Hull med 2–1. City är tvåa, tre poäng bakom Arsenal.",
+   "fig": [
+    "21",
+    "Haalands mål på 22 matcher i år"
+   ],
+   "teams": [
+    "epl:MCI",
+    "epl:HUL"
+   ],
+   "body": [
+    "Haaland gav City ledningen strax före paus och utökade efter 76 minuter. Hull, som vunnit fyra av sina fem föregående matcher, reducerade genom Ilyas Ansah efter ett misstag av Gianluigi Donnarumma fyra minuter före slutet, och gästerna fick också ett mål bortdömt på tilläggstid.",
+    "City är obesegrat i sex raka ligamatcher. Arsenal kan öka avståndet igen när laget möter Manchester United på söndag."
+   ],
+   "sources": [
+    [
+     "Manchester City",
+     "https://www.mancity.com/news/mens/manchester-city-v-hull-city-match-report-19-december-63933288"
+    ]
+   ]
+  },
+  {
+   "id": "leeds-fulham-3-0-calvert-lewin",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "epl",
+   "game": "epl:LEE-FUL:2026-12-19",
+   "title": "Calvert-Lewin avgjorde sent mot tiomannat Fulham",
+   "lead": "Leeds slog Fulham med 3–0 efter tre mål under den sista kvarten. Dominic Calvert-Lewin gjorde två av dem.",
+   "fig": [
+    "4",
+    "raka hemmasegrar för Leeds – första gången sedan 2001"
+   ],
+   "teams": [
+    "epl:LEE",
+    "epl:FUL"
+   ],
+   "body": [
+    "Fulham fick spela med tio man från halvtidsvisslan sedan Antonee Robinson fått sitt andra gula kort, men Bernd Leno höll länge gästerna kvar i matchen. Efter 76 minuter räddade han Calvert-Lewins straff, men anfallaren följde upp returen. Daniel James gjorde 2–0 innan Calvert-Lewin satte sitt tionde ligamål för säsongen på en kontring.",
+    "Leeds har nu 27 poäng, lika många som Brighton, och har vunnit fyra raka hemmamatcher. Fulham har inte vunnit på åtta ligamatcher och ligger nära nedflyttningsstrecket."
+   ],
+   "sources": [
+    [
+     "SoccerNews",
+     "https://www.soccernews.com/leeds-united-3-0-fulham-calvert-lewin-stars-in-late-show-at-elland-road/410358/"
+    ]
+   ]
+  },
+  {
+   "id": "bournemouth-coventry-1-1-sakamoto",
+   "date": "2026-12-20T08:55+01:00",
+   "league": "epl",
+   "game": "epl:BOU-COV:2026-12-19",
+   "title": "Sakamoto nickade in Coventrys första bortapoäng",
+   "lead": "Coventry kvitterade i 89:e minuten och tog 1–1 borta mot Bournemouth – lagets första poäng på bortaplan den här säsongen.",
+   "fig": [
+    "89'",
+    "Sakamotos kvitteringsmål"
+   ],
+   "teams": [
+    "epl:BOU",
+    "epl:COV"
+   ],
+   "body": [
+    "António Silva gav Bournemouth ledningen på tilläggstiden i första halvlek, och länge såg det ut att räcka. Men en minut före full tid nickade Tatsuhiro Sakamoto in kvitteringen för Coventry.",
+    "Poängen lyfter Coventry till 16 poäng, fortfarande bland lagen i nedre delen av tabellen. Bournemouth ligger i mitten med 23 poäng."
+   ],
+   "sources": [
+    [
+     "Sky Sports",
+     "https://www.skysports.com/football/bournemouth-vs-coventry-city/5977373586147046232"
+    ]
+   ]
+  },
   {
    "id": "malmo-skelleftea-0-4-pudas",
    "date": "2026-12-20T04:50+01:00",
