@@ -1,6 +1,238 @@
 {
- "updated": "2026-12-20T18:55+01:00",
+ "updated": "2026-12-20T19:55+01:00",
  "articles": [
+  {
+   "id": "union-hoffenheim-1-5-daghim-dubbel",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:UNI-TSG:2026-12-20",
+   "title": "Union rasade i julklappsmatchen – Hoffenheim körde över Berlin",
+   "lead": "Hoffenheim ledde med 3–0 i paus och vann till slut 5–1 på An der Alten Försterei. Adam Daghim gjorde två mål och Union går in i vinteruppehållet på sju poäng.",
+   "fig": [
+    "5–1",
+    "Hoffenheims seger i Berlin"
+   ],
+   "teams": [
+    "bundesliga:UNI",
+    "bundesliga:TSG"
+   ],
+   "body": [
+    "Matchen var i praktiken avgjord efter en kvart. Daghim satte 1–0 i sjunde minuten när en retur efter Adam Hložeks ribbskott hamnade hos honom, och sju minuter senare tappade Union-målvakten Frederik Rønnow ett skott från Fisnik Asllani – Hložek var först på bollen och gjorde 2–0.",
+    "Strax före paus slog Daghim till igen, den här gången med ett skott från kanten av straffområdet in i hörnet. Efter vilan förbättrades hemmalaget, men Vladimír Coufal ökade till 4–0 på en frispark i 64:e minuten.",
+    "Leopold Querfeld reducerade för Union i 79:e minuten, men inhopparen Valentin Lässig fastställde slutresultatet med ett distansskott på övertid.",
+    "Hoffenheim landar på 19 poäng och ligger i mitten av tabellen. För Union är läget mörkt: en seger på 14 omgångar, 12–37 i målskillnad och bara sju poäng inför uppehållet."
+   ],
+   "sources": [
+    [
+     "Fussballdaten",
+     "https://www.fussballdaten.de/news/slapstick-traumtore-berlin-hoffenheim-verschaerft-unions-krise/"
+    ],
+    [
+     "t-online",
+     "https://www.t-online.de/sport/fussball/bundesliga/id_101586578/bundesliga-hoffenheim-verschaerft-unions-krise-absturz-auf-platz-18-droht.html"
+    ]
+   ]
+  },
+  {
+   "id": "arsenal-man-utd-3-2-tzolis-havertz",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "epl",
+   "game": "epl:ARS-MUN:2026-12-20",
+   "title": "Arsenal höll emot – sex poängs julledning efter rysare mot United",
+   "lead": "Arsenal vann 3–2 mot Manchester United på Emirates och går in i julen sex poäng före Manchester City. United blir kvar i tabellens botten trots två mål av Bruno Fernandes.",
+   "fig": [
+    "6",
+    "poängs ledning för Arsenal över Manchester City"
+   ],
+   "teams": [
+    "epl:ARS",
+    "epl:MUN"
+   ],
+   "body": [
+    "Arsenal fick en drömstart. Christos Tzolis gav ledningen redan i sjunde minuten efter att Gabriel nickat ner en frispark till honom, och i 32:a minuten utökade Piero Hincapié till 2–0.",
+    "United kom tillbaka in i matchen på tilläggstid i första halvlek, när Bruno Fernandes satte en straff. Strax efter paus återställde Kai Havertz tvåmålsledningen från nära håll, men bara några minuter senare nickade Fernandes in sitt andra mål på inlägg från Marcus Rashford.",
+    "Därefter jagade gästerna kvitteringen utan att lyckas. United hade fler avslut (16 mot 11) och enligt statistiken betydligt högre förväntat målvärde, men David Raya stod för fyra räddningar. Ben White noterades för två målgivande passningar för Arsenal.",
+    "Segern tar Arsenal till 37 poäng efter 16 matcher. Manchester United har bara elva poäng och ligger sist, en poäng bakom Ipswich och Crystal Palace."
+   ],
+   "sources": [
+    [
+     "Dave Sport",
+     "https://dave.sport/news/arsenal-3-2-man-utd-match-report/"
+    ],
+    [
+     "VAVEL",
+     "https://www.vavel.com/en-us/soccer/2026/12/20/1284606-arsenal-vs-manchester-united-live-score-premier-league.html"
+    ]
+   ]
+  },
+  {
+   "id": "celta-atletico-0-2-llorente-hancko",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "laliga",
+   "game": "laliga:RCC-ATM:2026-12-20",
+   "title": "Llorente och Hancko bröt Atléticos svacka i Vigo",
+   "lead": "Atlético Madrid vann 2–0 borta mot Celta och tog sin första seger på tre ligamatcher. Celta har nu gått åtta raka ligamatcher utan vinst.",
+   "fig": [
+    "8",
+    "raka ligamatcher utan seger för Celta"
+   ],
+   "teams": [
+    "laliga:RCC",
+    "laliga:ATM"
+   ],
+   "body": [
+    "Marcos Llorente gav Atlético ledningen på tilläggstid i första halvlek när han var snabbast på en lös boll i straffområdet. Celtas bästa läge kom efter paus, då Jan Oblak styrde en frispark från Marcos Alonso i stolpen.",
+    "I 84:e minuten avgjorde Dávid Hancko med en nick på hörna från Jonathan David. Celta fick dessutom byta ut mittbacken Carl Starfelt i paus efter en krock.",
+    "Atlético når 38 poäng och ligger trea, två poäng bakom Real Madrid som spelar senare i kväll. Celta står kvar på 14 poäng nere i den undre halvan."
+   ],
+   "sources": [
+    [
+     "MinutoNoventa",
+     "https://minutonoventa.com/celta-atletico-0-2-cronica-balaidos-llorente-hancko/"
+    ]
+   ]
+  },
+  {
+   "id": "freiburg-stuttgart-2-1-goto-sent",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "bundesliga",
+   "game": "bundesliga:SCF-VFB:2026-12-20",
+   "title": "Goto nickade in segern på övertid – Freiburg övervintrar som tvåa",
+   "lead": "Keisuke Goto avgjorde i den fjärde tilläggsminuten när Freiburg slog Stuttgart med 2–1. Freiburg är nu bara en poäng bakom serieledande Leverkusen.",
+   "fig": [
+    "90+4",
+    "minuten då Goto avgjorde"
+   ],
+   "teams": [
+    "bundesliga:SCF",
+    "bundesliga:VFB"
+   ],
+   "body": [
+    "Yuito Suzuki gav Freiburg ledningen i 17:e minuten efter förarbete av Lukas Kübler. Stuttgart svarade direkt efter paus när Maximilian Mittelstädt kvitterade på passning från Chris Führich.",
+    "Matchen vände mot gästerna i slutskedet. Angelo Stiller fick sitt andra gula kort i 89:e minuten och Stuttgart fick spela med tio man. Freiburg tryckte på och inhopparen Goto nickade in 2–1 på övertid.",
+    "Freiburg har 30 poäng, lika många som tredjeplacerade Dortmund och en poäng bakom Leverkusen. Stuttgart ligger tolva på 17 poäng."
+   ],
+   "sources": [
+    [
+     "news.de",
+     "https://www.news.de/sport/860286841/sc-freiburg-vs-vfb-stuttgart-am-20-12-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
+    ]
+   ]
+  },
+  {
+   "id": "brighton-ipswich-4-0-gomez-dubbel",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "epl",
+   "game": "epl:BRI-IPS:2026-12-20",
+   "title": "Diego Gómez två mål när Brighton tog tillbaka tredjeplatsen",
+   "lead": "Brighton krossade Ipswich med 4–0 på Amex. Diego Gómez gjorde två mål och laget är tillbaka på tredje plats.",
+   "fig": [
+    "10",
+    "skott på mål för Brighton"
+   ],
+   "teams": [
+    "epl:BRI",
+    "epl:IPS"
+   ],
+   "body": [
+    "Gómez bröt dödläget med en volley vid bortre stolpen i 36:e minuten och gjorde 2–0 i 59:e minuten efter att ha tagit sig igenom ensam. Pascal Gross ökade nio minuter senare med ett hårt skott utanför straffområdet, och inhopparen Yankuba Minteh nickade in 4–0 på en hörna.",
+    "Brighton dominerade helt med två tredjedelar av bollinnehavet och 26 avslut. Laget har nu 30 poäng och är trea, medan Ipswich ligger på nedflyttningsplats med 12 poäng efter sin tionde förlust."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/football/story/_/id/50836729/brighton-hove-albion-ipswich-town-live-premier-league-updates"
+    ],
+    [
+     "NewsBytes",
+     "https://www.newsbytesapp.com/news/sports/brighton-hammer-ipswich-town-in-premier-league/story"
+    ]
+   ]
+  },
+  {
+   "id": "forest-everton-2-1-ndoye-delap",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "epl",
+   "game": "epl:NFO-EVE:2026-12-20",
+   "title": "Ndoye och Delap gav Forest segern – Everton utan vinst på sex",
+   "lead": "Nottingham Forest vann 2–1 hemma mot Everton och gick förbi motståndarna i tabellen. Everton har nu sex raka ligamatcher utan seger.",
+   "fig": [
+    "6",
+    "raka ligamatcher utan seger för Everton"
+   ],
+   "teams": [
+    "epl:NFO",
+    "epl:EVE"
+   ],
+   "body": [
+    "Dan Ndoye fick ett mål bortdömt för offside av VAR tidigt, men tog revansch i 42:a minuten när han tog sig förbi James Tarkowski och satte 1–0. I 60:e minuten dundrade Liam Delap in 2–0.",
+    "Harrison Armstrong nickade in en reducering på hörna i 75:e minuten och Everton jagade kvittering in i det sista. James Garner träffade stolpen och på övertid räddade Matz Sels ett läge för Brennan Johnson. Forest klättrar till 13:e plats, en placering före Everton."
+   ],
+   "sources": [
+    [
+     "Sky Sports",
+     "https://www.skysports.com/football/news/13623824/nottingham-forest-2-1-everton-dan-ndoye-and-liam-delap-goals-see-forest-leapfrog-toffees-despite-late-scares"
+    ]
+   ]
+  },
+  {
+   "id": "sunderland-palace-2-2-danso-overtid",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "epl",
+   "game": "epl:SUN-CRY:2026-12-20",
+   "title": "Danso räddade poäng på övertid – Palace tappade ledning igen",
+   "lead": "Crystal Palace ledde med 2–0 i paus men fick nöja sig med 2–2 mot Sunderland. Kevin Danso kvitterade i den femte tilläggsminuten.",
+   "fig": [
+    "7",
+    "poäng som Palace tappat från ledning sedan början av december"
+   ],
+   "teams": [
+    "epl:SUN",
+    "epl:CRY"
+   ],
+   "body": [
+    "Darío Osorio nickade in 1–0 för Palace i 18:e minuten efter en misslyckad uppspelning från Sunderland, och gjorde 2–0 på tilläggstid i första halvlek efter en VAR-granskning. Osorio fick dessutom ett andra gult kort före paus, men det upphävdes efter granskning.",
+    "Efter paus tog Sunderland över helt. Nordi Mukiele nickade in reduceringen på inlägg från Trai Hume, och i 95:e minuten var det Hume igen som serverade när Danso styrde in kvitteringen. Palace hade bara ett avslut i andra halvlek.",
+    "Det var första gången sedan 2002 som Sunderland hämtade upp 0–2 i paus i Premier League. Palace blir kvar under nedflyttningsstrecket över julen med 12 poäng, Sunderland har 14."
+   ],
+   "sources": [
+    [
+     "The Analyst",
+     "https://theanalyst.com/articles/sunderland-vs-crystal-palace-stats-premier-league-12-2026"
+    ],
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/soccer/articles/sunderland-2-2-crystal-palace-162253015.html"
+    ]
+   ]
+  },
+  {
+   "id": "rayo-malaga-3-2-pedrosa-de-frutos",
+   "date": "2026-12-20T19:55+01:00",
+   "league": "laliga",
+   "game": "laliga:RVC-MCF:2026-12-20",
+   "title": "Två snabba mål efter paus – Rayo vann mot jumbon Málaga",
+   "lead": "Rayo Vallecano vände 0–1 till 3–2 mot Málaga. Gästerna gjorde sin första match under nye tränaren Paco López och ligger kvar sist.",
+   "fig": [
+    "2",
+    "minuter mellan Rayos två mål efter paus"
+   ],
+   "teams": [
+    "laliga:RVC",
+    "laliga:MCF"
+   ],
+   "body": [
+    "Adrián Niño gav Málaga ledningen redan i tredje minuten, men i 23:e minuten styrde målvakten Alfonso Herrero in bollen i eget mål. Niño träffade också stolpen före paus.",
+    "Direkt efter vilan avgjorde Rayo: Adrià Pedrosa gjorde 2–1 i 49:e minuten och Jorge de Frutos 3–1 strax efter. Niño reducerade med sitt andra mål i 82:a minuten, men längre än så kom inte Málaga.",
+    "Rayo har 21 poäng och tar sig ifrån nedflyttningsstrecket. Málaga har fortfarande inte vunnit i ligan och har fem poäng på 17 matcher."
+   ],
+   "sources": [
+    [
+     "Diario Versión Final",
+     "https://diarioversionfinal.com/xvf-portada/vf-home/rayo-vallecano-vence-3-2-al-malaga-en-laliga-ea-sports/"
+    ]
+   ]
+  },
   {
    "id": "chicago-ottawa-2-5-batherson-dusseldorf",
    "date": "2026-12-20T18:55+01:00",
