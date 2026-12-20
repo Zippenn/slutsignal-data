@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:11+01:00",
+ "updated": "2026-12-21T00:01+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com",
  "cols": [
   "V",
@@ -76,20 +76,20 @@
      17
     ],
     [
-     "WAS",
-     "Washington Wizards",
+     "BKN",
+     "Brooklyn Nets",
      10,
      18
     ],
     [
-     "CHA",
-     "Charlotte Hornets",
-     9,
-     18
+     "WAS",
+     "Washington Wizards",
+     10,
+     19
     ],
     [
-     "BKN",
-     "Brooklyn Nets",
+     "CHA",
+     "Charlotte Hornets",
      9,
      18
     ],
@@ -277,7 +277,7 @@
   "2026-12-20T00:00Z ATL ORL 99-91",
   "2026-12-20T01:00Z DAL CHI 128-107",
   "2026-12-20T02:00Z DEN LAL 106-114",
-  "2026-12-20T20:00Z BKN WAS",
+  "2026-12-20T20:00Z BKN WAS 105-102",
   "2026-12-20T20:30Z TOR HOU",
   "2026-12-20T21:00Z MEM PHX",
   "2026-12-20T23:00Z CLE UTA",

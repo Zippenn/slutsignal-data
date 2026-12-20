@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:10+01:00",
+ "updated": "2026-12-21T00:01+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, sportsmole.co.uk, footballwebpages.co.uk",
  "cols": [
   "V",
@@ -70,14 +70,14 @@
      "ATA",
      "Atalanta",
      6,
-     4,
+     5,
      5
     ],
     [
      "NAP",
      "Napoli",
      5,
-     5,
+     6,
      5
     ],
     [
@@ -183,6 +183,6 @@
   "2026-12-20T14:00Z TOR CAG 1-0",
   "2026-12-20T14:00Z VEN MON 1-2",
   "2026-12-20T17:00Z GEN UDI 0-2",
-  "2026-12-20T19:45Z ATA NAP"
+  "2026-12-20T19:45Z ATA NAP 2-2"
  ]
 }

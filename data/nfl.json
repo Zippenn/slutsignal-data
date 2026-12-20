@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:30+01:00",
+ "updated": "2026-12-21T00:01+01:00",
  "source": "Sportradar, cbssports.com, espn.com",
  "cols": [
   "V",
@@ -35,7 +35,7 @@
      "MIA",
      "Miami Dolphins",
      1,
-     12,
+     13,
      0
     ]
    ]
@@ -47,7 +47,7 @@
      "CIN",
      "Cincinnati Bengals",
      9,
-     4,
+     5,
      0
     ],
     [
@@ -61,7 +61,7 @@
      "CLE",
      "Cleveland Browns",
      8,
-     5,
+     6,
      0
     ],
     [
@@ -79,7 +79,7 @@
     [
      "JAC",
      "Jacksonville Jaguars",
-     9,
+     10,
      4,
      0
     ],
@@ -87,20 +87,20 @@
      "HOU",
      "Houston Texans",
      5,
-     8,
+     9,
      0
     ],
     [
      "IND",
      "Indianapolis Colts",
      4,
-     9,
+     10,
      0
     ],
     [
      "TEN",
      "Tennessee Titans",
-     2,
+     3,
      11,
      0
     ]
@@ -145,7 +145,7 @@
     [
      "NYG",
      "New York Giants",
-     7,
+     8,
      5,
      1
     ],
@@ -153,7 +153,7 @@
      "WAS",
      "Washington Commanders",
      6,
-     6,
+     7,
      1
     ],
     [
@@ -199,7 +199,7 @@
     [
      "GB",
      "Green Bay Packers",
-     7,
+     8,
      6,
      0
     ]
@@ -211,7 +211,7 @@
     [
      "CAR",
      "Carolina Panthers",
-     7,
+     8,
      6,
      0
     ],
@@ -219,20 +219,20 @@
      "TB",
      "Tampa Bay Buccaneers",
      5,
-     8,
+     9,
      0
     ],
     [
      "NO",
      "New Orleans Saints",
-     3,
+     4,
      10,
      0
     ],
     [
      "ATL",
      "Atlanta Falcons",
-     3,
+     4,
      10,
      0
     ]
@@ -305,13 +305,13 @@
   "2026-12-19T22:00Z PHI SEA 17-25",
   "2026-12-20T01:20Z BUF CHI 34-28",
   "2026-12-20T18:00Z PIT BAL",
-  "2026-12-20T18:00Z WAS ATL",
-  "2026-12-20T18:00Z CAR CIN",
-  "2026-12-20T18:00Z NYG CLE",
-  "2026-12-20T18:00Z TEN IND",
-  "2026-12-20T18:00Z HOU JAC",
-  "2026-12-20T18:00Z GB MIA",
-  "2026-12-20T18:00Z TB NO",
+  "2026-12-20T18:00Z WAS ATL 21-22",
+  "2026-12-20T18:00Z CAR CIN 45-20",
+  "2026-12-20T18:00Z NYG CLE 21-13",
+  "2026-12-20T18:00Z TEN IND 20-14",
+  "2026-12-20T18:00Z HOU JAC 10-16",
+  "2026-12-20T18:00Z GB MIA 28-7",
+  "2026-12-20T18:00Z TB NO 20-32",
   "2026-12-20T21:05Z ARI NYJ",
   "2026-12-20T21:25Z LA DAL",
   "2026-12-20T21:25Z LV DEN",
