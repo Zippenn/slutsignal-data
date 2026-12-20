@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T04:07+01:00",
- "source": "sportsmole.co.uk, nos.nl, ziggo.nl, wanneerspeelt.nl, espn.com, footlive.com",
+ "updated": "2026-12-20T16:10+01:00",
+ "source": "sportsmole.co.uk, nos.nl, ziggo.nl, wanneerspeelt.nl, espn.com, footlive.com, skysports.com",
  "cols": [
   "V",
   "O",
@@ -42,11 +42,11 @@
     [
      "TWE",
      "Twente",
-     9,
+     10,
      3,
      3,
-     35,
-     16
+     38,
+     17
     ],
     [
      "AZ",
@@ -62,9 +62,9 @@
      "Feyenoord",
      7,
      5,
-     4,
-     44,
-     28
+     5,
+     45,
+     31
     ],
     [
      "FOR",
@@ -76,22 +76,22 @@
      25
     ],
     [
+     "NEC",
+     "NEC Nijmegen",
+     6,
+     5,
+     6,
+     28,
+     26
+    ],
+    [
      "GRO",
      "Groningen",
      5,
-     5,
      6,
-     38,
-     38
-    ],
-    [
-     "NEC",
-     "NEC Nijmegen",
-     5,
-     5,
      6,
-     25,
-     26
+     39,
+     39
     ],
     [
      "GAE",
@@ -115,10 +115,10 @@
      "CAM",
      "Cambuur",
      5,
-     4,
+     5,
      7,
-     32,
-     35
+     33,
+     36
     ],
     [
      "UTR",
@@ -161,9 +161,9 @@
      "ADO Den Haag",
      2,
      4,
-     9,
+     10,
      19,
-     32
+     35
     ],
     [
      "WIL",
@@ -190,9 +190,9 @@
   "2026-12-19T15:30Z EXC AZ 1-3",
   "2026-12-19T17:45Z FOR SPA 1-2",
   "2026-12-19T20:00Z UTR HEE 0-0",
-  "2026-12-20T11:15Z NEC ADO",
-  "2026-12-20T13:30Z CAM GRO",
-  "2026-12-20T13:30Z FEY TWE",
+  "2026-12-20T11:15Z NEC ADO 3-0",
+  "2026-12-20T13:30Z CAM GRO 1-1",
+  "2026-12-20T13:30Z FEY TWE 1-3",
   "2026-12-20T15:45Z GAE AJA",
   "2026-12-20T19:00Z PSV PEC"
  ]
