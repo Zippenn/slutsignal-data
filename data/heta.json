@@ -1,9 +1,14 @@
 {
- "updated": "2026-12-19T21:10+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Yahoo Sports, theScore, Irish Times, NBC Sports Bay Area, Sportradar, sportstatistik.nu, etusuora.com, orebrokings.com",
+ "updated": "2026-12-20T21:15+01:00",
+ "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Yahoo Sports, theScore, Irish Times, NBC Sports Bay Area, Sportradar, sportstatistik.nu, etusuora.com, orebrokings.com, ABC News, tvmatchen.nu",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
+   [
+    "Raphinha",
+    "Barcelona",
+    "Två mål när Barcelona vann med 3–0 mot Real Sociedad i lördags, 24 mål, flest i La Liga"
+   ],
    [
     "Erling Haaland",
     "Manchester City",
@@ -20,11 +25,6 @@
     "Två mål borta mot Arsenal i onsdags, 8 mål i Champions League, flest i turneringen"
    ],
    [
-    "Raphinha",
-    "Barcelona",
-    "22 mål på 16 matcher, leder La Ligas skytteliga"
-   ],
-   [
     "Dominic Calvert-Lewin",
     "Leeds United",
     "Två mål när Leeds vann med 3–0 mot Fulham i lördags"
@@ -37,14 +37,9 @@
     "5 mål och 3 assist på 4 matcher, NHL:s första stjärna förra veckan"
    ],
    [
-    "Cutter Gauthier",
-    "Anaheim Ducks",
-    "29 mål på 35 matcher, delar ledningen i NHL:s skytteliga"
-   ],
-   [
-    "Nico Hischier",
-    "New Jersey Devils",
-    "Hattrick när New Jersey vann med 7–1 mot Detroit förra veckan"
+    "Alex Laferriere",
+    "Los Angeles Kings",
+    "Hattrick mot Columbus i lördags"
    ],
    [
     "Connor McDavid",
@@ -52,21 +47,31 @@
     "75 poäng på 36 matcher, leder NHL:s poängliga"
    ],
    [
+    "Cutter Gauthier",
+    "Anaheim Ducks",
+    "29 mål på 35 matcher, delar ledningen i NHL:s skytteliga"
+   ],
+   [
     "Oscar Lindberg",
     "Skellefteå",
-    "28 poäng (9+19) på 23 matcher, delar ledningen i SHL:s poängliga"
+    "29 poäng (9+20) på 24 matcher, delar ledningen i SHL:s poängliga"
    ]
   ],
   "Basket": [
    [
-    "Jalen Suggs",
-    "Orlando Magic",
-    "45 poäng, karriärrekord, 7 returer och 7 assist när Orlando slog Brooklyn med 101–97"
+    "Cooper Flagg",
+    "Dallas Mavericks",
+    "48 poäng, 8 assist och 7 returer när Dallas slog Chicago med 128–107 i lördags"
    ],
    [
     "Luka Dončić",
     "Los Angeles Lakers",
     "42 poäng mot Minnesota, varav 31 i första perioden, Lakers-rekord, 36,1 poäng per match"
+   ],
+   [
+    "Jalen Suggs",
+    "Orlando Magic",
+    "45 poäng, karriärrekord, 7 returer och 7 assist när Orlando slog Brooklyn med 101–97"
    ],
    [
     "Victor Wembanyama",
@@ -77,33 +82,28 @@
     "Franz Wagner",
     "Orlando Magic",
     "31,5 poäng, 9,5 returer och 6,5 assist per match, veckans spelare i öst"
-   ],
-   [
-    "Alperen Sengun",
-    "Houston Rockets",
-    "27,0 poäng, 8,3 returer och 8,0 assist per match, veckans spelare i väst"
    ]
   ],
   "Amerikansk fotboll": [
+   [
+    "Josh Allen",
+    "Buffalo Bills",
+    "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
+   ],
+   [
+    "Jaxon Smith-Njigba",
+    "Seattle Seahawks",
+    "Touchdown när Seattle slog Philadelphia med 25–17 i lördags, flest mottagningsyards"
+   ],
    [
     "Brock Purdy",
     "San Francisco 49ers",
     "327 passningsyards och 3 touchdowns när 49ers slog Chargers med 31–21 i torsdags"
    ],
    [
-    "Jaxon Smith-Njigba",
-    "Seattle Seahawks",
-    "171 yards och 3 touchdowns mot Giants förra söndagen, flest mottagningsyards"
-   ],
-   [
     "Justin Jefferson",
     "Minnesota Vikings",
     "13 mottagningar för 219 yards och en touchdown, karriärrekord"
-   ],
-   [
-    "Jaylon Johnson",
-    "Chicago Bears",
-    "Två interceptions och en sack, veckans defensiva spelare i NFC"
    ],
    [
     "Joe Burrow",

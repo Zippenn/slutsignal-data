@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T21:10+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, ESPN, Yahoo Sports, theScore, Irish Times, NBC Sports Bay Area, allsvenskanhockey.se, orebrokings.com, fantacalcio/lifestyleblog.it, Flashscore",
+ "updated": "2026-12-20T21:15+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, ESPN, Yahoo Sports, theScore, Irish Times, NBC Sports Bay Area, allsvenskanhockey.se, orebrokings.com, fantacalcio/lifestyleblog.it, Flashscore, ABC News, tvmatchen.nu",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -34,7 +34,7 @@
    [
     "Raphinha",
     "Barcelona",
-    "Mål i 6–0 mot Málaga förra helgen, 22 mål på 16 matcher, flest i ligan"
+    "Två mål mot Real Sociedad i lördags, 24 mål, flest i ligan"
    ],
    [
     "Fermín López",
@@ -64,9 +64,9 @@
     "Mål när Leverkusen vann med 4–1 mot Frankfurt i lördags, 14 mål på 13 matcher, flest i ligan"
    ],
    [
-    "Felix Nmecha",
-    "Borussia Dortmund",
-    "Mål när Dortmund vann med 4–2 mot Augsburg förra helgen, 7 mål i ligan"
+    "Afonso Moreira",
+    "Bayer Leverkusen",
+    "Två mål när Leverkusen vann med 4–1 mot Frankfurt i lördags"
    ],
    [
     "Niclas Füllkrug",
@@ -79,9 +79,9 @@
     "8 assist på 10 matcher, flest assist i ligan"
    ],
    [
-    "Younes Ebnoutalib",
-    "Eintracht Frankfurt",
-    "8 mål på 13 matcher"
+    "Felix Nmecha",
+    "Borussia Dortmund",
+    "Mål när Dortmund vann med 4–2 mot Augsburg förra helgen, 7 mål i ligan"
    ]
   ],
   "seriea": [
@@ -147,12 +147,12 @@
    [
     "Thom van Bergen",
     "Groningen",
-    "10 mål på 15 matcher, flest mål i ligan"
+    "12 mål på 16 matcher, delar ledningen i skytteligan"
    ],
    [
     "Brynjólfur Willumsson",
     "Groningen",
-    "10 mål på 15 matcher"
+    "12 mål på 16 matcher, delar ledningen i skytteligan"
    ],
    [
     "Sven Mijnans",
@@ -248,29 +248,29 @@
   ],
   "shl": [
    [
+    "Jonathan Pudas",
+    "Skellefteå",
+    "Ett mål och två assist när Skellefteå vann med 4–0 mot Malmö i lördags"
+   ],
+   [
     "Viktor Lodin",
     "Färjestad",
-    "28 poäng (13+15) på 23 matcher, delar ledningen i poängligan"
+    "29 poäng (13+16) på 24 matcher, delar ledningen i poängligan"
    ],
    [
     "Oscar Lindberg",
     "Skellefteå",
-    "28 poäng (9+19) på 23 matcher, delar ledningen i poängligan"
-   ],
-   [
-    "Rickard Hugg",
-    "Skellefteå",
-    "22 poäng (9+13) på 23 matcher"
+    "29 poäng (9+20) på 24 matcher, delar ledningen i poängligan"
    ],
    [
     "Lukas Elvenes",
     "Växjö",
-    "22 poäng (4+18) på 19 matcher"
+    "22 poäng (4+18) på 20 matcher"
    ],
    [
-    "Jacob Peterson",
-    "Frölunda",
-    "21 poäng (9+12) på 26 matcher"
+    "Dylan McLaughlin",
+    "Timrå",
+    "22 poäng (9+13) på 24 matcher"
    ]
   ],
   "hockeyallsvenskan": [
@@ -334,14 +334,14 @@
     "5 mål och 3 assist på 4 matcher, NHL:s första stjärna förra veckan"
    ],
    [
-    "Cutter Gauthier",
-    "Anaheim Ducks",
-    "29 mål på 35 matcher, delar ledningen i skytteligan med Draisaitl"
+    "Alex Laferriere",
+    "Los Angeles Kings",
+    "Hattrick mot Columbus i lördags"
    ],
    [
-    "Cole Hutson",
-    "Washington Capitals",
-    "2 mål och 5 assist på 3 matcher, NHL:s tredje stjärna förra veckan"
+    "Valeri Nichushkin",
+    "Columbus Blue Jackets",
+    "Fyra assist när Columbus vann mot Los Angeles på straffar i lördags"
    ],
    [
     "Connor McDavid",
@@ -349,16 +349,16 @@
     "75 poäng (22+53) på 36 matcher, leder poängligan"
    ],
    [
-    "Leon Draisaitl",
-    "Edmonton Oilers",
-    "60 poäng (29+31) på 36 matcher, delar ledningen i skytteligan"
+    "Cutter Gauthier",
+    "Anaheim Ducks",
+    "29 mål på 35 matcher, delar ledningen i skytteligan med Draisaitl"
    ]
   ],
   "nba": [
    [
-    "Jalen Suggs",
-    "Orlando Magic",
-    "45 poäng, karriärrekord, 7 returer och 7 assist när Orlando slog Brooklyn med 101–97"
+    "Cooper Flagg",
+    "Dallas Mavericks",
+    "48 poäng, 8 assist och 7 returer när Dallas slog Chicago med 128–107 i lördags"
    ],
    [
     "Luka Dončić",
@@ -366,19 +366,19 @@
     "42 poäng mot Minnesota, varav 31 i första perioden, Lakers-rekord, 36,1 poäng per match"
    ],
    [
+    "Jalen Suggs",
+    "Orlando Magic",
+    "45 poäng, karriärrekord, 7 returer och 7 assist när Orlando slog Brooklyn med 101–97"
+   ],
+   [
+    "Jayson Tatum",
+    "Boston Celtics",
+    "35 poäng och 11 assist när Boston slog Utah med 144–129"
+   ],
+   [
     "Victor Wembanyama",
     "San Antonio Spurs",
     "46 poäng, 15 returer och 8 assist mot Clippers förra helgen, 32,2 poäng per match"
-   ],
-   [
-    "Franz Wagner",
-    "Orlando Magic",
-    "31,5 poäng, 9,5 returer och 6,5 assist per match, veckans spelare i öst"
-   ],
-   [
-    "Alperen Sengun",
-    "Houston Rockets",
-    "27,0 poäng, 8,3 returer och 8,0 assist per match, veckans spelare i väst"
    ]
   ],
   "basketligan": [
@@ -518,29 +518,29 @@
   ],
   "nfl": [
    [
+    "Josh Allen",
+    "Buffalo Bills",
+    "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
+   ],
+   [
+    "DJ Moore",
+    "Buffalo Bills",
+    "5 mottagningar för 130 yards och 2 touchdowns mot Chicago i lördags"
+   ],
+   [
+    "Jaxon Smith-Njigba",
+    "Seattle Seahawks",
+    "Touchdown när Seattle slog Philadelphia med 25–17 i lördags, flest mottagningsyards"
+   ],
+   [
     "Brock Purdy",
     "San Francisco 49ers",
     "327 passningsyards och 3 touchdowns när 49ers slog Chargers med 31–21 i torsdags"
    ],
    [
-    "Jaxon Smith-Njigba",
-    "Seattle Seahawks",
-    "171 yards och 3 touchdowns mot Giants förra söndagen, flest mottagningsyards"
-   ],
-   [
-    "Justin Jefferson",
-    "Minnesota Vikings",
-    "13 mottagningar för 219 yards och en touchdown, karriärrekord"
-   ],
-   [
     "Joe Burrow",
     "Cincinnati Bengals",
     "3 759 passningsyards och 30 touchdowns på 13 matcher, flest i ligan"
-   ],
-   [
-    "Jahmyr Gibbs",
-    "Detroit Lions",
-    "1 337 yards på marken och 17 touchdowns, flest yards på marken"
    ]
   ],
   "ncaaf": [
