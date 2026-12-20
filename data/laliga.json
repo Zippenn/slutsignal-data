@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:11+01:00",
+ "updated": "2026-12-20T19:15+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, espn.com",
  "cols": [
   "V",
@@ -27,7 +27,7 @@
     [
      "ATM",
      "Atlético Madrid",
-     11,
+     12,
      2,
      4
     ],
@@ -88,6 +88,13 @@
      8
     ],
     [
+     "RVC",
+     "Rayo Vallecano",
+     6,
+     3,
+     8
+    ],
+    [
      "DEP",
      "Deportivo La Coruña",
      4,
@@ -102,13 +109,6 @@
      8
     ],
     [
-     "RVC",
-     "Rayo Vallecano",
-     5,
-     3,
-     8
-    ],
-    [
      "VCF",
      "Valencia",
      4,
@@ -120,7 +120,7 @@
      "Celta Vigo",
      2,
      8,
-     6
+     7
     ],
     [
      "LEV",
@@ -148,7 +148,7 @@
      "Málaga",
      0,
      5,
-     11
+     12
     ]
    ]
   }
@@ -178,8 +178,8 @@
   "2026-12-19T15:15Z VCF ESP 0-2",
   "2026-12-19T17:30Z OSA VIL 1-3",
   "2026-12-19T20:00Z BAR RSO 3-0",
-  "2026-12-20T13:00Z RVC MCF",
-  "2026-12-20T15:15Z RCC ATM",
+  "2026-12-20T13:00Z RVC MCF 3-2",
+  "2026-12-20T15:15Z RCC ATM 0-2",
   "2026-12-20T17:30Z ALA ELC",
   "2026-12-20T17:30Z GET LEV",
   "2026-12-20T20:00Z DEP RMA",
