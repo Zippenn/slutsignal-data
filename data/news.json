@@ -1,6 +1,398 @@
 {
- "updated": "2026-12-19T23:50+01:00",
+ "updated": "2026-12-20T04:50+01:00",
  "articles": [
+  {
+   "id": "malmo-skelleftea-0-4-pudas",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "shl",
+   "game": "shl:MIF-SKE:2026-12-19",
+   "title": "Pudas satte fart på Skellefteå – Malmö blev mållöst",
+   "lead": "Skellefteå avgjorde i Malmö redan i första perioden och vann till slut med 4–0. Jonathan Pudas var inblandad i alla tre målen före första pausen.",
+   "fig": [
+    "4–0",
+    "Skellefteås fjärde raka seger"
+   ],
+   "teams": [
+    "shl:MIF",
+    "shl:SKE"
+   ],
+   "body": [
+    "Skellefteå lämnade inget utrymme för spänning. Efter första perioden stod det 3–0, och backen Jonathan Pudas hade ett finger med i samtliga mål – ett eget och två målgivande passningar.",
+    "Malmö fick aldrig hål på bortalagets försvar och blev utan mål på hemmaplan. Segern var Skellefteås fjärde i rad i SHL.",
+    "Västerbottningarna ligger nu trea med 48 poäng, en poäng bakom Frölunda, och har dessutom spelat tre matcher färre. Malmö är sexa med 35 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-19-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "timra-bjorkloven-3-6-wallmark",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "shl",
+   "game": "shl:TIK-IFB:2026-12-19",
+   "title": "Björklöven vände 0–2 i Timrå – Wallmark i huvudrollen",
+   "lead": "Timrå ledde med 2–0 efter första perioden, men Björklöven svarade med sex mål och vann med 6–3. Lucas Wallmark var med på både kvitteringen och ledningsmålet.",
+   "fig": [
+    "6–3",
+    "Björklövens fjärde raka seger"
+   ],
+   "teams": [
+    "shl:TIK",
+    "shl:IFB"
+   ],
+   "body": [
+    "Hemmalaget fick den bästa starten och gick till första paus med två måls ledning. Chris DiDomenico reducerade dock för Björklöven tidigt i andra perioden, och därefter tippade matchen över.",
+    "Oscar Tellström kvitterade i powerplay efter passning från Lucas Wallmark, som sedan själv gjorde 3–2, också det i numerärt överläge. Därifrån drog Umeålaget ifrån till 6–3.",
+    "Björklöven har nu vunnit fyra raka matcher och bröt samtidigt en svit på sju bortaförluster i följd. Laget har 29 poäng, fyra från Djurgården på tionde plats. Timrå har 32 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-19-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "linkoping-orebro-3-4-ot",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "shl",
+   "game": "shl:LHC-ORE:2026-12-19",
+   "title": "Linköping kvitterade med sju sekunder kvar – men förlorade i öppen bur",
+   "lead": "Linköping räddade sig kvar i matchen med en kvittering sju sekunder före slutet, men Örebro tog extrapoängen i förlängningen efter ett mål i tom kasse.",
+   "fig": [
+    "4–3",
+    "Örebro vann efter förlängning"
+   ],
+   "teams": [
+    "shl:LHC",
+    "shl:ORE"
+   ],
+   "body": [
+    "Dramatiken kom i slutet. Linköping låg under med 2–3 och lyckades kvittera när bara sju sekunder återstod av tredje perioden.",
+    "I förlängningen chansade hemmalaget genom att ta ut målvakten för en extra utespelare. Det straffade sig när Örebro fick in pucken i den tomma buren och vann med 4–3.",
+    "Örebro har 43 poäng och ligger fyra. Linköping har 24 poäng på trettonde plats, bara en poäng före HV71 på sista plats."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-19-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "vimmerby-leksand-2-3-ot",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:VIM-LIF:2026-12-19",
+   "title": "Leksand tog extrapoängen i Vimmerby",
+   "lead": "Leksand vann med 3–2 efter förlängning borta mot Vimmerby. Segern lyfter dalaklubben upp i nivå med MoDo i tabellen.",
+   "fig": [
+    "3–2",
+    "Leksand vann efter förlängning"
+   ],
+   "teams": [
+    "hockeyallsvenskan:VIM",
+    "hockeyallsvenskan:LIF"
+   ],
+   "body": [
+    "Det krävdes övertid för att skilja lagen åt i Vimmerby, och där var det Leksand som avgjorde. Laget har nu 53 poäng och ligger femma, på samma poäng som fyran MoDo.",
+    "Vimmerby fick en poäng men ligger kvar på näst sista plats med 31 poäng, sex poäng före jumbon Visby/Roma."
+   ],
+   "sources": [
+    [
+     "Mora Tidning",
+     "https://www.moratidning.se/sport/leksand-segrade-over-vimmerby-i-forlangningen"
+    ]
+   ]
+  },
+  {
+   "id": "modo-nybro-3-5",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:MODO-NYB:2026-12-19",
+   "title": "Nybro skrällde i Örnsköldsvik",
+   "lead": "Nybro vann med 5–3 borta mot MoDo, dagen efter en 0–5-förlust i Östersund. MoDo hade vunnit båda tidigare mötena den här säsongen.",
+   "fig": [
+    "5–3",
+    "Nybros seger i Hägglunds Arena"
+   ],
+   "teams": [
+    "hockeyallsvenskan:MODO",
+    "hockeyallsvenskan:NYB"
+   ],
+   "body": [
+    "MoDo gick in i matchen som favorit och hade slagit Nybro två gånger tidigare i höst, med 3–2 och 3–0. Den här gången var det smålänningarna som drog det längsta strået och vann med 5–3.",
+    "Segern kom dagen efter att Nybro förlorat med 0–5 mot Östersund. Laget har nu 36 poäng, lika många som Almtuna. MoDo tappade chansen att knappa in på toppen och ligger fyra med 53 poäng."
+   ],
+   "sources": [
+    [
+     "hockeyplus.se",
+     "https://www.hockeyplus.se/matcher/modo-nybro-ishockey-herrar/"
+    ]
+   ]
+  },
+  {
+   "id": "vaxjo-linkoping-ssl-4-3-ot",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "ssl",
+   "game": "ssl:VAX-LIN:2026-12-19",
+   "title": "Växjö vann förlängningsrysare mot Linköping",
+   "lead": "Växjö IBK slog Linköping med 4–3 efter förlängning i sista omgången före juluppehållet.",
+   "fig": [
+    "4–3",
+    "Växjö vann efter förlängning"
+   ],
+   "teams": [
+    "ssl:VAX",
+    "ssl:LIN"
+   ],
+   "body": [
+    "Matchen mellan två av lagen i tabellens övre halva krävde förlängning, och där var det Växjö som tog extrapoängen.",
+    "Linköping ligger kvar trea med 22 poäng, en poäng före Växjö. Superligan gör nu uppehåll och spelar nästa omgång den 26 december."
+   ],
+   "sources": [
+    [
+     "innebandyplus.se",
+     "https://www.innebandyplus.se/ssl-herrar/spelschema/"
+    ]
+   ]
+  },
+  {
+   "id": "kalmarsund-jonkoping-7-6",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "ssl",
+   "game": "ssl:KAL-JON:2026-12-19",
+   "title": "Kalmarsund vann målfesten mot Jönköping",
+   "lead": "FBC Kalmarsund besegrade Jönköping med 7–6 i en match som inte kunde avgöras på ordinarie tid.",
+   "fig": [
+    "7–6",
+    "Kalmarsunds seger efter förlängning"
+   ],
+   "teams": [
+    "ssl:KAL",
+    "ssl:JON"
+   ],
+   "body": [
+    "Det blev ett jämnt och målrikt möte i Kalmar som gick till avgörande efter full tid. Enligt innebandyplus avgjordes matchen på straffar, och hemmalaget tog den extra poängen.",
+    "Kalmarsund har nu 17 poäng och ligger sexa. Jönköping är femma med 20 poäng när serien går på juluppehåll."
+   ],
+   "sources": [
+    [
+     "innebandyplus.se",
+     "https://www.innebandyplus.se/matcher/fbc-kalmarsund-jonkoping-innebandy-herrar/"
+    ]
+   ]
+  },
+  {
+   "id": "sloga-lulea-78-83",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "basketligan",
+   "game": "basketligan:SLO-LUL:2026-12-19",
+   "title": "BC Luleå höll undan i Uppsala",
+   "lead": "BC Luleå vann med 83–78 borta mot Sloga Uppsala och håller jämna steg med topplagen.",
+   "fig": [
+    "83–78",
+    "Luleås bortaseger"
+   ],
+   "teams": [
+    "basketligan:SLO",
+    "basketligan:LUL"
+   ],
+   "body": [
+    "Luleå tog sin tolfte seger för säsongen efter fem poängs marginal mot Sloga. Laget har nu 12 vinster och 5 förluster och ligger fyra, en vinst bakom trion Jämtland, Norrköping och Södertälje.",
+    "Sloga har 5 vinster och 12 förluster och ligger nia i tabellen."
+   ],
+   "sources": []
+  },
+  {
+   "id": "aik-storvreta-ssl-4-9",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "ssl",
+   "game": "ssl:AIK-STO:2026-12-19",
+   "title": "Storvreta obesegrat in i julen efter storseger i Solna",
+   "lead": "Storvreta vann med 9–4 mot AIK och har efter elva omgångar ännu inte förlorat en match.",
+   "fig": [
+    "9–4",
+    "Storvreta obesegrat efter 11 omgångar"
+   ],
+   "teams": [
+    "ssl:AIK",
+    "ssl:STO"
+   ],
+   "body": [
+    "Serieledaren åkte till Solnahallen med en lång segersvit i ryggen och fortsatte i samma stil. Det blev 9–4 mot ett AIK som ligger sist i tabellen.",
+    "Storvreta har åtta vinster och tre segrar efter förlängning – inga förluster alls – och 30 poäng. Det är fyra poäng ner till Falun på andra plats. AIK har sex poäng och nio förluster på elva matcher."
+   ],
+   "sources": [
+    [
+     "innebandyplus.se",
+     "https://www.innebandyplus.se/matcher/aik-storvreta-innebandy-herrar/"
+    ]
+   ]
+  },
+  {
+   "id": "visby-dalen-5-11",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "ssl",
+   "game": "ssl:VIS-DAL:2026-12-19",
+   "title": "Dalen bröt förlustsviten med elva mål på Gotland",
+   "lead": "Dalen vann med 11–5 borta mot Visby och bröt därmed en svit på tre raka förluster.",
+   "fig": [
+    "11–5",
+    "Dalens seger i Visby"
+   ],
+   "teams": [
+    "ssl:VIS",
+    "ssl:DAL"
+   ],
+   "body": [
+    "Umeålaget kom till Gotland efter tre förluster i rad men lämnade med en klar seger. Elva gjorda mål gav Dalen tre efterlängtade poäng före uppehållet.",
+    "Dalen har nu 16 poäng, lika många som Mullsjö. Visby förlorade sin tredje raka match och ligger näst sist med nio poäng."
+   ],
+   "sources": [
+    [
+     "innebandyplus.se",
+     "https://www.innebandyplus.se/matcher/visby-dalen-innebandy-herrar/"
+    ]
+   ]
+  },
+  {
+   "id": "brynas-farjestad-winter-classic",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "shl",
+   "game": "shl:BIF-FBK:2026-12-19",
+   "title": "Brynäs vann Winter Classic inför nästan 18 000 i Tierp",
+   "lead": "Brynäs slog serieledaren Färjestad med 4–2 i utomhusmatchen i Tierp. 17 890 åskådare såg segern.",
+   "fig": [
+    "17 890",
+    "åskådare i Tierp Arena"
+   ],
+   "teams": [
+    "shl:BIF",
+    "shl:FBK"
+   ],
+   "body": [
+    "Säsongens Winter Classic blev en fest för Brynäs. Gävlelaget besegrade tabellettan Färjestad med 4–2 under öppen himmel i Tierp Arena, inför 17 890 åskådare.",
+    "Segern var Brynäs åttonde på de tio senaste matcherna. Laget har nu 38 poäng och ligger femma.",
+    "Färjestad tappade poäng men leder fortfarande serien klart, med 58 poäng – nio före Frölunda."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-19-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "hv71-frolunda-1-0-ot-ang",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "shl",
+   "game": "shl:HV-FHC:2026-12-19",
+   "title": "Ang avgjorde på returen – 20-årige Liv höll nollan mot Frölunda",
+   "lead": "HV71 slog Frölunda med 1–0 efter förlängning. Jonathan Ang satte segermålet och målvakten Herman Liv tog sin första nolla i SHL.",
+   "fig": [
+    "1–0",
+    "Herman Livs första SHL-nolla"
+   ],
+   "teams": [
+    "shl:HV",
+    "shl:FHC"
+   ],
+   "body": [
+    "Det var ett tätt möte där målvakterna stod i fokus. HV71:s 20-årige Herman Liv höll tätt i 60 minuter och stod emot även när Frölunda fick ett powerplay sent i tredje perioden.",
+    "På andra sidan höll Frölundas målvaktsspel matchen mållös under ordinarie tid. Avgörandet kom först i förlängningen, när Jonathan Ang var först på en retur och skickade in 1–0.",
+    "HV71 bröt därmed två sviter: laget hade förlorat tre raka matcher och Frölunda hade vunnit de sju senaste inbördes mötena. För Frölunda var det i stället sjätte raka förlusten på bortaplan.",
+    "Trots extrapoängen ligger HV71 sist med 23 poäng, en poäng bakom Linköping. Frölunda är tvåa med 49 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-19-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "djurgarden-rogle-4-2-vejdemo",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "shl",
+   "game": "shl:DIF-RBK:2026-12-19",
+   "title": "Vejdemo bröt måltorkan – Djurgården klev in på slutspelsplats",
+   "lead": "Djurgården slog Rögle med 4–2. Lukas Vejdemo gjorde det avgörande 3–2-målet och fick sitt första mål på 16 matcher.",
+   "fig": [
+    "3",
+    "raka segrar under Mikael Håkanson"
+   ],
+   "teams": [
+    "shl:DIF",
+    "shl:RBK"
+   ],
+   "body": [
+    "Djurgården fortsätter att plocka poäng efter tränarbytet. Charles Hudon och Colby Sissons gjorde varsitt powerplaymål, och mitt i tredje perioden avgjorde Lukas Vejdemo med 3–2.",
+    "För Vejdemo var målet efterlängtat – det var hans första på 16 matcher. Djurgården punkterade sedan matchen med ytterligare ett mål.",
+    "Sedan Mikael Håkanson tog över efter Robert Kimby har laget tagit 10 av 12 möjliga poäng, och tre raka segrar. Djurgården har 33 poäng, lika många som Rögle, och har tagit sig in på slutspelsplats."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-19-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "lulea-vaxjo-4-2",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "shl",
+   "game": "shl:LHF-VLH:2026-12-19",
+   "title": "Luleå fortsatte klättringen – Växjö slogs med 4–2",
+   "lead": "Luleå vann med 4–2 hemma mot Växjö och har tagit full pott i båda matcherna efter landslagsuppehållet.",
+   "fig": [
+    "6",
+    "poäng på två matcher för Luleå"
+   ],
+   "teams": [
+    "shl:LHF",
+    "shl:VLH"
+   ],
+   "body": [
+    "Luleå har kommit tillbaka starkt efter uppehållet. Segern mot Växjö var den andra raka och gav laget sex poäng av sex möjliga.",
+    "Norrbottningarna har nu 34 poäng och ligger sjua, en poäng bakom Malmö. Växjö har lika många poäng men sämre placering."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-19-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "lund-mullsjo-4-9",
+   "date": "2026-12-20T04:50+01:00",
+   "league": "ssl",
+   "game": "ssl:LUN-MUL:2026-12-19",
+   "title": "Mullsjö körde över Lund",
+   "lead": "Mullsjö vann med 9–4 borta mot Lund i lördagens första superligamatch.",
+   "fig": [
+    "9–4",
+    "Mullsjös bortaseger"
+   ],
+   "teams": [
+    "ssl:LUN",
+    "ssl:MUL"
+   ],
+   "body": [
+    "Mullsjö tog en klar seger i Lund och gick till juluppehållet med tre nya poäng. Laget har 16 poäng och ligger sjua.",
+    "Lund blir kvar på 12 poäng och ligger elva, i en tät klunga med Pixbo och Warberg."
+   ],
+   "sources": [
+    [
+     "innebandyplus.se",
+     "https://www.innebandyplus.se/matcher/lund-hide-a-lite-mullsjo-innebandy-herrar/"
+    ]
+   ]
+  },
   {
    "id": "panthers-flames-4-1-markstrom-600",
    "date": "2026-12-19T23:50+01:00",
