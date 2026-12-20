@@ -1,6 +1,323 @@
 {
- "updated": "2026-12-20T22:45+01:00",
+ "updated": "2026-12-21T00:55+01:00",
  "articles": [
+  {
+   "id": "deportivo-real-madrid-0-3-mbappe-dubbel",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "laliga",
+   "game": "laliga:DEP-RMA:2026-12-20",
+   "title": "Mbappé firade 28-årsdagen med två mål – Madrid vann i Riazor",
+   "lead": "Kylian Mbappé gjorde två mål på sin födelsedag när Real Madrid vann med 3–0 borta mot Deportivo. Jude Bellingham satte punkt och avståndet upp till Barcelona är fortsatt åtta poäng.",
+   "fig": [
+    "8",
+    "poäng upp till serieledande Barcelona"
+   ],
+   "teams": [
+    "laliga:DEP",
+    "laliga:RMA"
+   ],
+   "body": [
+    "Ledningen kom efter tjugo minuter. David Mella fick ett inlägg från Diomande på handen i straffområdet och Mbappé slog säkert in straffen. Deportivo skapade en del, men Thibaut Courtois svarade för sju räddningar och höll nollan.",
+    "Mbappé dubblade ledningen i 65:e minuten och spelade sedan fram till 3–0, som Bellingham gjorde på egen hand i 78:e minuten. Eduardo Camavinga varnades tidigt och blev kvar i omklädningsrummet i paus, Bernardo Silva ersatte honom.",
+    "Real Madrid har 43 poäng efter 18 omgångar och ligger tvåa, åtta poäng efter Barcelona. Deportivo står på 19 poäng och är fortsatt trettonde."
+   ],
+   "sources": [
+    [
+     "Estrella Digital",
+     "https://www.estrelladigital.es/deportes/deportivo-real-madrid-0-3-cronica-mbappe-doblete-bellingham-clasificacion-laliga/20261220232310455441.html"
+    ]
+   ]
+  },
+  {
+   "id": "nets-wizards-105-102-murphy-steal",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nba",
+   "game": "nba:BKN-WAS:2026-12-20",
+   "title": "Murphys snatteri räddade Nets – sällsynt hemmaseger mot Wizards",
+   "lead": "Trey Murphy III gjorde 22 poäng och stal bollen med 18,6 sekunder kvar när Brooklyn slog Washington med 105–102. Det var bara Nets tredje hemmaseger för säsongen.",
+   "fig": [
+    "3–10",
+    "Nets hemmafacit – sämst i öst"
+   ],
+   "teams": [
+    "nba:BKN",
+    "nba:WAS"
+   ],
+   "body": [
+    "Brooklyn låg under med tio poäng i andra perioden men vände med en 28–9-löpning över halvtidspausen, där Murphy stod för fjorton raka Nets-poäng. Efter att Washington tagit tillbaka ledningen tidigt i fjärde perioden gav Egor Dëmin hemmalaget ledningen för gott med en trea.",
+    "Med Nets två poäng före snodde Murphy en passning från Trae Young, och rookien Mikel Brown Jr. satte båda straffarna strax efter. Brown slutade på 20 poäng och karriärbästa åtta returer – hans fjärde raka match med minst 20 poäng. Julius Randle bidrog med 15 poäng, 8 returer och 8 assist och Dëmin med 17 från bänken.",
+    "Anthony Davis gjorde 23 poäng och Young 21 poäng och nio assist för Wizards. Med segern går Brooklyn (10–18) förbi Washington (10–19) i östtabellen."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/nets-rally-wizards-rare-home-233710349.html"
+    ]
+   ]
+  },
+  {
+   "id": "atalanta-napoli-2-2-krstovic",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "seriea",
+   "game": "seriea:ATA-NAP:2026-12-20",
+   "title": "Napoli tappade ledningen två gånger i Bergamo",
+   "lead": "Napoli gick före både genom Rasmus Højlund och Scott McTominay, men Atalanta kom tillbaka varje gång. Matchen slutade 2–2.",
+   "fig": [
+    "2",
+    "gånger Atalanta kvitterade"
+   ],
+   "teams": [
+    "seriea:ATA",
+    "seriea:NAP"
+   ],
+   "body": [
+    "Højlund gav gästerna ledningen efter en kvart på framspel av Matteo Politano. Franck Kessié kvitterade på straff strax före paus efter att Rafa Marín fällt Mario Pasalić, men Napoli svarade direkt när McTominay nickade in en hörna från Noa Lang på tilläggstid – målet godkändes efter en VAR-granskning.",
+    "Drygt tjugo minuter in i andra halvlek slog Lang en slarvig bakåtpassning som Nikola Krstović tog vara på och gjorde 2–2 av. Båda målvakterna fick jobba, och Napoli sköt 18 skott mot Atalantas 12. Giovanni Di Lorenzo tvingades kliva av skadad i halvtid.",
+    "Atalanta och Napoli fortsätter att ligga sida vid sida i mitten av tabellen, på nionde respektive tionde plats."
+   ],
+   "sources": [
+    [
+     "Sportflash24",
+     "https://www.sportflash24.it/atalanta-napoli-2-2-cronaca-azioni-20-dicembre-2026-271729"
+    ]
+   ]
+  },
+  {
+   "id": "panthers-bengals-45-20-young-mcmillan",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:CAR-CIN:2026-12-20",
+   "title": "Young och McMillan sköt sönder Bengals – Carolina tog divisionen igen",
+   "lead": "Bryce Young kastade fyra touchdowns när Carolina krossade Cincinnati med 45–20. Segern säkrade Panthers andra raka divisionstitel i NFC South.",
+   "fig": [
+    "171",
+    "passningsyards för Tetairoa McMillan"
+   ],
+   "teams": [
+    "nfl:CAR",
+    "nfl:CIN"
+   ],
+   "body": [
+    "Panthers ledde 14–7 efter första kvarten och drog ifrån till 31–13 i halvtid. Young avslutade med 23 lyckade av 31 passningar för 340 yards, fyra touchdowns och ingen interception.",
+    "Hans favoritmål var Tetairoa McMillan, som fångade fem bollar för 171 yards och två touchdowns. Chuba Hubbard sprang för 100 yards och två touchdowns på 19 försök.",
+    "Joe Burrow kastade för 257 yards och två touchdowns för Bengals, och Ja'Marr Chase fångade nio bollar för 121 yards. Cincinnati (9–5) leder ändå AFC North, medan Carolina står på 8–6 och är klart för slutspel som divisionsvinnare."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140792"
+    ]
+   ]
+  },
+  {
+   "id": "jaguars-texans-16-10-afc-south",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:HOU-JAC:2026-12-20",
+   "title": "Jaguars försvar säkrade AFC South i regnet",
+   "lead": "Jacksonville vann med 16–10 i Houston och tog därmed sin andra raka divisionstitel. Cairo Little sparkade tre field goals och försvaret höll Texans till ett enda touchdown.",
+   "fig": [
+    "1 av 13",
+    "Houstons tredjeförsök"
+   ],
+   "teams": [
+    "nfl:HOU",
+    "nfl:JAC"
+   ],
+   "body": [
+    "Jaguars byggde ledningen långsamt: två field goals av Little och en touchdownlöpning av Bhayshul Tuten gav 13–0 innan Houston fick in en 59-yards field goal före paus. C.J. Stroud hittade Marvin Harrison för ett 27-yards touchdown i tredje kvarten, men Littles tredje spark höll gästerna kvar i ledningen.",
+    "Quinn Ewers fick bara 80 passningsyards för Jacksonville, men löpspelet gav 161 yards mot Houstons 29. Stroud kastade två interceptions och Texans klarade bara ett av 13 tredjeförsök. Jaguars står nu på 10–4, Houston på 5–9."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140795"
+    ]
+   ]
+  },
+  {
+   "id": "steelers-ravens-13-13-oavgjort",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:PIT-BAL:2026-12-20",
+   "title": "Ingen vinnare i Pittsburgh – Steelers och Ravens delade på 13–13",
+   "lead": "Steelers och Ravens spelade oavgjort 13–13 efter en mållös förlängning. Resultatet kostar Pittsburgh i jakten på Cincinnati i AFC North.",
+   "fig": [
+    "13–13",
+    "efter förlängning"
+   ],
+   "teams": [
+    "nfl:PIT",
+    "nfl:BAL"
+   ],
+   "body": [
+    "All offensiv i första halvlek kom i andra kvarten: Matt Badgley sparkade en field goal, Derrick Henry svarade med ett touchdown för Baltimore och Mason Rudolph sprang själv in ett touchdown för Pittsburgh. I fjärde kvarten bytte lagen field goals – Tyler Loop två för Ravens och Badgley en för Steelers – och Loops 43-yardare tvingade fram förlängning.",
+    "Ingen lyckades göra poäng i förlängningen. Rudolph kastade för 209 yards utan touchdown och Jacoby Brissett för 181 yards med en interception. Pittsburgh står på 8–5–1, en halv seger bakom Cincinnati, medan Baltimore har 4–9–1."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140794"
+    ]
+   ]
+  },
+  {
+   "id": "falcons-commanders-22-21-branch",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:WAS-ATL:2026-12-20",
+   "title": "Tvåpoängare med 25 sekunder kvar – Falcons stal segern i Landover",
+   "lead": "Andy Dalton hittade Zachariah Branch för ett touchdown med 25 sekunder kvar, och Atlanta valde att gå för två poäng. Det lyckades, och Falcons vann med 22–21 över Washington.",
+   "fig": [
+    "0:25",
+    "kvar när Atlanta tog ledningen"
+   ],
+   "teams": [
+    "nfl:WAS",
+    "nfl:ATL"
+   ],
+   "body": [
+    "Washington ledde 7–0 i halvtid efter Jayden Daniels 13-yards touchdownpass till Terrell Burks. Atlanta svarade med två touchdownpassningar av Dalton i tredje kvarten, men Samuel Styles tog tillbaka en fumble från Bijan Robinson hela vägen och kvitterade till 14–14.",
+    "Daniels gav hemmalaget ledningen igen med ett 21-yards pass till Antonio Williams i fjärde kvarten. Dalton körde dock ett sista drive och avslutade med 29-yardspasset till Branch, följt av ett lyckat tvåpoängsförsök.",
+    "Dalton slutade på 309 yards och tre touchdowns, medan Daniels kastade två interceptions. Atlanta förbättrar till 4–10 och Washington faller till 6–7–1."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140791"
+    ]
+   ]
+  },
+  {
+   "id": "giants-browns-21-13-skattebo",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:NYG-CLE:2026-12-20",
+   "title": "Giants vände i andra halvlek och fortsätter leda NFC East",
+   "lead": "New York låg under 0–10 i halvtid men gjorde tre raka touchdowns och vann med 21–13 mot Cleveland. Cam Skattebo sprang för 117 yards.",
+   "fig": [
+    "117",
+    "rusningsyards för Cam Skattebo"
+   ],
+   "teams": [
+    "nfl:NYG",
+    "nfl:CLE"
+   ],
+   "body": [
+    "Browns tog ledningen på en field goal av Andre Szmyt och ett kort touchdown på marken. Efter paus tog Giants över: Skattebo sprang in 10–7 i tredje kvarten, Tyrone Tracy ökade på i den fjärde och J.J. McCarthy hittade Malik Nabers för 18 yards och 21–10.",
+    "Sanders kastade två interceptions och inga touchdowns, trots att Harold Fannin fångade sju bollar för 114 yards. Giants står på 8–5–1 och toppar NFC East, medan Cleveland har 8–6."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140793"
+    ]
+   ]
+  },
+  {
+   "id": "packers-dolphins-28-7-love",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:GB-MIA:2026-12-20",
+   "title": "Love ledde Packers förbi tandlösa Dolphins",
+   "lead": "Jordan Love var inblandad i tre touchdowns när Green Bay vann med 28–7 hemma mot Miami. Dolphins står nu på 1–13.",
+   "fig": [
+    "380–161",
+    "totala yards, Packers mot Dolphins"
+   ],
+   "teams": [
+    "nfl:GB",
+    "nfl:MIA"
+   ],
+   "body": [
+    "Love sprang själv in det första touchdownet och kastade till Christian Brooks för 14–7 i halvtid, efter att Malik Willis hittat Kevin Coleman på ett 38-yardspass för Miamis enda poäng. I fjärde kvarten avgjorde Josh Jacobs och Christian Watson med var sitt touchdown.",
+    "Love avslutade med 215 passningsyards och två touchdowns utan interception. Packers förbättrar till 8–6."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140788"
+    ]
+   ]
+  },
+  {
+   "id": "saints-buccaneers-32-20-estime",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:TB-NO:2026-12-20",
+   "title": "22 poäng i tredje kvarten – Saints bröt förlustsviten i Tampa",
+   "lead": "New Orleans låg under 3–10 i halvtid men vann med 32–20 hos Tampa Bay. Audric Estime gjorde två touchdowns och Saints bröt en svit på fyra raka förluster.",
+   "fig": [
+    "22",
+    "Saints-poäng i tredje kvarten"
+   ],
+   "teams": [
+    "nfl:TB",
+    "nfl:NO"
+   ],
+   "body": [
+    "Sean Tucker gav Buccaneers ledningen med ett kort touchdown i andra kvarten. Efter paus exploderade Saints: Estime sprang 46 yards till touchdown och Spencer Rattler hittade Chris Olave på ett 65-yardspass, Travis Etienne sprang också in ett touchdown, medan Tucker gjorde sitt andra för Tampa Bay i en vild tredje kvart.",
+    "Estime satte punkt med ett tvåyards touchdown i fjärde kvarten. Baker Mayfield kastade två interceptions och bara 167 yards. Buccaneers faller till 5–9 och slutspelschanserna är i praktiken borta; Saints har 4–10."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140789"
+    ]
+   ]
+  },
+  {
+   "id": "titans-colts-20-14-ward",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "nfl",
+   "game": "nfl:TEN-IND:2026-12-20",
+   "title": "Ward och Pollard gav Titans andra segern över Colts",
+   "lead": "Tennessee ledde 20–0 i andra kvarten och höll sedan undan till 20–14 mot Indianapolis. Därmed vann Titans båda divisionsmötena med Colts den här säsongen.",
+   "fig": [
+    "143",
+    "rusningsyards för Tony Pollard"
+   ],
+   "teams": [
+    "nfl:TEN",
+    "nfl:IND"
+   ],
+   "body": [
+    "Cam Ward kastade touchdownpassningar till Elic Ayomanor och Greg Helm i första kvarten, och två field goals gav 20–0. Anthony Richardson sprang in Colts första touchdown före paus och Seth McGowan sprang 57 yards till 20–14 i tredje kvarten, men sedan blev det mållöst.",
+    "Ward slutade på 249 yards och två touchdowns, och Tony Pollard bar bollen 25 gånger för 143 yards. Titans har 3–11, Colts 4–10."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140790"
+    ]
+   ]
+  },
+  {
+   "id": "getafe-levante-1-0-unal-straff",
+   "date": "2026-12-21T00:55+01:00",
+   "league": "laliga",
+   "game": "laliga:GET-LEV:2026-12-20",
+   "title": "Ünal avgjorde på straff i 90:e – Levante kvar under strecket",
+   "lead": "Enes Ünal slog in en straff i matchens sista minut och gav Getafe 1–0 mot Levante. Gästerna fick dessutom en man utvisad i slutskedet.",
+   "fig": [
+    "90'",
+    "Ünals straffmål"
+   ],
+   "teams": [
+    "laliga:GET",
+    "laliga:LEV"
+   ],
+   "body": [
+    "Bottenmötet på Coliseum Alfonso Pérez var mållöst nästan hela vägen innan Ünal satte straffen i 90:e minuten. Levantes Nacho Pérez visades ut efter två gula kort på tilläggstid.",
+    "Segern lyfter Getafe till 16 poäng och sextonde plats. Levante har 13 poäng och ligger artonde, på nedflyttningsplats."
+   ],
+   "sources": [
+    [
+     "Anecdotarios",
+     "https://anecdotarios.com/2026/12/20/getafe-vs-levante-previa-horario-y-como-llegan-para-la-fecha-17-de-la-liga/"
+    ]
+   ]
+  },
   {
    "id": "schalke-gladbach-2-1-ayhan-904",
    "date": "2026-12-20T22:45+01:00",
