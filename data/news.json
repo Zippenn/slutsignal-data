@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-21T23:50+01:00",
+ "updated": "2026-12-22T00:45+01:00",
  "articles": [
+  {
+   "id": "chelsea-aston-villa-0-2-alysson-dubbel",
+   "date": "2026-12-22T00:45+01:00",
+   "league": "epl",
+   "game": "epl:CFC-AVL:2026-12-21",
+   "title": "Alysson sänkte Chelsea – Villa höll undan med tio man",
+   "lead": "Aston Villa vann med 2–0 på Stamford Bridge efter två mål av Alysson i första halvlek. Gästerna spelade med en man mindre i över en halvtimme men obesegrade sviten är nu uppe i tolv matcher.",
+   "fig": [
+    "12",
+    "raka ligamatcher utan förlust för Aston Villa"
+   ],
+   "teams": [
+    "epl:CFC",
+    "epl:AVL"
+   ],
+   "body": [
+    "Villa tog ledningen redan i nionde minuten. Johan Manzambi slog ett högt inlägg som Chelseas Pep Chavarría inte fick bort, och Alysson var på plats. Strax före paus, i 37:e minuten, var samma duo inblandad igen: Manzambi serverade och Alysson satte 2–0 förbi Emiliano Martínez.",
+    "Matchen tog en ny vändning tio minuter in i andra halvlek. João Gomes, som redan var varnad, fällde Moisés Caicedo och fick sitt andra gula kort. Kort därefter visade domaren John Brooks rött även för Alysson efter en fällning på Chavarría, men efter granskning vid sidlinjen ändrades utvisningen till en varning.",
+    "Chelsea fick bollen i nät två gånger – först genom Danny Welbeck och sedan genom João Pedro, som gjorde comeback efter skada – men båda målen dömdes bort för offside. Villa kunde därmed rida ut sista halvtimmen utan insläppt mål.",
+    "För brasilianske Alysson var det mål nummer sju och åtta för säsongen. Segern tar Aston Villa till 25 poäng, i klump med Brentford och Newcastle, medan Chelsea står kvar på 23 poäng på tiondeplatsen."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/soccer/report/_/gameId/401879202"
+    ],
+    [
+     "Dave Sport",
+     "https://dave.sport/news/chelsea-aston-villa-alysson-report/"
+    ]
+   ]
+  },
   {
    "id": "athletic-betis-2-1-nico-williams-nio-man",
    "date": "2026-12-21T23:50+01:00",
