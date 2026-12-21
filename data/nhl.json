@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:07+01:00",
+ "updated": "2026-12-21T22:36+01:00",
  "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com, flashscoreusa.com",
  "cols": [
   "V",
@@ -63,7 +63,7 @@
      "TOR",
      "Toronto Maple Leafs",
      12,
-     19,
+     20,
      6
     ]
    ]
@@ -102,7 +102,7 @@
     [
      "WSH",
      "Washington Capitals",
-     18,
+     19,
      15,
      0
     ],
@@ -339,7 +339,7 @@
   "2026-12-21T00:00Z NJ NSH 2-3",
   "2026-12-21T00:00Z NYI NYR 4-3 OT ; Matthew Schaefer avgjorde i förlängningen",
   "2026-12-21T01:00Z COL SEA 5-4 OT ; Nazem Kadri avgjorde i förlängningen, MacKinnon två mål i comebacken",
-  "2026-12-21T19:00Z TOR WSH",
+  "2026-12-21T19:00Z TOR WSH 0-3 ; Logan Thompson hållde nollan med 24 räddningar",
   "2026-12-22T00:00Z FLA STL",
   "2026-12-22T00:00Z PHI CBJ",
   "2026-12-22T02:00Z VAN UTA",
