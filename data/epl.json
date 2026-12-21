@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:35+01:00",
+ "updated": "2026-12-21T23:59+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com",
  "cols": [
   "V",
@@ -53,6 +53,13 @@
      3
     ],
     [
+     "AVL",
+     "Aston Villa",
+     6,
+     7,
+     3
+    ],
+    [
      "NEW",
      "Newcastle",
      7,
@@ -71,7 +78,7 @@
      "Chelsea",
      7,
      2,
-     6
+     7
     ],
     [
      "BOU",
@@ -79,13 +86,6 @@
      6,
      5,
      5
-    ],
-    [
-     "AVL",
-     "Aston Villa",
-     5,
-     7,
-     3
     ],
     [
      "TOT",
@@ -173,6 +173,6 @@
   "2026-12-20T14:00Z NFO EVE 2-1",
   "2026-12-20T14:00Z SUN CRY 2-2",
   "2026-12-20T16:30Z ARS MUN 3-2",
-  "2026-12-21T20:00Z CFC AVL"
+  "2026-12-21T20:00Z CFC AVL 0-2 ; Alysson gjorde båda Villas mål"
  ]
 }
