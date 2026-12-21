@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T22:45+01:00",
- "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com",
+ "updated": "2026-12-21T04:21+01:00",
+ "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com",
  "cols": [
   "V",
   "F",
@@ -14,13 +14,13 @@
      "OTT",
      "Ottawa Senators",
      23,
-     9,
+     10,
      5
     ],
     [
      "FLA",
      "Florida Panthers",
-     20,
+     21,
      10,
      5
     ],
@@ -28,28 +28,35 @@
      "TB",
      "Tampa Bay Lightning",
      20,
-     11,
+     12,
      4
     ],
     [
      "MTL",
      "Montreal Canadiens",
      18,
+     12,
+     7
+    ],
+    [
+     "BUF",
+     "Buffalo Sabres",
+     18,
      13,
-     6
+     5
     ],
     [
      "BOS",
      "Boston Bruins",
      19,
-     15,
+     16,
      1
     ],
     [
-     "BUF",
-     "Buffalo Sabres",
-     17,
+     "DET",
+     "Detroit Red Wings",
      13,
+     18,
      5
     ],
     [
@@ -58,13 +65,6 @@
      12,
      19,
      6
-    ],
-    [
-     "DET",
-     "Detroit Red Wings",
-     12,
-     18,
-     5
     ]
    ]
   },
@@ -81,7 +81,7 @@
     [
      "NJ",
      "New Jersey Devils",
-     26,
+     27,
      9,
      0
     ],
@@ -154,18 +154,18 @@
      5
     ],
     [
+     "DAL",
+     "Dallas Stars",
+     21,
+     12,
+     2
+    ],
+    [
      "NSH",
      "Nashville Predators",
      18,
      10,
      7
-    ],
-    [
-     "DAL",
-     "Dallas Stars",
-     20,
-     12,
-     2
     ],
     [
      "STL",
@@ -178,13 +178,13 @@
      "WPG",
      "Winnipeg Jets",
      18,
-     14,
+     15,
      5
     ],
     [
      "CHI",
      "Chicago Blackhawks",
-     12,
+     13,
      21,
      2
     ]
@@ -232,14 +232,14 @@
      "CGY",
      "Calgary Flames",
      14,
-     18,
+     19,
      4
     ],
     [
      "LA",
      "Los Angeles Kings",
      14,
-     16,
+     17,
      3
     ],
     [
@@ -328,6 +328,7 @@
   "2026-12-19T18:00Z FLA CGY 4-1",
   "2026-12-19T20:30Z EDM UTA 3-2 OT",
   "2026-12-20 CHI OTT 2-5 ; Drake Batherson två mål, Ottawa delade Global Series i Tyskland",
+  "2026-12-20 WPG DAL 3-5",
   "2026-12-20T00:00Z CBJ LA 6-5 OT ; Avgjort på straffar",
   "2026-12-20T00:00Z MIN MTL 3-4 OT",
   "2026-12-20T00:00Z TOR TB 1-5",
@@ -335,8 +336,8 @@
   "2026-12-20T00:00Z WSH STL 2-5",
   "2026-12-20T03:00Z VAN SJ 1-2",
   "2026-12-20T18:00Z BOS PHI 1-4 ; Noah Cates två mål, Flyers femte raka seger",
-  "2026-12-20T22:00Z DET TB",
-  "2026-12-20T23:00Z BUF LA",
+  "2026-12-20T22:00Z DET TB 4-1",
+  "2026-12-20T23:00Z BUF LA 5-2 ; Buffalos femte raka seger",
   "2026-12-21T00:00Z EDM ANA",
   "2026-12-21T00:00Z NJ NSH",
   "2026-12-21T00:00Z NYI NYR",

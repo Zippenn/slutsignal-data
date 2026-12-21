@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T00:35+01:00",
- "source": "Sportradar, cbssports.com, espn.com",
+ "updated": "2026-12-21T04:21+01:00",
+ "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com",
  "cols": [
   "V",
   "F",
@@ -27,7 +27,7 @@
     [
      "NYJ",
      "New York Jets",
-     4,
+     5,
      9,
      0
     ],
@@ -112,7 +112,7 @@
     [
      "DEN",
      "Denver Broncos",
-     10,
+     11,
      3,
      0
     ],
@@ -127,7 +127,7 @@
      "LV",
      "Las Vegas Raiders",
      5,
-     8,
+     9,
      0
     ],
     [
@@ -160,7 +160,7 @@
      "DAL",
      "Dallas Cowboys",
      5,
-     8,
+     9,
      0
     ],
     [
@@ -258,7 +258,7 @@
     [
      "LA",
      "Los Angeles Rams",
-     7,
+     8,
      6,
      0
     ],
@@ -266,7 +266,7 @@
      "ARI",
      "Arizona Cardinals",
      4,
-     9,
+     10,
      0
     ]
    ]
@@ -312,9 +312,9 @@
   "2026-12-20T18:00Z HOU JAC 10-16",
   "2026-12-20T18:00Z GB MIA 28-7",
   "2026-12-20T18:00Z TB NO 20-32",
-  "2026-12-20T21:05Z ARI NYJ",
-  "2026-12-20T21:25Z LA DAL",
-  "2026-12-20T21:25Z LV DEN",
+  "2026-12-20T21:05Z ARI NYJ 14-35",
+  "2026-12-20T21:25Z LA DAL 30-23",
+  "2026-12-20T21:25Z LV DEN 30-31",
   "2026-12-21T01:20Z MIN DET",
   "2026-12-22T01:15Z KC NE"
  ]
