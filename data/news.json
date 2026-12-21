@@ -1,6 +1,229 @@
 {
- "updated": "2026-12-21T00:55+01:00",
+ "updated": "2026-12-21T04:46+01:00",
  "articles": [
+  {
+   "id": "sabres-kings-5-2-benson-doan",
+   "date": "2026-12-21T04:46+01:00",
+   "league": "nhl",
+   "game": "nhl:BUF-LA:2026-12-20",
+   "title": "Benson och Doan förstörde debutantens kväll – femte raka för Sabres",
+   "lead": "Zach Benson gjorde två mål och ett assist och Josh Doan två mål när Buffalo slog Los Angeles med 5–2. Rasmus Dahlin stod för 2–1-målet i Sabres femte raka seger.",
+   "fig": [
+    "5",
+    "raka segrar för Buffalo"
+   ],
+   "teams": [
+    "nhl:BUF",
+    "nhl:LA"
+   ],
+   "body": [
+    "Doan gav hemmalaget ledningen redan efter 3.43 på pass från Benson. Mats Zuccarello kvitterade i powerplay i samma period, men svenske backen Rasmus Dahlin satte 2–1 en bit in i den andra och därefter släppte Buffalo aldrig ledningen.",
+    "Det blev ändå nervöst. Benson utökade tidigt i tredje perioden, men bara 17 sekunder senare var Kevin Fiala fri och reducerade till 3–2. Först under den sista dryga minuten avgjordes det, när Benson och Doan båda träffade tom kasse.",
+    "I Kings mål gjorde Carter George NHL-debut och räddade 26 skott, lika många som Ukko-Pekka Luukkonen i andra änden. George valdes i andra rundan av draften 2024.",
+    "Buffalo har nu 41 poäng på 36 matcher och är femma i Atlantic, två poäng bakom Montreal. Los Angeles ligger näst sist i Pacific med 31 poäng."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/los-angeles-kings-buffalo-sabres-game-recap-december-20-2026"
+    ]
+   ]
+  },
+  {
+   "id": "red-wings-lightning-4-1-edvinsson",
+   "date": "2026-12-21T04:46+01:00",
+   "league": "nhl",
+   "game": "nhl:DET-TB:2026-12-20",
+   "title": "Edvinssons första för säsongen vände matchen mot Tampa Bay",
+   "lead": "Simon Edvinsson gjorde sitt första mål sedan kontraktsstriden i höstas när Detroit slog Tampa Bay med 4–1. Rookiemålvakten Michal Postava har vunnit alla sina fyra starter.",
+   "fig": [
+    "26.29",
+    "Edvinssons istid – mest av alla i matchen"
+   ],
+   "teams": [
+    "nhl:DET",
+    "nhl:TB"
+   ],
+   "body": [
+    "Nikita Kucherov gav gästerna ledningen när han snappade upp en passning från Andrew Copp och satte frilägget. Drygt två minuter senare kvitterade Justin Faulk med ett slagskott i powerplay.",
+    "I slutet av andra perioden slog Edvinsson till. Mads Søgaard räddade Moritz Seiders skott med benskyddet, men returen gick till den svenske backen som gjorde 2–1. J.T. Compher ökade på i powerplay i tredje och Alex DeBrincat stängde matchen i tom kasse. Faulk slutade på mål och assist, Kirby Dach på två assist.",
+    "Edvinsson stod utanför laget under hösten och skrev i början av december på ett tvåårigt erbjudande från Seattle, som Detroit valde att matcha. Det här var hans sjätte match sedan dess.",
+    "Postava räddade 22 skott. Dansken Søgaard stoppade 24 i sin första match för Tampa Bay, som saknar skadade Andrei Vasilevskij.",
+    "Detroit har 31 poäng och är sjua i Atlantic. Tampa Bay ligger kvar som trea i divisionen med 44."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/tampa-bay-lightning-detroit-red-wings-game-recap-december-20-2026"
+    ],
+    [
+     "Medicine Hat News",
+     "https://medicinehatnews.com/sports/national-sports/2026/12/20/faulk-edvinsson-score-goals-to-lift-red-wings-to-4-1-victory-over-lightning/"
+    ]
+   ]
+  },
+  {
+   "id": "rams-cowboys-30-23-corum",
+   "date": "2026-12-21T04:46+01:00",
+   "league": "nfl",
+   "game": "nfl:LA-DAL:2026-12-20",
+   "title": "Corum sprang Cowboys ur slutspelsracet",
+   "lead": "Blake Corum sprang för 150 yards när Rams slog Dallas med 30–23. Förlusten gör att Cowboys missar slutspelet för tredje säsongen i rad.",
+   "fig": [
+    "150",
+    "yards på marken för Blake Corum"
+   ],
+   "teams": [
+    "nfl:LA",
+    "nfl:DAL"
+   ],
+   "body": [
+    "Rams inledde med en drive på 17 spel som tog slut en yard från målzonen utan poäng, och Dallas ledde med 13–7 i halvtid efter två korta touchdownlöpningar av Dak Prescott. Efter paus såg det annorlunda ut: Rams gjorde poäng på sina fyra första anfall.",
+    "Vändpunkten kom när Myles Garrett slog bollen ur händerna på Prescott och Trent McDuffie tog hand om den. Kort därpå sprang Xavier Smith in 16–13. Matthew Stafford hittade sedan Kyren Williams och Konata Mumpfield för varsin touchdown.",
+    "Prescott sprang in sin tredje touchdown för dagen i fjärde kvarten, men Garrett fick loss bollen ännu en gång och Dallas kom inte närmare än 23–30. Stafford kastade för 180 yards och är nu den som har flest fullbordade passningar i Rams historia, före Marc Bulger.",
+    "Rams står på 8–6 och är trea i NFC West. Härnäst väntar tvåan Seattle borta på juldagskvällen lokal tid. Dallas har 5–9 efter tre raka förluster."
+   ],
+   "sources": [
+    [
+     "ABC News",
+     "https://abcnews.com/Sports/wireStory/rams-eliminate-cowboys-playoff-race-30-23-victory-139080349"
+    ],
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nfl/articles/rams-vs-cowboys-live-updates-182020250.html"
+    ]
+   ]
+  },
+  {
+   "id": "raiders-broncos-30-31-nix-franklin",
+   "date": "2026-12-21T04:46+01:00",
+   "league": "nfl",
+   "game": "nfl:LV-DEN:2026-12-20",
+   "title": "40 sekunder kvar – Nix räddade Broncos och rekordsviten i Las Vegas",
+   "lead": "Bo Nix hittade Troy Franklin i målzonen i slutminuten och Denver vände till 31–30 mot Raiders. Broncos har nu vunnit 18 raka matcher som avgjorts med högst en poängsituation, flest i NFL:s historia.",
+   "fig": [
+    "18",
+    "raka segrar i jämna matcher – NFL-rekord"
+   ],
+   "teams": [
+    "nfl:LV",
+    "nfl:DEN"
+   ],
+   "body": [
+    "Ledningen växlade hela eftermiddagen. Raiders gick till paus med 20–17 efter att Fernando Mendoza hittat Ashton Jeanty med 29 sekunder kvar av halvleken. Jaylen Waddle gav Denver ledningen igen i tredje kvarten, men då svarade Mendoza med att själv springa 56 yards till touchdown.",
+    "När Matt Gay satte ett field goal från 53 yards till 30–24, efter att Nix kastat bort bollen till Jermod McCoy, såg skrällen ut att vara nära. Denver fick bollen på egen 14-yardslinje med 3.27 kvar. Nio spel och 86 yards senare fångade Franklin passningen på 14 yards, och extrapoängen från Lutz avgjorde.",
+    "Raiders hade tid för ett sista försök, men Riley Moss bröt Mendozas passning med 18 sekunder kvar.",
+    "Nix satte 30 av 42 passningar för 326 yards, tre touchdowns och två interceptions. Mendoza svarade för 224 yards i luften och 70 på marken, och Brock Bowers tog emot nio bollar för 110 yards.",
+    "Denver toppar AFC West med 11–3, före Kansas City på 9–4. Las Vegas har 5–9."
+   ],
+   "sources": [
+    [
+     "Sports Radio Harrisburg",
+     "https://www.sportsradioharrisburg.com/2026/12/20/rally-specialists-broncos-stun-raiders-for-18th-straight-win-in-one-score-games/"
+    ],
+    [
+     "NBC Sports",
+     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-raiders-31-30"
+    ],
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nfl/articles/broncos-continue-making-nfl-history-002911165.html"
+    ]
+   ]
+  },
+  {
+   "id": "cardinals-jets-14-35-geno-smith",
+   "date": "2026-12-21T04:46+01:00",
+   "league": "nfl",
+   "game": "nfl:ARI-NYJ:2026-12-20",
+   "title": "Jets körde över Cardinals – 27–0 innan hemmalaget vaknade",
+   "lead": "Geno Smith kastade för 261 yards och två touchdowns när New York Jets vann med 35–14 i Arizona. Poängskörden är lagets största för säsongen.",
+   "fig": [
+    "35",
+    "poäng – säsongshögsta för Jets"
+   ],
+   "teams": [
+    "nfl:ARI",
+    "nfl:NYJ"
+   ],
+   "body": [
+    "Mason Taylor och Kenyon Sadiq fångade varsin touchdownpassning före paus och Jets ledde med 17–0 trots tre egna bolltapp. Smith fick lämna planen en kort stund i tredje kvarten för en huvudkontroll. Ersättaren Cade Klubnik passade då på att kasta sin första touchdown i NFL, en yard till Garrett Wilson.",
+    "Arizona förlorade quarterbacken Kedon Slovis på en hård smäll tidigt i andra halvlek. Carson Beck kom in och kastade två touchdowns, men Braelon Allen, som sprang för 86 yards, stod också för en av Jets touchdowns. Sparkaren Jason Sanders satte säsongens 37:e field goal, nytt klubbrekord, och rookien David Bailey är uppe i 13 sackar på 13 matcher.",
+    "Jets har vunnit tre av de fyra senaste och är trea i AFC East med 5–9. Cardinals, 4–10, ligger sist i NFC West."
+   ],
+   "sources": [
+    [
+     "New York Jets",
+     "https://www.newyorkjets.com/news/jets-cardinals-nfl-game-recap-12-20-2026"
+    ],
+    [
+     "ESPN",
+     "https://www.espn.com/nfl/recap?gameId=401873135"
+    ]
+   ]
+  },
+  {
+   "id": "grizzlies-suns-96-105-booker-35",
+   "date": "2026-12-21T04:46+01:00",
+   "league": "nba",
+   "game": "nba:MEM-PHX:2026-12-20",
+   "title": "14 raka poäng vände matchen – Booker ledde Suns till fjärde raka",
+   "lead": "Devin Booker gjorde 35 poäng när Phoenix vann med 105–96 i Memphis. Segern var lagets fjärde i rad.",
+   "fig": [
+    "14–0",
+    "Suns löpning i tredje perioden"
+   ],
+   "teams": [
+    "nba:MEM",
+    "nba:PHX"
+   ],
+   "body": [
+    "Memphis ledde med en poäng i halvtid och med 72–62 en bit in i tredje perioden. Då gjorde Phoenix fjorton raka poäng på knappt två minuter och tog ett grepp om matchen som höll hela vägen.",
+    "Booker lade till nio returer och fem assist, och satte 12 av 14 straffar. Miles Bridges gjorde 19 poäng och Dejounte Murray 15. Cedric Coward höll liv i Grizzlies med 31 poäng, varav sju treor, men hemmalaget träffade på under 40 procent av skotten.",
+    "Phoenix är uppe på jämna 14–14 i väst. Memphis har 19–11 och ligger femma."
+   ],
+   "sources": [
+    [
+     "Wire Report",
+     "https://wire.report/article/phx-mem-recap-2026-12-20"
+    ],
+    [
+     "NerdSports",
+     "https://nerdsports.com/2026/12/20/suns-grizzlies-devin-booker-game-recap/"
+    ]
+   ]
+  },
+  {
+   "id": "raptors-rockets-108-106-murray-boyles",
+   "date": "2026-12-21T04:46+01:00",
+   "league": "nba",
+   "game": "nba:TOR-HOU:2026-12-20",
+   "title": "Murray-Boyles överallt när Toronto skrällde mot Houston",
+   "lead": "Utan både Jakob Poeltl och Scottie Barnes vände Raptors ett underläge på 16 poäng och slog Houston med 108–106. Collin Murray-Boyles gjorde 20 poäng och satte korgen som gav ledningen i slutet.",
+   "fig": [
+    "16",
+    "poängs underläge som Toronto hämtade in"
+   ],
+   "teams": [
+    "nba:TOR",
+    "nba:HOU"
+   ],
+   "body": [
+    "Murray-Boyles fick starta som center när Poeltl saknades med en sträckning i magmuskeln. Han svarade med 20 poäng, åtta returer, sex assist, fem blockar och tre bollstölder.",
+    "En 11–0-löpning mot slutet av tredje perioden gav Toronto ledningen med 82–78. Houston tog sig förbi igen, men med 28,3 sekunder kvar spelade RJ Barrett fram Murray-Boyles till 104–103. Ja'Kobe Walter satte sedan två straffar till tre poängs marginal. Immanuel Quickley gjorde 18 poäng och Barrett 16.",
+    "Alperen Sengun ledde Rockets med 26 poäng och tio returer. Tidigare Toronto-guarden Fred VanVleet gjorde 22 och Kevin Durant 21, men 19 bolltapp blev dyra. Houston är trea i väst med 21–8, medan Toronto har 12–16 efter två raka segrar."
+   ],
+   "sources": [
+    [
+     "Medicine Hat News",
+     "https://medicinehatnews.com/sports/national-sports/2026/12/20/murray-boyles-steps-up-in-poeltls-absence-as-raptors-upset-rockets-108-106/"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/sports/nba/2026/12/20/rockets-raptors-score/f65c1a94-fccc-11f1-80de-af242cb53285_story.html"
+    ]
+   ]
+  },
   {
    "id": "deportivo-real-madrid-0-3-mbappe-dubbel",
    "date": "2026-12-21T00:55+01:00",
