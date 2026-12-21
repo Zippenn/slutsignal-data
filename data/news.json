@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-21T22:50+01:00",
+ "updated": "2026-12-21T23:50+01:00",
  "articles": [
+  {
+   "id": "athletic-betis-2-1-nico-williams-nio-man",
+   "date": "2026-12-21T23:50+01:00",
+   "league": "laliga",
+   "game": "laliga:ATH-BET:2026-12-21",
+   "title": "Nico Williams fixade vändningen – Athletic höll undan med nio man",
+   "lead": "Athletic Bilbao låg under och tappade Iñaki Williams på rött kort före paus, men vände ändå till 2–1 mot Real Betis på San Mamés. Lillebror Nico avgjorde på frispark.",
+   "fig": [
+    "9",
+    "spelare på planen för Athletic i slutminuterna"
+   ],
+   "teams": [
+    "laliga:ATH",
+    "laliga:BET"
+   ],
+   "body": [
+    "Betis tog ledningen redan i tionde minuten. Aitor Ruibal drev på en snabb omställning och hittade Nelson Deossa vid bortre stolpen, som gjorde 0–1.",
+    "Strax före halvtid förvärrades läget för hemmalaget. Iñaki Williams fällde Deossa bakifrån och fick först ett gult kort, men domaren Gil Manzano gick till VAR-skärmen och ändrade till rött i 44:e minuten.",
+    "Trots underläget i antal spelare kom Athletic starkt ur pausen. Robert Navarro dribblade sig fri och kvitterade i 49:e minuten, och i 66:e minuten slog Nico Williams en frispark som tog på Natan i muren och gick in till 2–1. Med fyra minuter kvar bars inhopparen Beñat Prados ut på bår efter en knäskada, och då alla byten var gjorda fick Athletic spela klart med nio man. Unai Simón räddade flera Betis-chanser under en lång tilläggstid.",
+    "Segern gör att Athletic går in i juluppehållet på sjätte plats med 27 poäng. Betis ligger kvar fyra med 31 poäng, men försprånget till Bilbao-laget har krympt till fyra poäng."
+   ],
+   "sources": [
+    [
+     "Infobae/EFE",
+     "https://www.infobae.com/espana/agencias/2026/12/21/2-1-el-athletic-tira-de-epica-y-remonta-al-betis-en-inferioridad/"
+    ],
+    [
+     "El Gol Digital",
+     "https://www.elgoldigital.com/futbol/athletic-club/athletic-betis-cronica-nico-williams-inaki-expulsado-jornada-17"
+    ]
+   ]
+  },
   {
    "id": "washington-toronto-3-0-thompson-nolla",
    "date": "2026-12-21T22:50+01:00",
