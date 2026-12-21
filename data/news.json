@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-21T09:45+01:00",
+ "updated": "2026-12-21T12:45+01:00",
  "articles": [
+  {
+   "id": "dallas-winnipeg-5-3-benn-lundkvist",
+   "date": "2026-12-21T12:45+01:00",
+   "league": "nhl",
+   "game": "nhl:WPG-DAL:2026-12-20",
+   "title": "Benn tog revansch på Jets – Lundkvist tillbaka med två assist",
+   "lead": "Dallas vann söndagens returmöte i Winnipeg med 5–3 och bröt en svit på tre raka förluster. Jamie Benn gjorde två mål och ett assist, medan Viggo Björck nätade för Jets.",
+   "fig": [
+    "300",
+    "NHL-poäng för Wyatt Johnston, först till den gränsen av alla som draftades 2021"
+   ],
+   "teams": [
+    "nhl:WPG",
+    "nhl:DAL"
+   ],
+   "body": [
+    "Ett dygn efter 2–4-förlusten i samma arena var det Dallas som styrde. Benn öppnade målskyttet med ett lågt handledsskott efter knappt tio minuter, och drygt fyra minuter senare var Sam Steel framme vid bortre stolpen på ett pass från Nils Lundkvist. Den svenske backen hade tvingats kliva av i lördags på grund av sjukdom, men var nu tillbaka i laget.",
+    "Lundkvist låg även bakom 3–0 i andra perioden, då Colin Blackwell slog in returen på hans skott. Oskar Bäck fick också en assist på målet. Skotten var 31–14 till Dallas efter 40 minuter, men Cole Perfetti hann ge Winnipeg hopp med ett mål i numerärt överläge före pausen.",
+    "Benn petade in 4–1 i powerplay tidigt i tredje. Målet visade sig bli matchvinnande, och Johnstons framspelning var hans 300:e poäng i NHL. Bara en minut senare styrde Björck in 4–2, 18-åringens tredje mål för säsongen, sedan Morgan Barron brutit en rensning från målvakten Casey DeSmith. Johnston satte 5–2 i tom kasse innan Adam Lowry fastställde slutresultatet.",
+    "Stuart Skinner, som i lördags lämnade matchen sjuk efter två perioder, vaktade Winnipegs mål igen och gjorde 33 räddningar. DeSmith stoppade 23 skott för Dallas. Stars har nu 44 poäng i Central, tre fler än Jets. Natten till onsdag svensk tid spelar Dallas hemma mot Calgary, medan Winnipeg möter Nashville borta."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/dallas-stars-winnipeg-jets-game-recap-december-20-2026"
+    ],
+    [
+     "CBS Sports",
+     "https://www.cbssports.com/nhl/gametracker/recap/NHL_20261220_DAL@WPG/"
+    ],
+    [
+     "TSN",
+     "https://www.tsn.ca/nhl/article/jets-frustrated-over-flat-start-loss-to-stars-before-flying-in-desperate-finish/"
+    ]
+   ]
+  },
   {
    "id": "alingsas-amo-36-27-regen",
    "date": "2026-12-21T09:45+01:00",
