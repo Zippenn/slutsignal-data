@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-21T08:47+01:00",
+ "updated": "2026-12-21T09:45+01:00",
  "articles": [
+  {
+   "id": "alingsas-amo-36-27-regen",
+   "date": "2026-12-21T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:AHK-AMO:2026-12-20",
+   "title": "Alingsås krossade Amo och tog över tredjeplatsen",
+   "lead": "Alexander Regen gjorde åtta mål när Alingsås vann med 36–27 hemma mot Amo. För drygt en vecka sedan låg laget nia, nu är det trea i Handbollsligan.",
+   "fig": [
+    "9",
+    "måls segermarginal för Alingsås"
+   ],
+   "teams": [
+    "handbollsligan:AHK",
+    "handbollsligan:AMO"
+   ],
+   "body": [
+    "Redan i halvtid hade hemmalaget 21–16. Samuel Lindberg satte sju mål, Benjamin Helander sex och Petter Donaldson fem. Efter paus höll Alingsås Amo till elva mål. Anders Christiansen blev gästernas främste målskytt med sex.",
+    "Alingsås har 21 poäng på 17 matcher, tre bakom tvåan Kristianstad. Amo ligger sjua med 19 poäng, precis lika många som Ystad, Skövde och OV Helsingborg.",
+    "På annandagen väntar serieledande Sävehof borta för Alingsås. Amo tar samma dag emot HF Karlskrona."
+   ],
+   "sources": [
+    [
+     "GP",
+     "https://www.gp.se/sport/seger-for-alingsas-mot-amo-hk-hemma.ff290d26-9ed2-516d-9e78-3fc6058d419f"
+    ],
+    [
+     "SVT Text 377",
+     "https://www.hemmakanalen.se/text-tv/377/"
+    ]
+   ]
+  },
+  {
+   "id": "skanela-helsingborg-28-26-broman",
+   "date": "2026-12-21T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:SKA-OVH:2026-12-20",
+   "title": "Broman ledde Skånela till efterlängtad seger",
+   "lead": "Skånela bröt fyra raka förluster genom att slå OV Helsingborg med 28–26 i Vikingahallen. Max Broman gjorde åtta av målen.",
+   "fig": [
+    "6",
+    "raka förluster mot Helsingborg före segern"
+   ],
+   "teams": [
+    "handbollsligan:SKA",
+    "handbollsligan:OVH"
+   ],
+   "body": [
+    "Lagen följdes åt till 15–15 i halvtid, men efter vilan släppte Skånela bara in elva mål. Alexander Ritter stod för sex mål och Nils Håll för fem, och även målvakten William Psajd kom med i målprotokollet. Anders Thomassen gjorde sex för Helsingborg.",
+    "Trots segern är Skånela kvar på trettonde plats med 8 poäng, en färre än Lugi som också vann. Helsingborg har fallit från tredje till nionde plats på åtta dagar och har 19 poäng.",
+    "Skånela spelar borta mot jumbon Hallby på annandagen. Dagen efter möter Helsingborg Ystad hemma."
+   ],
+   "sources": [
+    [
+     "GP",
+     "https://www.gp.se/sport/efterlangtad-seger-for-skanela-steg-at-ratt-hall-mot-ov-helsingborg.e58efefa-0289-51ef-9862-c6eb25576aad"
+    ],
+    [
+     "märsta.nu",
+     "https://www.marsta.nu/startsidan/skanela-tog-viktig-seger-mot-helsingborg/"
+    ],
+    [
+     "SVT Text 377",
+     "https://www.hemmakanalen.se/text-tv/377/"
+    ]
+   ]
+  },
+  {
+   "id": "skovde-onnered-36-31",
+   "date": "2026-12-21T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:SKO-ONN:2026-12-20",
+   "title": "Skövde tillbaka på vinnarspåret mot Önnered",
+   "lead": "Skövde slog Önnered med 36–31 på hemmaplan efter 20–17 i halvtid. För Önnered var det tredje matchen i rad utan poäng.",
+   "fig": [
+    "107",
+    "insläppta mål av Önnered på tre matcher"
+   ],
+   "teams": [
+    "handbollsligan:SKO",
+    "handbollsligan:ONN"
+   ],
+   "body": [
+    "Måns Fredriksson var Önnereds bäste målskytt med sex mål, följd av Robin Kozjak och Joel Pedersén Lindberg med fem var. Men försvaret höll inte: laget har nu släppt in 39, 32 och 36 mål i de tre senaste matcherna.",
+    "Skövde hade ett kryss och en förlust i de två föregående omgångarna. Nu har laget 19 poäng på 16 matcher och ligger åtta, bara två poäng bakom trean Alingsås. Önnered är elva med 10 poäng och tar emot Kristianstad den 27 december."
+   ],
+   "sources": [
+    [
+     "GP",
+     "https://www.gp.se/sport/forlust-mot-ifk-skovde-for-onnered.518c0881-1969-5de0-8f2a-6553cfcb6541"
+    ],
+    [
+     "SVT Text 377",
+     "https://www.hemmakanalen.se/text-tv/377/"
+    ]
+   ]
+  },
   {
    "id": "clippers-pacers-124-132-siakam-zubac",
    "date": "2026-12-21T08:47+01:00",
