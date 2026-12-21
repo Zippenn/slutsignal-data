@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-21T12:45+01:00",
+ "updated": "2026-12-21T21:50+01:00",
  "articles": [
+  {
+   "id": "ystad-kristianstad-28-23",
+   "date": "2026-12-21T21:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:YIF-KRI:2026-12-21",
+   "title": "Ystad fällde tvåan Kristianstad i skånederbyt",
+   "lead": "Ystads IF vann med 28–23 hemma mot Kristianstad i omgång 17. Förlusten gör att Kristianstad tappar mark i jakten på serieledande Sävehof.",
+   "fig": [
+    "28–23",
+    "Fem måls seger för Ystad mot serietvåan"
+   ],
+   "teams": [
+    "handbollsligan:YIF",
+    "handbollsligan:KRI"
+   ],
+   "body": [
+    "Kristianstad kom till Ystad som tabelltvåa, men det var hemmalaget som drog det längsta strået i måndagens skånska derby. Ystad vann med fem mål, 28–23, och tog sin tionde seger för säsongen.",
+    "I tabellen ligger Kristianstad kvar på andra plats med 24 poäng, tre poäng bakom Sävehof som dessutom har en match mindre spelad. Ystad når 21 poäng, lika många som Alingsås, och är nu bara en poäng före Hammarby i kampen om topplatserna."
+   ],
+   "sources": [
+    [
+     "Flashscore",
+     "https://www.flashscore.se/match/handboll/kristianstad-bkXM6N5O/ystads-if-4nEsfPV5/"
+    ]
+   ]
+  },
   {
    "id": "dallas-winnipeg-5-3-benn-lundkvist",
    "date": "2026-12-21T12:45+01:00",
