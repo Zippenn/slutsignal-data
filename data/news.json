@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-21T21:50+01:00",
+ "updated": "2026-12-21T22:50+01:00",
  "articles": [
+  {
+   "id": "washington-toronto-3-0-thompson-nolla",
+   "date": "2026-12-21T22:50+01:00",
+   "league": "nhl",
+   "game": "nhl:TOR-WSH:2026-12-21",
+   "title": "Thompson stängde dörren – Toronto mållöst igen",
+   "lead": "Washington vann eftermiddagsmatchen i Toronto med 3–0. Logan Thompson räddade samtliga 24 skott och tog sin tredje nolla för säsongen.",
+   "fig": [
+    "24",
+    "räddningar av Logan Thompson – hans tredje hållna nolla, alla i december"
+   ],
+   "teams": [
+    "nhl:TOR",
+    "nhl:WSH"
+   ],
+   "body": [
+    "Första perioden blev mållös, men efter 7.31 av den andra bröt Ryan Leonard dödläget. Han tog vara på en retur sedan Torontos back Ben Danford tappat klubban, och noterades därmed för sitt 14:e mål för säsongen. Justin Sourdif och Ilya Protas fyllde sedan på till 3–0, och Vincent Desharnais stod för två assist.",
+    "Sergei Bobrovsky gjorde 31 räddningar i Torontos mål men fick ändå se laget förlora igen. Han har inte vunnit på sina elva senaste starter (0–10–1) och väntar på första segern sedan 22 oktober. Toronto har nu 1–6–2 på de nio senaste matcherna och har gjort minst mål i hela ligan.",
+    "Washington går därmed upp till 19 segrar och 15 förluster, 38 poäng, i Metropolitan-divisionen. Toronto ligger kvar sist i Atlantic med 30 poäng efter 38 matcher. För Alex Ovechkin, som har sagt att det här blir hans sista säsong, var det inte sista chansen i Toronto – den sista ordinarie matchen där spelas 28 mars."
+   ],
+   "sources": [
+    [
+     "Global News",
+     "https://globalnews.ca/news/12201866/leonard-thompson-lead-capitals-over-maple-leafs/"
+    ],
+    [
+     "Russian Machine Never Breaks",
+     "https://russianmachineneverbreaks.com/2026/12/21/caps-beat-leafs-shutout/"
+    ]
+   ]
+  },
   {
    "id": "ystad-kristianstad-28-23",
    "date": "2026-12-21T21:50+01:00",
