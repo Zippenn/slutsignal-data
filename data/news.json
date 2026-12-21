@@ -1,6 +1,451 @@
 {
- "updated": "2026-12-21T04:46+01:00",
+ "updated": "2026-12-21T08:47+01:00",
  "articles": [
+  {
+   "id": "clippers-pacers-124-132-siakam-zubac",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nba",
+   "game": "nba:LAC-IND:2026-12-21",
+   "title": "Siakam stängde matchen när Zubac återvände till Clippers",
+   "lead": "Pascal Siakam gjorde 11 av sina 24 poäng i sista kvarten när Indiana vann med 132–124 i Los Angeles. För Clippers var det sjunde raka förlusten.",
+   "fig": [
+    "7",
+    "raka förluster för Clippers"
+   ],
+   "teams": [
+    "nba:LAC",
+    "nba:IND"
+   ],
+   "body": [
+    "Det var jämnt långt in i slutet, med Pacers på 117–114 när drygt fem minuter återstod. En trea av Aaron Nesmith gav åtta poängs marginal och två raka korgar av Siakam gjorde det 126–114. Clippers kom som närmast fyra poäng efter det.",
+    "Andrew Nembhard stod för 21 poäng och 10 assist. Ivica Zubac, som lämnade Clippers i en bytesaffär i februari, tackade för sig med 16 poäng och 13 returer mot sin gamla klubb.",
+    "Max Strus satte sju av elva treor och nådde säsongsbästa 25 poäng för hemmalaget. Clippers har bara vunnit en av sina 15 senaste matcher och står på 5–22, näst sist i väst. Indiana har 12–16 efter sex segrar på åtta matcher."
+   ],
+   "sources": [
+    [
+     "ABC7 Los Angeles/AP",
+     "https://abc7.com/post/pascal-siakam-andrew-nembhard-carry-pacers-past-clippers-132-124/20183846/"
+    ]
+   ]
+  },
+  {
+   "id": "vikings-lions-24-27-reed-gibbs",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nfl",
+   "game": "nfl:MIN-DET:2026-12-21",
+   "title": "Sju sackar och en pick-six – Lions ikapp Bears i toppen",
+   "lead": "D.J. Reed returnerade en interception till touchdown i början av fjärde kvarten och Detroit slog Minnesota med 27–24. Därmed delar Lions och Chicago ledningen i NFC North.",
+   "fig": [
+    "7",
+    "sackar av Lions försvar – säsongsbästa"
+   ],
+   "teams": [
+    "nfl:MIN",
+    "nfl:DET"
+   ],
+   "body": [
+    "Vikings fick den bästa tänkbara starten. Redan i första anfallet lurade de Detroit med en flea-flicker, där Kirk Cousins fick tillbaka bollen av Aaron Jones och hittade Jordan Addison för 28 yards och touchdown. I paus stod det 10–10.",
+    "Jahmyr Gibbs, tillbaka efter en stukad fot, bröt igenom för 57 yards i tredje kvarten. Justin Jefferson kvitterade till 17–17, men i den första minuten av den fjärde styrde Trevor Nowaske en passning från Cousins rakt till Reed, som sprang 32 yards till målzonen. Jake Bates ökade på med ett field goal från 53 yards.",
+    "T.J. Hockenson reducerade till 24–27 med drygt två minuter kvar och Vikings fick bollen igen. Då bröt Andre Cisco ett långt kast från Cousins med 33 sekunder på klockan.",
+    "Gibbs slutade på 133 yards och två touchdowns. Han är uppe i 2 031 yards på marken den här säsongen, och hans 58 löptouchdowns är fler än någon annan spelare i NFL gjort under sina fyra första år. Cousins kastade tre touchdowns men också två interceptions.",
+    "Detroit och Chicago har båda 11–3, Minnesota 10–4. Ett orosmoln för Lions är Amon-Ra St. Brown, som inte kunde fortsätta efter paus på grund av en revbensskada. Lions tar emot Giants den 28 december och möter därefter Bears i Chicago."
+   ],
+   "sources": [
+    [
+     "ABC News/AP",
+     "https://abcnews.com/Sports/wireStory/lions-defense-delivers-27-24-victory-vikings-force-139083690"
+    ],
+    [
+     "Detroit Lions",
+     "https://www.detroitlions.com/news/recap-lions-at-vikings-goff-gibbs-reed"
+    ]
+   ]
+  },
+  {
+   "id": "avalanche-kraken-5-4-mackinnon-kadri",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nhl",
+   "game": "nhl:COL-SEA:2026-12-21",
+   "title": "MacKinnon tillbaka i förtid – räddade Colorado i slutminuten",
+   "lead": "Nathan MacKinnon gjorde två mål i sin första match på över en månad, det andra i slutminuten. Nazem Kadri fullbordade sedan vändningen till 5–4 mot Seattle i förlängningen.",
+   "fig": [
+    "400",
+    "assist i karriären för Cale Makar"
+   ],
+   "teams": [
+    "nhl:COL",
+    "nhl:SEA"
+   ],
+   "body": [
+    "MacKinnon hade varit borta sedan den 12 november med en skada i underkroppen och väntades först vara borta i tolv veckor. Det tog honom drygt tio minuter att göra mål, i spel fem mot tre.",
+    "Seattle vände till 2–1 före första pausen genom Matthew Wood och Brandon Montour. Zachary L’Heureux och Sam Malinski gav Avalanche ledningen igen i andra perioden, det senare målet med Gabriel Landeskog som skymmande spelare framför Philipp Grubauer.",
+    "Efter bara 24 sekunder av den tredje kvitterade Jared McCann, och Matty Beniers styrde in 4–3 till Kraken. Colorado plockade ut målvakten och med knappt en halv minut kvar sköt MacKinnon in kvitteringen genom trafik. Kadri avgjorde på ett friläge drygt två minuter in i förlängningen.",
+    "Cale Makar gjorde tre assist och nådde 400 i karriären på 502 matcher. Bara tre backar har varit snabbare: Bobby Orr, Paul Coffey och Quinn Hughes.",
+    "Colorado hade förlorat fyra av sina fem senaste men är tvåa i Central med 49 poäng, sex bakom Minnesota. Seattle fick med sig en poäng och har 37."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026"
+    ],
+    [
+     "ABC News/AP",
+     "https://abcnews.com/Sports/wireStory/mackinnon-2-goals-return-kadri-scores-ot-avalanche-139083554"
+    ]
+   ]
+  },
+  {
+   "id": "celtics-pistons-118-115-tatum-nionde",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nba",
+   "game": "nba:BOS-DET:2026-12-21",
+   "title": "Tatum tog över på slutet – nionde raka för Celtics",
+   "lead": "Jayson Tatum gjorde 14 av Bostons 16 sista poäng när Detroit besegrades med 118–115. Ledningen bytte ägare 16 gånger innan Celtics kunde fira sin nionde raka seger.",
+   "fig": [
+    "14",
+    "av Bostons 16 sista poäng gjordes av Tatum"
+   ],
+   "teams": [
+    "nba:BOS",
+    "nba:DET"
+   ],
+   "body": [
+    "Tatum slutade på 35 poäng och har nu gjort minst 30 i fem matcher i följd. Paul George var minst lika het tidigt: han satte elva av sina 13 första skott och kom upp i 30 poäng. Derrick White bidrog med 16 poäng och sju assist.",
+    "Med drygt fyra sekunder kvar ledde Boston med 117–114. John Collins satte sitt första straffkast och missade det andra med flit för att ge Pistons en sista chans, men Mitchell Robinson tog returen och gjorde slutresultatet från linjen.",
+    "Daniss Jenkins var bäst för Detroit med 23 poäng. Collins noterades för 16 poäng och tio returer. Pistons har förlorat fyra av fem.",
+    "Celtics toppar östra konferensen med 21–8. Detroit är femma med 16–12."
+   ],
+   "sources": [
+    [
+     "Medicine Hat News/AP",
+     "https://medicinehatnews.com/sports/national-sports/2026/12/20/celtics-beat-pistons-118-115-for-9th-straight-win/"
+    ]
+   ]
+  },
+  {
+   "id": "bucks-warriors-101-116-curry-lendeborg",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nba",
+   "game": "nba:MIL-GSW:2026-12-21",
+   "title": "Curry och Lendeborg vände på tredje kvarten i Milwaukee",
+   "lead": "Golden State missade 22 av 27 treor före paus men vann ändå med 116–101. Stephen Curry gjorde 31 poäng och Bucks föll för sjunde gången i rad.",
+   "fig": [
+    "36–22",
+    "till Warriors i tredje kvarten"
+   ],
+   "teams": [
+    "nba:MIL",
+    "nba:GSW"
+   ],
+   "body": [
+    "Milwaukee ledde med 53–47 i halvtid. Sedan kom Warriors i gång, vann den tredje kvarten med 14 poäng och tog kommandot.",
+    "Curry, som dras med en inflammerad armbåge, satte sex av elva treor. Yaxel Lendeborg gjorde 26 poäng när Draymond Green saknades. För Bucks svarade Gary Trent Jr. för säsongsbästa 26.",
+    "Det var Trents kontrakt som låg bakom NBA:s besked i lördags: 15 miljoner dollar i böter, två förlorade förstarundeval och en lång avstängning för general manager Jon Horst, för att klubben kringgått lönetaket.",
+    "Bucks är sist i öst med 5–25. Golden State avslutade bortaturnén med två segrar på fem matcher och har 15–13."
+   ],
+   "sources": [
+    [
+     "ABC News/AP",
+     "https://abcnews.com/Sports/wireStory/curry-scores-31-points-lendeborg-26-lead-warriors-139083220"
+    ]
+   ]
+  },
+  {
+   "id": "islanders-rangers-4-3-schaefer-derby",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nhl",
+   "game": "nhl:NYI-NYR:2026-12-21",
+   "title": "Schaefer avgjorde New York-derbyt – men Sorokin klev av skadad",
+   "lead": "Matthew Schaefer gjorde två mål, det sista 1.47 in i förlängningen, när Islanders vände 0–2 till 4–3 mot Rangers. Segern grumlades av att Ilya Sorokin tvingades lämna i tredje perioden.",
+   "fig": [
+    "4",
+    "förlängningsmål i karriären – NHL-rekord för en tonåring"
+   ],
+   "teams": [
+    "nhl:NYI",
+    "nhl:NYR"
+   ],
+   "body": [
+    "Gabe Perreault, tillbaka efter tolv missade matcher, gav Rangers ledningen på pass från Marcus Pettersson. Alexis Lafrenière gjorde 2–0 i powerplay tidigt i den andra, men på drygt tre minuter hade Schaefer och Quinn Finley kvitterat.",
+    "Jean-Gabriel Pageau satte 3–2 i numerärt underläge bara 36 sekunder in i tredje perioden. Rangers tog ut Dylan Garand och fick utdelning när Lafrenière kvitterade med 1.45 kvar.",
+    "I förlängningen kom svensken Simon Holmström fri. Garand räddade, men Schaefer var först på returen. Backen är den förste tonåringen i NHL:s historia med fyra mål i förlängning, och hans sju matcher med minst två mål är flest av någon back som är 20 år eller yngre.",
+    "Semjon Varlamov ersatte Sorokin och räddade fyra skott. Någon uppgift om vad skadan gäller fanns inte efter matchen. Islanders är redan utan kapten Bo Horvat, som väntas missa fyra till sex veckor.",
+    "Islanders är trea i Metropolitan med 41 poäng, två före Rangers som har förlorat tre raka."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/new-york-rangers-new-york-islanders-game-recap-december-20-2026"
+    ],
+    [
+     "ABC News/AP",
+     "https://abcnews.com/Sports/wireStory/matthew-schaefer-scores-lifts-islanders-past-rangers-4-139082931"
+    ]
+   ]
+  },
+  {
+   "id": "oilers-ducks-3-2-mcdavid-draisaitl",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nhl",
+   "game": "nhl:EDM-ANA:2026-12-21",
+   "title": "McDavid förbi Lemieux – Oilers tar julledigt efter ny seger",
+   "lead": "Connor McDavid och Leon Draisaitl gjorde varsitt mål och varsin assist när Edmonton slog Anaheim med 3–2. McDavid har nu gjort poäng i 15 raka matcher för åttonde gången i karriären.",
+   "fig": [
+    "82",
+    "poäng på 39 matcher för McDavid"
+   ],
+   "teams": [
+    "nhl:EDM",
+    "nhl:ANA"
+   ],
+   "body": [
+    "Åtta sviter på minst 15 matcher är en fler än Mario Lemieux hade. Bara Wayne Gretzky, med 19, har fler.",
+    "Efter en mållös första period slog Draisaitl till på pass från McDavid, hans 32:a för säsongen och flest i ligan. Mikael Granlund kvitterade för Ducks. I den tredje bytte Oilers stjärnor roller: Draisaitl spelade fram och McDavid gjorde 2–1.",
+    "Kasperi Kapanen utökade i numerärt underläge, med Mattias Ekholm bland de assisterande. Judd Caulfield gjorde det spännande med 42 sekunder kvar efter förarbete av bland andra Leo Carlsson, men Devon Levi höll tätt och slutade på 34 räddningar.",
+    "Beckett Sennecke nådde 100 NHL-poäng med sin assist, på 116 matcher. Edmonton leder Pacific med 58 poäng efter tio segrar på elva matcher. Anaheim har 37."
+   ],
+   "sources": [
+    [
+     "Anaheim Ducks",
+     "https://www.nhl.com/ducks/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x7063"
+    ],
+    [
+     "Edmonton Oilers",
+     "https://www.nhl.com/oilers/news/live-updates-oilers-vs-ducks-12-20-26"
+    ]
+   ]
+  },
+  {
+   "id": "devils-predators-2-3-hoglander-wilsby-wright",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nhl",
+   "game": "nhl:NJ-NSH:2026-12-21",
+   "title": "Svenska mål när Nashville knäckte Devils i tredje perioden",
+   "lead": "Adam Wilsby och Nils Höglander kvitterade varsin gång och Shane Wright avgjorde när Predators vann med 3–2 i New Jersey. Devils hade 22–1 i matcher där de lett efter två perioder.",
+   "fig": [
+    "0/6",
+    "i powerplay för Nashville – som vann ändå"
+   ],
+   "teams": [
+    "nhl:NJ",
+    "nhl:NSH"
+   ],
+   "body": [
+    "Timo Meier gav hemmalaget ledningen två gånger. Svenske backen Wilsby kvitterade däremellan med ett skott från tekningscirkeln medan Predators hade en extra utespelare på isen vid en avvaktande utvisning.",
+    "I den tredje perioden tappade Connor Brown pucken i egen zon. Filip Forsberg låg bakom läget och Höglander slog in sin egen retur till 2–2. Knappt tre minuter senare överlistade Wright Connor Hellebuyck från snäv vinkel vid förlängda mållinjen.",
+    "Roman Josi gjorde två assist och Justus Annunen räddade 19 skott. Nashville har vunnit fyra av sina fem senaste och är trea i Central med 45 poäng.",
+    "New Jersey är kvar som tvåa i Metropolitan på 54 poäng, tre bakom Carolina. Det var bara andra förlusten på 14 matcher."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/nashville-predators-new-jersey-devils-game-recap-december-20-2026"
+    ]
+   ]
+  },
+  {
+   "id": "hawks-thunder-110-120-sga-mccain",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nba",
+   "game": "nba:ATL-OKC:2026-12-21",
+   "title": "Skadedrabbade Thunder sprang ifrån Atlanta före sista kvarten",
+   "lead": "Shai Gilgeous-Alexander gjorde 34 poäng och Jared McCain säsongsbästa 25 när Oklahoma City vann med 120–110 mot Hawks.",
+   "fig": [
+    "15/48",
+    "treor för Atlanta, mot Thunders 11/21"
+   ],
+   "teams": [
+    "nba:ATL",
+    "nba:OKC"
+   ],
+   "body": [
+    "Gästerna inledde med 17–2, men Hawks åt sig tillbaka och kvitterade två gånger i andra kvarten. Först i slutet av den tredje ryckte Thunder på nytt, med 21–9.",
+    "Isaiah Hartenstein plockade 16 returer för ett Oklahoma City som saknar bland andra Chet Holmgren och Alex Caruso, och som i fredags förlorade Ajay Mitchell med en korsbandsskada. Atlanta var utan Jalen Johnson och CJ McCollum. Onyeka Okongwu var bäst i hemmalaget med 28 poäng och tio returer.",
+    "Atlanta är fyra i öst med 17–11. Thunder har 15–13, samma facit som Golden State, i mitten av västra konferensen."
+   ],
+   "sources": [
+    [
+     "KRMG/AP",
+     "https://krmg.com/2026/12/20/shai-gilgeous-alexander-scores-34-leads-thunder-to-120-110-win-over-hawks/"
+    ]
+   ]
+  },
+  {
+   "id": "pelicans-spurs-96-109-wembanyama",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nba",
+   "game": "nba:NOP-SAS:2026-12-21",
+   "title": "Wembanyama satte tonen efter paus när Spurs vann i New Orleans",
+   "lead": "Victor Wembanyama noterades för 27 poäng, 12 returer och fyra blockar när San Antonio slog Pelicans med 109–96.",
+   "fig": [
+    "23",
+    "dubbel-dubblar för Wembanyama den här säsongen"
+   ],
+   "teams": [
+    "nba:NOP",
+    "nba:SAS"
+   ],
+   "body": [
+    "Spurs såg ut att gå mot en promenadseger med 19 poängs ledning i andra kvarten, men gick sedan mållösa i över fem minuter och hade bara 53–47 med sig till paus. Då gjorde Wembanyama halvlekens sex första poäng och ordningen var återställd.",
+    "Julian Champagnie gjorde 24 poäng och Devin Vassell 21. Startfemman svarade för alla utom åtta av lagets poäng. Zion Williamson var Pelicans främste med 17.",
+    "San Antonio leder väst med 24–6. New Orleans har förlorat fyra raka och står på 8–22."
+   ],
+   "sources": [
+    [
+     "ABC News/AP",
+     "https://abcnews.com/Sports/wireStory/wembanyamas-27-points-12-rebounds-lead-spurs-past-139082649"
+    ]
+   ]
+  },
+  {
+   "id": "heat-kings-119-107-giannis-adebayo",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nba",
+   "game": "nba:MIA-SAC:2026-12-20",
+   "title": "Giannis och Adebayo för starka – Heat obesegrat hemma i tolv raka",
+   "lead": "Giannis Antetokounmpo gjorde 33 poäng och Bam Adebayo 30 när Miami slog Sacramento med 119–107. Hemmasviten är lagets längsta sedan 2012–13.",
+   "fig": [
+    "12",
+    "raka hemmasegrar för Miami"
+   ],
+   "teams": [
+    "nba:MIA",
+    "nba:SAC"
+   ],
+   "body": [
+    "Heat avgjorde mycket i första kvarten, som slutade 36–23. Straffkasten gjorde resten: Miami satte 29 stycken mot Kings tolv.",
+    "Antetokounmpo fyllde på med tio returer, sex assist och sex blockar, och Adebayo tog 15 returer. Två Heat-spelare hade inte nått både 30 poäng och tio returer i samma match sedan mars 2011. Klay Thompson satte tre treor och behöver fyra till för att nå 3 000 i karriären.",
+    "Darius Acuff Jr. stod för 25 poäng och 13 assist för Kings, som är sämst i ligan med 4–23. Miami har 19–9, samma facit som Philadelphia bakom Boston i öst."
+   ],
+   "sources": [
+    [
+     "Hoops Nightly",
+     "https://hoopsnightly.com/games/2026-12-20-sac-at-mia/story"
+    ],
+    [
+     "Medicine Hat News/AP",
+     "https://medicinehatnews.com/sports/national-sports/2026/12/20/celtics-beat-pistons-118-115-for-9th-straight-win/"
+    ]
+   ]
+  },
+  {
+   "id": "cavaliers-jazz-119-115-mobley-mitchell",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "nba",
+   "game": "nba:CLE-UTA:2026-12-20",
+   "title": "Mobleys trea gav Cleveland första hemmasegern på en månad",
+   "lead": "Cavaliers bröt en svit på fem raka hemmaförluster genom att slå Utah med 119–115. Evan Mobley satte matchens sista ledningsbyte från trepoängslinjen med 2.38 kvar.",
+   "fig": [
+    "28",
+    "poäng av Donovan Mitchell"
+   ],
+   "teams": [
+    "nba:CLE",
+    "nba:UTA"
+   ],
+   "body": [
+    "Det satt långt inne. Utah ledde med elva poäng både i den första och den tredje kvarten, och ledningen växlade sju gånger i den sista innan Mobleys trea gav 110–108.",
+    "Med 5,5 sekunder kvar var Jazz nere på två poäng. Keyonte George missade sitt andra straffkast med avsikt, men Peyton Watson tog returen och satte två straffar i andra änden. James Harden gjorde 22 poäng och åtta assist för hemmalaget, Ace Bailey 24 poäng för Utah.",
+    "Cleveland är fortfarande bara elva i öst med 12–17. Jazz har förlorat fem i rad och står på 7–23."
+   ],
+   "sources": [
+    [
+     "ABC News/AP",
+     "https://abcnews.com/Sports/wireStory/cavaliers-beat-jazz-119-115-home-victory-month-139081247"
+    ]
+   ]
+  },
+  {
+   "id": "lugi-hammarby-32-31-vandning",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:LUG-HAM:2026-12-20",
+   "title": "Lugi knäckte Hammarbyspöket efter sju raka förluster",
+   "lead": "Lugi låg under med 16–18 i halvtid men vände och slog Hammarby med 32–31 i Lund. Före matchen hade Hammarby vunnit de sju senaste mötena.",
+   "fig": [
+    "7",
+    "raka förluster mot Hammarby före segern"
+   ],
+   "teams": [
+    "handbollsligan:LUG",
+    "handbollsligan:HAM"
+   ],
+   "body": [
+    "Hannes Carlsson blev Lugis bästa målskytt med sju mål, och Axel Janhall, Carl Lindqvist och Hampus Olsson gjorde fem var. Marcus Lennernäs satte åtta för Hammarby och Ludvig Lindeberg sju.",
+    "Segern är Lugis fjärde för säsongen och ger nio poäng på 17 matcher, en mer än Skånela på platsen under. Hammarby är fyra med 20 poäng men missade chansen att gå om trean Alingsås.",
+    "På annandagen tar Lugi emot HK Malmö, medan Hammarby möter Skövde hemma i Eriksdalshallen."
+   ],
+   "sources": [
+    [
+     "GP",
+     "https://www.gp.se/sport/tuff-match-slutade-med-seger-for-lugi-mot-hammarby.d4e4e6cd-9310-556a-a42d-e7868a4cb23c"
+    ],
+    [
+     "SVT Text 377",
+     "https://www.hemmakanalen.se/text-tv/377/"
+    ]
+   ]
+  },
+  {
+   "id": "malmo-hallby-29-29-karlsson",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:MAL-HAL:2026-12-20",
+   "title": "Jumbon Hallby snodde poäng i Baltiska hallen",
+   "lead": "Isak Karlsson gjorde tio mål när Hallby spelade 29–29 borta mot HK Malmö. Det är bara fjärde poängen för tabellens sista lag.",
+   "fig": [
+    "10",
+    "mål av Hallbys Isak Karlsson"
+   ],
+   "teams": [
+    "handbollsligan:MAL",
+    "handbollsligan:HAL"
+   ],
+   "body": [
+    "Malmö ledde med 15–13 efter första halvlek men kunde inte hålla undan. Rasmus Thomsen gjorde sex mål för gästerna och Fabian Blomberg Romero fem. I hemmalaget fortsatte Colin Tønnesen att ösa in mål: efter tio i den förra matchen blev det nio den här gången.",
+    "Malmö är femma med 20 poäng, lika många som Hammarby. Hallby har en seger och två kryss på 16 matcher och får nästa chans hemma mot Skånela på annandagen."
+   ],
+   "sources": [
+    [
+     "GP",
+     "https://www.gp.se/sport/2929-for-malmo-hemma-mot-hallby.9937e6a7-4deb-5702-b2b5-fe4ce654b7cf"
+    ],
+    [
+     "SVT Text 377",
+     "https://www.hemmakanalen.se/text-tv/377/"
+    ]
+   ]
+  },
+  {
+   "id": "karlskrona-savehof-27-30-durlanu",
+   "date": "2026-12-21T08:47+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:KAR-SAV:2026-12-20",
+   "title": "Sävehof ostoppbart – sjunde raka kom i Karlskrona",
+   "lead": "Serieledande Sävehof vann med 30–27 borta mot HF Karlskrona efter 14–14 i halvtid. Sebastian Durlanu gjorde nio mål.",
+   "fig": [
+    "7",
+    "raka ligasegrar för Sävehof"
+   ],
+   "teams": [
+    "handbollsligan:KAR",
+    "handbollsligan:SAV"
+   ],
+   "body": [
+    "Truls Grötta bidrog med sex mål och Jesper Röisland med fem när serieledaren drog ifrån efter paus. Sävehof har nu vunnit de fyra senaste mötena med Karlskrona.",
+    "Med 27 poäng på 16 matcher har Sävehof tre poängs försprång till Kristianstad, som spelar borta mot Ystad på måndagskvällen. Karlskrona är tia med 13 poäng. Nästa uppgift för Sävehof är hemmamötet med trean Alingsås på annandagen."
+   ],
+   "sources": [
+    [
+     "GP",
+     "https://www.gp.se/sport/hf-karlskrona-kunde-inte-stoppa-savehofs-segertag.0b6fb7ab-5e38-5b3d-8aeb-139abab0921d"
+    ],
+    [
+     "SVT Text 377",
+     "https://www.hemmakanalen.se/text-tv/377/"
+    ]
+   ]
+  },
   {
    "id": "sabres-kings-5-2-benson-doan",
    "date": "2026-12-21T04:46+01:00",
