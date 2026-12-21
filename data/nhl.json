@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T04:21+01:00",
- "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com",
+ "updated": "2026-12-21T08:07+01:00",
+ "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com, flashscoreusa.com",
  "cols": [
   "V",
   "F",
@@ -82,13 +82,13 @@
      "NJ",
      "New Jersey Devils",
      27,
-     9,
+     10,
      0
     ],
     [
      "NYI",
      "New York Islanders",
-     16,
+     17,
      12,
      7
     ],
@@ -97,7 +97,7 @@
      "New York Rangers",
      18,
      16,
-     2
+     3
     ],
     [
      "WSH",
@@ -142,9 +142,16 @@
     [
      "COL",
      "Colorado Avalanche",
-     21,
+     22,
      9,
      5
+    ],
+    [
+     "NSH",
+     "Nashville Predators",
+     19,
+     10,
+     7
     ],
     [
      "UTA",
@@ -159,13 +166,6 @@
      21,
      12,
      2
-    ],
-    [
-     "NSH",
-     "Nashville Predators",
-     18,
-     10,
-     7
     ],
     [
      "STL",
@@ -196,7 +196,7 @@
     [
      "EDM",
      "Edmonton Oilers",
-     26,
+     27,
      8,
      4
     ],
@@ -215,18 +215,18 @@
      3
     ],
     [
-     "ANA",
-     "Anaheim Ducks",
-     17,
-     17,
-     3
-    ],
-    [
      "SEA",
      "Seattle Kraken",
      15,
      13,
-     6
+     7
+    ],
+    [
+     "ANA",
+     "Anaheim Ducks",
+     17,
+     18,
+     3
     ],
     [
      "CGY",
@@ -253,9 +253,6 @@
   }
  ],
  "games": [
-  "2026-12-10T00:00Z NJ DET 7-1",
-  "2026-12-10T00:30Z DAL TOR 3-0",
-  "2026-12-10T02:30Z LA SJ 6-3",
   "2026-12-11T00:00Z MTL ANA 3-4 OT",
   "2026-12-11T00:00Z NYI CGY 2-3",
   "2026-12-11T00:00Z WPG CHI 5-2",
@@ -338,10 +335,10 @@
   "2026-12-20T18:00Z BOS PHI 1-4 ; Noah Cates två mål, Flyers femte raka seger",
   "2026-12-20T22:00Z DET TB 4-1",
   "2026-12-20T23:00Z BUF LA 5-2 ; Buffalos femte raka seger",
-  "2026-12-21T00:00Z EDM ANA",
-  "2026-12-21T00:00Z NJ NSH",
-  "2026-12-21T00:00Z NYI NYR",
-  "2026-12-21T01:00Z COL SEA",
+  "2026-12-21T00:00Z EDM ANA 3-2",
+  "2026-12-21T00:00Z NJ NSH 2-3",
+  "2026-12-21T00:00Z NYI NYR 4-3 OT ; Matthew Schaefer avgjorde i förlängningen",
+  "2026-12-21T01:00Z COL SEA 5-4 OT ; Nazem Kadri avgjorde i förlängningen, MacKinnon två mål i comebacken",
   "2026-12-21T19:00Z TOR WSH",
   "2026-12-22T00:00Z FLA STL",
   "2026-12-22T00:00Z PHI CBJ",

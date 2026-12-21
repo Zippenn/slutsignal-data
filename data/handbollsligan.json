@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T08:10+01:00",
- "source": "tabellen.se, SVT Text, handbollsligan.se",
+ "updated": "2026-12-21T08:07+01:00",
+ "source": "tabellen.se, SVT Text, handbollsligan.se, profixio.com",
  "cols": [
   "V",
   "O",
@@ -13,7 +13,7 @@
     [
      "SAV",
      "Sävehof",
-     12,
+     13,
      1,
      2
     ],
@@ -25,10 +25,24 @@
      3
     ],
     [
+     "AHK",
+     "Alingsås",
+     10,
+     1,
+     6
+    ],
+    [
      "HAM",
      "Hammarby",
      9,
      2,
+     6
+    ],
+    [
+     "MAL",
+     "HK Malmö",
+     8,
+     4,
      5
     ],
     [
@@ -43,34 +57,20 @@
      "Amo",
      9,
      1,
-     6
+     7
     ],
     [
-     "AHK",
-     "Alingsås",
-     9,
-     1,
-     6
+     "SKO",
+     "Skövde",
+     8,
+     3,
+     5
     ],
     [
      "OVH",
      "OV Helsingborg",
      7,
      5,
-     4
-    ],
-    [
-     "MAL",
-     "HK Malmö",
-     8,
-     3,
-     5
-    ],
-    [
-     "SKO",
-     "Skövde",
-     7,
-     3,
      5
     ],
     [
@@ -78,26 +78,26 @@
      "Karlskrona",
      6,
      1,
-     8
+     9
     ],
     [
      "ONN",
      "Önnered",
      3,
      4,
-     9
+     10
     ],
     [
      "LUG",
      "Lugi",
-     3,
+     4,
      1,
      12
     ],
     [
      "SKA",
      "Skånela",
-     3,
+     4,
      0,
      13
     ],
@@ -105,17 +105,13 @@
      "HAL",
      "Hallby",
      1,
-     1,
+     2,
      13
     ]
    ]
   }
  ],
  "games": [
-  "2026-12-07 HAL AMO 27-32",
-  "2026-12-07 YIF KAR 23-24",
-  "2026-12-08 OVH AHK 31-28",
-  "2026-12-08 SAV LUG 33-31",
   "2026-12-10T18:00Z SKA YIF 14-28",
   "2026-12-11T18:00Z HAL KAR 22-29",
   "2026-12-11T18:00Z SKO OVH 29-29",
@@ -130,14 +126,14 @@
   "2026-12-16 KRI SKA 30-28",
   "2026-12-16 HAM KAR 25-31",
   "2026-12-17 OVH MAL 32-34",
-  "2026-12-20 KAR SAV",
-  "2026-12-20 SKO ONN",
-  "2026-12-20 MAL HAL",
-  "2026-12-20 SKA OVH",
-  "2026-12-20 AHK AMO",
-  "2026-12-20 LUG HAM",
-  "2026-12-21 YIF KRI",
-  "2026-12-26 SAV AHK",
-  "2026-12-26 LUG MAL"
+  "2026-12-20 KAR SAV 27-30",
+  "2026-12-20 SKO ONN 36-31",
+  "2026-12-20 MAL HAL 29-29",
+  "2026-12-20 SKA OVH 28-26",
+  "2026-12-20 AHK AMO 36-27",
+  "2026-12-20 LUG HAM 32-31",
+  "2026-12-21T18:00Z YIF KRI",
+  "2026-12-26T12:15Z SAV AHK",
+  "2026-12-26T14:00Z LUG MAL"
  ]
 }
