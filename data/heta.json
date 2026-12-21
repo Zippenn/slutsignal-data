@@ -1,195 +1,195 @@
 {
- "updated": "2026-12-20T21:15+01:00",
- "source": "NHL.com, NBA.com, NFL-lagens sidor, ESPN, Yahoo Sports, theScore, Irish Times, NBC Sports Bay Area, Sportradar, sportstatistik.nu, etusuora.com, orebrokings.com, ABC News, tvmatchen.nu",
+ "updated": "2026-12-21T21:02+01:00",
+ "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
    [
+    "Kylian Mbappé",
+    "Real Madrid",
+    "Två mål och en assist på 28-årsdagen när Real Madrid slog Deportivo med 3–0 i söndags"
+   ],
+   [
     "Raphinha",
     "Barcelona",
-    "Två mål när Barcelona vann med 3–0 mot Real Sociedad i lördags, 24 mål, flest i La Liga"
+    "Två mål när Barcelona slog Real Sociedad med 3–0 i lördags, 24 mål, flest i La Liga"
    ],
    [
     "Erling Haaland",
     "Manchester City",
-    "Två mål när City vann med 2–1 mot Hull i lördags, leder Premier Leagues skytteliga"
+    "Båda målen när City slog Hull med 2–1 i lördags, 15 mål på 16 matcher, flest i Premier League"
    ],
    [
-    "Patrik Schick",
-    "Bayer Leverkusen",
-    "Mål i 4–1 mot Frankfurt i lördags, 14 mål på 13 matcher leder Bundesliga"
+    "Christopher Nkunku",
+    "RB Leipzig",
+    "Båda målen när Leipzig slog Dortmund med 2–0 i lördags, 8 mål på 12 matcher"
    ],
    [
-    "Kylian Mbappé",
-    "Real Madrid",
-    "Två mål borta mot Arsenal i onsdags, 8 mål i Champions League, flest i turneringen"
-   ],
-   [
-    "Dominic Calvert-Lewin",
-    "Leeds United",
-    "Två mål när Leeds vann med 3–0 mot Fulham i lördags"
+    "Nicolò Barella",
+    "Inter",
+    "Två mål när Inter slog Lecce med 5–1 i fredags"
    ]
   ],
   "Ishockey": [
    [
-    "Brandon Montour",
-    "Seattle Kraken",
-    "5 mål och 3 assist på 4 matcher, NHL:s första stjärna förra veckan"
+    "Michal Postava",
+    "Detroit Red Wings",
+    "Tre raka segrar, 97,4 i räddningsprocent och en nolla, NHL:s första stjärna förra veckan"
    ],
    [
-    "Alex Laferriere",
-    "Los Angeles Kings",
-    "Hattrick mot Columbus i lördags"
+    "Matty Beniers",
+    "Seattle Kraken",
+    "9 poäng (4+5) på 4 matcher, NHL:s andra stjärna förra veckan"
+   ],
+   [
+    "Rasmus Dahlin",
+    "Buffalo Sabres",
+    "8 poäng (2+6) på 4 matcher, NHL:s tredje stjärna förra veckan"
    ],
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "75 poäng på 36 matcher, leder NHL:s poängliga"
+    "82 poäng på 39 matcher, leder NHL:s poängliga, poäng i 15 raka matcher"
    ],
    [
-    "Cutter Gauthier",
-    "Anaheim Ducks",
-    "29 mål på 35 matcher, delar ledningen i NHL:s skytteliga"
-   ],
-   [
-    "Oscar Lindberg",
-    "Skellefteå",
-    "29 poäng (9+20) på 24 matcher, delar ledningen i SHL:s poängliga"
+    "Viktor Lodin",
+    "Färjestad",
+    "29 poäng (13+16) på 24 matcher, delar ledningen i SHL:s poängliga"
    ]
   ],
   "Basket": [
    [
     "Cooper Flagg",
     "Dallas Mavericks",
-    "48 poäng, 8 assist och 7 returer när Dallas slog Chicago med 128–107 i lördags"
+    "48 poäng på 18 av 24 skott mot Chicago i lördags, 35 poäng i två andra matcher i veckan"
    ],
    [
     "Luka Dončić",
     "Los Angeles Lakers",
-    "42 poäng mot Minnesota, varav 31 i första perioden, Lakers-rekord, 36,1 poäng per match"
+    "42 poäng i båda segrarna mot Minnesota, 36,4 poäng per match, flest i NBA"
    ],
    [
-    "Jalen Suggs",
-    "Orlando Magic",
-    "45 poäng, karriärrekord, 7 returer och 7 assist när Orlando slog Brooklyn med 101–97"
+    "Jayson Tatum",
+    "Boston Celtics",
+    "35 poäng och 11 assist mot Utah, avgjorde mot Detroit när Boston tog nionde raka segern"
    ],
    [
     "Victor Wembanyama",
     "San Antonio Spurs",
-    "46 poäng, 15 returer och 8 assist mot Clippers förra helgen, 32,2 poäng per match"
+    "39 poäng och 12 returer mot Cleveland, 27 poäng och 12 returer mot New Orleans"
    ],
    [
-    "Franz Wagner",
+    "Jalen Suggs",
     "Orlando Magic",
-    "31,5 poäng, 9,5 returer och 6,5 assist per match, veckans spelare i öst"
+    "45 poäng, karriärrekord, när Orlando slog Brooklyn med 101–97"
    ]
   ],
   "Amerikansk fotboll": [
+   [
+    "Bryce Young",
+    "Carolina Panthers",
+    "340 passningsyards och 4 touchdowns när Carolina slog Cincinnati med 45–20 i söndags"
+   ],
+   [
+    "Tetairoa McMillan",
+    "Carolina Panthers",
+    "5 mottagningar för 171 yards och 2 touchdowns mot Cincinnati i söndags"
+   ],
    [
     "Josh Allen",
     "Buffalo Bills",
     "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
    ],
    [
+    "Blake Corum",
+    "Los Angeles Rams",
+    "Sprang 150 yards när Rams slog Dallas med 30–23 i söndags"
+   ],
+   [
     "Jaxon Smith-Njigba",
     "Seattle Seahawks",
-    "Touchdown när Seattle slog Philadelphia med 25–17 i lördags, flest mottagningsyards"
-   ],
-   [
-    "Brock Purdy",
-    "San Francisco 49ers",
-    "327 passningsyards och 3 touchdowns när 49ers slog Chargers med 31–21 i torsdags"
-   ],
-   [
-    "Justin Jefferson",
-    "Minnesota Vikings",
-    "13 mottagningar för 219 yards och en touchdown, karriärrekord"
-   ],
-   [
-    "Joe Burrow",
-    "Cincinnati Bengals",
-    "3 759 passningsyards och 30 touchdowns på 13 matcher, flest i ligan"
+    "Touchdown mot Philadelphia i lördags, 1 613 mottagningsyards, flest i NFL"
    ]
   ],
   "Handboll": [
    [
-    "Mathias Mark Pedersen",
-    "Amo",
-    "128 mål på 15 matcher, leder Handbollsligans skytteliga"
+    "Henny Reistad",
+    "Norge",
+    "77 mål i dam-EM, flest i turneringen och rekord för ett enskilt dam-EM"
    ],
    [
-    "Måns Fredriksson",
-    "Önnered",
-    "122 mål på 15 matcher"
+    "Kari Brattset Dale",
+    "Norge",
+    "Utsedd till dam-EM:s bästa spelare, 32 mål i turneringen"
+   ],
+   [
+    "Katrin Klujber",
+    "Ungern",
+    "52 mål i dam-EM och plats i all star-laget"
+   ],
+   [
+    "Isak Karlsson",
+    "Hallby",
+    "10 mål när Hallby spelade 29–29 borta mot HK Malmö i söndags"
    ],
    [
     "Colin Tønnesen",
     "HK Malmö",
-    "119 mål på 15 matcher"
-   ],
-   [
-    "Sebastian Durlanu",
-    "Sävehof",
-    "110 mål på 13 matcher"
-   ],
-   [
-    "Thilo Knutzen",
-    "HK Malmö",
-    "89 mål på 15 matcher"
+    "9 mål mot Hallby i söndags och 10 mot OV Helsingborg i torsdags"
    ]
   ],
   "Innebandy": [
    [
-    "Arvid Äse",
-    "Pixbo",
-    "33 poäng (20 mål) på 11 matcher, leder SSL:s poängliga"
-   ],
-   [
     "Gabriel Kohonen",
     "Storvreta",
-    "31 poäng på 10 matcher"
+    "33 poäng (13+20) på 11 matcher, delar ledningen i SSL:s poängliga"
    ],
    [
-    "Malte Lundmark",
-    "Falun",
-    "30 poäng och 21 mål på 11 matcher, flest mål i SSL"
+    "Arvid Äse",
+    "Pixbo",
+    "33 poäng (20+13) på 11 matcher, delar ledningen i SSL:s poängliga"
    ],
    [
     "Filip Eriksson",
     "Storvreta",
-    "28 poäng på 10 matcher"
+    "32 poäng (17+15) på 11 matcher för obesegrade serieledaren"
    ],
    [
-    "Victor Wettergren",
-    "Kalmarsund",
-    "25 poäng på 10 matcher"
+    "Malte Lundmark",
+    "Falun",
+    "30 poäng (21+9) på 11 matcher, flest mål i SSL"
+   ],
+   [
+    "Linus Nestorsson",
+    "Pixbo",
+    "28 poäng (10+18) på 11 matcher"
    ]
   ],
   "Längdskidor": [
    [
     "Linn Svahn",
     "Sverige",
-    "Vann sprinten i Davos och tvåa i masstarten förra helgen, leder världscupen"
-   ],
-   [
-    "Viktoria Carl",
-    "Tyskland",
-    "Vann 5 km masstart i fri stil i Davos förra helgen"
-   ],
-   [
-    "Antoine Cyr",
-    "Kanada",
-    "Vann 5 km masstart i fri stil i Davos förra helgen"
+    "Vann sprinten i Davos 12 december och var tvåa i masstarten dagen efter, leder världscupen"
    ],
    [
     "Lars Heggen",
     "Norge",
-    "Vann sprinten i Davos förra helgen, tvåa i herrarnas världscup"
+    "Vann sprinten i Davos 12 december, tvåa i herrarnas världscup"
    ],
    [
     "Johannes Høsflot Klæbo",
     "Norge",
-    "Tvåa i sprinten i Davos förra helgen, leder herrarnas världscup"
+    "Tvåa i sprinten i Davos 12 december, leder herrarnas världscup"
+   ],
+   [
+    "Victoria Carl",
+    "Tyskland",
+    "Vann 5 km masstart i fri stil i Davos 13 december"
+   ],
+   [
+    "Antoine Cyr",
+    "Kanada",
+    "Vann 5 km masstart i fri stil i Davos 13 december"
    ]
   ]
  }

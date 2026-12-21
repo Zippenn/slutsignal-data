@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-20T21:15+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NBA.com, NFL-lagens sidor, ESPN, Yahoo Sports, theScore, Irish Times, NBC Sports Bay Area, allsvenskanhockey.se, orebrokings.com, fantacalcio/lifestyleblog.it, Flashscore, ABC News, tvmatchen.nu",
+ "updated": "2026-12-21T21:02+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
    [
     "Erling Haaland",
     "Manchester City",
-    "Två mål när City vann med 2–1 mot Hull i lördags, flest mål i ligan"
+    "Båda målen när City slog Hull med 2–1 i lördags, 15 mål på 16 matcher, flest i ligan"
+   ],
+   [
+    "Cody Gakpo",
+    "Liverpool",
+    "Båda målen när Liverpool slog Tottenham med 2–1 i lördags"
    ],
    [
     "Dominic Calvert-Lewin",
     "Leeds United",
-    "Två mål när Leeds vann med 3–0 mot Fulham i lördags"
+    "Två mål när Leeds slog Fulham med 3–0 i lördags, 9 mål på 16 matcher"
    ],
    [
-    "Martin Ødegaard",
-    "Arsenal",
-    "Två mål när Arsenal vann med 4–1 mot Bournemouth förra helgen"
+    "Harvey Barnes",
+    "Newcastle",
+    "Två mål när Newcastle slog Brentford med 4–1 i lördags, 8 mål på 16 matcher"
    ],
    [
-    "Declan Rice",
-    "Arsenal",
-    "6 assist på 14 matcher, flest assist i ligan"
-   ],
-   [
-    "Alexander Isak",
-    "Liverpool",
-    "7 mål på 14 matcher"
+    "Diego Gómez",
+    "Brighton",
+    "Två mål när Brighton slog Ipswich med 4–0 i söndags"
    ]
   ],
   "laliga": [
    [
+    "Kylian Mbappé",
+    "Real Madrid",
+    "Två mål och en assist på 28-årsdagen när Real Madrid slog Deportivo med 3–0 i söndags"
+   ],
+   [
     "Raphinha",
     "Barcelona",
-    "Två mål mot Real Sociedad i lördags, 24 mål, flest i ligan"
+    "Två mål när Barcelona slog Real Sociedad med 3–0 i lördags, 24 mål, flest i ligan"
    ],
    [
-    "Fermín López",
-    "Barcelona",
-    "Två mål mot Málaga förra helgen, 10 mål och 6 assist på 14 matcher"
-   ],
-   [
-    "Peter Ratkov",
-    "Levante",
-    "Hattrick i 3–3 mot Alavés förra helgen"
+    "Georges Mikautadze",
+    "Villarreal",
+    "Två mål på fem minuter när Villarreal vände mot Osasuna och vann med 3–1 i lördags"
    ],
    [
     "Lamine Yamal",
@@ -52,63 +52,63 @@
     "11 assist och 12 mål på 15 matcher, flest assist i ligan"
    ],
    [
-    "Kylian Mbappé",
-    "Real Madrid",
-    "15 mål på 17 matcher, tvåa i skytteligan"
+    "Fermín López",
+    "Barcelona",
+    "10 mål och 6 assist på 15 matcher"
    ]
   ],
   "bundesliga": [
    [
-    "Patrik Schick",
-    "Bayer Leverkusen",
-    "Mål när Leverkusen vann med 4–1 mot Frankfurt i lördags, 14 mål på 13 matcher, flest i ligan"
+    "Christopher Nkunku",
+    "RB Leipzig",
+    "Båda målen när Leipzig slog Dortmund med 2–0 i lördags, 8 mål på 12 matcher"
    ],
    [
     "Afonso Moreira",
     "Bayer Leverkusen",
-    "Två mål när Leverkusen vann med 4–1 mot Frankfurt i lördags"
+    "Två mål när Leverkusen slog Frankfurt med 4–1 i lördags och tog serieledningen"
    ],
    [
-    "Niclas Füllkrug",
-    "Werder Bremen",
-    "11 mål på 12 matcher"
+    "Adam Daghim",
+    "Hoffenheim",
+    "Två mål när Hoffenheim slog Union Berlin med 5–1 i söndags"
    ],
    [
-    "Harry Kane",
-    "Bayern München",
-    "8 assist på 10 matcher, flest assist i ligan"
+    "Patrik Schick",
+    "Bayer Leverkusen",
+    "14 mål på 13 matcher, flest mål i ligan"
    ],
    [
-    "Felix Nmecha",
-    "Borussia Dortmund",
-    "Mål när Dortmund vann med 4–2 mot Augsburg förra helgen, 7 mål i ligan"
+    "Antonio Nusa",
+    "RB Leipzig",
+    "8 assist på 14 matcher, delar ledningen i assistligan"
    ]
   ],
   "seriea": [
    [
-    "Mattia Zaccagni",
-    "Lazio",
-    "Avgörande straff när Lazio vann derbyt mot Roma med 2–1 förra helgen, 7 assist i ligan"
-   ],
-   [
-    "Tijjani Noslin",
-    "Lazio",
-    "Mål i derbyt mot Roma förra helgen, 7 mål och 5 assist på 14 matcher"
-   ],
-   [
-    "Donyell Malen",
-    "Roma",
-    "Mål i derbyt mot Lazio förra helgen, 14 mål på 14 matcher, flest i ligan"
+    "Nicolò Barella",
+    "Inter",
+    "Två mål när Inter slog Lecce med 5–1 i fredags"
    ],
    [
     "Gustavo Varela",
     "Monza",
-    "12 mål på 13 matcher"
+    "Mål när Monza vände och slog Venezia med 2–1 i söndags, tvåa i skytteligan"
    ],
    [
     "Marcus Thuram",
     "Inter",
-    "9 mål på 13 matcher"
+    "Mål i 5–1 mot Lecce i fredags, 10 mål på 14 matcher"
+   ],
+   [
+    "Nico Paz",
+    "Como",
+    "Kvitterade till 1–1 borta mot Milan i lördags"
+   ],
+   [
+    "Donyell Malen",
+    "Roma",
+    "14 mål på 15 matcher, flest mål i ligan"
    ]
   ],
   "ligue1": [
@@ -140,19 +140,19 @@
   ],
   "eredivisie": [
    [
-    "Ricardo Pepi",
-    "PSV Eindhoven",
-    "Hattrick när PSV vann med 4–1 mot Telstar förra helgen"
-   ],
-   [
     "Thom van Bergen",
     "Groningen",
-    "12 mål på 16 matcher, delar ledningen i skytteligan"
+    "12 mål på 16 matcher, i topp i skytteligan"
    ],
    [
     "Brynjólfur Willumsson",
     "Groningen",
-    "12 mål på 16 matcher, delar ledningen i skytteligan"
+    "12 mål på 16 matcher, i topp i skytteligan"
+   ],
+   [
+    "Oscar Gloukh",
+    "Ajax",
+    "9 assist på 16 matcher, flest assist i ligan"
    ],
    [
     "Sven Mijnans",
@@ -160,36 +160,36 @@
     "10 mål på 13 matcher"
    ],
    [
-    "Oscar Gloukh",
-    "Ajax",
-    "8 assist på 15 matcher, flest assist i ligan"
+    "Ricardo Pepi",
+    "PSV Eindhoven",
+    "Hattrick när PSV slog Telstar med 4–1 den 13 december"
    ]
   ],
   "ucl": [
    [
     "Kylian Mbappé",
     "Real Madrid",
-    "Två mål borta mot Arsenal i onsdags, 8 mål på 6 matcher, flest i turneringen"
+    "Två mål borta mot Arsenal i senaste omgången, 8 mål på 6 matcher, flest i turneringen"
    ],
    [
     "Nicolo Tresoldi",
     "Club Brugge",
-    "6 mål på 6 matcher"
+    "6 mål på 6 matcher i turneringen"
    ],
    [
     "Luis Suárez",
     "Sporting CP",
-    "6 mål på 6 matcher"
+    "6 mål på 6 matcher i turneringen"
    ],
    [
     "Erling Haaland",
     "Manchester City",
-    "6 mål på 5 matcher"
+    "6 mål på 5 matcher i turneringen"
    ],
    [
     "Nico Paz",
     "Como",
-    "5 assist på 5 matcher, flest assist i turneringen"
+    "5 assist på 6 matcher, flest assist i turneringen"
    ]
   ],
   "uel": [
@@ -219,33 +219,6 @@
     "4 mål på 6 matcher"
    ]
   ],
-  "mls": [
-   [
-    "Lionel Messi",
-    "Inter Miami",
-    "26 mål och 17 assist i grundserien, flest mål i ligan"
-   ],
-   [
-    "Petar Musa",
-    "FC Dallas",
-    "22 mål och 6 assist i grundserien"
-   ],
-   [
-    "Sam Surridge",
-    "Nashville SC",
-    "21 mål och 2 assist i grundserien"
-   ],
-   [
-    "Brian White",
-    "Vancouver Whitecaps",
-    "20 mål och 2 assist i grundserien"
-   ],
-   [
-    "Rafael Navarro",
-    "St. Louis City",
-    "19 mål och 8 assist i grundserien"
-   ]
-  ],
   "shl": [
    [
     "Jonathan Pudas",
@@ -255,7 +228,7 @@
    [
     "Viktor Lodin",
     "Färjestad",
-    "29 poäng (13+16) på 24 matcher, delar ledningen i poängligan"
+    "1+2 mot Örebro i torsdags, 29 poäng (13+16) på 24 matcher, delar ledningen i poängligan"
    ],
    [
     "Oscar Lindberg",
@@ -275,29 +248,29 @@
   ],
   "hockeyallsvenskan": [
    [
+    "Calle Karlsson",
+    "Oskarshamn",
+    "Hattrick när Oskarshamn slog Leksand med 6–0 i fredags, 40 poäng (21+19) på 31 matcher"
+   ],
+   [
     "Tyler Kelleher",
     "Leksand",
-    "46 poäng (23+23) på 28 matcher, leder poängligan"
+    "47 poäng (24+23) på 29 matcher, leder poängligan"
+   ],
+   [
+    "William Proos",
+    "Östersund",
+    "Två mål och en assist när Östersund slog Nybro med 5–0 i fredags"
+   ],
+   [
+    "Patrik Zackrisson",
+    "Leksand",
+    "Tre poäng mot Visby/Roma i onsdags, 30 poäng (12+18) på 27 matcher"
    ],
    [
     "Joel Svensson",
     "Oskarshamn",
-    "43 poäng (22+21) på 31 matcher"
-   ],
-   [
-    "Calle Karlsson",
-    "Oskarshamn",
-    "40 poäng (21+19) på 31 matcher"
-   ],
-   [
-    "Scott Pooley",
-    "AIK",
-    "37 poäng (17+20) på 30 matcher"
-   ],
-   [
-    "Åke Stakkestad",
-    "Leksand",
-    "29 poäng (9+20) på 26 matcher"
+    "43 poäng (22+21) på 31 matcher, tvåa i poängligan"
    ]
   ],
   "chl": [
@@ -329,68 +302,68 @@
   ],
   "nhl": [
    [
-    "Brandon Montour",
+    "Michal Postava",
+    "Detroit Red Wings",
+    "Tre raka segrar, 97,4 i räddningsprocent och en nolla, veckans första stjärna"
+   ],
+   [
+    "Matty Beniers",
     "Seattle Kraken",
-    "5 mål och 3 assist på 4 matcher, NHL:s första stjärna förra veckan"
+    "9 poäng (4+5) på 4 matcher, veckans andra stjärna"
    ],
    [
-    "Alex Laferriere",
-    "Los Angeles Kings",
-    "Hattrick mot Columbus i lördags"
-   ],
-   [
-    "Valeri Nichushkin",
-    "Columbus Blue Jackets",
-    "Fyra assist när Columbus vann mot Los Angeles på straffar i lördags"
+    "Rasmus Dahlin",
+    "Buffalo Sabres",
+    "8 poäng (2+6) på 4 matcher, veckans tredje stjärna"
    ],
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "75 poäng (22+53) på 36 matcher, leder poängligan"
+    "82 poäng (26+56) på 39 matcher, leder poängligan, poäng i 15 raka matcher"
    ],
    [
-    "Cutter Gauthier",
-    "Anaheim Ducks",
-    "29 mål på 35 matcher, delar ledningen i skytteligan med Draisaitl"
+    "Leon Draisaitl",
+    "Edmonton Oilers",
+    "32 mål på 39 matcher, flest mål i ligan"
    ]
   ],
   "nba": [
    [
     "Cooper Flagg",
     "Dallas Mavericks",
-    "48 poäng, 8 assist och 7 returer när Dallas slog Chicago med 128–107 i lördags"
+    "48 poäng på 18 av 24 skott mot Chicago i lördags, 35 poäng i två andra matcher i veckan"
    ],
    [
     "Luka Dončić",
     "Los Angeles Lakers",
-    "42 poäng mot Minnesota, varav 31 i första perioden, Lakers-rekord, 36,1 poäng per match"
-   ],
-   [
-    "Jalen Suggs",
-    "Orlando Magic",
-    "45 poäng, karriärrekord, 7 returer och 7 assist när Orlando slog Brooklyn med 101–97"
+    "42 poäng i båda segrarna mot Minnesota, 36,4 poäng per match, flest i ligan"
    ],
    [
     "Jayson Tatum",
     "Boston Celtics",
-    "35 poäng och 11 assist när Boston slog Utah med 144–129"
+    "35 poäng och 11 assist mot Utah, avgjorde mot Detroit när Boston tog nionde raka segern"
    ],
    [
     "Victor Wembanyama",
     "San Antonio Spurs",
-    "46 poäng, 15 returer och 8 assist mot Clippers förra helgen, 32,2 poäng per match"
+    "39 poäng och 12 returer mot Cleveland, 27 poäng och 12 returer mot New Orleans"
+   ],
+   [
+    "Jalen Suggs",
+    "Orlando Magic",
+    "45 poäng, karriärrekord, när Orlando slog Brooklyn med 101–97"
    ]
   ],
   "basketligan": [
    [
     "Jordan Ivy-Curry",
     "Borås",
-    "22,8 poäng, 3,9 returer och 5,9 assist per match, flest poäng per match"
+    "35 poäng mot Sloga Uppsala i tisdags, 23,3 poäng per match, flest i ligan"
    ],
    [
     "Charles Barton",
     "Högsbo",
-    "21,6 poäng, 2,1 returer och 7,4 assist per match"
+    "21,1 poäng, 2,1 returer och 7,5 assist per match"
    ],
    [
     "Stan Okoye",
@@ -398,107 +371,112 @@
     "21,0 poäng, 3,8 returer och 1,0 assist per match"
    ],
    [
-    "Jalen Leach",
+    "Jonatan Arvidsson",
     "BC Luleå",
-    "19,6 poäng, 3,3 returer och 3,3 assist per match"
+    "19,1 poäng, 3,3 returer och 3,5 assist per match"
    ],
    [
-    "Ali Ali Youssouf",
-    "Södertälje Kings",
-    "19,5 poäng, 5,2 returer och 2,9 assist per match"
+    "Gustav Hansson",
+    "Jämtland",
+    "19,1 poäng, 3,6 returer och 5,8 assist per match"
    ]
   ],
   "ncaam": [
    [
-    "Jake Hall",
-    "New Mexico",
-    "27,3 poäng, 3,8 returer och 2,3 assist per match, flest poäng per match"
-   ],
-   [
     "Dior Johnson",
     "UCF Knights",
-    "27,0 poäng, 4,1 returer och 2,9 assist per match"
+    "27,0 poäng, 4,1 returer och 2,9 assist per match, flest poäng per match"
+   ],
+   [
+    "Jake Hall",
+    "New Mexico",
+    "26,8 poäng, 3,8 returer och 2,3 assist per match"
+   ],
+   [
+    "Mason Falslev",
+    "Utah State Aggies",
+    "Karriärbästa 39 poäng mot Winthrop, AP:s veckans spelare den 15 december"
    ],
    [
     "Paulius Murauskas",
     "Arizona State Sun Devils",
-    "26,4 poäng, 9,6 returer och 2,8 assist per match"
+    "26,3 poäng, 9,5 returer och 3,1 assist per match"
    ],
    [
     "Larry Johnson",
     "McNeese",
-    "25,1 poäng, 3,4 returer och 3,6 assist per match"
-   ],
-   [
-    "Zyree Collins",
-    "Austin Peay",
-    "24,0 poäng, 5,9 returer och 4,3 assist per match"
+    "25,0 poäng, 3,7 returer och 3,9 assist per match"
    ]
   ],
   "ncaaw": [
    [
-    "Mia Pauldo",
-    "Rutgers Scarlet Knights",
-    "310 poäng på 14 matcher (22,1 per match), flest poäng"
+    "Madison Booker",
+    "Texas Longhorns",
+    "37 poäng, säsongsbästa, och 9 returer när Texas slog Duke med 84–80"
    ],
    [
     "Hannah Hidalgo",
     "Notre Dame Fighting Irish",
-    "26,9 poäng per match (296 på 11)"
+    "32 poäng mot USC, 328 poäng på 12 matcher (27,3 per match), flest poäng"
+   ],
+   [
+    "JuJu Watkins",
+    "USC Trojans",
+    "31 poäng när USC slog Duke med 82–75, 22,7 poäng per match"
+   ],
+   [
+    "Mikaylah Williams",
+    "LSU Tigers",
+    "27 poäng när LSU slog UConn med 83–73 i söndags"
    ],
    [
     "Jaloni Cambridge",
     "Ohio State Buckeyes",
-    "23,1 poäng per match (277 på 12)"
-   ],
-   [
-    "Kaylene Smikle",
-    "Tennessee Lady Volunteers",
-    "21,2 poäng per match (275 på 13)"
-   ],
-   [
-    "Sarah Strong",
-    "UConn Huskies",
-    "22,5 poäng per match (270 på 12)"
+    "23,7 poäng per match (308 på 13)"
    ]
   ],
   "handbollsligan": [
    [
-    "Mathias Mark Pedersen",
-    "Amo",
-    "128 mål på 15 matcher, flest mål i ligan"
-   ],
-   [
-    "Måns Fredriksson",
-    "Önnered",
-    "122 mål på 15 matcher"
+    "Isak Karlsson",
+    "Hallby",
+    "10 mål när Hallby spelade 29–29 borta mot HK Malmö i söndags"
    ],
    [
     "Colin Tønnesen",
     "HK Malmö",
-    "119 mål på 15 matcher"
+    "9 mål mot Hallby i söndags och 10 mot OV Helsingborg i torsdags"
    ],
    [
     "Sebastian Durlanu",
     "Sävehof",
-    "110 mål på 13 matcher"
+    "9 mål mot Karlskrona i söndags när Sävehof tog sjunde raka segern"
    ],
    [
-    "Thilo Knutzen",
-    "HK Malmö",
-    "89 mål på 15 matcher"
+    "Alexander Regen",
+    "Alingsås",
+    "8 mål när Alingsås slog Amo med 36–27 i söndags"
+   ],
+   [
+    "Mathias Mark Pedersen",
+    "Amo",
+    "137 mål före söndagens omgång, då flest i ligan"
    ]
   ],
   "ssl": [
    [
-    "Arvid Äse",
-    "Pixbo",
-    "33 poäng (20+13) på 11 matcher, leder poängligan"
-   ],
-   [
     "Gabriel Kohonen",
     "Storvreta",
-    "31 poäng (12+19) på 10 matcher"
+    "33 poäng (13+20) på 11 matcher, delar ledningen i poängligan"
+   ],
+   [
+    "Arvid Äse",
+    "Pixbo",
+    "33 poäng (20+13) på 11 matcher, delar ledningen i poängligan"
+   ],
+   [
+    "Filip Eriksson",
+    "Storvreta",
+    "32 poäng (17+15) på 11 matcher för obesegrade serieledaren"
    ],
    [
     "Malte Lundmark",
@@ -506,48 +484,53 @@
     "30 poäng (21+9) på 11 matcher, flest mål i ligan"
    ],
    [
-    "Filip Eriksson",
-    "Storvreta",
-    "28 poäng (16+12) på 10 matcher"
-   ],
-   [
-    "Victor Wettergren",
-    "Kalmarsund",
-    "25 poäng (15+10) på 10 matcher"
+    "Linus Nestorsson",
+    "Pixbo",
+    "28 poäng (10+18) på 11 matcher"
    ]
   ],
   "nfl": [
+   [
+    "Bryce Young",
+    "Carolina Panthers",
+    "340 passningsyards och 4 touchdowns när Carolina slog Cincinnati med 45–20 i söndags"
+   ],
+   [
+    "Tetairoa McMillan",
+    "Carolina Panthers",
+    "5 mottagningar för 171 yards och 2 touchdowns mot Cincinnati i söndags"
+   ],
    [
     "Josh Allen",
     "Buffalo Bills",
     "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
    ],
    [
-    "DJ Moore",
-    "Buffalo Bills",
-    "5 mottagningar för 130 yards och 2 touchdowns mot Chicago i lördags"
+    "Blake Corum",
+    "Los Angeles Rams",
+    "Sprang 150 yards när Rams slog Dallas med 30–23 i söndags"
    ],
    [
     "Jaxon Smith-Njigba",
     "Seattle Seahawks",
-    "Touchdown när Seattle slog Philadelphia med 25–17 i lördags, flest mottagningsyards"
-   ],
-   [
-    "Brock Purdy",
-    "San Francisco 49ers",
-    "327 passningsyards och 3 touchdowns när 49ers slog Chargers med 31–21 i torsdags"
-   ],
-   [
-    "Joe Burrow",
-    "Cincinnati Bengals",
-    "3 759 passningsyards och 30 touchdowns på 13 matcher, flest i ligan"
+    "Touchdown mot Philadelphia i lördags, 1 613 mottagningsyards, flest i ligan"
    ]
   ],
   "ncaaf": [
    [
     "Darian Mensah",
     "Miami Hurricanes",
-    "3 970 passningsyards och 36 touchdowns, flest passningsyards"
+    "360 passningsyards och 3 touchdowns när Miami slog ut Texas Tech i slutspelet i lördags"
+   ],
+   [
+    "Ryan Wingo",
+    "Texas Longhorns",
+    "Tre touchdowns när Texas slog Boise State med 44–18 i slutspelet i lördags"
+   ],
+   [
+    "Faletau Satuala",
+    "BYU Cougars",
+    "Returnerade en interception 100 yards till touchdown mot Indiana, slutspelsrekord"
    ],
    [
     "Jeremiah Smith",
@@ -558,16 +541,6 @@
     "Drew Mestemaker",
     "Oklahoma State Cowboys",
     "3 926 passningsyards och 34 touchdowns"
-   ],
-   [
-    "Caden Veltkamp",
-    "Florida Atlantic Owls",
-    "3 725 passningsyards och 34 touchdowns"
-   ],
-   [
-    "Noah Fifita",
-    "Arizona Wildcats",
-    "3 705 passningsyards och 29 touchdowns"
    ]
   ]
  }
