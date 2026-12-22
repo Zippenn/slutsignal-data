@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T21:02+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar",
+ "updated": "2026-12-22T21:05+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, ESPN, patriots.com, kmjnow.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -302,6 +302,11 @@
   ],
   "nhl": [
    [
+    "Adam Fantilli",
+    "Columbus Blue Jackets",
+    "Två mål, däribland avgörandet i förlängningen, när Columbus slog Philadelphia med 4–3 i måndags"
+   ],
+   [
     "Michal Postava",
     "Detroit Red Wings",
     "Tre raka segrar, 97,4 i räddningsprocent och en nolla, veckans första stjärna"
@@ -320,11 +325,6 @@
     "Connor McDavid",
     "Edmonton Oilers",
     "82 poäng (26+56) på 39 matcher, leder poängligan, poäng i 15 raka matcher"
-   ],
-   [
-    "Leon Draisaitl",
-    "Edmonton Oilers",
-    "32 mål på 39 matcher, flest mål i ligan"
    ]
   ],
   "nba": [
@@ -336,7 +336,7 @@
    [
     "Luka Dončić",
     "Los Angeles Lakers",
-    "42 poäng i båda segrarna mot Minnesota, 36,4 poäng per match, flest i ligan"
+    "39 poäng när Lakers slog Indiana med 109–108 i måndags, flest poäng per match i ligan"
    ],
    [
     "Jayson Tatum",
@@ -491,6 +491,11 @@
   ],
   "nfl": [
    [
+    "Tommy DeVito",
+    "New England Patriots",
+    "255 passningsyards och 2 touchdowns när New England slog Kansas City med 23–20 i måndags"
+   ],
+   [
     "Bryce Young",
     "Carolina Panthers",
     "340 passningsyards och 4 touchdowns när Carolina slog Cincinnati med 45–20 i söndags"
@@ -504,11 +509,6 @@
     "Josh Allen",
     "Buffalo Bills",
     "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
-   ],
-   [
-    "Blake Corum",
-    "Los Angeles Rams",
-    "Sprang 150 yards när Rams slog Dallas med 30–23 i söndags"
    ],
    [
     "Jaxon Smith-Njigba",

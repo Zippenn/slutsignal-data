@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T21:02+01:00",
- "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar",
+ "updated": "2026-12-22T21:05+01:00",
+ "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -66,7 +66,7 @@
    [
     "Luka Dončić",
     "Los Angeles Lakers",
-    "42 poäng i båda segrarna mot Minnesota, 36,4 poäng per match, flest i NBA"
+    "39 poäng när Lakers slog Indiana med 109–108 i måndags, flest poäng per match i NBA"
    ],
    [
     "Jayson Tatum",
@@ -86,6 +86,11 @@
   ],
   "Amerikansk fotboll": [
    [
+    "Tommy DeVito",
+    "New England Patriots",
+    "255 passningsyards och 2 touchdowns när New England slog Kansas City med 23–20 i måndags"
+   ],
+   [
     "Bryce Young",
     "Carolina Panthers",
     "340 passningsyards och 4 touchdowns när Carolina slog Cincinnati med 45–20 i söndags"
@@ -99,11 +104,6 @@
     "Josh Allen",
     "Buffalo Bills",
     "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
-   ],
-   [
-    "Blake Corum",
-    "Los Angeles Rams",
-    "Sprang 150 yards när Rams slog Dallas med 30–23 i söndags"
    ],
    [
     "Jaxon Smith-Njigba",
