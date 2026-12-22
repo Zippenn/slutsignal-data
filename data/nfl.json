@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:07+01:00",
+ "updated": "2026-12-22T17:35+01:00",
  "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com",
  "cols": [
   "V",
@@ -20,7 +20,7 @@
     [
      "NE",
      "New England Patriots",
-     7,
+     8,
      6,
      0
     ],
@@ -120,7 +120,7 @@
      "KC",
      "Kansas City Chiefs",
      9,
-     4,
+     5,
      0
     ],
     [
@@ -316,6 +316,6 @@
   "2026-12-20T21:25Z LA DAL 30-23",
   "2026-12-20T21:25Z LV DEN 30-31",
   "2026-12-21T01:20Z MIN DET 24-27",
-  "2026-12-22T01:15Z KC NE"
+  "2026-12-22T01:15Z KC NE 20-23"
  ]
 }
