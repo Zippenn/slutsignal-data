@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:35+01:00",
+ "updated": "2026-12-23T18:40+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com, si.com, espn.com",
  "cols": [
   "V",
@@ -36,7 +36,7 @@
     [
      "DET",
      "Detroit Pistons",
-     16,
+     17,
      12
     ],
     [
@@ -61,7 +61,7 @@
      "TOR",
      "Toronto Raptors",
      12,
-     16
+     17
     ],
     [
      "CHI",
@@ -82,16 +82,16 @@
      18
     ],
     [
+     "WAS",
+     "Washington Wizards",
+     11,
+     19
+    ],
+    [
      "CHA",
      "Charlotte Hornets",
      10,
      18
-    ],
-    [
-     "WAS",
-     "Washington Wizards",
-     10,
-     19
     ],
     [
      "MIL",
@@ -137,7 +137,7 @@
     [
      "DAL",
      "Dallas Mavericks",
-     16,
+     17,
      11
     ],
     [
@@ -156,13 +156,13 @@
      "GSW",
      "Golden State Warriors",
      15,
-     13
+     14
     ],
     [
      "OKC",
      "Oklahoma City Thunder",
      15,
-     13
+     14
     ],
     [
      "PHX",
@@ -291,9 +291,9 @@
   "2026-12-22T01:00Z SAS MIL 118-103",
   "2026-12-22T03:00Z LAL IND 109-108",
   "2026-12-22T03:30Z LAC DEN 88-126",
-  "2026-12-23T00:00Z WAS TOR",
-  "2026-12-23T01:00Z OKC DET",
-  "2026-12-23T03:30Z GSW DAL",
+  "2026-12-23T00:00Z WAS TOR 109-102",
+  "2026-12-23T01:00Z OKC DET 117-127",
+  "2026-12-23T03:30Z GSW DAL 118-128",
   "2026-12-24T00:00Z ATL DET",
   "2026-12-24T00:00Z ORL CHA",
   "2026-12-24T00:00Z WAS CLE",
