@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T21:05+01:00",
- "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com",
+ "updated": "2026-12-23T21:05+01:00",
+ "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -32,14 +32,14 @@
   ],
   "Ishockey": [
    [
+    "Adrian Kempe",
+    "Los Angeles Kings",
+    "Hattrick och två assist, 5 poäng, när Los Angeles slog Minnesota med 9–3 i tisdags"
+   ],
+   [
     "Michal Postava",
     "Detroit Red Wings",
     "Tre raka segrar, 97,4 i räddningsprocent och en nolla, NHL:s första stjärna förra veckan"
-   ],
-   [
-    "Matty Beniers",
-    "Seattle Kraken",
-    "9 poäng (4+5) på 4 matcher, NHL:s andra stjärna förra veckan"
    ],
    [
     "Rasmus Dahlin",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T21:05+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, ESPN, patriots.com, kmjnow.com",
+ "updated": "2026-12-23T21:05+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, ESPN, patriots.com, kmjnow.com, flashscoreusa.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -302,9 +302,9 @@
   ],
   "nhl": [
    [
-    "Adam Fantilli",
-    "Columbus Blue Jackets",
-    "Två mål, däribland avgörandet i förlängningen, när Columbus slog Philadelphia med 4–3 i måndags"
+    "Adrian Kempe",
+    "Los Angeles Kings",
+    "Hattrick och två assist, 5 poäng, när Los Angeles slog Minnesota med 9–3 i tisdags"
    ],
    [
     "Michal Postava",
@@ -459,7 +459,7 @@
    [
     "Mathias Mark Pedersen",
     "Amo",
-    "137 mål före söndagens omgång, då flest i ligan"
+    "142 mål på 17 matcher, flest i ligan"
    ]
   ],
   "ssl": [
