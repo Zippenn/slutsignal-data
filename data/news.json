@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-23T17:52+01:00",
+ "updated": "2026-12-23T18:50+01:00",
  "articles": [
+  {
+   "id": "warriors-mavericks-118-128-flagg",
+   "date": "2026-12-23T18:50+01:00",
+   "league": "nba",
+   "game": "nba:GSW-DAL:2026-12-23",
+   "title": "Flagg firade 20-årsdagen med 29 poäng – Dallas vann i San Francisco",
+   "lead": "Cooper Flagg svarade för 29 poäng, sju returer och sju assist när Dallas Mavericks slog Golden State Warriors med 128–118. Warriors saknade Stephen Curry.",
+   "fig": [
+    "29",
+    "poäng för Cooper Flagg, dagen efter att han fyllt 20"
+   ],
+   "teams": [
+    "nba:GSW",
+    "nba:DAL"
+   ],
+   "body": [
+    "Dallas tog ledningen tidigt och gick till paus före med 66–58. Flagg hade då 14 poäng och satte totalt 9 av 17 skott, varav tre från distans – en tangering av hans säsongsbästa. Han fick gott stöd: Max Christie gjorde 22 poäng från bänken, Zaccharie Risacher 20 och Caleb Martin säsongsbästa 16.",
+    "Golden State spelade utan Curry, som missade sin trettonde match för säsongen med en inflammation i högerarmbågen. Även Draymond Green och Al Horford vilades inför back-to-back-matchen, och Warriors ställde upp med sin sextonde olika startfemma. Brandin Podziemski höll laget vid liv med 29 poäng och säsongsbästa 11 assist, och Charles Bassey noterades för 13 poäng och 13 returer.",
+    "Dallas har nu vunnit fem av de sex senaste matcherna och klättrar till 17–11 i västern, fortfarande utan Kyrie Irving som stod över sin tredje raka match. Warriors står på 15–14 och har bara vunnit fyra av tretton matcher utan Curry den här säsongen."
+   ],
+   "sources": [
+    [
+     "Sportingpedia",
+     "https://www.sportingpedia.com/2026/12/23/flagg-shines-with-29-points-as-mavericks-defeat-warriors-128-118-in-san-francisco/"
+    ],
+    [
+     "CBS Sports",
+     "https://www.cbssports.com/nba/gametracker/recap/NBA_20261222_DAL@GS/"
+    ]
+   ]
+  },
+  {
+   "id": "thunder-pistons-117-127-treor",
+   "date": "2026-12-23T18:50+01:00",
+   "league": "nba",
+   "game": "nba:OKC-DET:2026-12-23",
+   "title": "Tjugo treor tog Pistons förbi Thunder – trots avbräck",
+   "lead": "Detroit saknade både Cade Cunningham och Jalen Duren men vann ändå med 127–117 i Oklahoma City. Pistons satte 20 av 42 trepoängsförsök.",
+   "fig": [
+    "20",
+    "trepoängare för Detroit, nio fler än Thunder"
+   ],
+   "teams": [
+    "nba:OKC",
+    "nba:DET"
+   ],
+   "body": [
+    "Duncan Robinson ledde Pistons med 22 poäng och Daniss Jenkins bidrog med 21. John Collins sköt tre raka treor i tredje perioden och hjälpte Detroit till en ledning med 98–82. Ausar Thompson styrde spelet med 13 assist, och laget kom upp i 36 målgivande passningar mot Thunders 24.",
+    "Thunder kom tillbaka i slutperioden och Nikola Topic reducerade till 108–106 med en hörntrea, men närmare än så kom inte hemmalaget. Shai Gilgeous-Alexander gjorde 31 poäng och Isaiah Hartenstein 19 poäng och 12 returer. Oklahoma City saknade Chet Holmgren, Cason Wallace och Jalen Williams.",
+    "Isaiah Joe, som byttes till Detroit i somras, hyllades av publiken i sin återkomst och svarade med 14 poäng och åtta assist utan bollförlust. Pistons har nu 17 segrar och 12 förluster, varav 10–5 på bortaplan, medan Thunder har fallit tillbaka till 15–14."
+   ],
+   "sources": [
+    [
+     "TalkBasket",
+     "https://www.talkbasket.net/235772-pistons-hit-20-threes-to-beat-thunder"
+    ]
+   ]
+  },
+  {
+   "id": "wizards-raptors-109-102-dybantsa",
+   "date": "2026-12-23T18:50+01:00",
+   "league": "nba",
+   "game": "nba:WAS-TOR:2026-12-23",
+   "title": "Wizards vände i fjärde – Quickleys 40 poäng räckte inte",
+   "lead": "Washington låg under med fem poäng inför sista perioden men vann den med 31–19 och slog Toronto med 109–102. AJ Dybantsa och Kyshawn George gjorde 23 poäng var.",
+   "fig": [
+    "40",
+    "poäng för Immanuel Quickley – i en förlust"
+   ],
+   "teams": [
+    "nba:WAS",
+    "nba:TOR"
+   ],
+   "body": [
+    "Raptors ledde i halvtid och med 83–78 efter tre perioder, men Wizards tog över i slutet. Washington var klart vassare i målområdet, där laget gjorde 56 poäng mot Torontos 38, och sköt 53 procent från fältet mot gästernas 37. Anthony Davis tog 16 returer, gjorde 15 poäng och blockerade tre skott.",
+    "Immanuel Quickley bar Toronto med 40 poäng och satte alla sina 16 straffkast, och Collin Murray-Boyles noterades för 22 poäng och 11 returer. Washington vann även säsongens förra möte och står nu på 11–19, medan Raptors har 12–17 och ligger nia i östern."
+   ],
+   "sources": [
+    [
+     "NerdSports",
+     "https://nerdsports.com/2026/12/22/wizards-raptors-109-102-game-recap/"
+    ]
+   ]
+  },
   {
    "id": "seattle-san-jose-2-5-celebrini",
    "date": "2026-12-23T17:52+01:00",
