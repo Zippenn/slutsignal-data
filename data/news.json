@@ -1,6 +1,335 @@
 {
- "updated": "2026-12-22T17:55+01:00",
+ "updated": "2026-12-23T17:52+01:00",
  "articles": [
+  {
+   "id": "seattle-san-jose-2-5-celebrini",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:SEA-SJ:2026-12-23",
+   "title": "Sharks vände i Seattle – femte raka för San Jose",
+   "lead": "San Jose låg under med 2–1 men vände och vann med 5–2 borta mot Seattle. Macklin Celebrini fortsatte sin poängsvit.",
+   "fig": [
+    "13",
+    "raka matcher med poäng för Macklin Celebrini"
+   ],
+   "teams": [
+    "nhl:SEA",
+    "nhl:SJ"
+   ],
+   "body": [
+    "Kraken hade övertaget en stund, men Sharks svarade med två powerplaymål genom Celebrini och Kiefer Sherwood. Dmitry Orlov låg bakom båda som passningsläggare, och San Jose drog ifrån till 5–2.",
+    "Det var Sharks femte raka seger, och laget håller tredjeplatsen i Pacific. För Seattle spelade Brandon Montour sin 700:e NHL-match och stod för drygt 30 minuters istid. San Jose tappade samtidigt Michael Misa, som skadades i första perioden."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ]
+   ]
+  },
+  {
+   "id": "anaheim-vegas-3-1-gauthier",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:ANA-VGK:2026-12-23",
+   "title": "Gauthier slog till två gånger – Ducks stoppade Vegas",
+   "lead": "Cutter Gauthier avgjorde i stort sett redan i första perioden med två mål när Anaheim slog Vegas med 3–1.",
+   "fig": [
+    "31",
+    "mål för Cutter Gauthier den här säsongen"
+   ],
+   "teams": [
+    "nhl:ANA",
+    "nhl:VGK"
+   ],
+   "body": [
+    "Gauthier nätade två gånger i den första perioden och nådde därmed 30 och 31 mål för säsongen. Ville Husso tog hand om resten med 23 räddningar i Ducks-målet.",
+    "Mark Stone gjorde sin 800:e NHL-match men kvällen slutade i förlust för Vegas, som ändå ligger kvar som tvåa i Pacific. Anaheim når 18 segrar och har lika många vinster som förluster i ordinarie tid."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ]
+   ]
+  },
+  {
+   "id": "dallas-calgary-5-2-johnston",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:DAL-CGY:2026-12-23",
+   "title": "Johnston satte tonen när Dallas körde över Calgary",
+   "lead": "Wyatt Johnston gjorde första målet och Dallas vann med 5–2 hemma mot Calgary, trots flera frånvarande stjärnor.",
+   "fig": [
+    "4",
+    "raka förluster för Calgary"
+   ],
+   "teams": [
+    "nhl:DAL",
+    "nhl:CGY"
+   ],
+   "body": [
+    "Johnston öppnade målskyttet och spelade senare fram till Jamie Benns mål sent i andra perioden. Jason Robertson gjorde sitt 19:e mål för säsongen i första perioden. Dallas saknade redan Mikko Rantanen och Tyler Seguin.",
+    "Stars når 22 segrar och ligger fyra i Central. För Calgary fortsätter raset – det var lagets fjärde raka förlust och Flames ligger näst sist i Pacific."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
+  {
+   "id": "minnesota-los-angeles-3-9-kempe",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:MIN-LA:2026-12-23",
+   "title": "Kempe sköt sönder Wild – hattrick och fem poäng i Kings målfest",
+   "lead": "Adrian Kempe gjorde tre mål och två assist när Los Angeles krossade Minnesota med 9–3. Det var Kings mest mål i en match på över ett decennium.",
+   "fig": [
+    "5",
+    "poäng för Adrian Kempe – hans första femapoängsmatch i NHL"
+   ],
+   "teams": [
+    "nhl:MIN",
+    "nhl:LA"
+   ],
+   "body": [
+    "Svensken öppnade målskyttet efter drygt fyra minuter, gjorde 5–3 efter 34 sekunder av andra perioden och fullbordade hattricket tidigt i den tredje. Han satte tre av sina fyra skott och gjorde mål i varje period. Det var hans sjätte hattrick i NHL, vilket lyfter honom upp jämsides med Wayne Gretzky och Dustin Brown på delad sjunde plats i Kings historia.",
+    "Första perioden var en ren skottväxling med sju mål. Wild svarade tre gånger genom Quinn Hughes, Marcus Foligno och Zach Bogosian, men Kings hade alltid ett svar. I andra perioden tog gästerna över helt med mål av Quinton Byfield, Corey Perry och Artemi Panarin. Panarin och Alex Laferrière noterades för fyra poäng var.",
+    "Det blev en mörk kväll för de svenska målvakterna i Minnesota. Jesper Wallstedt fick lämna efter tre insläppta mål på nio skott, och avbytaren Filip Gustavsson släppte in fem mål på nio skott. I andra änden räddade Anton Forsberg 28 skott för Los Angeles.",
+    "Nio insläppta mål tangerar Wilds klubbrekord och är det mesta laget någonsin släppt in på hemmais. Minnesota ligger ändå kvar i topp i Central, medan Kings avslutade sin bortaturné med 2–2–1 och har 15 segrar."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026"
+    ],
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
+  {
+   "id": "nashville-winnipeg-2-3-scheifele-1000",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:NSH-WPG:2026-12-23",
+   "title": "Scheifele firade match 1 000 med avgörandet",
+   "lead": "Mark Scheifele blev förste spelare att nå 1 000 matcher för Jets – och avgjorde själv i straffläggningen när Winnipeg vann med 3–2 i Nashville.",
+   "fig": [
+    "1 000",
+    "NHL-matcher för Mark Scheifele"
+   ],
+   "teams": [
+    "nhl:NSH",
+    "nhl:WPG"
+   ],
+   "body": [
+    "Scheifele gjorde det enda målet i straffläggningen. Under ordinarie tid hade han redan spelat fram till Kyle Connors 350:e mål i NHL.",
+    "I Predators-målet gjorde Stuart Skinner sin 250:e match och räddade 29 av 31 skott. Nashville tar en poäng och ligger trea i Central, medan Winnipeg når 19 segrar."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
+  {
+   "id": "tampa-st-louis-1-2-mcmichael",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:TB-STL:2026-12-23",
+   "title": "McMichael igen – Blues sopade rent på bortaturnén",
+   "lead": "Connor McMichael avgjorde i straffläggningen när St. Louis vann med 2–1 i Tampa. Det var Blues fjärde raka seger.",
+   "fig": [
+    "4–0",
+    "för Blues på bortaturnén"
+   ],
+   "teams": [
+    "nhl:TB",
+    "nhl:STL"
+   ],
+   "body": [
+    "Pius Suter gav gästerna ledningen i första perioden innan Jake Guentzel kvitterade för Lightning i den tredje. Ingen lyckades avgöra i förlängningen, och i straffläggningen blev McMichael matchvinnare.",
+    "St. Louis vann därmed samtliga fyra matcher på resan och har 21 segrar. Tampa Bay tar en poäng men ligger kvar som trea i Atlantic."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
+  {
+   "id": "pittsburgh-buffalo-3-4-benson",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:PIT-BUF:2026-12-23",
+   "title": "Benson avgjorde – Sabres sex raka och ligans hetaste lag",
+   "lead": "Zach Benson gjorde segermålet i tredje perioden när Buffalo slog Pittsburgh med 4–3. Det var Sabres sjätte raka seger.",
+   "fig": [
+    "6",
+    "raka segrar för Buffalo – ligans längsta pågående svit"
+   ],
+   "teams": [
+    "nhl:PIT",
+    "nhl:BUF"
+   ],
+   "body": [
+    "Josh Doan kvitterade till 3–3 sent i andra perioden med sitt åttonde mål för säsongen och spelade sedan fram Benson till avgörandet. Jason Polin gjorde mål i sin första match för Sabres.",
+    "Rasmus Dahlin förlängde sin poängsvit till sju matcher, med två mål och tio assist under perioden. Buffalo har nu 19 segrar, medan Pittsburgh ligger sist i Metropolitan."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
+  {
+   "id": "newyork-rangers-newjersey-3-2-zibanejad",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:NYR-NJ:2026-12-23",
+   "title": "Zibanejad matchvinnare när Rangers slog Devils igen",
+   "lead": "Mika Zibanejad gjorde segermålet när New York Rangers vann med 3–2 mot New Jersey – och nådde samtidigt 700 poäng i Rangers-tröjan.",
+   "fig": [
+    "700",
+    "poäng för Mika Zibanejad i Rangers"
+   ],
+   "teams": [
+    "nhl:NYR",
+    "nhl:NJ"
+   ],
+   "body": [
+    "Alexis Lafrenière spelade sin 500:e NHL-match och firade med att lägga upp det första målet. Han har nu poäng i sju raka matcher. Anton Silaev gjorde sitt första NHL-mål i tredje perioden innan Zibanejad satte avgörande 3–2.",
+    "Rangers har därmed vunnit båda mötena med Devils den senaste veckan och når 19 segrar. New Jersey ligger kvar som tvåa i Metropolitan."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
+  {
+   "id": "newyork-islanders-boston-5-2-schaefer",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:NYI-BOS:2026-12-23",
+   "title": "Schaefer två mål på 152 sekunder – Bruins tappade igen",
+   "lead": "Matthew Schaefer gav Islanders 2–0 efter bara 2.32 och New York vann till slut med 5–2 hemma mot Boston. Simon Holmström stängde matchen.",
+   "fig": [
+    "2.32",
+    "tog det för Schaefer att göra två mål"
+   ],
+   "teams": [
+    "nhl:NYI",
+    "nhl:BOS"
+   ],
+   "body": [
+    "Tonårsbacken satte 1–0 efter 54 sekunder och dubblerade i powerplay strax efter. Det är hans andra raka match med två mål. JJ Peterka reducerade sju sekunder in i andra perioden, men Kyle MacLean – vars mål först dömdes bort och sedan godkändes efter utmaning – och Quinn Finley i powerplay drog ifrån.",
+    "Pavel Zacha gjorde 4–2 i powerplay i tredje perioden innan svensken Simon Holmström satte punkt med ett wraparoundmål. Semyon Varlamov räddade 17 skott för Islanders.",
+    "Islanders har vunnit tre raka och ligger trea i Metropolitan. Boston har förlorat fyra i rad och bara vunnit en av de senaste sju."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://nhl.com/news/boston-bruins-new-york-islanders-game-recap-december-22-2026"
+    ],
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ]
+   ]
+  },
+  {
+   "id": "detroit-toronto-6-3-bobrovsky",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:DET-TOR:2026-12-23",
+   "title": "Leafskrisen djupnar – Bobrovsky förlorade för tolfte raka gången",
+   "lead": "Detroit vann med 6–3 mot Toronto. Sergei Bobrovsky förlorade sin tolfte raka match, ett nytt klubbrekord för Maple Leafs.",
+   "fig": [
+    "12",
+    "raka förluster för Bobrovsky – Leafs-rekord"
+   ],
+   "teams": [
+    "nhl:DET",
+    "nhl:TOR"
+   ],
+   "body": [
+    "Kirby Dach tände en period med fyra raka Detroit-mål. Han, Alex DeBrincat och Lucas Raymond gjorde ett mål och en assist var. Svenske backen Albert Johansson gjorde dessutom sitt första mål för säsongen i sin 26:e match.",
+    "Toronto har nu förlorat sex raka, ligans längsta pågående förlustsvit, och ligger sist i Atlantic. Detroit har vunnit fyra av de fem senaste."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
+  {
+   "id": "columbus-montreal-4-3-coyle",
+   "date": "2026-12-23T17:52+01:00",
+   "league": "nhl",
+   "game": "nhl:CBJ-MTL:2026-12-23",
+   "title": "Coyle soloåkte till avgörandet – fjärde raka förlängningsvinsten",
+   "lead": "Charlie Coyle avgjorde i förlängningen med ett mål från egen zon och Columbus slog Montreal med 4–3.",
+   "fig": [
+    "4",
+    "raka segrar för Columbus – alla i förlängning"
+   ],
+   "teams": [
+    "nhl:CBJ",
+    "nhl:MTL"
+   ],
+   "body": [
+    "Coyle tog pucken hela vägen och gjorde sitt elfte mål för säsongen. Det var Blue Jackets fjärde raka seger, och samtliga har kommit efter förlängning.",
+    "Columbus når 18 segrar, medan Montreal tar en poäng och ligger fyra i Atlantic."
+   ],
+   "sources": [
+    [
+     "Hockey.com",
+     "https://www.hockey.com/news/nhl-daily-recap-2026-12-22"
+    ],
+    [
+     "Flashscore USA",
+     "https://www.flashscoreusa.com/news/nhl-recap-december-22-2026/xfc3yOp1/"
+    ]
+   ]
+  },
   {
    "id": "clippers-nuggets-88-126-hachimura",
    "date": "2026-12-22T17:55+01:00",
