@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T08:30+01:00",
- "source": "Sportradar, slutspelskommitténs seedning 6 december, ESPN, news9.com, meangreensports.com, ABC News",
+ "updated": "2026-12-23T16:10+01:00",
+ "source": "Sportradar, slutspelskommitténs seedning 6 december, ESPN, news9.com, meangreensports.com, ABC News, sportsbrackets.net",
  "note": "Grundserien är klar. BYU, Iowa och Texas har gått vidare från första omgången i slutspelet. Kvartsfinalerna spelas 30 december och 1 januari, finalen är 25 januari.",
  "toplist": {
   "name": "Slutspelets seedning",
@@ -606,7 +606,7 @@
     [
      "TXST",
      "Texas State Bobcats",
-     7,
+     8,
      5,
      5,
      2
@@ -901,7 +901,7 @@
     [
      "APP",
      "Appalachian State Mountaineers",
-     7,
+     8,
      5,
      4,
      4
@@ -1011,7 +1011,7 @@
      "WMU",
      "Western Michigan Broncos",
      8,
-     4,
+     5,
      6,
      2
     ],
@@ -1112,7 +1112,7 @@
      "MTU",
      "Middle Tennessee Blue Raiders",
      7,
-     5,
+     6,
      5,
      3
     ],
@@ -1209,6 +1209,19 @@
   "2026-12-19T17:00Z TENN IOWA 24-25 ; Slutspel, första omgången",
   "2026-12-19T20:30Z TEX BSU 44-18 ; Slutspel, första omgången",
   "2026-12-20T00:30Z MIA TTU 35-33 OT ; Slutspel, första omgången. Miami vann efter dubbel förlängning",
+  "2026-12-21 APP MTU 45-10 ; Myrtle Beach Bowl",
+  "2026-12-21 TXST WMU 65-17 ; Idaho Potato Bowl",
+  "2026-12-23 ULL JVST ; New Orleans Bowl",
+  "2026-12-23 UTSA AFA ; Armed Forces Bowl",
+  "2026-12-23 STAN ORST ; Poinsettia Bowl",
+  "2026-12-23 LIB UNM ; Frisco Bowl",
+  "2026-12-24 WYO TULN ; New Mexico Bowl",
+  "2026-12-24 SDSU UNLV ; Hawaii Bowl",
+  "2026-12-26 UVA NW ; Pinstripe Bowl",
+  "2026-12-26 JMU PITT ; Fenway Bowl",
+  "2026-12-26 ILL UNC ; Duke's Mayo Bowl",
+  "2026-12-26 MRSH CMU ; 68 Ventures Bowl",
+  "2026-12-26 MINN UCF ; Cactus Bowl",
   "2027-01-01T17:00Z ND IOWA ; Slutspel, kvartsfinal i Cotton Bowl",
   "2027-01-01T21:00Z UGA BYU ; Slutspel, kvartsfinal i Peach Bowl",
   "2027-01-02T01:00Z WAKE TEX ; Slutspel, kvartsfinal i Rose Bowl"
