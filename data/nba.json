@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:40+01:00",
+ "updated": "2026-12-24T08:20+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com, si.com, espn.com",
  "cols": [
   "V",
@@ -12,48 +12,60 @@
     [
      "BOS",
      "Boston Celtics",
-     21,
+     22,
      8
     ],
     [
      "MIA",
      "Miami Heat",
      20,
-     9
+     10
     ],
     [
      "PHI",
      "Philadelphia 76ers",
      19,
-     10
+     11
     ],
     [
      "ATL",
      "Atlanta Hawks",
-     17,
+     18,
      11
     ],
     [
      "DET",
      "Detroit Pistons",
      17,
-     12
+     13
     ],
     [
      "ORL",
      "Orlando Magic",
      15,
-     13
+     14
     ],
     [
      "NYK",
      "New York Knicks",
      15,
-     14
+     15
     ],
     [
      "CLE",
      "Cleveland Cavaliers",
+     14,
+     17
+    ],
+    [
+     "CHI",
+     "Chicago Bulls",
+     13,
+     17
+    ],
+    [
+     "IND",
+     "Indiana Pacers",
      13,
      17
     ],
@@ -61,43 +73,31 @@
      "TOR",
      "Toronto Raptors",
      12,
-     17
+     18
     ],
     [
-     "CHI",
-     "Chicago Bulls",
-     12,
-     17
-    ],
-    [
-     "IND",
-     "Indiana Pacers",
-     12,
-     17
+     "CHA",
+     "Charlotte Hornets",
+     11,
+     18
     ],
     [
      "BKN",
      "Brooklyn Nets",
      11,
-     18
+     19
     ],
     [
      "WAS",
      "Washington Wizards",
      11,
-     19
-    ],
-    [
-     "CHA",
-     "Charlotte Hornets",
-     10,
-     18
+     20
     ],
     [
      "MIL",
      "Milwaukee Bucks",
      5,
-     26
+     27
     ]
    ]
   },
@@ -107,92 +107,92 @@
     [
      "SAS",
      "San Antonio Spurs",
-     25,
+     26,
      6
     ],
     [
      "LAL",
      "Los Angeles Lakers",
      23,
-     6
+     7
     ],
     [
      "HOU",
      "Houston Rockets",
-     21,
+     22,
      8
     ],
     [
      "MIN",
      "Minnesota Timberwolves",
-     20,
+     21,
      10
     ],
     [
      "MEM",
      "Memphis Grizzlies",
-     20,
+     21,
      11
     ],
     [
      "DAL",
      "Dallas Mavericks",
-     17,
+     18,
      11
+    ],
+    [
+     "DEN",
+     "Denver Nuggets",
+     16,
+     12
     ],
     [
      "POR",
      "Portland Trail Blazers",
      17,
-     12
+     13
     ],
     [
-     "DEN",
-     "Denver Nuggets",
-     15,
-     12
+     "OKC",
+     "Oklahoma City Thunder",
+     16,
+     14
     ],
     [
      "GSW",
      "Golden State Warriors",
      15,
-     14
-    ],
-    [
-     "OKC",
-     "Oklahoma City Thunder",
-     15,
-     14
+     15
     ],
     [
      "PHX",
      "Phoenix Suns",
      15,
-     14
+     15
+    ],
+    [
+     "UTA",
+     "Utah Jazz",
+     8,
+     23
     ],
     [
      "NOP",
      "New Orleans Pelicans",
      8,
-     23
-    ],
-    [
-     "UTA",
-     "Utah Jazz",
-     7,
-     23
+     24
     ],
     [
      "LAC",
      "LA Clippers",
-     5,
+     6,
      23
     ],
     [
      "SAC",
      "Sacramento Kings",
      4,
-     24
+     25
     ]
    ]
   }
@@ -294,21 +294,21 @@
   "2026-12-23T00:00Z WAS TOR 109-102",
   "2026-12-23T01:00Z OKC DET 117-127",
   "2026-12-23T03:30Z GSW DAL 118-128",
-  "2026-12-24T00:00Z ATL DET",
-  "2026-12-24T00:00Z ORL CHA",
-  "2026-12-24T00:00Z WAS CLE",
-  "2026-12-24T00:30Z BOS POR",
-  "2026-12-24T00:30Z BKN SAS",
-  "2026-12-24T00:30Z MIA CHI",
-  "2026-12-24T00:30Z NYK UTA",
-  "2026-12-24T00:30Z PHI HOU",
-  "2026-12-24T01:00Z MEM TOR",
-  "2026-12-24T01:00Z MIL MIN",
-  "2026-12-24T01:00Z NOP OKC",
-  "2026-12-24T02:00Z PHX IND",
-  "2026-12-24T03:00Z LAL DEN",
-  "2026-12-24T03:00Z SAC DAL",
-  "2026-12-24T03:30Z LAC GSW",
+  "2026-12-24T00:00Z ATL DET 129-102",
+  "2026-12-24T00:00Z ORL CHA 114-129",
+  "2026-12-24T00:00Z WAS CLE 112-125",
+  "2026-12-24T00:30Z BOS POR 107-104 OT",
+  "2026-12-24T00:30Z BKN SAS 90-94",
+  "2026-12-24T00:30Z MIA CHI 110-143",
+  "2026-12-24T00:30Z NYK UTA 114-127",
+  "2026-12-24T00:30Z PHI HOU 97-124",
+  "2026-12-24T01:00Z MEM TOR 141-104",
+  "2026-12-24T01:00Z MIL MIN 96-104",
+  "2026-12-24T01:00Z NOP OKC 98-108",
+  "2026-12-24T02:00Z PHX IND 82-111",
+  "2026-12-24T03:00Z LAL DEN 110-132",
+  "2026-12-24T03:00Z SAC DAL 111-117",
+  "2026-12-24T03:30Z LAC GSW 114-109",
   "2026-12-25T17:00Z NYK SAS",
   "2026-12-25T19:30Z BOS MIA",
   "2026-12-25T22:00Z LAL PHI",
