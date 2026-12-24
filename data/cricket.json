@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T16:05+01:00",
- "source": "Sportradar, cricinfo.com, cricketnews.com, khaleejtimes.com",
+ "updated": "2026-12-24T16:15+01:00",
+ "source": "Sportradar, cricinfo.com, cricketnews.com, khaleejtimes.com, espn.com.au",
  "note": "Landskamper och större turneringar. Testmatcher spelas över flera dagar.",
  "tables": [],
  "bouts": [
@@ -131,6 +131,14 @@
    "1",
    "",
    "T20-serie herrar, 214/3 mot 208/4, vinst med 7 wickets"
+  ],
+  [
+   "2026-12-17T00:30Z",
+   "Australien",
+   "Nya Zeeland",
+   "2",
+   "",
+   "Testmatch i Adelaide, Nya Zeeland vann med 77 runs. Australien 363/10 och 273/10, Nya Zeeland 384/10 och 329/8 (deklarerat)"
   ]
  ]
 }
