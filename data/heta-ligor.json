@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T21:05+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, ESPN, patriots.com, kmjnow.com, flashscoreusa.com",
+ "updated": "2026-12-25T21:00+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, ESPN, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -329,6 +329,11 @@
   ],
   "nba": [
    [
+    "Victor Wembanyama",
+    "San Antonio Spurs",
+    "41 poäng och 13 returer när San Antonio slog New York med 93–91 på juldagen"
+   ],
+   [
     "Cooper Flagg",
     "Dallas Mavericks",
     "48 poäng på 18 av 24 skott mot Chicago i lördags, 35 poäng i två andra matcher i veckan"
@@ -342,11 +347,6 @@
     "Jayson Tatum",
     "Boston Celtics",
     "26 poäng när Boston slog Portland efter förlängning i onsdags, tionde raka segern"
-   ],
-   [
-    "Victor Wembanyama",
-    "San Antonio Spurs",
-    "39 poäng och 12 returer mot Cleveland, 27 poäng och 12 returer mot New Orleans"
    ],
    [
     "Jalen Suggs",
