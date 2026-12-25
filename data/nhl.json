@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T17:45+01:00",
- "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com, flashscoreusa.com, insidetherink.com",
+ "updated": "2026-12-25T08:10+01:00",
+ "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com, flashscoreusa.com, insidetherink.com, dailyfaceoff.com",
  "cols": [
   "V",
   "F",
@@ -354,6 +354,17 @@
   "2026-12-23T01:00Z MIN LA 3-9",
   "2026-12-23T01:00Z NSH WPG 2-3 OT ; Mark Scheifele avgjorde i straffläggningen i sin 1000:e NHL-match",
   "2026-12-23T02:30Z ANA VGK 3-1",
-  "2026-12-23T02:40Z SEA SJ 2-5"
+  "2026-12-23T02:40Z SEA SJ 2-5",
+  "2026-12-26T23:00Z FLA TB",
+  "2026-12-27T00:00Z MIN WPG",
+  "2026-12-27T00:00Z NSH DET",
+  "2026-12-27T00:00Z BUF NJ",
+  "2026-12-27T00:00Z MTL TOR",
+  "2026-12-27T00:00Z CAR PIT",
+  "2026-12-27T00:00Z BOS NYI",
+  "2026-12-27T01:00Z WSH CBJ",
+  "2026-12-27T03:00Z SJ VGK",
+  "2026-12-27T03:00Z LA UTA",
+  "2026-12-27T03:00Z CGY VAN"
  ]
 }
