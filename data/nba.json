@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:20+01:00",
+ "updated": "2026-12-25T21:05+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com, si.com, espn.com",
  "cols": [
   "V",
@@ -49,7 +49,7 @@
      "NYK",
      "New York Knicks",
      15,
-     15
+     16
     ],
     [
      "CLE",
@@ -107,7 +107,7 @@
     [
      "SAS",
      "San Antonio Spurs",
-     26,
+     27,
      6
     ],
     [
@@ -309,7 +309,7 @@
   "2026-12-24T03:00Z LAL DEN 110-132",
   "2026-12-24T03:00Z SAC DAL 111-117",
   "2026-12-24T03:30Z LAC GSW 114-109",
-  "2026-12-25T17:00Z NYK SAS",
+  "2026-12-25T17:00Z NYK SAS 91-93 ; Wembanyama 41 poäng och 12 returer",
   "2026-12-25T19:30Z BOS MIA",
   "2026-12-25T22:00Z LAL PHI",
   "2026-12-26T01:00Z MIN OKC",
