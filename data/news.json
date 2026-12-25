@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-24T08:55+01:00",
+ "updated": "2026-12-25T21:50+01:00",
  "articles": [
+  {
+   "id": "knicks-spurs-91-93-wembanyama-jul",
+   "date": "2026-12-25T21:50+01:00",
+   "league": "nba",
+   "game": "nba:NYK-SAS:2026-12-25",
+   "title": "Wembanyama tog julklappen i Garden – 41 poäng när Spurs vann finalreprisen",
+   "lead": "San Antonio Spurs vann med 93–91 borta mot New York Knicks i juldagens första NBA-match, det första mötet sedan finalen i juni. Victor Wembanyama gjorde 41 poäng och 13 returer och avgjorde i slutminuten.",
+   "fig": [
+    "19 av 22",
+    "straffar i mål för Victor Wembanyama"
+   ],
+   "teams": [
+    "nba:NYK",
+    "nba:SAS"
+   ],
+   "body": [
+    "Wembanyama bemöttes av ljudliga burop redan vid presentationen i Madison Square Garden, men fransmannen svarade med en av säsongens mest dominanta insatser. Spurs fick en drömstart med en 14–0-serie i första perioden, då Knicks inte fick in ett poäng på över fem minuter, och gästerna ledde med 54–42 i halvtid.",
+    "Matchen hettade till med drygt fem minuter kvar av tredje perioden, när en flagrant foul utlöste ett tumult med sex inblandade spelare, däribland Wembanyama, Karl-Anthony Towns och Mikal Bridges. Wembanyama satte båda straffarna efter flagranten. Knicks vann sedan de två sista perioderna med 19–14 och 30–25 och kom tillbaka från ett underläge på 16 poäng till 79–79.",
+    "Avgörandet kom med drygt en minut kvar. Wembanyama sänkte en trea, drog på sig Towns sjätte foul och satte extrastraffen till 85–80 med 1.03 kvar. Spurs vann trots en svag skyttedag – 33,7 procent från fältet och 11 av 40 från distans – tack vare 26 träffade straffar mot Knicks 13. De'Aaron Fox saknades i Spurs med en fotledsskada.",
+    "Jalen Brunson gjorde 32 poäng för Knicks, Josh Hart noterades för 17 poäng och 10 returer och Towns för 15 poäng och 11 returer, dagen efter att han kommit överens om en förlängning med klubben. Det var Knicks fjärde raka förlust och laget har nu 15–16, första gången sedan säsongen 2021–22 som New York är under 50 procent efter 30 matcher. Spurs toppar västern med 27–6."
+   ],
+   "sources": [
+    [
+     "AP via KSAT",
+     "https://www.ksat.com/sports/2026/12/25/wembanyama-has-41-points-and-13-rebounds-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch/"
+    ],
+    [
+     "Wire Report",
+     "https://wire.report/article/sa-ny-recap-2026-12-25"
+    ]
+   ]
+  },
   {
    "id": "clippers-warriors-114-109-gordon",
    "date": "2026-12-24T08:55+01:00",
