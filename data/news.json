@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-25T21:50+01:00",
+ "updated": "2026-12-25T23:50+01:00",
  "articles": [
+  {
+   "id": "celtics-heat-131-85-jul",
+   "date": "2026-12-25T23:50+01:00",
+   "league": "nba",
+   "game": "nba:BOS-MIA:2026-12-25",
+   "title": "Celtics utklassade Heat i östtoppmötet – största julsegern sedan 1960",
+   "lead": "Boston Celtics körde över Miami Heat med 131–85 i TD Garden när östens två bästa lag möttes på juldagen. Segermarginalen på 46 poäng är den största i en julmatch sedan 1960.",
+   "fig": [
+    "11",
+    "raka segrar för Boston"
+   ],
+   "teams": [
+    "nba:BOS",
+    "nba:MIA"
+   ],
+   "body": [
+    "Det som var tänkt som juldagens toppmöte mellan ettan och tvåan i östra konferensen blev en enkelriktad historia. Boston ledde med 33–24 efter första perioden och med 60–41 i halvtid, och Miami – som gick in i matchen som ligans mest poängrika lag – hade då bara träffat 33 procent av sina skott och fyra av arton treor.",
+    "Jayson Tatum stod för 20 poäng redan före paus och slutade på 30 poäng och 9 assist, med fem träffade treor, utan att behöva spela fjärde perioden. Derrick White bidrog med 20 poäng och Payton Pritchard med 19 från bänken. Paul George gjorde bara sex poäng men hade ett plus/minus på +43, enligt Basketnews det bästa någonsin i en julmatch.",
+    "För Miami blev det en av de tyngsta kvällarna på länge: förlusten är den näst största i grundserien sedan Erik Spoelstra tog över som huvudtränare 2008. Laget kom dessutom närmast från en förlust med 110–143 mot Chicago.",
+    "Boston har nu vunnit elva raka, vilket tangerar den längsta segersviten från mästarsäsongen 2023–24, och är obesegrat i december. Celtics leder östern med 23–8, medan Miami står på 20–11. Boston har vunnit elva av de tolv senaste mötena med Heat."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/boston-celtics-miami-heat-festive-220259226.html"
+    ],
+    [
+     "Basketnews",
+     "https://basketnews.com/news-261903-boston-celtics-ruin-miamis-christmas-with-historic-blowout-win.html"
+    ],
+    [
+     "NBC Sports Boston",
+     "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-heat-christmas-day-jayson-tatum-giannis-antetokounmpo/821768/"
+    ]
+   ]
+  },
   {
    "id": "knicks-spurs-91-93-wembanyama-jul",
    "date": "2026-12-25T21:50+01:00",
