@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-26T18:50+01:00",
+ "updated": "2026-12-26T19:55+01:00",
  "articles": [
+  {
+   "id": "fulham-brighton-0-4-hinshelwood-annandag",
+   "date": "2026-12-26T19:55+01:00",
+   "league": "epl",
+   "game": "epl:FUL-BRI:2026-12-26",
+   "title": "Hinshelwood dubbel när Brighton körde över Fulham",
+   "lead": "Brighton vann med 4–0 på Craven Cottage och håller jämna steg i toppen. Jack Hinshelwood gjorde två av målen.",
+   "fig": [
+    "4–0",
+    "Brightons segermarginal på Craven Cottage"
+   ],
+   "teams": [
+    "epl:FUL",
+    "epl:BRI"
+   ],
+   "body": [
+    "Brighton fick drömstart redan efter sex minuter när Jack Hinshelwood gav gästerna ledningen. Fulham lyckades hålla det till 0–1 i paus, men efter vilan rasade det för hemmalaget.",
+    "Hinshelwood slog till igen fem minuter in i andra halvlek, och sju minuter senare utökade Charalampos Kostoulas till 3–0. Yasin Ayari satte punkt på övertid. Bollinnehavet var jämnt fördelat, men skillnaden i effektivitet var stor.",
+    "Segern håller Brighton kvar på andraplatsen med 33 poäng, fyra bakom serieledande Arsenal. Fulham ligger kvar på 17:e plats med 13 poäng och har bara två segrar på 17 omgångar – samma poäng som Ipswich just under strecket."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/epl/event/98429"
+    ]
+   ]
+  },
+  {
+   "id": "tottenham-bournemouth-1-0-maddison",
+   "date": "2026-12-26T19:55+01:00",
+   "league": "epl",
+   "game": "epl:TOT-BOU:2026-12-26",
+   "title": "Maddisons tidiga mål räckte för Spurs",
+   "lead": "Tottenham vann med 1–0 hemma mot Bournemouth tack vare James Maddisons mål i första kvarten. Gästernas segerlösa svit är nu uppe i sju matcher.",
+   "fig": [
+    "7",
+    "raka matcher utan seger för Bournemouth"
+   ],
+   "teams": [
+    "epl:TOT",
+    "epl:BOU"
+   ],
+   "body": [
+    "Avgörandet kom i ett tidigt tryck från hemmalaget. Både Dominic Solanke och Mohammed Kudus fick skott blockerade innan returen hamnade hos James Maddison, som inte missade.",
+    "Spurs hade fler chanser att punktera matchen – bland annat räddade Dorde Petrovic ett läge från Kudus strax före paus – medan Bournemouth jagade kvittering efter vilan. Evanilson nickade över i slutskedet, och Jan Paul van Hecke utsågs till matchens lirare i hemmalagets försvar.",
+    "Tottenham har nu sex raka hemmamatcher utan förlust och bröt dessutom en svit på fyra möten utan seger mot Bournemouth. Lagen står nu på 23 poäng var mitt i tabellen, efter Spurs förlust på Anfield före jul."
+   ],
+   "sources": [
+    [
+     "Flashscore",
+     "https://www.flashscoreusa.com/news/soccer-premier-league-tottenham-bournemouth-report-2026-12-26/vqLbNSGG/"
+    ]
+   ]
+  },
+  {
+   "id": "everton-sunderland-0-2-angulo-sadiki",
+   "date": "2026-12-26T19:55+01:00",
+   "league": "epl",
+   "game": "epl:EVE-SUN:2026-12-26",
+   "title": "Sunderland tog poängen i Liverpool – Evertons kris fortsätter",
+   "lead": "Sunderland vann med 2–0 borta mot Everton trots att hemmalaget hade bollen större delen av matchen. Nilson Angulo och Noah Sadiki gjorde målen.",
+   "fig": [
+    "63 %",
+    "Evertons bollinnehav – utan att göra mål"
+   ],
+   "teams": [
+    "epl:EVE",
+    "epl:SUN"
+   ],
+   "body": [
+    "Everton dominerade bollinnehavet men skapade lite framåt och fick bara två skott på mål. Sunderland var betydligt vassare: Nilson Angulo gav gästerna ledningen strax före paus och Noah Sadiki gjorde 2–0 efter 70 minuter.",
+    "Everton gick in i annandagen utan seger i sex raka ligamatcher, och sviten förlängs nu ytterligare. Segern för Sunderland gör att lagen nästan är ikapp varandra i tabellen: Everton ligger 14:e med 18 poäng, Sunderland 15:e med 17."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/epl/event/98430"
+    ],
+    [
+     "Read Everton",
+     "https://readeverton.com/everton-v-sunderland-toffees-winless-in-6-league-games-before-boxing-day-visit/"
+    ]
+   ]
+  },
+  {
+   "id": "ipswich-brentford-0-0-portman-road",
+   "date": "2026-12-26T19:55+01:00",
+   "league": "epl",
+   "game": "epl:IPS-BRE:2026-12-26",
+   "title": "Mållöst på Portman Road – Ipswich tog en poäng mot Brentford",
+   "lead": "Ipswich och Brentford delade på poängen efter 0–0 i en match med ytterst få målchanser. Båda lagen fick bara ett skott på mål var.",
+   "fig": [
+    "1–1",
+    "skott på mål i matchen"
+   ],
+   "teams": [
+    "epl:IPS",
+    "epl:BRE"
+   ],
+   "body": [
+    "Brentford hade mest av bollen, 59 procent, och slog betydligt fler inlägg än hemmalaget, men det gav sällan farliga lägen. Ipswich försvarade sig väl inför 28 362 åskådare och matchen slutade mållös utan några utvisningar.",
+    "Poängen lyfter Ipswich till 13 poäng, lika med Fulham, men laget ligger kvar på 18:e plats under nedflyttningsstrecket. Brentford behåller sjundeplatsen med 26 poäng."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/epl/event/98427"
+    ]
+   ]
+  },
+  {
+   "id": "warriors-nuggets-116-108-jokic-trippel",
+   "date": "2026-12-26T19:55+01:00",
+   "league": "nba",
+   "game": "nba:GSW-DEN:2026-12-26",
+   "title": "Jokic trippel-dubbel när Denver vann juldagens sista match",
+   "lead": "Nikola Jokic noterade 22 poäng, 14 returer och 14 assist när Denver Nuggets slog Golden State med 116–108 i San Francisco. Det var serbens 205:e trippel-dubbel i karriären.",
+   "fig": [
+    "205",
+    "trippel-dubblar i grundserien för Nikola Jokic"
+   ],
+   "teams": [
+    "nba:GSW",
+    "nba:DEN"
+   ],
+   "body": [
+    "Denver ledde med 59–55 i paus och drog ifrån i andra halvlek när Warriors inte fick stopp på gästerna i försvaret. Jamal Murray blev matchens bäste poänggörare med 27, och Julian Strawther bidrog med 19 från bänken.",
+    "Stephen Curry, som spelade trots en inflammerad höger armbåge, gjorde 23 poäng för Golden State. Hans trepoängare med knappt sju minuter kvar reducerade till 103–92, men närmare än så kom inte hemmalaget. Gui Santos svarade för 17 poäng och Brandin Podziemski för 16.",
+    "Det var Warriors 14:e raka julmatch, men revanschen från 142–117-segern mot Denver tidigare i december uteblev. Nuggets tar emot Indiana härnäst medan Golden State möter Minnesota hemma, båda på söndag."
+   ],
+   "sources": [
+    [
+     "Fox Sports",
+     "https://www.foxsports.com/articles/nba/jokic-has-tripledouble-leads-nuggets-past-curry-warriors-116108-in-christmas-finale"
+    ]
+   ]
+  },
+  {
+   "id": "timberwolves-thunder-107-114-sga-mccain",
+   "date": "2026-12-26T19:55+01:00",
+   "league": "nba",
+   "game": "nba:MIN-OKC:2026-12-26",
+   "title": "SGA och McCain sköt Thunder förbi Wolves på juldagen",
+   "lead": "Shai Gilgeous-Alexander gjorde 38 poäng och Jared McCain 31 när Oklahoma City vann med 114–107 i Minneapolis. Donte DiVincenzo gjorde comeback efter sin hälseneskada.",
+   "fig": [
+    "69",
+    "poäng av Gilgeous-Alexander och McCain tillsammans"
+   ],
+   "teams": [
+    "nba:MIN",
+    "nba:OKC"
+   ],
+   "body": [
+    "Minnesota ledde med fyra poäng i paus, men Thunder vände efter vilan när skyttet lossnade – efter 3 av 17 från distans i första halvlek blev det 8 av 17 i den andra. Gilgeous-Alexander stod även för sju assist, tre blockar och tre steals, medan McCain sänkte fem treor.",
+    "Wolves gjorde ett sista ryck med en 7–0-period till 103–99 med knappt fyra minuter kvar, och LaMelo Ball höll liv i hoppet med en trea till 109–104. Isaiah Hartensteins trepoängare i sista minuten avgjorde sedan. Jaden McDaniels var bäst hos hemmalaget med 22 poäng och Ball gjorde 21.",
+    "DiVincenzo spelade sin första match för säsongen efter en avsliten hälsena i fjolårets slutspel och gjorde 13 poäng på 24 minuter. Anthony Edwards saknas fortfarande efter knäoperationen i oktober.",
+    "Oklahoma City har nu vunnit sex av de senaste åtta och står på 17 segrar och 14 förluster. Minnesota, 21–11, har förlorat fyra av sina fem senaste matcher."
+   ],
+   "sources": [
+    [
+     "Bleacher Report",
+     "https://bleacherreport.com/articles/25549068-sga-thunder-beat-t-wolves-top-box-score-player-stats-highlights-christmas-day-2026"
+    ]
+   ]
+  },
   {
    "id": "aston-villa-leeds-2-0-jackson-annandag",
    "date": "2026-12-26T18:50+01:00",
