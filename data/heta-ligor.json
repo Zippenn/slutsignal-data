@@ -1,9 +1,14 @@
 {
- "updated": "2026-12-25T21:00+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, ESPN, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com",
+ "updated": "2026-12-26T21:00+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, ESPN, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
+   [
+    "Jack Hinshelwood",
+    "Brighton",
+    "Två mål när Brighton slog Fulham med 4–0 på annandagen"
+   ],
    [
     "Erling Haaland",
     "Manchester City",
@@ -23,11 +28,6 @@
     "Harvey Barnes",
     "Newcastle",
     "Två mål när Newcastle slog Brentford med 4–1 i lördags, 8 mål på 16 matcher"
-   ],
-   [
-    "Diego Gómez",
-    "Brighton",
-    "Två mål när Brighton slog Ipswich med 4–0 i söndags"
    ]
   ],
   "laliga": [
@@ -221,6 +221,16 @@
   ],
   "shl": [
    [
+    "Anton Rödin",
+    "Brynäs",
+    "Ett mål och två assist när Brynäs slog Timrå med 5–1 på annandagen"
+   ],
+   [
+    "Joona Koppanen",
+    "Luleå",
+    "Två mål när Luleå vann med 3–1 borta mot Skellefteå på annandagen"
+   ],
+   [
     "Jonathan Pudas",
     "Skellefteå",
     "Ett mål och två assist när Skellefteå vann med 4–0 mot Malmö i lördags"
@@ -231,19 +241,9 @@
     "1+2 mot Örebro i torsdags, 29 poäng (13+16) på 24 matcher, delar ledningen i poängligan"
    ],
    [
-    "Oscar Lindberg",
-    "Skellefteå",
-    "29 poäng (9+20) på 24 matcher, delar ledningen i poängligan"
-   ],
-   [
     "Lukas Elvenes",
     "Växjö",
     "22 poäng (4+18) på 20 matcher"
-   ],
-   [
-    "Dylan McLaughlin",
-    "Timrå",
-    "22 poäng (9+13) på 24 matcher"
    ]
   ],
   "hockeyallsvenskan": [
@@ -491,6 +491,16 @@
   ],
   "nfl": [
    [
+    "Josh Allen",
+    "Buffalo Bills",
+    "291 passningsyards och 3 touchdowns när Buffalo slog Denver med 24–20 på juldagen"
+   ],
+   [
+    "D'Andre Swift",
+    "Chicago Bears",
+    "Två touchdowns när Chicago slog Green Bay med 21–19 på juldagen, 14 för säsongen"
+   ],
+   [
     "Tommy DeVito",
     "New England Patriots",
     "255 passningsyards och 2 touchdowns när New England slog Kansas City med 23–20 i måndags"
@@ -499,16 +509,6 @@
     "Bryce Young",
     "Carolina Panthers",
     "340 passningsyards och 4 touchdowns när Carolina slog Cincinnati med 45–20 i söndags"
-   ],
-   [
-    "Tetairoa McMillan",
-    "Carolina Panthers",
-    "5 mottagningar för 171 yards och 2 touchdowns mot Cincinnati i söndags"
-   ],
-   [
-    "Josh Allen",
-    "Buffalo Bills",
-    "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
    ],
    [
     "Jaxon Smith-Njigba",

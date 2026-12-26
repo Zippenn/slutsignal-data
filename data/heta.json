@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T21:00+01:00",
- "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com",
+ "updated": "2026-12-26T21:00+01:00",
+ "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -25,9 +25,9 @@
     "Båda målen när Leipzig slog Dortmund med 2–0 i lördags, 8 mål på 12 matcher"
    ],
    [
-    "Nicolò Barella",
-    "Inter",
-    "Två mål när Inter slog Lecce med 5–1 i fredags"
+    "Jack Hinshelwood",
+    "Brighton",
+    "Två mål när Brighton slog Fulham med 4–0 på annandagen"
    ]
   ],
   "Ishockey": [
@@ -52,9 +52,9 @@
     "82 poäng på 39 matcher, leder NHL:s poängliga, poäng i 15 raka matcher"
    ],
    [
-    "Viktor Lodin",
-    "Färjestad",
-    "29 poäng (13+16) på 24 matcher, delar ledningen i SHL:s poängliga"
+    "Anton Rödin",
+    "Brynäs",
+    "Ett mål och två assist när Brynäs slog Timrå med 5–1 på annandagen"
    ]
   ],
   "Basket": [
@@ -86,6 +86,16 @@
   ],
   "Amerikansk fotboll": [
    [
+    "Josh Allen",
+    "Buffalo Bills",
+    "291 passningsyards och 3 touchdowns när Buffalo slog Denver med 24–20 på juldagen"
+   ],
+   [
+    "D'Andre Swift",
+    "Chicago Bears",
+    "Två touchdowns när Chicago slog Green Bay med 21–19 på juldagen, 14 för säsongen"
+   ],
+   [
     "Tommy DeVito",
     "New England Patriots",
     "255 passningsyards och 2 touchdowns när New England slog Kansas City med 23–20 i måndags"
@@ -94,16 +104,6 @@
     "Bryce Young",
     "Carolina Panthers",
     "340 passningsyards och 4 touchdowns när Carolina slog Cincinnati med 45–20 i söndags"
-   ],
-   [
-    "Tetairoa McMillan",
-    "Carolina Panthers",
-    "5 mottagningar för 171 yards och 2 touchdowns mot Cincinnati i söndags"
-   ],
-   [
-    "Josh Allen",
-    "Buffalo Bills",
-    "296 passningsyards och 4 touchdowns när Buffalo slog Chicago med 34–28 i lördags"
    ],
    [
     "Jaxon Smith-Njigba",
