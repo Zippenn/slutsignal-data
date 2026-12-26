@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T04:07+01:00",
- "source": "hockeyallsvenskan.se, hockeynews.se, hockeytabeller.se, tvmatchen.nu",
+ "updated": "2026-12-26T16:20+01:00",
+ "source": "hockeyallsvenskan.se, stats.swehockey.se, hockeytabeller.se, tvmatchen.nu",
  "cols": [
   "V",
   "ÖV",
@@ -17,7 +17,7 @@
      18,
      2,
      4,
-     6
+     7
     ],
     [
      "AIK",
@@ -33,7 +33,23 @@
      17,
      1,
      5,
-     7
+     8
+    ],
+    [
+     "IKO",
+     "Oskarshamn",
+     16,
+     3,
+     3,
+     9
+    ],
+    [
+     "LIF",
+     "Leksand",
+     15,
+     4,
+     3,
+     8
     ],
     [
      "MODO",
@@ -44,28 +60,12 @@
      9
     ],
     [
-     "LIF",
-     "Leksand",
-     14,
-     4,
-     3,
-     7
-    ],
-    [
-     "IKO",
-     "Oskarshamn",
-     14,
-     3,
-     3,
-     9
-    ],
-    [
      "BIK",
      "BIK Karlskoga",
      12,
      3,
      4,
-     12
+     13
     ],
     [
      "OIK",
@@ -73,12 +73,12 @@
      10,
      5,
      5,
-     10
+     11
     ],
     [
      "MIK",
      "Mora",
-     10,
+     11,
      3,
      4,
      12
@@ -86,7 +86,7 @@
     [
      "AIS",
      "Almtuna",
-     8,
+     9,
      5,
      2,
      15
@@ -102,7 +102,7 @@
     [
      "VIK",
      "Västerås",
-     8,
+     9,
      2,
      4,
      16
@@ -121,24 +121,12 @@
      5,
      4,
      2,
-     19
+     20
     ]
    ]
   }
  ],
  "games": [
-  "2026-12-09T18:00Z SSK KAL 5-2",
-  "2026-12-09T18:00Z MIK AIK 4-5 OT",
-  "2026-12-09T18:00Z VIK BIK 0-3",
-  "2026-12-09T18:00Z AIS IKO 3-2 OT",
-  "2026-12-11T18:00Z MODO KAL 1-5",
-  "2026-12-11T18:00Z LIF OIK 1-3",
-  "2026-12-11T18:00Z BIK AIS 4-2",
-  "2026-12-11T18:00Z IKO VIM 3-4",
-  "2026-12-11T18:00Z NYB VIK 4-1",
-  "2026-12-11T18:00Z VRH MIK 1-2 OT",
-  "2026-12-12T14:00Z AIK SSK 5-0",
-  "2026-12-12T17:00Z LIF BIK 5-2",
   "2026-12-16T18:00Z KAL MIK 3-5",
   "2026-12-16T18:00Z VRH LIF 2-4",
   "2026-12-16T18:00Z MODO VIM 3-2",
@@ -164,6 +152,10 @@
   "2026-12-27T17:00Z MIK BIK",
   "2026-12-29T18:00Z OIK MIK",
   "2026-12-29T18:00Z AIS MODO",
-  "2026-12-29T18:00Z BIK KAL"
+  "2026-12-29T18:00Z BIK KAL",
+  "2026-12-29T18:00Z LIF VIK",
+  "2026-12-29T18:00Z IKO NYB",
+  "2026-12-29T18:00Z VIM AIK",
+  "2026-12-29T18:00Z VRH SSK"
  ]
 }

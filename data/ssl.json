@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T04:07+01:00",
- "source": "innebandyplus.se, svt.se, ssl.se, SVT Text",
- "note": "Omgång 11 är färdigspelad. Serien gör juluppehåll och fortsätter den 26 december.",
+ "updated": "2026-12-26T16:20+01:00",
+ "source": "innebandyplus.se, svt.se, ssl.se, SVT Text, innebandy.se",
+ "note": "Omgång 12 spelas på annandagen, därefter omgång 13 den 2 januari.",
  "cols": [
   "V",
   "ÖV",
@@ -171,6 +171,20 @@
   "2026-12-26T15:00Z LIN NYK",
   "2026-12-26T15:00Z MUL KAL",
   "2026-12-26T15:00Z VAX STO",
-  "2026-12-26T15:00Z VIS WAR"
+  "2026-12-26T15:00Z VIS WAR",
+  "2027-01-02 KAL VIS",
+  "2027-01-02 WAR MUL",
+  "2027-01-02 DAL LUN",
+  "2027-01-02 STO JON",
+  "2027-01-02 PIX LIN",
+  "2027-01-02 NYK VAX",
+  "2027-01-02 AIK FAL",
+  "2027-01-09 VIS MUL",
+  "2027-01-09 NYK AIK",
+  "2027-01-09 PIX LUN",
+  "2027-01-09 JON DAL",
+  "2027-01-09 STO WAR",
+  "2027-01-09 KAL LIN",
+  "2027-01-09 VAX FAL"
  ]
 }
