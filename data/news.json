@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-25T23:50+01:00",
+ "updated": "2026-12-26T04:50+01:00",
  "articles": [
+  {
+   "id": "lakers-76ers-104-126-jul",
+   "date": "2026-12-26T04:50+01:00",
+   "league": "nba",
+   "game": "nba:LAL-PHI:2026-12-25",
+   "title": "LeBron vann julåterkomsten i Los Angeles – möttes av Bronny i slutminuterna",
+   "lead": "Philadelphia 76ers vände ett tidigt underläge och vann med 126–104 mot Doncic-lösa Lakers på juldagen. LeBron James gjorde 24 poäng och 12 returer i sin återkomst till Los Angeles och skrev ny julhistoria.",
+   "fig": [
+    "146",
+    "julassist för LeBron – flest i NBA:s historia"
+   ],
+   "teams": [
+    "nba:LAL",
+    "nba:PHI"
+   ],
+   "body": [
+    "Lakers började bäst och vann första perioden med 39–26, men Philadelphia svarade med 37–22 i den andra och gick till halvtidsvila med 63–61 efter att Tyrese Maxey sänkt en trea till lagets första ledning. Hemmalaget tog tillbaka initiativet med en 16–9-rusch i tredje perioden, innan 76ers stack iväg med 17–2 och ledde 95–88 inför sista perioden. Där var gästerna klart bättre och vann fjärdedelen med 31–16.",
+    "Maxey var matchens bäste poänggörare med 29 poäng, medan VJ Edgecombe bidrog med 21. LeBron James slutade på 24 poäng, 12 returer och 6 assist på 8 av 14 skott. Med sin 146:e assist i en julmatch gick han förbi Oscar Robertson och har nu flest både poäng och assist i juldagsmatcher genom tiderna. Fem Sixers-spelare nådde tvåsiffrigt.",
+    "Lakers saknade skadade Luka Doncic, och Austin Reaves fick bära anfallet med 25 poäng. Med 5.48 kvar och matchen avgjord skickades Bronny James in, och Nick Nurse svarade med att låta LeBron gå tillbaka in på planen. Bronny fick vakta sin pappa, som missade ett vändningsskott från hörnet – första gången en far och son mötts som motståndare i en NBA-match.",
+    "Philadelphia står nu på 20–11 och delar andraplatsen i östern med Miami. Lakers, 23–8, förlorade två raka matcher för första gången den här säsongen men ligger kvar tvåa i västern bakom San Antonio."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/breaking-news/live/sixers-vs-lakers-live-updates-injury-news-highlights-christmas-210000663.html"
+    ],
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/76ers-lebron-james-sets-jaw-024823046.html"
+    ]
+   ]
+  },
+  {
+   "id": "broncos-bills-20-24-jul",
+   "date": "2026-12-26T04:50+01:00",
+   "league": "nfl",
+   "game": "nfl:DEN-BUF:2026-12-25",
+   "title": "Tjugo sekunder räckte för Allen – Bills tog greppet om AFC-toppen i Denver",
+   "lead": "Josh Allen hittade DJ Moore på en 46 yards lång touchdownpassning med 1.10 kvar och Buffalo vann toppmötet i Denver med 24–20. Segern ger Bills övertaget i jakten på förstaseedningen i AFC.",
+   "fig": [
+    "18",
+    "raka segrar i jämna matcher – Broncos NFL-rekordsvit bröts"
+   ],
+   "teams": [
+    "nfl:DEN",
+    "nfl:BUF"
+   ],
+   "body": [
+    "Juldagens möte mellan AFC:s två bästa lag levde upp till förväntningarna. Buffalo ledde 10–6 i halvtid efter Allens touchdownpass till Dalton Kincaid, medan Denver höll sig kvar via Wil Lutz fältmål. I fjärde perioden tog Broncos ledningen med 17–10 när Bo Nix hittade Bryant i målområdet och själv sprang in tvåpoängaren.",
+    "Bills kvitterade till 17–17 med 3.35 kvar genom en touchdownpass till Khalil Shakir efter en lång, tålmodig drive. När Lutz satte sitt fjärde fältmål, från 32 yards, och gav Denver 20–17 med en och en halv minut kvar såg hemmalaget ut att förlänga sin speciella svit.",
+    "Men Allen behövde bara tre spel och 20 sekunder. På 63 yards tog han Bills fram och avslutade med den 46 yards långa passningen till Moore. Därmed bröts Broncos rekordsvit på 18 raka vinster i matcher avgjorda med åtta poäng eller mindre.",
+    "Buffalo är nu 13–2 och leder AFC före Denver, som föll till 11–4. Båda lagen spelar sin nästa match den 3 januari: Bills borta mot Miami och Broncos borta mot New England."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/nfl/recap?gameId=401873142"
+    ]
+   ]
+  },
+  {
+   "id": "bears-packers-21-19-jul",
+   "date": "2026-12-26T04:50+01:00",
+   "league": "nfl",
+   "game": "nfl:CHI-GB:2026-12-25",
+   "title": "Swift tangerade Payton och Sayers – Bears klara för slutspel efter julrysare",
+   "lead": "Chicago Bears höll undan mot Green Bay och vann med 21–19 på Soldier Field. D'Andre Swift gjorde två touchdowns och segern säkrade lagets andra raka slutspelsplats.",
+   "fig": [
+    "14",
+    "rushing-touchdowns för Swift – tangerat klubbrekord"
+   ],
+   "teams": [
+    "nfl:CHI",
+    "nfl:GB"
+   ],
+   "body": [
+    "Bears inledde med en 94 yards lång drive på 17 spel som Caleb Williams avslutade med en kort touchdownpass till Rome Odunze. I tredje perioden gav Swift hemmalaget ledningen med 14–10 när han körde in från en yard på fjärde försök, och i fjärde perioden ökade han till 21–13 med en 19 yards lång löpning efter en drive på 15 spel.",
+    "Swifts två touchdowns var hans 13:e och 14:e för säsongen, vilket tangerar klubbrekordet som Gale Sayers (1965) och Walter Payton (1977 och 1979) delar. Försvaret plockade två bollar från Jordan Love, genom Dillon Thieneman och Cam Lewis, och Jeffery Simmons hade nio tacklingar och en viktig sack i sista perioden.",
+    "Love gav Packers liv med en sen touchdownpass till Savion Williams, men D'Marco Jackson slog bort tvåpoängsförsöket med 1.16 kvar och T.J. Edwards tog hand om den efterföljande onside-sparken. Kyle Monangai lämnade matchen sent med en benskada.",
+    "Chicago är 12–3 och leder NFC North inför nästa veckas möte med Detroit (11–3). Det är första gången sedan 2005–06 som Bears går till slutspel två år i rad. Green Bay föll till 8–7 och har nu tunga odds för att nå slutspelet."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nfl/articles/chicago-bears-clinch-playoff-berth-223500029.html"
+    ]
+   ]
+  },
+  {
+   "id": "eagles-texans-13-17-julafton",
+   "date": "2026-12-26T04:50+01:00",
+   "league": "nfl",
+   "game": "nfl:PHI-HOU:2026-12-24",
+   "title": "Stroud slog till med 46 sekunder kvar – Eagles fjärde raka förlust i regnet",
+   "lead": "Houston Texans vann med 17–13 i ett regnigt Philadelphia på julafton efter C.J. Strouds touchdownpass till Marvin Harrison Jr. i slutsekunderna. Texans bröt därmed en förlustsvit på tre matcher.",
+   "fig": [
+    "0:46",
+    "kvar när Harrison Jr. fångade segertouchdownen"
+   ],
+   "teams": [
+    "nfl:PHI",
+    "nfl:HOU"
+   ],
+   "body": [
+    "Matchen på en blöt Lincoln Financial Field blev en kamp om varje yard. Stroud gav Texans ledningen med en passning till Foster Moreau i första perioden, Tank Bigsby kvitterade med en 19 yards lång löpning och Ka'imi Fairbairns fältmål gav gästerna 10–7 i halvtid. Jake Elliott kvitterade i tredje perioden och sköt sedan Eagles till 13–10 med 4.15 kvar.",
+    "Stroud svarade med en sista drive som avslutades med en 29 yards lång passning till Harrison Jr. Tanner McKee, som startade i stället för skadade Jalen Hurts, fick iväg en sista passning mot målområdet men den slogs ned. Stroud kastade bara för 114 yards men har nu 29 touchdownpassningar för säsongen, delat andra plats i klubbens historia.",
+    "Houston är 6–9 och tvåa i AFC South bakom Jacksonville. För Philadelphia, 4–11 och sist i NFC East, blev det fjärde raka förlusten och klart att laget får sin första förlustsäsong under Nick Sirianni."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/nfl/recap/_/gameId/401873140"
+    ],
+    [
+     "Fox Sports",
+     "https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114"
+    ]
+   ]
+  },
   {
    "id": "celtics-heat-131-85-jul",
    "date": "2026-12-25T23:50+01:00",
