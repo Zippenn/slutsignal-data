@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:05+01:00",
+ "updated": "2026-12-26T19:40+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com, si.com, espn.com",
  "cols": [
   "V",
@@ -126,7 +126,7 @@
      "MIN",
      "Minnesota Timberwolves",
      21,
-     10
+     11
     ],
     [
      "MEM",
@@ -143,7 +143,7 @@
     [
      "DEN",
      "Denver Nuggets",
-     16,
+     17,
      12
     ],
     [
@@ -155,20 +155,20 @@
     [
      "OKC",
      "Oklahoma City Thunder",
-     16,
+     17,
      14
-    ],
-    [
-     "GSW",
-     "Golden State Warriors",
-     15,
-     15
     ],
     [
      "PHX",
      "Phoenix Suns",
      15,
      15
+    ],
+    [
+     "GSW",
+     "Golden State Warriors",
+     15,
+     16
     ],
     [
      "UTA",
@@ -273,7 +273,7 @@
   "2026-12-25T17:00Z NYK SAS 91-93 ; Wembanyama 41 poäng och 12 returer",
   "2026-12-25T19:30Z BOS MIA 131-85 ; Boston vann med 46 poäng",
   "2026-12-25T22:00Z LAL PHI 104-126",
-  "2026-12-26T01:00Z MIN OKC",
-  "2026-12-26T03:30Z GSW DEN"
+  "2026-12-26T01:00Z MIN OKC 107-114",
+  "2026-12-26T03:30Z GSW DEN 108-116"
  ]
 }

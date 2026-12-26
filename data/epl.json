@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:36+01:00",
+ "updated": "2026-12-26T19:40+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de",
  "cols": [
   "V",
@@ -18,18 +18,18 @@
      1
     ],
     [
+     "BRI",
+     "Brighton",
+     10,
+     3,
+     4
+    ],
+    [
      "MCI",
      "Manchester City",
      9,
      4,
      3
-    ],
-    [
-     "BRI",
-     "Brighton",
-     9,
-     3,
-     4
     ],
     [
      "LFC",
@@ -56,7 +56,7 @@
      "BRE",
      "Brentford",
      6,
-     7,
+     8,
      3
     ],
     [
@@ -85,12 +85,12 @@
      "Bournemouth",
      6,
      5,
-     5
+     6
     ],
     [
      "TOT",
      "Tottenham",
-     5,
+     6,
      5,
      6
     ],
@@ -106,7 +106,14 @@
      "Everton",
      4,
      6,
-     6
+     7
+    ],
+    [
+     "SUN",
+     "Sunderland",
+     4,
+     5,
+     8
     ],
     [
      "COV",
@@ -116,24 +123,17 @@
      10
     ],
     [
-     "SUN",
-     "Sunderland",
-     3,
-     5,
-     8
-    ],
-    [
      "FUL",
      "Fulham",
      2,
      7,
-     7
+     8
     ],
     [
      "IPS",
      "Ipswich Town",
      3,
-     3,
+     4,
      10
     ],
     [
@@ -175,10 +175,10 @@
   "2026-12-20T16:30Z ARS MUN 3-2",
   "2026-12-21T20:00Z CFC AVL 0-2 ; Alysson gjorde båda Villas mål",
   "2026-12-26T12:30Z AVL LEE 2-0",
-  "2026-12-26T15:00Z EVE SUN",
-  "2026-12-26T15:00Z FUL BRI",
-  "2026-12-26T15:00Z IPS BRE",
-  "2026-12-26T15:00Z TOT BOU",
+  "2026-12-26T15:00Z EVE SUN 0-2",
+  "2026-12-26T15:00Z FUL BRI 0-4",
+  "2026-12-26T15:00Z IPS BRE 0-0",
+  "2026-12-26T15:00Z TOT BOU 1-0",
   "2026-12-26T17:30Z HUL LFC",
   "2026-12-26T20:00Z NEW MCI",
   "2026-12-27T14:00Z COV CFC",
