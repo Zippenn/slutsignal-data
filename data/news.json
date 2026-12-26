@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-26T19:55+01:00",
+ "updated": "2026-12-26T22:50+01:00",
  "articles": [
+  {
+   "id": "hull-liverpool-1-1-egan-annandag",
+   "date": "2026-12-26T22:50+01:00",
+   "league": "epl",
+   "game": "epl:HUL-LFC:2026-12-26",
+   "title": "Egan räddade en poäng för Hull mot dominanta Liverpool",
+   "lead": "Liverpool hade bollen två tredjedelar av matchen men fick nöja sig med 1–1 på MKM Stadium. John Egan kvitterade Alexis Mac Allisters mål från första halvlekens tilläggstid.",
+   "fig": [
+    "68 %",
+    "Liverpools bollinnehav – ändå bara en poäng"
+   ],
+   "teams": [
+    "epl:HUL",
+    "epl:LFC"
+   ],
+   "body": [
+    "Liverpool styrde spelet från start men fick vänta länge på utdelning. Först i första halvlekens tilläggstid bröt Alexis Mac Allister dödläget efter förarbete av Dominik Szoboszlai, och gästerna gick till pausvila med 1–0.",
+    "Hull svarade en kvart in i andra halvlek. Sorba Thomas slog in bollen och mittbacken John Egan kvitterade till 1–1. Liverpool fortsatte att trycka på – 7 skott på mål mot hemmalagets 3 och 8 hörnor mot 2 – men lyckades inte hitta ett nytt ledningsmål.",
+    "Poängen håller Liverpool kvar på fjärde plats med 30 poäng, sju bakom serieledande Arsenal och en bakom Manchester City. Hull har 25 poäng och ligger kvar i den övre halvan av tabellen."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/epl/event/98428"
+    ]
+   ]
+  },
   {
    "id": "fulham-brighton-0-4-hinshelwood-annandag",
    "date": "2026-12-26T19:55+01:00",
