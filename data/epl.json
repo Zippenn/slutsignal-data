@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T19:40+01:00",
- "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de",
+ "updated": "2026-12-26T22:40+01:00",
+ "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de, thescore.com",
  "cols": [
   "V",
   "O",
@@ -35,7 +35,7 @@
      "LFC",
      "Liverpool",
      8,
-     5,
+     6,
      3
     ],
     [
@@ -70,7 +70,7 @@
      "HUL",
      "Hull City",
      6,
-     6,
+     7,
      4
     ],
     [
@@ -179,7 +179,7 @@
   "2026-12-26T15:00Z FUL BRI 0-4",
   "2026-12-26T15:00Z IPS BRE 0-0",
   "2026-12-26T15:00Z TOT BOU 1-0",
-  "2026-12-26T17:30Z HUL LFC",
+  "2026-12-26T17:30Z HUL LFC 1-1 ; Egan kvitterade Mac Allisters mål",
   "2026-12-26T20:00Z NEW MCI",
   "2026-12-27T14:00Z COV CFC",
   "2026-12-27T16:30Z MUN NFO",
