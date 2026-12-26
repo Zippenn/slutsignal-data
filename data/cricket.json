@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:15+01:00",
+ "updated": "2026-12-26T04:05+01:00",
  "source": "Sportradar, cricinfo.com, cricketnews.com, khaleejtimes.com, espn.com.au",
  "note": "Landskamper och större turneringar. Testmatcher spelas över flera dagar.",
  "tables": [],
@@ -139,6 +139,14 @@
    "2",
    "",
    "Testmatch i Adelaide, Nya Zeeland vann med 77 runs. Australien 363/10 och 273/10, Nya Zeeland 384/10 och 329/8 (deklarerat)"
+  ],
+  [
+   "2026-12-25T23:30Z",
+   "Australien",
+   "Nya Zeeland",
+   "",
+   "pågår",
+   "Testmatch i Melbourne (Boxing Day), Nya Zeeland vann lottningen och valde att bowla"
   ]
  ]
 }

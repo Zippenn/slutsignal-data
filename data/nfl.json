@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:35+01:00",
+ "updated": "2026-12-26T04:05+01:00",
  "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com",
  "cols": [
   "V",
@@ -13,7 +13,7 @@
     [
      "BUF",
      "Buffalo Bills",
-     12,
+     13,
      2,
      0
     ],
@@ -86,7 +86,7 @@
     [
      "HOU",
      "Houston Texans",
-     5,
+     6,
      9,
      0
     ],
@@ -113,7 +113,7 @@
      "DEN",
      "Denver Broncos",
      11,
-     3,
+     4,
      0
     ],
     [
@@ -167,7 +167,7 @@
      "PHI",
      "Philadelphia Eagles",
      4,
-     10,
+     11,
      0
     ]
    ]
@@ -178,7 +178,7 @@
     [
      "CHI",
      "Chicago Bears",
-     11,
+     12,
      3,
      0
     ],
@@ -200,7 +200,7 @@
      "GB",
      "Green Bay Packers",
      8,
-     6,
+     7,
      0
     ]
    ]
@@ -273,20 +273,6 @@
   }
  ],
  "games": [
-  "2026-12-06T18:00Z TEN WAS 27-20",
-  "2026-12-06T18:00Z NO GB 20-33",
-  "2026-12-06T18:00Z NYG SF 23-33",
-  "2026-12-06T18:00Z CHI JAC 27-9",
-  "2026-12-06T18:00Z TB LAC 20-12",
-  "2026-12-06T18:00Z ATL DET 12-20",
-  "2026-12-06T18:00Z CLE CIN 27-10",
-  "2026-12-06T21:05Z ARI PHI 39-38",
-  "2026-12-06T21:05Z DEN MIA 41-10",
-  "2026-12-06T21:25Z NE BUF 26-24",
-  "2026-12-06T21:25Z MIN CAR 30-17",
-  "2026-12-07T01:20Z PIT HOU 13-10",
-  "2026-12-08T01:15Z SEA DAL 36-10",
-  "2026-12-11T01:15Z NE MIN 9-10",
   "2026-12-13T18:00Z BAL TB 32-33",
   "2026-12-13T18:00Z CIN KC 30-20",
   "2026-12-13T18:00Z WAS HOU 22-19 OT",
@@ -316,6 +302,22 @@
   "2026-12-20T21:25Z LA DAL 30-23",
   "2026-12-20T21:25Z LV DEN 30-31",
   "2026-12-21T01:20Z MIN DET 24-27",
-  "2026-12-22T01:15Z KC NE 20-23"
+  "2026-12-22T01:15Z KC NE 20-23",
+  "2026-12-24 PHI HOU 13-17",
+  "2026-12-25 CHI GB 21-19 ; Bears klara för slutspel",
+  "2026-12-25 DEN BUF 20-24 ; Bills sen touchdown, behåller förstaplatsen i AFC",
+  "2026-12-26T01:15Z SEA LA",
+  "2026-12-26 IND CIN",
+  "2026-12-26 MIN WAS",
+  "2026-12-27 ATL TB",
+  "2026-12-27 MIA LAC",
+  "2026-12-27 NO ARI",
+  "2026-12-27 NYJ NE",
+  "2026-12-27 PIT CAR",
+  "2026-12-27 BAL CLE",
+  "2026-12-27 LV TEN",
+  "2026-12-27 KC SF",
+  "2026-12-27 DAL JAC",
+  "2026-12-28 DET NYG"
  ]
 }
