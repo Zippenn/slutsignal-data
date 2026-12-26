@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-26T04:50+01:00",
+ "updated": "2026-12-26T18:50+01:00",
  "articles": [
+  {
+   "id": "aston-villa-leeds-2-0-jackson-annandag",
+   "date": "2026-12-26T18:50+01:00",
+   "league": "epl",
+   "game": "epl:AVL-LEE:2026-12-26",
+   "title": "Jackson och ett självmål – Villa vann annandagsduellen mot Leeds",
+   "lead": "Aston Villa slog Leeds med 2–0 på Villa Park och gick förbi gästerna i tabellen. Den obesegrade sviten i ligan är nu uppe i 13 matcher.",
+   "fig": [
+    "13",
+    "raka ligamatcher utan förlust för Aston Villa"
+   ],
+   "teams": [
+    "epl:AVL",
+    "epl:LEE"
+   ],
+   "body": [
+    "Avgörandet kom tidigt. Efter en kvart spelade Johan Manzambi fram Nicolas Jackson, som från nära håll satte 1–0 – anfallarens tionde ligamål för säsongen. Tolv minuter senare fick Villa hjälp av motståndarna: Ilia Gruev, som gjorde sin första ligastart för säsongen i stället för avstängde Ethan Ampadu, slog en lång bakåtpassning som rullade förbi den egna målvakten och in i nät.",
+    "Leeds fick fart på anfallsspelet efter paus, med inhopparen Noah Okafor och Lukas Nmecha bland dem som missade lägen, men hemmalaget höll nollan för tredje ligamatchen i rad. Det var dessutom Villas första seger på annandag jul sedan 2020.",
+    "Lagen var tätt ihop före matchen och segern lyfter Aston Villa till femteplatsen med 28 poäng, en poäng före Leeds på sjätte plats. Unai Emerys lag avslutar året hemma mot Liverpool på onsdag, medan Leeds samma vecka gästar Hull."
+   ],
+   "sources": [
+    [
+     "Nation Press",
+     "https://www.nationpress.com/sports/villa-sink-leeds-stretch-unbeaten-run-to-13"
+    ],
+    [
+     "Dave Sport",
+     "https://dave.sport/news/aston-villa-2-0-leeds-match-report/"
+    ]
+   ]
+  },
   {
    "id": "lakers-76ers-104-126-jul",
    "date": "2026-12-26T04:50+01:00",
