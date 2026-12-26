@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-26T22:50+01:00",
+ "updated": "2026-12-26T23:50+01:00",
  "articles": [
+  {
+   "id": "newcastle-mancity-1-2-annandag",
+   "date": "2026-12-26T23:50+01:00",
+   "league": "epl",
+   "game": "epl:NEW-MCI:2026-12-26",
+   "title": "Doku avgjorde före paus – City vann annandagsdramat på St James' Park",
+   "lead": "Manchester City tog tre viktiga poäng i titelstriden med 2–1 borta mot Newcastle. Erling Haaland och Jérémy Doku gjorde målen, medan Jacob Murphy svarade för hemmalaget.",
+   "fig": [
+    "3 mål",
+    "alla gjorda inom 27 minuter i första halvlek"
+   ],
+   "teams": [
+    "epl:NEW",
+    "epl:MCI"
+   ],
+   "body": [
+    "Erling Haaland gav Manchester City ledningen efter 17 minuter, sedan Newcastles försvar lämnat honom för mycket utrymme. Hemmalaget hade redan haft chanser att gå före, och strax före paus kom kvitteringen: Jacob Murphy utnyttjade ett misstag av City-målvakten Gianluigi Donnarumma och chippade in 1–1 i den 41:a minuten.",
+    "Glädjen på St James' Park varade bara i tre minuter. Dan Burn tappade bollen vid kanten av det egna straffområdet och Jérémy Doku straffade misstaget med 2–1 i den 44:e minuten – det som blev matchens sista mål.",
+    "Andra halvlek var jämn och stökig. Malick Thiaw rensade på mållinjen efter ett avslut av Nico O'Reilly strax efter timmen, och Newcastles målvakt Hornicek räddade från Rayan Cherki. Thiaw och Joelinton krockade med huvudena och fick båda bytas ut, och matchen fick åtta minuters tilläggstid utan att resultatet ändrades.",
+    "Statistiken speglade en jämn tillställning: bollinnehavet delades lika och båda lagen sköt tolv skott, varav fem på mål för Newcastle och sex för City.",
+    "Segern tar Manchester City till 34 poäng och förbi Brighton upp på andra plats, tre poäng bakom serieledande Arsenal. Newcastle blir kvar på 25 poäng i mitten av tabellen."
+   ],
+   "sources": [
+    [
+     "Sky Sports",
+     "https://www.skysports.com/football/newcastle-united-vs-manchester-city/8399565158750403232"
+    ],
+    [
+     "ESPN",
+     "https://www.espn.com/soccer/report/_/gameId/401878732"
+    ],
+    [
+     "The Mag",
+     "https://www.themag.co.uk/2026/12/newcastle-1-manchester-city-2-st-jamespark/"
+    ]
+   ]
+  },
   {
    "id": "hull-liverpool-1-1-egan-annandag",
    "date": "2026-12-26T22:50+01:00",
