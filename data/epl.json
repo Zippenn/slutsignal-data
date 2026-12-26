@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T08:10+01:00",
- "source": "Sportradar, fixturedownload.com, skysports.com, si.com",
+ "updated": "2026-12-26T18:36+01:00",
+ "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de",
  "cols": [
   "V",
   "O",
@@ -39,22 +39,22 @@
      3
     ],
     [
+     "AVL",
+     "Aston Villa",
+     7,
+     7,
+     3
+    ],
+    [
      "LEE",
      "Leeds United",
      7,
      6,
-     3
+     4
     ],
     [
      "BRE",
      "Brentford",
-     6,
-     7,
-     3
-    ],
-    [
-     "AVL",
-     "Aston Villa",
      6,
      7,
      3
@@ -174,7 +174,7 @@
   "2026-12-20T14:00Z SUN CRY 2-2",
   "2026-12-20T16:30Z ARS MUN 3-2",
   "2026-12-21T20:00Z CFC AVL 0-2 ; Alysson gjorde båda Villas mål",
-  "2026-12-26T12:30Z AVL LEE",
+  "2026-12-26T12:30Z AVL LEE 2-0",
   "2026-12-26T15:00Z EVE SUN",
   "2026-12-26T15:00Z FUL BRI",
   "2026-12-26T15:00Z IPS BRE",
