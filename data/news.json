@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-27T20:45+01:00",
+ "updated": "2026-12-27T21:46+01:00",
  "articles": [
+  {
+   "id": "nassjo-uppsala-100-88",
+   "date": "2026-12-27T21:46+01:00",
+   "league": "basketligan",
+   "game": "basketligan:NAS-UPP:2026-12-27",
+   "title": "Nässjö nådde tresiffrigt och fällde Uppsala",
+   "lead": "Nässjö slog Uppsala med 100–88 på hemmaplan och har nu lika många segrar som förluster i Basketligan.",
+   "fig": [
+    "100",
+    "poäng för Nässjö mot Uppsala"
+   ],
+   "teams": [
+    "basketligan:NAS",
+    "basketligan:UPP"
+   ],
+   "body": [
+    "Nässjö tog två viktiga poäng i mittenstriden när Uppsala gästade i mellandagarna. Hemmalaget gick över 100 poäng och vann med tolv poängs marginal mot ett lag som ligger direkt under i tabellen.",
+    "Med segern står Nässjö på 9 vinster och 9 förluster och ligger sexa i Basketligan, en placering före Uppsala som har 8 vinster och 10 förluster. Båda lagen spelar igen på onsdag: Nässjö borta mot Södertälje Kings och Uppsala hemma mot serieledande Norrköping Dolphins."
+   ],
+   "sources": []
+  },
   {
    "id": "norrkoping-koping-110-81",
    "date": "2026-12-27T20:45+01:00",
