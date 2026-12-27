@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-27T17:55+01:00",
+ "updated": "2026-12-27T18:50+01:00",
  "articles": [
+  {
+   "id": "sodertalje-almtuna-2-4",
+   "date": "2026-12-27T18:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:SSK-AIS:2026-12-27",
+   "title": "Almtuna överraskade i Södertälje",
+   "lead": "Almtuna tog med sig tre poäng från Södertälje efter 4–2 i eftermiddagens möte. Lukas Smith satte punkt med ett mål i tom kasse.",
+   "fig": [
+    "4–2",
+    "Almtunas bortaseger mot ett topplag"
+   ],
+   "teams": [
+    "hockeyallsvenskan:SSK",
+    "hockeyallsvenskan:AIS"
+   ],
+   "body": [
+    "Uppsalalaget, som befinner sig i nedre halvan av tabellen, vann klart borta mot ett av seriens toppgäng. När Södertälje i slutet tryckte på för en kvittering stängde Lukas Smith matchen genom att skicka in 4–2 i den tomma kassen.",
+    "Förlusten kostar Södertälje mark i toppstriden – laget ligger trea, strax bakom Kalmar och AIK. Almtuna är tia och tar ett välbehövligt kliv bort från de nedre placeringarna."
+   ],
+   "sources": [
+    [
+     "UNT",
+     "https://www.unt.se/sport/liverapportering/artikel/almtuna-i-ledning-mot-sodertalje/r354zqej"
+    ]
+   ]
+  },
+  {
+   "id": "magic-raptors-94-84-bane",
+   "date": "2026-12-27T18:50+01:00",
+   "league": "nba",
+   "game": "nba:ORL-TOR:2026-12-27",
+   "title": "Bane ledde Orlandos vändning mot Toronto",
+   "lead": "Desmond Bane gjorde 29 poäng när Magic hämtade upp ett 13-poängsunderläge och slog Raptors med 94–84. Toronto stod still i andra halvlek.",
+   "fig": [
+    "28–13",
+    "Orlandos tredje period"
+   ],
+   "teams": [
+    "nba:ORL",
+    "nba:TOR"
+   ],
+   "body": [
+    "Toronto ledde med 13 poäng i andra perioden, men efter pausen tog Orlandos försvar över. Gästerna missade sina fem första skott i halvleken, Magic inledde med en 9–2-löpning och vann sedan tredje perioden med 28–13. Jamal Cains trepoängare gav hemmalaget ledningen 79–74 tidigt i fjärde.",
+    "Bane, som också hade sex assist, avgjorde med en trea från drygt åtta meter som gav 91–82 med 1.50 kvar. Anthony Black bidrog med 18 poäng, 7 returer och 6 assist, och Tristan da Silva gjorde 17.",
+    "För Toronto var RJ Barrett bäst med 28 poäng och 9 returer, men laget träffade bara 13 procent från trepoängslinjen. Orlando har nu 16 vinster och 14 förluster, medan Raptors står på 12–19."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports/AP",
+     "https://sports.yahoo.com/nba/articles/orlando-rallies-past-toronto-94-061442754.html"
+    ]
+   ]
+  },
+  {
+   "id": "panthers-lightning-4-1-powerplay",
+   "date": "2026-12-27T18:50+01:00",
+   "league": "nhl",
+   "game": "nhl:FLA-TB:2026-12-26",
+   "title": "Tre powerplaymål när Florida vann hetsigt Floridaderby",
+   "lead": "Panthers slog Tampa Bay med 4–1 i en match med 141 utvisningsminuter. Tre av hemmalagets mål kom i numerärt överläge.",
+   "fig": [
+    "141",
+    "utvisningsminuter totalt, 95 av dem för Tampa"
+   ],
+   "teams": [
+    "nhl:FLA",
+    "nhl:TB"
+   ],
+   "body": [
+    "Sam Reinhart öppnade i powerplay sent i första perioden på passning av Matthew Tkachuk. I andra perioden utökade Brady Tkachuk, också i powerplay, redan efter 37 sekunder, och Carter Verhaeghe gjorde 3–0 med Matthew Tkachuk som framspelare igen.",
+    "John Carlson reducerade för Lightning i powerplay strax före andra pausen, men Brad Marchand återställde tremålsmarginalen i numerärt överläge i tredje perioden.",
+    "Matchen blev allt stökigare. Panthers klarade tidigt av att döda en lång period i fem mot tre, Uvis Balinskis slogs med Sam O'Reilly redan i första perioden och i tredje delades fem matchstraff ut. Scott Sabourin fick ett femminutersstraff för en crosscheck mot Balinskis.",
+    "Jacob Markstrom räddade 15 av 16 skott i Floridas mål. Panthers har nu 22 segrar, 11 förluster och 5 förluster efter förlängning och ligger tvåa i Atlantic, två poäng bakom Ottawa. Det var lagets 81:a seger någonsin mot Tampa Bay."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/panthers/news/recap-panthers-score-three-power-play-goals-in-win-over-rival-lightning"
+    ]
+   ]
+  },
   {
    "id": "coventry-chelsea-1-3",
    "date": "2026-12-27T17:55+01:00",
