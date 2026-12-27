@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T01:10+01:00",
- "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com",
+ "updated": "2026-12-27T04:20+01:00",
+ "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com, bengals.com",
  "cols": [
   "V",
   "F",
@@ -46,7 +46,7 @@
     [
      "CIN",
      "Cincinnati Bengals",
-     9,
+     10,
      5,
      0
     ],
@@ -94,7 +94,7 @@
      "IND",
      "Indianapolis Colts",
      4,
-     10,
+     11,
      0
     ],
     [
@@ -307,7 +307,7 @@
   "2026-12-25 CHI GB 21-19 ; Bears klara för slutspel",
   "2026-12-25 DEN BUF 20-24 ; Bills sen touchdown, behåller förstaplatsen i AFC",
   "2026-12-26T01:15Z SEA LA 20-13",
-  "2026-12-26T21:30Z IND CIN",
+  "2026-12-26T21:30Z IND CIN 23-41 ; Fem bolltapp av Colts, Samaje Perine stor för Bengals",
   "2026-12-27T01:00Z MIN WAS",
   "2026-12-27 ATL TB",
   "2026-12-27 MIA LAC",

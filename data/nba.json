@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:40+01:00",
+ "updated": "2026-12-27T04:20+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com, si.com, espn.com",
  "cols": [
   "V",
@@ -31,7 +31,7 @@
      "ATL",
      "Atlanta Hawks",
      18,
-     11
+     12
     ],
     [
      "DET",
@@ -58,14 +58,14 @@
      17
     ],
     [
-     "CHI",
-     "Chicago Bulls",
-     13,
+     "IND",
+     "Indiana Pacers",
+     14,
      17
     ],
     [
-     "IND",
-     "Indiana Pacers",
+     "CHI",
+     "Chicago Bulls",
      13,
      17
     ],
@@ -78,19 +78,19 @@
     [
      "CHA",
      "Charlotte Hornets",
-     11,
+     12,
      18
     ],
     [
      "BKN",
      "Brooklyn Nets",
-     11,
+     12,
      19
     ],
     [
      "WAS",
      "Washington Wizards",
-     11,
+     12,
      20
     ],
     [
@@ -150,7 +150,7 @@
      "POR",
      "Portland Trail Blazers",
      17,
-     13
+     14
     ],
     [
      "OKC",
@@ -174,13 +174,13 @@
      "UTA",
      "Utah Jazz",
      8,
-     23
+     24
     ],
     [
      "NOP",
      "New Orleans Pelicans",
      8,
-     24
+     25
     ],
     [
      "LAC",
@@ -274,6 +274,14 @@
   "2026-12-25T19:30Z BOS MIA 131-85 ; Boston vann med 46 poäng",
   "2026-12-25T22:00Z LAL PHI 104-126",
   "2026-12-26T01:00Z MIN OKC 107-114",
-  "2026-12-26T03:30Z GSW DEN 108-116"
+  "2026-12-26T03:30Z GSW DEN 108-116",
+  "2026-12-26T18:00Z WAS POR 123-113",
+  "2026-12-26T20:30Z ATL CHA 107-111",
+  "2026-12-26T22:00Z UTA IND 114-118",
+  "2026-12-26T23:00Z BKN NOP 113-110 ; Mikel Brown Jr. avgjorde sent för Brooklyn",
+  "2026-12-27T00:00Z ORL TOR",
+  "2026-12-27T01:00Z CHI DET",
+  "2026-12-27T01:00Z DAL PHX",
+  "2026-12-27T03:30Z LAC MEM"
  ]
 }
