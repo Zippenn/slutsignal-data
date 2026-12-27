@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-27T09:45+01:00",
+ "updated": "2026-12-27T17:55+01:00",
  "articles": [
+  {
+   "id": "coventry-chelsea-1-3",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "epl",
+   "game": "epl:COV-CFC:2026-12-27",
+   "title": "João Pedro tillbaka med hattrick – Chelsea vann i Coventry",
+   "lead": "João Pedro gjorde comeback i startelvan med tre mål när Chelsea slog Coventry med 3–1 på CBS Arena. Segern lyfter londonlaget till åttonde plats.",
+   "fig": [
+    "3",
+    "mål av João Pedro"
+   ],
+   "teams": [
+    "epl:COV",
+    "epl:CFC"
+   ],
+   "body": [
+    "Det tog João Pedro sju minuter att visa att han var tillbaka. Brassen styrde in Malo Gustos inlägg till 1–0, och efter paus avgjorde han matchen på egen hand: först efter ett samarbete mellan Cole Palmer och Pedro Neto i den 56:e minuten, sedan sex minuter senare på passning från Morgan Rogers.",
+    "Hattricken kostade dock något. João Pedro haltade av planen kort efter sitt tredje mål och ersattes av Danny Welbeck i 66:e minuten – något Chelsea kommer att följa noga inför helgens fortsättning.",
+    "Coventry hade sina chanser, bland annat via en frispark från Gustavo Hamer och ett långskott av Aurele Amenda som Emiliano Martínez fick slå undan. Reduceringen kom genom inhopparen Ephron Mason-Clark, som behövde drygt en minut på planen för att näta efter förarbete av Brandon Thomas-Asante. Flaggan gick upp för offside, men VAR godkände målet.",
+    "För Chelsea var det en viktig trepoängare i jakten på Europaplatserna. Coventry ligger kvar i den nedre halvan med bara en oavgjord match hittills under säsongen."
+   ],
+   "sources": [
+    [
+     "West London Sport",
+     "https://www.westlondonsport.com/chelsea/coventry-v-chelsea-report-271226"
+    ],
+    [
+     "Sky Sports",
+     "https://www.skysports.com/football/coventry-city-vs-chelsea/559605"
+    ]
+   ]
+  },
+  {
+   "id": "clippers-grizzlies-100-122",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nba",
+   "game": "nba:LAC-MEM:2026-12-27",
+   "title": "Hendricks karriärbäst när Memphis körde över Clippers",
+   "lead": "Taylor Hendricks gjorde 23 poäng från bänken och Memphis vann klart med 122–100 i Inglewood. Grizzlies är nu 13–3 på bortaplan.",
+   "fig": [
+    "23",
+    "poäng av Hendricks – nytt personbästa"
+   ],
+   "teams": [
+    "nba:LAC",
+    "nba:MEM"
+   ],
+   "body": [
+    "Memphis tog kommandot direkt och ledde med 32–19 efter första perioden och 68–47 i halvtid. Som mest var ledningen 27 poäng. Clippers kom aldrig närmare än 13 poäng i tredje perioden.",
+    "Hendricks satte personligt rekord, Cam Spencer stod för en dubbel-dubbel med 20 poäng och 11 assist och Scotty Pippen Jr. bidrog med 18. Hos Clippers var Brandon Ingram bäst med 19 poäng, men laget sköt bara 7 av 30 från trepoängslinjen och saknade Darius Garland.",
+    "Grizzlies har nu vunnit tre raka och ligger fyra i Västern. Clippers är näst sist i konferensen med 6 segrar på 30 matcher."
+   ],
+   "sources": [
+    [
+     "ABC7 / AP",
+     "https://abc7.com/post/grizzlies-remain-comfortable-road-cruise-past-clippers-122-100/20198945/"
+    ]
+   ]
+  },
+  {
+   "id": "sharks-knights-4-3-straffar",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:SJ-VGK:2026-12-27",
+   "title": "Celebrini ensam målskytt i straffläggningen – sjätte raka för Sharks",
+   "lead": "San Jose vände 0–2 och vann mot Vegas efter straffar. Macklin Celebrini avgjorde och tangerade Erik Karlssons klubbrekord med poäng i 14 raka matcher.",
+   "fig": [
+    "14",
+    "raka matcher med poäng för Celebrini"
+   ],
+   "teams": [
+    "nhl:SJ",
+    "nhl:VGK"
+   ],
+   "body": [
+    "Vegas fick en drömstart när William Karlsson gjorde 1–0 efter bara 32 sekunder, och Jack Eichel ökade före första pausen. Men Sharks kom tillbaka i mittperioden genom Jacob Trouba – med svenske Alexander Wennberg som en av framspelarna – och Will Smith.",
+    "Shea Theodore gav gästerna ledningen igen, men Tyler Toffoli kvitterade i tredje perioden och efter en mållös förlängning blev det straffar. Där var Celebrini den ende som lyckades, med ett skott förbi Adin Hill på plockhandssidan.",
+    "Celebrinis poängsvit omfattar nu 6 mål och 18 assist och tangerar rekordet Erik Karlsson satte i klubben säsongen 2022–23. Will Smith har i sin tur poäng i nio raka matcher.",
+    "Sharks har vunnit sex raka och slagit Vegas i alla tre mötena i år. För Golden Knights är formen svag: bara en seger i regulär tid på de senaste sju matcherna, även om laget fortfarande ligger tvåa i Pacific."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026"
+    ]
+   ]
+  },
+  {
+   "id": "kings-mammoth-4-0",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:LA-UTA:2026-12-27",
+   "title": "Anton Forsberg höll nollan – Kempe och Fiala sköt Kings till seger",
+   "lead": "Svenske målvakten Anton Forsberg räddade 31 skott när Los Angeles blankade Utah med 4–0. Adrian Kempe och Kevin Fiala gjorde två mål var.",
+   "fig": [
+    "31",
+    "räddningar av Anton Forsberg"
+   ],
+   "teams": [
+    "nhl:LA",
+    "nhl:UTA"
+   ],
+   "body": [
+    "Kevin Fiala öppnade efter bara 56 sekunder och gjorde 2–0 sent i andra perioden, på ett anfall där Forsberg själv stod för passningen. Adrian Kempe fastställde sedan med ett powerplaymål och ett mål i tom bur i tredje perioden.",
+    "Det var Forsbergs första nolla för säsongen. Kempe har nu sju poäng, varav fem mål, på sina två senaste matcher. Utah förlorade sin tredje raka match trots 25 räddningar av Karel Vejmelka."
+   ],
+   "sources": [
+    [
+     "The Canadian Press via Lethbridge Herald",
+     "https://lethbridgeherald.com/sports/national-sports/2026/12/26/anton-forsberg-makes-31-saves-as-kings-start-crucial-stretch-by-beating-mammoth-4-0/"
+    ]
+   ]
+  },
+  {
+   "id": "flames-canucks-2-1",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:CGY-VAN:2026-12-27",
+   "title": "Middleton bröt Calgarys förlustsvit i annandagsmötet",
+   "lead": "Jacob Middleton sköt in segermålet i tredje perioden när Calgary slog Vancouver med 2–1. Därmed tog Flames slut på en svit med fem raka förluster.",
+   "fig": [
+    "2–1",
+    "Flames första seger på sex matcher"
+   ],
+   "teams": [
+    "nhl:CGY",
+    "nhl:VAN"
+   ],
+   "body": [
+    "Brock Boeser gav Canucks ledningen i andra perioden, men Simon Nemec kvitterade i powerplay och var sedan med och förberedde Middletons avgörande skott från blå linjen. Dustin Wolf räddade 23 skott för Calgary.",
+    "Vancouver har nu förlorat 13 av sina 15 senaste matcher och ligger sist i ligan med bara åtta segrar."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/vancouver-canucks-calgary-flames-game-recap-december-26-2026"
+    ]
+   ]
+  },
+  {
+   "id": "capitals-blue-jackets-6-4",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:WSH-CBJ:2026-12-27",
+   "title": "Tuch hattrick och Sandin dubbel när Washington vände mot Columbus",
+   "lead": "Washington låg under med 1–3 men vann med 6–4 efter fyra raka mål i andra perioden. Alex Tuch gjorde hattrick och svenske Rasmus Sandin två mål.",
+   "fig": [
+    "3",
+    "mål av Alex Tuch"
+   ],
+   "teams": [
+    "nhl:WSH",
+    "nhl:CBJ"
+   ],
+   "body": [
+    "Columbus kopplade grepp i första perioden när Damon Severson, Kent Johnson och Luca Del Bel Belluz vände Tuchs tidiga ledningsmål till 3–1. Men i andra perioden tog Capitals över helt: Sandin reducerade, Tuch gjorde två mål på drygt tre minuter och Aliaksei Protas ökade till 5–3.",
+    "För Rasmus Sandin var det första målet sedan comebacken efter en korsbandsskada i början av december. Han avslutade med att skjuta 6–4 i tom bur och noterades för tre poäng totalt.",
+    "Tuch har nu 19 mål för säsongen och detta var hans första hattrick i Washington. Alex Ovechkin bidrog med en assist och står på 1 699 poäng i NHL – en poäng från 1 700.",
+    "Columbus fyra matcher långa segersvit bröts, medan Washington har vunnit tre av sina fyra senaste."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/columbus-blue-jackets-washington-capitals-game-recap-december-26-2026"
+    ]
+   ]
+  },
+  {
+   "id": "bulls-pistons-106-115",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nba",
+   "game": "nba:CHI-DET:2026-12-27",
+   "title": "Isaiah Joe sköt sju treor när decimerade Detroit vann i Chicago",
+   "lead": "Isaiah Joe gjorde säsongsbästa 28 poäng och Detroit vann med 115–106 i Chicago, trots att John Collins skadade sig efter 33 sekunder.",
+   "fig": [
+    "7",
+    "trepoängare av Isaiah Joe"
+   ],
+   "teams": [
+    "nba:CHI",
+    "nba:DET"
+   ],
+   "body": [
+    "Pistons, som redan saknar Cade Cunningham, tappade John Collins med en fotledsskada direkt i matchstarten. Ändå ledde Detroit större delen av kvällen. Bulls kom ikapp med en 8–0-löpning i fjärde perioden, men Joes trea gav ledningen tillbaka och Duncan Robinson avgjorde med en trea 43,7 sekunder före slutet.",
+    "Daniss Jenkins delade ut 13 assist. Hos Bulls stod Norman Powell för 21 poäng och Nic Claxton för 18 poäng och 15 returer. Segern bröt en tung period för Detroit som förlorat fem av sju."
+   ],
+   "sources": [
+    [
+     "CBS Chicago / AP",
+     "https://www.cbsnews.com/chicago/news/pistons-top-bulls-115-106/"
+    ]
+   ]
+  },
+  {
+   "id": "mavericks-suns-117-109",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nba",
+   "game": "nba:DAL-PHX:2026-12-27",
+   "title": "Flagg 41 poäng och 15 assist – historisk kväll i Dallas",
+   "lead": "Cooper Flagg ledde Dallas tillbaka från 14 poängs underläge mot Phoenix. Med 41 poäng och 15 assist blev han den yngsta någonsin i NBA med den kombinationen.",
+   "fig": [
+    "41",
+    "poäng av Cooper Flagg"
+   ],
+   "teams": [
+    "nba:DAL",
+    "nba:PHX"
+   ],
+   "body": [
+    "Phoenix ledde med 14 poäng sent i tredje perioden och Devin Booker var på väg mot en matchvinnande insats med 31 poäng. Men Dallas avslutade med en 15–2-löpning och satte sina nio sista skott från spel.",
+    "Det avgörande ögonblicket kom med 1.29 kvar när Flagg slog en alley-oop till Daniel Gafford vid ställningen 109–109. Flagg sköt 13 av 23 från spel och 15 av 16 från straffkastlinjen, och hans 15 assist tangerade karriärbästa.",
+    "Flagg fyllde 20 år i veckan och är nu den yngste i ligans historia med minst 40 poäng och 15 assist i samma match. Santi Aldama tillförde 18 poäng från bänken.",
+    "Dallas har vunnit fyra raka och är 19–11, sexa i Västern. Phoenix har förlorat två i rad efter en svit på fem segrar."
+   ],
+   "sources": [
+    [
+     "CBS Texas",
+     "https://www.cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "vikings-commanders-10-17",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nfl",
+   "game": "nfl:MIN-WAS:2026-12-27",
+   "title": "Commanders försvar stoppade Vikings – slutspelsplatsen får vänta",
+   "lead": "Washington vände 0–10 till seger med 17–10 i Minneapolis. Jayden Daniels touchdownpass till Antonio Williams i fjärde perioden avgjorde, och Vikings missade chansen att säkra en slutspelsplats.",
+   "fig": [
+    "17–10",
+    "Commanders vände 0–10"
+   ],
+   "teams": [
+    "nfl:MIN",
+    "nfl:WAS"
+   ],
+   "body": [
+    "Vikings tog ledningen med 10–0 sedan Kirk Cousins själv gått in med bollen på lagets inledande drive. Därefter var det Washingtons försvar som bestämde. K'Lavon Chaisson snappade en passning vid mållinjen och Sonny Styles tvingade fram en fumble från T.J. Hockenson i tredje perioden.",
+    "Jacory Croskey-Merritt kvitterade med en löpning i andra halvlekens första anfall och slutade på 128 rusheyards på 23 försök. Med 6.25 kvar kastade Daniels 22 yards till Antonio Williams för segern. Daniels behövde bara 19 passningar, varav 13 gick fram för 218 yards.",
+    "Justin Jefferson passerade under kvällen Torry Holt och har nu flest mottagna yards i NFL-historien under en spelares sju första säsonger.",
+    "Washington (7–7–1) lever kvar i kampen om NFC East. Vikings (10–5) misslyckades för andra veckan i rad med att säkra en wildcardplats och har nästa match borta mot Jets."
+   ],
+   "sources": [
+    [
+     "NBC Washington / AP",
+     "https://www.nbcwashington.com/news/sports/washington-commanders/commanders-defense-keeps-vikings-from-clinching-in-17-10-win-after-daniels-td-pass-breaks-tie-in-4th/4200194/"
+    ]
+   ]
+  },
+  {
+   "id": "hurricanes-penguins-8-2",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:CAR-PIT:2026-12-27",
+   "title": "Fem mål i tredje perioden – Carolina krossade Pittsburgh",
+   "lead": "Carolina slog Pittsburgh med 8–2 efter att ha avgjort med fem mål i sista perioden. Åtta olika spelare gjorde mål och Taylor Hall noterades för sin 500:e assist.",
+   "fig": [
+    "8",
+    "olika målskyttar för Carolina"
+   ],
+   "teams": [
+    "nhl:CAR",
+    "nhl:PIT"
+   ],
+   "body": [
+    "Matchen var jämn länge. Svenske Elmer Söderblom gav Penguins ledningen i första perioden – hans andra mål på två matcher – och Rutger McGroarty kvitterade till 2–2 i powerplay i andra.",
+    "Sedan rullade Hurricanes över gästerna. Logan Stankoven, Jordan Martinook, Seth Jarvis, Shayne Gostisbehere och Jackson Blake målade i tredje perioden, där Hall slog passningen till Stankovens mål och nådde 500 assist i karriären.",
+    "Carolina toppar Metropolitan med 28–6–3 och har vunnit fem raka hemma. Pittsburgh har förlorat elva raka matcher i Raleigh och ligger sist i divisionen."
+   ],
+   "sources": [
+    [
+     "The Bay Area Brief",
+     "https://thebayareabrief.com/articles/hurricanes-8-2-penguins-taylor-hall-500th-assist-third-period-dec-26-2026"
+    ]
+   ]
+  },
+  {
+   "id": "sabres-devils-5-1",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:BUF-NJ:2026-12-27",
+   "title": "Thompson fyra poäng – Buffalo sju raka segrar",
+   "lead": "Tage Thompson gjorde två mål och två assist när Buffalo körde över New Jersey med 5–1. Sabres har nu vunnit sju matcher i rad.",
+   "fig": [
+    "7",
+    "raka segrar för Buffalo"
+   ],
+   "teams": [
+    "nhl:BUF",
+    "nhl:NJ"
+   ],
+   "body": [
+    "Thompson och Josh Doan gjorde mål med elva sekunders mellanrum sent i första perioden. Arseny Gritsyuk reducerade på passning från svenske Jesper Bratt, men Doan, Tyler Malenstyn och Thompson stängde matchen i tredje.",
+    "Buffalo blev första lag i år att göra fem mål på Connor Hellebuyck. Rasmus Dahlin har nu poäng i åtta raka matcher, medan Devils förlorat tre raka för första gången den här säsongen."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/new-jersey-devils-buffalo-sabres-game-recap-december-26-2026"
+    ]
+   ]
+  },
+  {
+   "id": "canadiens-leafs-3-2-ot",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:MTL-TOR:2026-12-27",
+   "title": "Bolduc avgjorde i förlängningen – Toronto utan seger på sju",
+   "lead": "Zachary Bolduc sköt Montreal till seger med 3–2 efter förlängning, sedan Auston Matthews kvitterat med två minuter kvar. Leafs krisvecka fortsätter.",
+   "fig": [
+    "7",
+    "raka matcher utan seger för Toronto"
+   ],
+   "teams": [
+    "nhl:MTL",
+    "nhl:TOR"
+   ],
+   "body": [
+    "Oliver Kapanen och Nick Suzuki gav Canadiens ledningen två gånger om, men Matthews tvingade fram förlängning sent i tredje perioden. Där behövde Bolduc 2.44 för att avgöra. Jakub Dobes räddade 30 skott.",
+    "Segern kostade dock: både Juraj Slafkovsky och Dylan Larkin skadade sig och kom inte tillbaka. Montreal har poäng i sju raka matcher och har slagit Toronto sex gånger i följd, medan Leafs ligger sist i Atlantic."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/toronto-maple-leafs-montreal-canadiens-game-recap-december-26-2026"
+    ]
+   ]
+  },
+  {
+   "id": "bruins-islanders-5-2",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:BOS-NYI:2026-12-27",
+   "title": "Zacha två mål när Boston bröt förlustsviten",
+   "lead": "Pavel Zacha gjorde två mål och Boston slog New York Islanders med 5–2. Därmed bröt Bruins en svit på fyra raka förluster.",
+   "fig": [
+    "4",
+    "raka förluster bröts för Boston"
+   ],
+   "teams": [
+    "nhl:BOS",
+    "nhl:NYI"
+   ],
+   "body": [
+    "Zacha öppnade efter 95 sekunder och svenske Simon Holmström kvitterade i powerplay. James Hagens, Zacha igen och Fraser Minten gav sedan Bruins ett grepp om matchen. Semyon Varlamov byttes ut efter fyra insläppta mål, och Joshua Kotai fick göra NHL-debut.",
+    "Michael DiPietro räddade 24 skott i stället för en krasslig Jeremy Swayman. Islanders tre matcher långa segersvit tog slut."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/new-york-islanders-boston-bruins-game-recap-december-26-2026"
+    ]
+   ]
+  },
+  {
+   "id": "predators-red-wings-3-1",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:NSH-DET:2026-12-27",
+   "title": "Filip Forsberg avgjorde i sin 900:e NHL-match",
+   "lead": "Svenske Filip Forsberg sköt segermålet när Nashville slog Detroit med 3–1. Det var hans 900:e match i NHL.",
+   "fig": [
+    "900",
+    "NHL-matcher för Filip Forsberg"
+   ],
+   "teams": [
+    "nhl:NSH",
+    "nhl:DET"
+   ],
+   "body": [
+    "Matchen var mållös i nästan 50 minuter innan Mavrik Bourque gav Predators ledningen i powerplay. Detroit kvitterade inom en minut, men Forsberg slog till med under åtta minuter kvar och Ross Colton satte 3–1 i tom bur. Juuse Saros räddade 17 skott.",
+    "Avgörandet var Forsbergs 64:e matchvinnande mål, vilket tangerar Henrik Zetterberg på fjärde plats bland svenska utespelare genom tiderna. Nashville tog därmed sin 20:e seger för säsongen."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/predators/news/forsberg-scores-winner-in-900th-nhl-game-as-preds-defeat-red-wings-2026-12-26"
+    ]
+   ]
+  },
+  {
+   "id": "wild-jets-2-3",
+   "date": "2026-12-27T17:55+01:00",
+   "league": "nhl",
+   "game": "nhl:MIN-WPG:2026-12-27",
+   "title": "Barrons boxplaymål fällde Minnesota",
+   "lead": "Morgan Barron avgjorde i numerärt underläge när Winnipeg vann med 3–2 i Saint Paul. Wild har nu förlorat tre raka.",
+   "fig": [
+    "3",
+    "raka förluster för Wild"
+   ],
+   "teams": [
+    "nhl:MIN",
+    "nhl:WPG"
+   ],
+   "body": [
+    "Jets ledde med 2–0 efter fyra minuter, men Quinn Hughes och Matt Boldy kvitterade i andra perioden. Barron avgjorde med 4.19 kvar, och ett sent kvitteringsmål av Joel Eriksson Ek dömdes bort för målvaktsstörning.",
+    "Svenske Jesper Wallstedt räddade 26 skott i Wilds mål. Minnesota leder fortfarande Central, men har tappat formen efter julen."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/wild/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026-x0875"
+    ]
+   ]
+  },
   {
    "id": "hallby-skanela-29-28",
    "date": "2026-12-27T09:45+01:00",
