@@ -1,6 +1,139 @@
 {
- "updated": "2026-12-27T01:50+01:00",
+ "updated": "2026-12-27T04:45+01:00",
  "articles": [
+  {
+   "id": "nets-pelicans-113-110-brown-randle",
+   "date": "2026-12-27T04:45+01:00",
+   "league": "nba",
+   "game": "nba:BKN-NOP:2026-12-26",
+   "title": "Rookien Brown klev fram i slutet – Nets höll undan mot Pelicans",
+   "lead": "Brooklyn Nets vann en jämn match mot New Orleans Pelicans med 113–110. Julius Randle gjorde 33 poäng och rookien Mikel Brown Jr. satte två viktiga treor i slutminuterna.",
+   "fig": [
+    "14",
+    "ledarbyten under matchen"
+   ],
+   "teams": [
+    "nba:BKN",
+    "nba:NOP"
+   ],
+   "body": [
+    "Matchen svängde fram och tillbaka hela kvällen med 14 ledarbyten och 18 lägen med lika ställning. Brooklyn tappade en ledning på sju poäng i fjärde perioden, men Mikel Brown Jr. kvitterade till 104–104 med en trea och sköt sedan Nets till 110–106 med en och en halv minut kvar. Rookien gjorde 13 av sina 23 poäng i den sista perioden.",
+    "Zion Williamson stal bollen och dunkade in New Orleans i matchen igen, och Jeremiah Fears reducerade till ett poängs underläge med 14 sekunder kvar. Randle satte två straffkast med åtta sekunder kvar, och Pelicans missade båda sina sista försök att kvittera. Randle avslutade med 33 poäng och nio returer.",
+    "Williamson gjorde 29 poäng och Trey Murphy III 27 för Pelicans, som har förlorat sju raka matcher och ligger näst sist i väst. Brooklyn har vunnit sju av sina senaste elva matcher."
+   ],
+   "sources": [
+    [
+     "92.1 The Ticket (AP)",
+     "https://www.921theticket.com/2026/12/26/julius-randle-nets-outlast-pelicans-after-back-and-forth-battle/"
+    ]
+   ]
+  },
+  {
+   "id": "jazz-pacers-114-118-siakam",
+   "date": "2026-12-27T04:45+01:00",
+   "league": "nba",
+   "game": "nba:UTA-IND:2026-12-26",
+   "title": "Pacers tappade 20 poäng men räddade segern i Salt Lake City",
+   "lead": "Indiana Pacers vann med 118–114 borta mot Utah Jazz trots att ett ledningsläge på 20 poäng nästan hann försvinna. Pascal Siakam toppade med 20 poäng.",
+   "fig": [
+    "13–0",
+    "i snabba anfallspoäng till Indiana"
+   ],
+   "teams": [
+    "nba:UTA",
+    "nba:IND"
+   ],
+   "body": [
+    "Indiana såg ut att ha kontroll i andra halvlek men Utah kom tillbaka och reducerade till 113–112, mycket tack vare Cam Thomas som gjorde 16 av sina 18 poäng under matchens sista 17 minuter. Pacers stängde sedan ute Thomas och Keyonte George missade tre treor i slutet. Siakam och Kelly Oubre Jr. satte två straffkast var i sista minuten.",
+    "Siakam hade även åtta assist, medan Aaron Nesmith och Oubre gjorde 18 poäng var och Ivica Zubac tog 14 returer till sina 14 poäng. Lauri Markkanen var bäst i Utah med 19 poäng. Indiana, som saknar Tyrese Haliburton, har vunnit tre av fyra matcher på sin bortaturné."
+   ],
+   "sources": [
+    [
+     "KUTV (AP)",
+     "https://kutv.com/sports/utah-jazz/pacers-beat-the-jazz-118-114-as-pascal-siakam-scores-20"
+    ]
+   ]
+  },
+  {
+   "id": "colts-bengals-23-41-perine",
+   "date": "2026-12-27T04:45+01:00",
+   "league": "nfl",
+   "game": "nfl:IND-CIN:2026-12-26",
+   "title": "Fem bolltapp fällde Colts – Perine och Burrow tog Bengals närmare slutspel",
+   "lead": "Cincinnati Bengals vann med 41–23 i Indianapolis efter att ha tvingat fram fem bolltapp. Samaje Perine sprang för karriärbästa 137 yards och Joe Burrow kastade fyra touchdownpassningar.",
+   "fig": [
+    "137",
+    "rusade yards för Samaje Perine, karriärbästa"
+   ],
+   "teams": [
+    "nfl:IND",
+    "nfl:CIN"
+   ],
+   "body": [
+    "Med Chase Brown skadad fick Samaje Perine bära löpspelet, och han inledde med ett 58-yardslopp redan på första driven. Han avslutade med 137 yards på 20 försök, en touchdown på marken och ytterligare en på en passning. Totalt blev det 166 yards från scrimmagelinjen.",
+    "Första halvleken var jämn och Colts ledde två gånger, senast med 13–10. Cincinnati gick till paus med 20–16 efter bland annat ett 56-yards field goal av Evan McPherson, och i tredje kvarten drog Bengals ifrån med tre raka touchdownpassningar från Burrow – till Ja'Marr Chase, Tee Higgins och Perine – till 41–16.",
+    "Burrow behövde bara 23 passningsförsök och kompletterade 17 för 117 yards utan att kasta bort bollen. På andra sidan var det en mardrömskväll för Anthony Richardson, som visserligen sprang för 83 yards och en touchdown men kastade fyra interceptions och tappade en boll. DJ Turner, Jordan Battle och Bryan Cook var bland dem som snappade passningar.",
+    "Bengals har nu 10–5 och leder AFC North före Pittsburgh, medan Indianapolis står på 4–11."
+   ],
+   "sources": [
+    [
+     "ABC6",
+     "https://abc6onyourside.com/sports/sports-newsletter/bengals-rout-colts-41-23-behind-five-takeaways-four-joe-burrow-touchdown-passes-interceptions-semaje-perine"
+    ]
+   ]
+  },
+  {
+   "id": "hawks-hornets-107-111-reid",
+   "date": "2026-12-27T04:45+01:00",
+   "league": "nba",
+   "game": "nba:ATL-CHA:2026-12-26",
+   "title": "Naz Reid avgjorde i Atlanta – Hornets sju segrar på åtta matcher",
+   "lead": "Charlotte Hornets vann med 111–107 borta mot Atlanta Hawks. Naz Reid gjorde säsongsbästa 31 poäng och satte det avgörande ledningskorget med en dryg minut kvar.",
+   "fig": [
+    "31",
+    "poäng för Naz Reid, säsongsbästa"
+   ],
+   "teams": [
+    "nba:ATL",
+    "nba:CHA"
+   ],
+   "body": [
+    "Reid tog Charlotte i ledning med 1.05 kvar att spela och kompletterade med tio returer. Sion James stal bollen i ett läge där Hornets ledde med ett poäng, och när Nickeil Alexander-Walker missade en kvitteringstrea med 6,9 sekunder kvar tog Reid returen och satte ett straffkast.",
+    "Onyeka Okongwu gjorde 29 poäng och Dyson Daniels säsongsbästa 22 poäng och 14 returer för Atlanta, som fortfarande saknar Jalen Johnson. Dennis Schröder bidrog med 20 poäng för Hornets, som har vunnit sju av sina åtta senaste matcher efter att Hawks vunnit säsongens två första möten klart."
+   ],
+   "sources": [
+    [
+     "Live 5 News (AP)",
+     "https://www.live5news.com/2026/12/27/naz-reid-scores-season-high-31-points-hits-late-go-ahead-basket-hornets-edge-hawks-111-107/"
+    ]
+   ]
+  },
+  {
+   "id": "wizards-blazers-123-113-dybantsa",
+   "date": "2026-12-27T04:45+01:00",
+   "league": "nba",
+   "game": "nba:WAS-POR:2026-12-26",
+   "title": "Dybantsa tangerade karriärbästa när Wizards slog Portland",
+   "lead": "Washington Wizards besegrade Portland Trail Blazers med 123–113 trots att Anthony Davis saknades. AJ Dybantsa gjorde 25 poäng och Will Riley och Alex Sarr 24 var.",
+   "fig": [
+    "25",
+    "poäng för AJ Dybantsa, tangerat karriärbästa"
+   ],
+   "teams": [
+    "nba:WAS",
+    "nba:POR"
+   ],
+   "body": [
+    "Washington ledde med 17 poäng tidigt i andra perioden, men Portland var nere på sex poängs underläge sent i tredje. Då tog Will Riley över med elva poäng på periodens sista två och en halv minut, och i fjärde perioden var ledningen som störst 18 poäng. Dybantsa satte samtliga 13 straffkast i första halvlek.",
+    "Ja Morant gjorde 35 poäng och Donovan Clingan 22 poäng och 14 returer för Trail Blazers, som spelar utan Damian Lillard och har förlorat tre raka matcher och sju av de nio senaste. Wizards saknade också Kyshawn George."
+   ],
+   "sources": [
+    [
+     "NBC Washington (AP)",
+     "https://nbcwashington.com/news/sports/dybantsa-and-riley-lead-the-wizards-to-a-123-113-win-over-trail-blazers-despite-davis-absence/4200136"
+    ]
+   ]
+  },
   {
    "id": "farjestad-bjorkloven-2-1-straffar-annandag",
    "date": "2026-12-27T01:50+01:00",
