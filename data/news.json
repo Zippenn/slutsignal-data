@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-27T04:45+01:00",
+ "updated": "2026-12-27T09:45+01:00",
  "articles": [
+  {
+   "id": "hallby-skanela-29-28",
+   "date": "2026-12-27T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:HAL-SKA:2026-12-26",
+   "title": "Hallby vann bottenmötet med ett mål mot Skånela",
+   "lead": "Jumbon Hallby slog Skånela med 29–28 på hemmaplan i annandagens bottenstrid. Det var Hallbys andra seger för säsongen.",
+   "fig": [
+    "29–28",
+    "Hallbys andra seger i år"
+   ],
+   "teams": [
+    "handbollsligan:HAL",
+    "handbollsligan:SKA"
+   ],
+   "body": [
+    "Matchen mellan seriens två sämst placerade lag blev precis så jämn som tabellen antydde. Hallby drog till slut det längsta strået och vann med uddamålet, 29–28.",
+    "Segern lyfter Hallby till sex poäng, men laget ligger fortfarande sist i Handbollsligan. Avståndet upp till Skånela på näst sista plats är nu två poäng, och båda lagen har en bit kvar till Önnered som har tio poäng."
+   ],
+   "sources": [
+    [
+     "Handboll idag",
+     "https://handbollidag.se/"
+    ]
+   ]
+  },
+  {
+   "id": "hammarby-skovde-33-31",
+   "date": "2026-12-27T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:HAM-SKO:2026-12-26",
+   "title": "Hammarby höll undan mot Skövde och klättrade till tredjeplatsen",
+   "lead": "Hammarby vann med 33–31 hemma mot IFK Skövde. Segern tar stockholmarna upp på tredje plats i tabellen.",
+   "fig": [
+    "22",
+    "poäng för Hammarby, trea i serien"
+   ],
+   "teams": [
+    "handbollsligan:HAM",
+    "handbollsligan:SKO"
+   ],
+   "body": [
+    "Hammarby tog två viktiga poäng på annandagen när Skövde besegrades med två mål, 33–31, i en målrik match.",
+    "Hammarby har nu 22 poäng och är trea, en poäng före Ystad och Alingsås. Skövde stannar på 19 poäng och ligger åtta, med en match mindre spelad än de flesta konkurrenterna."
+   ],
+   "sources": [
+    [
+     "Handboll idag",
+     "https://handbollidag.se/"
+    ]
+   ]
+  },
+  {
+   "id": "amo-karlskrona-27-30",
+   "date": "2026-12-27T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:AMO-KAR:2026-12-26",
+   "title": "Karlskrona tog bortaseger hos Amo",
+   "lead": "HF Karlskrona vann med 30–27 borta mot Amo HK. Det var Karlskronas sjunde seger för säsongen.",
+   "fig": [
+    "30–27",
+    "Karlskronas seger i Amo"
+   ],
+   "teams": [
+    "handbollsligan:AMO",
+    "handbollsligan:KAR"
+   ],
+   "body": [
+    "Karlskrona åkte hem från Småland med två poäng efter att ha besegrat Amo med tre mål, 30–27.",
+    "Karlskrona når 15 poäng och ligger tia, medan Amo blir kvar på 19 poäng och sjunde plats i en tät mittenstrid där fyra lag har mellan 19 och 21 poäng."
+   ],
+   "sources": [
+    [
+     "Handboll idag",
+     "https://handbollidag.se/"
+    ]
+   ]
+  },
+  {
+   "id": "lugi-malmo-35-31",
+   "date": "2026-12-27T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:LUG-MAL:2026-12-26",
+   "title": "Lugi slog Malmö i skånederbyt – andra raka segern",
+   "lead": "Lugi besegrade HK Malmö med 35–31 i annandagens skånederby. Efter segern mot Hammarby förra omgången har Lugi nu vunnit två raka.",
+   "fig": [
+    "35",
+    "mål av Lugi mot Malmö"
+   ],
+   "teams": [
+    "handbollsligan:LUG",
+    "handbollsligan:MAL"
+   ],
+   "body": [
+    "Lugi fortsatte att vända på säsongen och vann derbyt mot Malmö med fyra mål, 35–31. Det var lagets andra raka seger efter att tidigare ha haft svårt att få ihop resultat.",
+    "Lugi har nu elva poäng och ligger elva i tabellen, med en lucka på några poäng ner till bottenlagen. Malmö stannar på 20 poäng och sjätte plats."
+   ],
+   "sources": [
+    [
+     "Handboll idag",
+     "https://handbollidag.se/"
+    ]
+   ]
+  },
+  {
+   "id": "savehof-alingsas-30-25",
+   "date": "2026-12-27T09:45+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:SAV-AHK:2026-12-26",
+   "title": "Sävehof drog ifrån i toppen efter seger mot Alingsås",
+   "lead": "Serieledande Sävehof besegrade Alingsås med 30–25 på annandagen. Det var Sävehofs åttonde raka seger i Handbollsligan.",
+   "fig": [
+    "8",
+    "raka segrar för Sävehof"
+   ],
+   "teams": [
+    "handbollsligan:SAV",
+    "handbollsligan:AHK"
+   ],
+   "body": [
+    "Sävehof fortsätter att vara seriens stora lag. Mot Alingsås, ett av lagen i toppstriden, blev det en klar seger med fem mål, 30–25.",
+    "Segern innebär att Sävehof nu har 29 poäng efter 17 matcher, fem poäng före Kristianstad på andra plats. Sävehof har bara förlorat två matcher hela säsongen.",
+    "För Alingsås var förlusten den sjunde för säsongen. Laget har 21 poäng, lika många som Ystad, och är en poäng bakom Hammarby på tredje plats."
+   ],
+   "sources": [
+    [
+     "Handboll idag",
+     "https://handbollidag.se/"
+    ],
+    [
+     "Flashscore",
+     "https://www.flashscore.in/match/handball/alingsas-fmVvREv5/savehof-A161rl2s/"
+    ]
+   ]
+  },
   {
    "id": "nets-pelicans-113-110-brown-randle",
    "date": "2026-12-27T04:45+01:00",
