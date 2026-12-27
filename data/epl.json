@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:35+01:00",
+ "updated": "2026-12-27T22:06+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de, thescore.com",
  "cols": [
   "V",
@@ -14,7 +14,7 @@
      "ARS",
      "Arsenal",
      11,
-     4,
+     5,
      1
     ],
     [
@@ -147,7 +147,7 @@
      "CRY",
      "Crystal Palace",
      3,
-     3,
+     4,
      10
     ]
    ]
@@ -183,7 +183,7 @@
   "2026-12-26T20:00Z NEW MCI 1-2 ; Haaland och Doku målskyttar för City",
   "2026-12-27T14:00Z COV CFC 1-3 ; João Pedro hattrick för Chelsea",
   "2026-12-27T16:30Z MUN NFO 2-0 ; Rashford målskytt för United",
-  "2026-12-27T19:00Z CRY ARS",
+  "2026-12-27T19:00Z CRY ARS 1-1",
   "2026-12-29T19:30Z HUL LEE",
   "2026-12-29T19:30Z TOT BRI",
   "2026-12-29T20:15Z EVE MCI",
