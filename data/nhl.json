@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:10+01:00",
+ "updated": "2026-12-27T17:40+01:00",
  "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com, flashscoreusa.com, insidetherink.com, dailyfaceoff.com",
  "cols": [
   "V",
@@ -20,35 +20,35 @@
     [
      "FLA",
      "Florida Panthers",
-     21,
+     22,
      11,
-     5
-    ],
-    [
-     "TB",
-     "Tampa Bay Lightning",
-     20,
-     12,
      5
     ],
     [
      "MTL",
      "Montreal Canadiens",
-     18,
+     19,
      12,
      8
     ],
     [
+     "TB",
+     "Tampa Bay Lightning",
+     20,
+     13,
+     5
+    ],
+    [
      "BUF",
      "Buffalo Sabres",
-     19,
+     20,
      13,
      5
     ],
     [
      "BOS",
      "Boston Bruins",
-     19,
+     20,
      17,
      1
     ],
@@ -56,7 +56,7 @@
      "DET",
      "Detroit Red Wings",
      14,
-     18,
+     19,
      5
     ],
     [
@@ -64,7 +64,7 @@
      "Toronto Maple Leafs",
      12,
      21,
-     6
+     7
     ]
    ]
   },
@@ -74,7 +74,7 @@
     [
      "CAR",
      "Carolina Hurricanes",
-     27,
+     28,
      6,
      3
     ],
@@ -82,14 +82,14 @@
      "NJ",
      "New Jersey Devils",
      27,
-     11,
+     12,
      0
     ],
     [
      "NYI",
      "New York Islanders",
      18,
-     12,
+     13,
      7
     ],
     [
@@ -102,7 +102,7 @@
     [
      "WSH",
      "Washington Capitals",
-     19,
+     20,
      15,
      0
     ],
@@ -117,14 +117,14 @@
      "CBJ",
      "Columbus Blue Jackets",
      18,
-     17,
+     18,
      1
     ],
     [
      "PIT",
      "Pittsburgh Penguins",
      15,
-     19,
+     20,
      3
     ]
    ]
@@ -136,7 +136,7 @@
      "MIN",
      "Minnesota Wild",
      24,
-     8,
+     9,
      7
     ],
     [
@@ -149,7 +149,7 @@
     [
      "NSH",
      "Nashville Predators",
-     19,
+     20,
      10,
      8
     ],
@@ -171,13 +171,13 @@
      "UTA",
      "Utah Mammoth",
      20,
-     14,
+     15,
      5
     ],
     [
      "WPG",
      "Winnipeg Jets",
-     19,
+     20,
      15,
      5
     ],
@@ -205,12 +205,12 @@
      "Vegas Golden Knights",
      20,
      9,
-     9
+     10
     ],
     [
      "SJ",
      "San Jose Sharks",
-     19,
+     20,
      18,
      3
     ],
@@ -231,14 +231,14 @@
     [
      "LA",
      "Los Angeles Kings",
-     15,
+     16,
      17,
      3
     ],
     [
      "CGY",
      "Calgary Flames",
-     14,
+     15,
      20,
      4
     ],
@@ -246,7 +246,7 @@
      "VAN",
      "Vancouver Canucks",
      8,
-     29,
+     30,
      2
     ]
    ]
@@ -355,16 +355,16 @@
   "2026-12-23T01:00Z NSH WPG 2-3 OT ; Mark Scheifele avgjorde i straffläggningen i sin 1000:e NHL-match",
   "2026-12-23T02:30Z ANA VGK 3-1",
   "2026-12-23T02:40Z SEA SJ 2-5",
-  "2026-12-26T23:00Z FLA TB",
-  "2026-12-27T00:00Z MIN WPG",
-  "2026-12-27T00:00Z NSH DET",
-  "2026-12-27T00:00Z BUF NJ",
-  "2026-12-27T00:00Z MTL TOR",
-  "2026-12-27T00:00Z CAR PIT",
-  "2026-12-27T00:00Z BOS NYI",
-  "2026-12-27T01:00Z WSH CBJ",
-  "2026-12-27T03:00Z SJ VGK",
-  "2026-12-27T03:00Z LA UTA",
-  "2026-12-27T03:00Z CGY VAN"
+  "2026-12-26T23:00Z FLA TB 4-1",
+  "2026-12-27T00:00Z MIN WPG 2-3",
+  "2026-12-27T00:00Z NSH DET 3-1",
+  "2026-12-27T00:00Z BUF NJ 5-1",
+  "2026-12-27T00:00Z MTL TOR 3-2 OT",
+  "2026-12-27T00:00Z CAR PIT 8-2",
+  "2026-12-27T00:00Z BOS NYI 5-2",
+  "2026-12-27T01:00Z WSH CBJ 6-4",
+  "2026-12-27T03:00Z SJ VGK 4-3 OT ; Avgjort på straffar",
+  "2026-12-27T03:00Z LA UTA 4-0",
+  "2026-12-27T03:00Z CGY VAN 2-1"
  ]
 }

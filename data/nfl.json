@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:20+01:00",
+ "updated": "2026-12-27T17:40+01:00",
  "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com, bengals.com",
  "cols": [
   "V",
@@ -152,7 +152,7 @@
     [
      "WAS",
      "Washington Commanders",
-     6,
+     7,
      7,
      1
     ],
@@ -193,7 +193,7 @@
      "MIN",
      "Minnesota Vikings",
      10,
-     4,
+     5,
      0
     ],
     [
@@ -308,7 +308,7 @@
   "2026-12-25 DEN BUF 20-24 ; Bills sen touchdown, behåller förstaplatsen i AFC",
   "2026-12-26T01:15Z SEA LA 20-13",
   "2026-12-26T21:30Z IND CIN 23-41 ; Fem bolltapp av Colts, Samaje Perine stor för Bengals",
-  "2026-12-27T01:00Z MIN WAS",
+  "2026-12-27T01:00Z MIN WAS 10-17",
   "2026-12-27 ATL TB",
   "2026-12-27 MIA LAC",
   "2026-12-27 NO ARI",

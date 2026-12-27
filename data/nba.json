@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:20+01:00",
+ "updated": "2026-12-27T17:40+01:00",
  "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com, si.com, espn.com",
  "cols": [
   "V",
@@ -36,13 +36,13 @@
     [
      "DET",
      "Detroit Pistons",
-     17,
+     18,
      13
     ],
     [
      "ORL",
      "Orlando Magic",
-     15,
+     16,
      14
     ],
     [
@@ -67,12 +67,6 @@
      "CHI",
      "Chicago Bulls",
      13,
-     17
-    ],
-    [
-     "TOR",
-     "Toronto Raptors",
-     12,
      18
     ],
     [
@@ -80,6 +74,12 @@
      "Charlotte Hornets",
      12,
      18
+    ],
+    [
+     "TOR",
+     "Toronto Raptors",
+     12,
+     19
     ],
     [
      "BKN",
@@ -123,21 +123,21 @@
      8
     ],
     [
+     "MEM",
+     "Memphis Grizzlies",
+     22,
+     11
+    ],
+    [
      "MIN",
      "Minnesota Timberwolves",
      21,
      11
     ],
     [
-     "MEM",
-     "Memphis Grizzlies",
-     21,
-     11
-    ],
-    [
      "DAL",
      "Dallas Mavericks",
-     18,
+     19,
      11
     ],
     [
@@ -162,7 +162,7 @@
      "PHX",
      "Phoenix Suns",
      15,
-     15
+     16
     ],
     [
      "GSW",
@@ -186,7 +186,7 @@
      "LAC",
      "LA Clippers",
      6,
-     23
+     24
     ],
     [
      "SAC",
@@ -279,9 +279,9 @@
   "2026-12-26T20:30Z ATL CHA 107-111",
   "2026-12-26T22:00Z UTA IND 114-118",
   "2026-12-26T23:00Z BKN NOP 113-110 ; Mikel Brown Jr. avgjorde sent för Brooklyn",
-  "2026-12-27T00:00Z ORL TOR",
-  "2026-12-27T01:00Z CHI DET",
-  "2026-12-27T01:00Z DAL PHX",
-  "2026-12-27T03:30Z LAC MEM"
+  "2026-12-27T00:00Z ORL TOR 94-84",
+  "2026-12-27T01:00Z CHI DET 106-115",
+  "2026-12-27T01:00Z DAL PHX 117-109",
+  "2026-12-27T03:30Z LAC MEM 100-122"
  ]
 }
