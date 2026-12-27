@@ -1,6 +1,196 @@
 {
- "updated": "2026-12-26T23:50+01:00",
+ "updated": "2026-12-27T01:50+01:00",
  "articles": [
+  {
+   "id": "farjestad-bjorkloven-2-1-straffar-annandag",
+   "date": "2026-12-27T01:50+01:00",
+   "league": "shl",
+   "game": "shl:FBK-IFB:2026-12-26",
+   "title": "Øby Olsen fällde Björklöven i straffläggningen",
+   "lead": "Färjestad fick kämpa för den extra poängen mot Björklöven. Gästerna kvitterade sent i tredje perioden, men Mikkel Øby Olsen avgjorde till 2–1 i straffläggningen.",
+   "fig": [
+    "60",
+    "poäng för serieledande Färjestad"
+   ],
+   "teams": [
+    "shl:FBK",
+    "shl:IFB"
+   ],
+   "body": [
+    "Jack Berglund gav Färjestad ledningen på hemmaisen, och länge såg det ut att räcka. Med 4.34 kvar av tredje perioden kvitterade Robin Kovács till 1–1, och inget mål kom i förlängningen.",
+    "I straffläggningen blev det Mikkel Øby Olsen som avgjorde till Färjestads fördel.",
+    "Serieledaren når 60 poäng och har elva poängs avstånd ner till tvåan Frölunda. Björklöven tog en poäng och har 30 poäng på tolfte plats."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-annandagen-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "hv71-rogle-2-3-bortdomt-mal",
+   "date": "2026-12-27T01:50+01:00",
+   "league": "shl",
+   "game": "shl:HV-RBK:2026-12-26",
+   "title": "Bortdömt mål svider – HV71 föll mot Rögle",
+   "lead": "Rögle vann bottenmötet i Jönköping med 3–2. HV71 trodde sig ha kvitterat i tredje perioden, men målet dömdes bort för målvaktsstörning.",
+   "fig": [
+    "23",
+    "poäng – HV71 är fortsatt jumbo"
+   ],
+   "teams": [
+    "shl:HV",
+    "shl:RBK"
+   ],
+   "body": [
+    "Rögle låg före 2–1 efter första perioden, och efter två mål i mittenperioden – bland annat genom Daniel Zaar – stod det 3–2 till gästerna inför den sista perioden.",
+    "I tredje perioden fick HV71-publiken jubla en kort stund när William Ignberg Nilsson satte pucken i nät, men domarna dömde bort målet för störning av Rögles målvakt Arvid Holm.",
+    "Segern lyfter Rögle till 36 poäng och åttonde plats. HV71 ligger kvar sist med 23 poäng, en poäng bakom Linköping."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-annandagen-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "orebro-vaxjo-3-0-larsson-nolla",
+   "date": "2026-12-27T01:50+01:00",
+   "league": "shl",
+   "game": "shl:ORE-VLH:2026-12-26",
+   "title": "Filip Larsson stängde dörren när Örebro blankade Växjö",
+   "lead": "Örebro vann klart med 3–0 hemma mot Växjö. Filip Larsson höll nollan, och Christopher Mastomäki firade sin 500:e match i klubben med seger.",
+   "fig": [
+    "500",
+    "matcher i Örebrotröjan för Christopher Mastomäki"
+   ],
+   "teams": [
+    "shl:ORE",
+    "shl:VLH"
+   ],
+   "body": [
+    "Örebro avgjorde matchen redan i andra perioden. Lucas Stockselius gjorde 2–0 och William Wikman fastställde slutresultatet 3–0 innan den andra pausen.",
+    "Växjö fick bara fram 14 skott på mål, och samtliga stoppades av Filip Larsson.",
+    "Örebro har nu 46 poäng och är fyra i tabellen, två poäng bakom Skellefteå. Växjö blir kvar på nionde plats med 34 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-annandagen-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "brynas-timra-5-1-johan-larsson",
+   "date": "2026-12-27T01:50+01:00",
+   "league": "shl",
+   "game": "shl:BIF-TIK:2026-12-26",
+   "title": "Johan Larsson ledde Brynäs vändning mot Timrå",
+   "lead": "Timrå tog ledningen efter knappt två minuter, men sedan tog Brynäs över helt och vann med 5–1. Johan Larsson gjorde två mål.",
+   "fig": [
+    "2",
+    "mål av Johan Larsson"
+   ],
+   "teams": [
+    "shl:BIF",
+    "shl:TIK"
+   ],
+   "body": [
+    "Anton Heikkinen gav Timrå en drömstart när han gjorde 0–1 efter 1.44. Johan Larsson kvitterade, och Anton Rödin gav Brynäs ledningen i powerplay.",
+    "Larsson gjorde även 4–1, framspelad av Rödin, och hemmalaget kunde rida ut matchen till en klar seger.",
+    "Brynäs har 41 poäng och ligger femma. Timrå har 32 poäng på elfte plats."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-annandagen-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "malmo-linkoping-2-0-langhamer",
+   "date": "2026-12-27T01:50+01:00",
+   "league": "shl",
+   "game": "shl:MIF-LHC:2026-12-26",
+   "title": "Langhamer räddade allt – Malmö nollade Linköping",
+   "lead": "Marek Langhamer stoppade samtliga 36 skott när Malmö vann med 2–0 mot Linköping.",
+   "fig": [
+    "36",
+    "räddningar av Marek Langhamer"
+   ],
+   "teams": [
+    "shl:MIF",
+    "shl:LHC"
+   ],
+   "body": [
+    "Petter Vesterheim och Thomas Berg-Paulsen stod för Malmös mål, medan Linköping sköt flitigt utan att komma förbi Langhamer.",
+    "Malmö klättrar till sjätte plats med 38 poäng. Linköping ligger näst sist med 24 poäng, en poäng före HV71."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-annandagen-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "skelleftea-lulea-1-3-norrlandsderby",
+   "date": "2026-12-27T01:50+01:00",
+   "league": "shl",
+   "game": "shl:SKE-LHF:2026-12-26",
+   "title": "Luleå vann annandagsderbyt i Skellefteå",
+   "lead": "Luleå vann norrlandsderbyt med 3–1 borta mot Skellefteå. Två snabba mål och en stark Joel Lassinantti avgjorde, medan Oscar Lindberg fick matchstraff.",
+   "fig": [
+    "32",
+    "räddningar av Joel Lassinantti"
+   ],
+   "teams": [
+    "shl:SKE",
+    "shl:LHF"
+   ],
+   "body": [
+    "Avgörandet kom i en kort sekvens: Filip Eriksson gav Luleå ledningen, och 19 sekunder senare gjorde Joona Koppanen 3–1.",
+    "Skellefteå sköt mycket men Luleås målvakt Joel Lassinantti räddade 32 skott. Hemmalaget tappade dessutom Oscar Lindberg, som fick matchstraff för en crosscheck mot Mathias Bromé.",
+    "Skellefteå har kvar 48 poäng på tredje plats. Luleå har 37 poäng och är sjua."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/shl-resultat-annandagen-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "seahawks-rams-20-13-juldagen",
+   "date": "2026-12-27T01:50+01:00",
+   "league": "nfl",
+   "game": "nfl:SEA-LA:2026-12-26",
+   "title": "Smith-Njigba och försvaret avgjorde julmötet mot Rams",
+   "lead": "Seattle Seahawks besegrade Los Angeles Rams med 20–13 på juldagskvällen. Jaxon Smith-Njigba tog emot det avgörande touchdownpasset och Seattle står nära en slutspelsplats.",
+   "fig": [
+    "121",
+    "mottagna yards för Jaxon Smith-Njigba"
+   ],
+   "teams": [
+    "nfl:SEA",
+    "nfl:LA"
+   ],
+   "body": [
+    "Rams öppnade med en lång drive på nästan sju minuter som Blake Corum avslutade med en touchdown från en yards håll. Seattle tog ledningen sent i andra kvarten när tight end AJ Barner trycktes in över linjen, och efter paus var det 10–10.",
+    "Vändpunkten kom när Jarran Reed och Byron Murphy II stoppade Matthew Stafford på ett fjärde försök vid Rams 29-yardslinje. På nästa spel hittade Sam Darnold Jaxon Smith-Njigba för en 29-yards touchdown och 17–10 tidigt i fjärde kvarten. Det var Smith-Njigbas sextonde touchdownmottagning för säsongen.",
+    "Darnold var effektiv med 19 kompletta passningar på 23 försök för 173 yards och spelade sin fjärde raka match utan bolltapp. Emanuel Wilson, som startade i stället för skadade Zach Charbonnet, sprang för 113 yards.",
+    "Stafford, som saknade både Davante Adams och Puka Nacua, slog 24 av 41 för 191 yards och kastade två interceptions. Ty Okada och Devon Witherspoon snappade passningarna, Witherspoons i slutminuterna.",
+    "Seattle har nu 10–5 och två segrar till godo på Rams (8–7) och Green Bay i kampen om den sista slutspelsplatsen i NFC, med två omgångar kvar. Den 3 januari möter Seahawks Carolina och Rams åker till Tampa Bay."
+   ],
+   "sources": [
+    [
+     "Seattle Sports",
+     "https://sports.mynorthwest.com/nfl/seattle-seahawks/recap-seattle-seahawks-top-los-angeles-rams-20-13-on-christmas-night"
+    ]
+   ]
+  },
   {
    "id": "newcastle-mancity-1-2-annandag",
    "date": "2026-12-26T23:50+01:00",
