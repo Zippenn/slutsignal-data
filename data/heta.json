@@ -1,9 +1,14 @@
 {
- "updated": "2026-12-26T21:00+01:00",
- "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport",
+ "updated": "2026-12-27T21:00+01:00",
+ "source": "NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, nhl.com, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
+   [
+    "João Pedro",
+    "Chelsea",
+    "Hattrick när Chelsea slog Coventry med 3–1 i söndags"
+   ],
    [
     "Kylian Mbappé",
     "Real Madrid",
@@ -17,17 +22,12 @@
    [
     "Erling Haaland",
     "Manchester City",
-    "Båda målen när City slog Hull med 2–1 i lördags, 15 mål på 16 matcher, flest i Premier League"
+    "Mål när City slog Newcastle i söndags, flest mål i Premier League"
    ],
    [
     "Christopher Nkunku",
     "RB Leipzig",
     "Båda målen när Leipzig slog Dortmund med 2–0 i lördags, 8 mål på 12 matcher"
-   ],
-   [
-    "Jack Hinshelwood",
-    "Brighton",
-    "Två mål när Brighton slog Fulham med 4–0 på annandagen"
    ]
   ],
   "Ishockey": [
@@ -37,54 +37,59 @@
     "Hattrick och två assist, 5 poäng, när Los Angeles slog Minnesota med 9–3 i tisdags"
    ],
    [
-    "Michal Postava",
-    "Detroit Red Wings",
-    "Tre raka segrar, 97,4 i räddningsprocent och en nolla, NHL:s första stjärna förra veckan"
+    "Alex Tuch",
+    "Washington Capitals",
+    "Hattrick när Washington slog Columbus med 6–4 i lördags, 19 mål, flest i laget"
+   ],
+   [
+    "Tage Thompson",
+    "Buffalo Sabres",
+    "Två mål och två assist när Buffalo slog New Jersey med 5–1, sjunde raka segern"
    ],
    [
     "Rasmus Dahlin",
     "Buffalo Sabres",
-    "8 poäng (2+6) på 4 matcher, NHL:s tredje stjärna förra veckan"
+    "Poäng i åtta raka matcher, 13 poäng (2+11) under sviten"
    ],
    [
-    "Connor McDavid",
-    "Edmonton Oilers",
-    "82 poäng på 39 matcher, leder NHL:s poängliga, poäng i 15 raka matcher"
-   ],
-   [
-    "Anton Rödin",
-    "Brynäs",
-    "Ett mål och två assist när Brynäs slog Timrå med 5–1 på annandagen"
+    "Macklin Celebrini",
+    "San Jose Sharks",
+    "Poäng i 14 raka matcher (6+18), tangerar klubbrekordet"
    ]
   ],
   "Basket": [
+   [
+    "Cooper Flagg",
+    "Dallas Mavericks",
+    "41 poäng och 15 assist när Dallas slog Phoenix med 117–109 i lördags"
+   ],
    [
     "Victor Wembanyama",
     "San Antonio Spurs",
     "41 poäng och 13 returer när San Antonio slog New York med 93–91 på juldagen"
    ],
    [
-    "Cooper Flagg",
-    "Dallas Mavericks",
-    "48 poäng på 18 av 24 skott mot Chicago i lördags, 35 poäng i två andra matcher i veckan"
+    "Jayson Tatum",
+    "Boston Celtics",
+    "30 poäng och 9 assist när Boston slog Miami med 131–85 på juldagen"
    ],
    [
     "Luka Dončić",
     "Los Angeles Lakers",
-    "39 poäng när Lakers slog Indiana med 109–108 i måndags, flest poäng per match i NBA"
+    "39 poäng när Lakers slog Indiana med 109–108 i måndags, flest poäng per match i ligan"
    ],
    [
-    "Jayson Tatum",
-    "Boston Celtics",
-    "26 poäng när Boston slog Portland efter förlängning i onsdags, tionde raka segern"
-   ],
-   [
-    "Jalen Suggs",
-    "Orlando Magic",
-    "45 poäng, karriärrekord, när Orlando slog Brooklyn med 101–97"
+    "Julius Randle",
+    "Brooklyn Nets",
+    "33 poäng och 9 returer när Brooklyn slog New Orleans med 113–110 i lördags"
    ]
   ],
   "Amerikansk fotboll": [
+   [
+    "Joe Burrow",
+    "Cincinnati Bengals",
+    "4 TD-passningar när Cincinnati slog Indianapolis med 41–23 i lördags, flest passningsyards i NFL"
+   ],
    [
     "Josh Allen",
     "Buffalo Bills",
@@ -96,19 +101,14 @@
     "Två touchdowns när Chicago slog Green Bay med 21–19 på juldagen, 14 för säsongen"
    ],
    [
-    "Tommy DeVito",
-    "New England Patriots",
-    "255 passningsyards och 2 touchdowns när New England slog Kansas City med 23–20 i måndags"
-   ],
-   [
-    "Bryce Young",
-    "Carolina Panthers",
-    "340 passningsyards och 4 touchdowns när Carolina slog Cincinnati med 45–20 i söndags"
-   ],
-   [
     "Jaxon Smith-Njigba",
     "Seattle Seahawks",
-    "Touchdown mot Philadelphia i lördags, 1 613 mottagningsyards, flest i NFL"
+    "121 yards och en touchdown mot Rams på juldagen, 1 734 mottagningsyards, flest i NFL"
+   ],
+   [
+    "Samaje Perine",
+    "Cincinnati Bengals",
+    "137 löpyards, karriärrekord, och 2 touchdowns mot Indianapolis i lördags"
    ]
   ],
   "Handboll": [
