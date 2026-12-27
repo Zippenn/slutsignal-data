@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:20+01:00",
+ "updated": "2026-12-27T20:40+01:00",
  "source": "tabellen.se, basketplus.se, eurobasket.com, sportytrader.com",
  "cols": [
   "V",
@@ -10,14 +10,14 @@
    "name": "",
    "rows": [
     [
-     "JAM",
-     "Jämtland",
-     13,
+     "NOR",
+     "Norrköping Dolphins",
+     14,
      4
     ],
     [
-     "NOR",
-     "Norrköping Dolphins",
+     "JAM",
+     "Jämtland",
      13,
      4
     ],
@@ -55,7 +55,7 @@
      "KOP",
      "Köping Stars",
      5,
-     11
+     12
     ],
     [
      "SLO",
@@ -84,7 +84,7 @@
   "2026-12-18T18:04Z NOR BOR 95-74",
   "2026-12-18T18:04Z UME KOP 91-88",
   "2026-12-19T16:04Z SLO LUL 78-83",
-  "2026-12-27T17:00Z NOR KOP",
+  "2026-12-27T17:00Z NOR KOP 110-81",
   "2026-12-27T18:04Z NAS UPP",
   "2026-12-27T19:04Z JAM SOD",
   "2026-12-29T18:04Z LUL UME",
