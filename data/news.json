@@ -1,6 +1,223 @@
 {
- "updated": "2026-12-27T22:47+01:00",
+ "updated": "2026-12-28T04:55+01:00",
  "articles": [
+  {
+   "id": "chiefs-49ers-20-9",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:KC-SF:2026-12-27",
+   "title": "Spagnuolos försvar knäckte Purdy – Chiefs fällde NFC-ettan",
+   "lead": "Kansas City höll San Francisco utan touchdown för första gången den här säsongen och vann med 20–9 på Arrowhead. Brock Purdy stod för tre bolltapp.",
+   "fig": [
+    "0",
+    "49ers touchdowns – första gången i år"
+   ],
+   "teams": [
+    "nfl:KC",
+    "nfl:SF"
+   ],
+   "body": [
+    "49ers kom till Kansas City med 13–1 och klart divisionsguld, men utan Mike Evans och Deebo Samuel. Det märktes. Redan på första driven stod laget med first-and-goal från en yard och fick nöja sig med ett field goal.",
+    "Purdy kastade två interceptions – en djup passning som Nohl Williams snappade i första perioden och en senare som gick rakt till linebackern Drue Tranquill – och tappade dessutom en fumble i slutet. Han avslutade med 20 av 33 för 206 yards, sackades tre gånger och var för första gången i år utan touchdownpass.",
+    "Den mest talande sekvensen kom sent i tredje perioden. Efter en interception av Fred Warner hade San Francisco fyra försök innanför Chiefs sjuyardslinje, men på fjärde försöket skickade Steve Spagnuolo en blitz som slutade med sack och intentional grounding. 49ers gick 0 av 2 i red zone, efter att tidigare ha gjort touchdown på 77 procent av sina besök.",
+    "Patrick Mahomes kastade 23 av 35 för 196 yards och två touchdowns. Andra halvleken inleddes med en drive på 85 yards som Rashee Rice avslutade, och senare hittade Mahomes Kenneth Walker från tre yards efter en drive på 68 yards.",
+    "Chiefs (10–5) bröt en tvåmatchers förlustsvit. 49ers (13–2) har fortfarande chansen till förstaseedningen i NFC men behöver hjälp av Detroit, och Kyle Shanahan har nu förlorat samtliga sex möten med Kansas City sedan 2017."
+   ],
+   "sources": [
+    [
+     "The Express Gazette",
+     "https://www.express-gazette.com/sports/brock-purdy-throws-three-turnovers-as-49ers-fall-to-chiefs-20-9-332612"
+    ]
+   ]
+  },
+  {
+   "id": "raiders-titans-16-10",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:LV-TEN:2026-12-27",
+   "title": "Mendoza träffsäker och Jeanty över 100 yards när Raiders slog Titans",
+   "lead": "Las Vegas byggde upp en 16–0-ledning och höll sedan undan mot Tennessee. Fernando Mendoza fullbordade 29 av 35 passningar.",
+   "fig": [
+    "29/35",
+    "Mendozas passningar"
+   ],
+   "teams": [
+    "nfl:LV",
+    "nfl:TEN"
+   ],
+   "body": [
+    "Raiders kontrollerade matchen på Allegiant Stadium och hade bollen i över 35 minuter. Ashton Jeanty sprang 101 yards på 19 bärningar och gjorde matchens enda touchdown för hemmalaget. Matt Gay stod för resten med fyra field goals, och Brock Bowers fångade nio bollar för 99 yards.",
+    "Titans kom inte på tavlan förrän i tredje perioden. Cam Ward kastade 225 yards men ingen touchdown och en interception, och Tony Pollards löpning från en yard i fjärde perioden räckte bara till att reducera. Raiders går till 6–9, Titans faller till 3–12."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140813"
+    ]
+   ]
+  },
+  {
+   "id": "jets-patriots-34-0",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:NYJ-NE:2026-12-27",
+   "title": "Klubnik inhoppare och Jets nollade Patriots för första gången sedan 1993",
+   "lead": "New York Jets krossade New England med 34–0 på MetLife Stadium. Rookien Cade Klubnik klev in för skadade Geno Smith och kastade två touchdownpassningar.",
+   "fig": [
+    "34–0",
+    "Jets första nolla mot Patriots sedan 1993"
+   ],
+   "teams": [
+    "nfl:NYJ",
+    "nfl:NE"
+   ],
+   "body": [
+    "Det var bara andra gången i seriens historia som Jets höll Patriots poänglösa, och första gången sedan en 6–0-seger 1993. Jets ledde med 17–0 i halvtid – lagets största halvtidsledning mot New England sedan 1999 – och 31–0 tidigt i fjärde perioden.",
+    "Geno Smith hann hitta Isaiah Williams för en touchdown på 22 yards i öppningsdriven men skadades senare i matchen. Cade Klubnik tog över och slutade på 18 av 27 för 260 yards och två touchdownpassningar, varav en på elva yards till Omar Cooper Jr.",
+    "Garrett Wilson fångade sju passningar för 126 yards och en touchdown och passerade 1 000 mottagna yards för fjärde gången i karriären. Braelon Allen sprang 105 yards och en touchdown på 20 bärningar och nådde därmed sin första säsong över 1 000 rushyards.",
+    "Hos Patriots fick Tommy DeVito bara ihop 49 passningsyards på 13 försök innan han byttes ut mot rookien Behren Morton i fjärde perioden. Malachi Moore tvingade dessutom fram och tog hand om en fumble på en puntretur.",
+    "Patriots (8–7) ligger på sjunde plats i AFC:s slutspelsjakt och tar emot Denver nästa söndag. Jets (6–9) har vunnit fyra av fem och avslutar hemmasäsongen mot Minnesota."
+   ],
+   "sources": [
+    [
+     "CBS Sports",
+     "https://www.cbssports.com/nfl/news/jets-blank-patriots-34-0-for-first-shutout-in-series-since-1993/"
+    ]
+   ]
+  },
+  {
+   "id": "ravens-browns-23-20-ot",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:BAL-CLE:2026-12-27",
+   "title": "Loop sparkade hem segern i förlängningen – Ravens bröt nio matcher utan vinst",
+   "lead": "Baltimore släppte en 20–6-ledning men vann ändå med 23–20 mot Cleveland sedan rookiekickern Tyler Loop satt ett field goal på 44 yards i slutet av förlängningen.",
+   "fig": [
+    "9",
+    "raka matcher utan seger bröts"
+   ],
+   "teams": [
+    "nfl:BAL",
+    "nfl:CLE"
+   ],
+   "body": [
+    "Ravens hade inte vunnit sedan den 11 oktober, och länge såg det ut som en bekväm eftermiddag på M&T Bank Stadium. Justice Hill gav laget ledningen, det stod 13–6 i halvtid och Jacoby Brissetts passning på 20 yards till rookien Elijah Sarratt – hans första NFL-touchdown – gjorde det 20–6.",
+    "Cleveland tog sig tillbaka med en touchdown, och med under två minuter kvar tappade Derrick Henry bollen. Denzel Ward plockade upp den och sprang 53 yards till kvitteringen.",
+    "I förlängningen tvingade Baltimores försvar Browns att punta, och Loop avgjorde med bara sekunder kvar. 40-årige Calais Campbell var matchens tyngsta försvarare med tre sacks på Shedeur Sanders.",
+    "Ravens (5–9–1) är utslagna från slutspelet men fick en efterlängtad seger. Browns föll till 8–7. Baltimore spelar borta mot Cincinnati på nyårsafton."
+   ],
+   "sources": [
+    [
+     "WMAR 2 News",
+     "https://wmar2news.com/marylandsports/local-sports/ravens-beat-browns-snap-9-game-winless-streak-dec-27-2026"
+    ]
+   ]
+  },
+  {
+   "id": "steelers-panthers-6-16",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:PIT-CAR:2026-12-27",
+   "title": "Fem bolltapp sänkte Steelers – Hubbard malde fram Panthers seger",
+   "lead": "Carolina vann med 16–6 i Pittsburgh trots att anfallet bara fick ihop 151 passningsyards. Steelers tappade bollen fem gånger.",
+   "fig": [
+    "5",
+    "bolltapp av Steelers"
+   ],
+   "teams": [
+    "nfl:PIT",
+    "nfl:CAR"
+   ],
+   "body": [
+    "Chuba Hubbard bar Panthers anfall med 124 yards på 27 bärningar, och hans touchdown på åtta yards på ett fjärdeförsök gav gästerna ledningen. Bryce Young var inte mer än godkänd med 18 av 34, men hans passning på fyra yards till Jalen Coker utökade ledningen.",
+    "Pittsburghs enda touchdown kom på en scramble av Drew Allar. T.J. Watt gjorde vad han kunde med två sacks och en tvingad fumble, men hemmalaget fick bara ihop 50 rushyards, och cornerbacken Mike Jackson snappade två av Steelers passningar.",
+    "Carolina går till 9–6 och fortsätter att leda NFC South. Steelers står på 8–6–1 i den jämna AFC North-striden."
+   ],
+   "sources": [
+    [
+     "Fox Sports",
+     "https://www.foxsports.com/nfl/week-16-carolina-panthers-vs-pittsburgh-steelers-dec-27-2026-game-boxscore-11118"
+    ]
+   ]
+  },
+  {
+   "id": "saints-cardinals-41-16",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:NO-ARI:2026-12-27",
+   "title": "Rattler tre touchdownpass när Saints körde över Cardinals",
+   "lead": "New Orleans vann med 41–16 i Superdome. Spencer Rattler kastade 293 yards och tre touchdowns, och Cardinals Carson Beck slängde bort tre interceptions.",
+   "fig": [
+    "293",
+    "passningsyards för Rattler"
+   ],
+   "teams": [
+    "nfl:NO",
+    "nfl:ARI"
+   ],
+   "body": [
+    "Rattler fullbordade 18 av 27 passningar utan att kasta bort bollen och hittade Johnson, Alvin Kamara och Chris Olave i målområdet. Audric Estime bidrog med två touchdowns på marken och 79 rushyards.",
+    "Arizona höll sig kvar i halvlek tack vare Chad Rylands tre field goals – det sista från hela 62 yards på halvlekens sista sekunder – men efter paus gjorde Saints 20 obesvarade poäng. Saints går till 5–10, Cardinals faller till 4–11."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140810"
+    ]
+   ]
+  },
+  {
+   "id": "falcons-buccaneers-9-26",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:ATL-TB:2026-12-27",
+   "title": "Tucker 125 yards när Bucs sopade Falcons – tung debut för Daniel Jones",
+   "lead": "Tampa Bay vann med 26–9 i Atlanta och tog därmed båda säsongens möten. Sean Tucker sprang 125 yards på 30 bärningar.",
+   "fig": [
+    "125",
+    "rushyards för Sean Tucker"
+   ],
+   "teams": [
+    "nfl:ATL",
+    "nfl:TB"
+   ],
+   "body": [
+    "Ingen av lagen har något kvar att spela för i slutspelsväg, men Tucker fortsatte sin starka period med en touchdown på marken, och Baker Mayfield kastade 23 av 30 för 212 yards och en touchdown utan interceptions.",
+    "Daniel Jones gjorde sin första start för Falcons och fick ihop 196 yards på 20 av 31 utan touchdown och med en interception. Buccaneers går till 6–9, medan Atlanta står på 4–11."
+   ],
+   "sources": [
+    [
+     "NBC Sports / ProFootballTalk",
+     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-tucker-turns-in-another-big-game-as-buccaneers-beat-falcons-26-9"
+    ]
+   ]
+  },
+  {
+   "id": "dolphins-chargers-20-22",
+   "date": "2026-12-28T04:55+01:00",
+   "league": "nfl",
+   "game": "nfl:MIA-LAC:2026-12-27",
+   "title": "Dicker sista ordet i Miami – Chargers vann jämnt bottenmöte",
+   "lead": "Los Angeles Chargers vann med 22–20 mot Miami Dolphins. Cameron Dicker sparkade fyra field goals, det sista i fjärde perioden sedan Miami tagit ledningen.",
+   "fig": [
+    "4",
+    "field goals av Dicker"
+   ],
+   "teams": [
+    "nfl:MIA",
+    "nfl:LAC"
+   ],
+   "body": [
+    "Justin Herbert kastade 213 yards och en touchdown till Quentin Johnston och sprang själv in en touchdown i tredje perioden som gav 19–10. Dolphins svarade i fjärde perioden med ett field goal och en löpning på åtta yards av K. Allen som vände till 20–19, men Dicker satte 30 yards och gav Chargers tillbaka ledningen.",
+    "Malik Willis kastade två interceptions för Miami, även om Caleb Douglas hade en stark eftermiddag med 180 yards på åtta mottagningar. Chargers står på 3–12 och Dolphins på 1–14 i ligans botten."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nfl/event/140806"
+    ]
+   ]
+  },
   {
    "id": "crystal-palace-arsenal-disasi-kvitterade",
    "date": "2026-12-27T22:47+01:00",
