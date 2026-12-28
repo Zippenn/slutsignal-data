@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T16:50+01:00",
+ "updated": "2026-12-28T17:50+01:00",
  "articles": [
+  {
+   "id": "jamtland-sodertalje-94-64",
+   "date": "2026-12-28T17:50+01:00",
+   "league": "basketligan",
+   "game": "basketligan:JAM-SOD:2026-12-27",
+   "title": "Jämtland krossade Södertälje i toppmötet och knappade in på täten",
+   "lead": "Jämtland vann med 94–64 hemma mot Södertälje Kings och har nu lika många segrar som serieledande Norrköping Dolphins.",
+   "fig": [
+    "+30",
+    "Jämtlands segermarginal mot Södertälje"
+   ],
+   "teams": [
+    "basketligan:JAM",
+    "basketligan:SOD"
+   ],
+   "body": [
+    "Mötet mellan två av Basketligans tre bästa lag blev en ensidig historia. Jämtland vann med 30 poäng och höll Södertälje Kings kvar på 64 poäng i kvällens sista match.",
+    "Segern lyfter Jämtland till 14 vinster och 4 förluster, exakt samma facit som Norrköping Dolphins i toppen. Södertälje stannar på 13 vinster och 6 förluster och ligger trea.",
+    "Södertälje får chansen att svara redan på onsdag, hemma mot Nässjö. Jämtland spelar nästa gång den 5 januari, borta mot Borås."
+   ],
+   "sources": []
+  },
   {
    "id": "ovh-ystad-30-32",
    "date": "2026-12-28T16:50+01:00",
