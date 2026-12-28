@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T21:00+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, nhl.com, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com",
+ "updated": "2026-12-28T21:00+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, nhl.com, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -329,6 +329,21 @@
   ],
   "nba": [
    [
+    "Austin Reaves",
+    "Los Angeles Lakers",
+    "40 poäng och 9 assist när Lakers slog Memphis med 110–98 i söndags"
+   ],
+   [
+    "Tyrese Maxey",
+    "Philadelphia 76ers",
+    "39 poäng, säsongsbästa, med sju treor när Philadelphia slog Clippers med 119–117 i söndags"
+   ],
+   [
+    "Jamal Murray",
+    "Denver Nuggets",
+    "38 poäng när Denver slog Indiana med 125–102 i söndags, 26,1 poäng per match"
+   ],
+   [
     "Cooper Flagg",
     "Dallas Mavericks",
     "41 poäng och 15 assist när Dallas slog Phoenix med 117–109 i lördags"
@@ -337,21 +352,6 @@
     "Victor Wembanyama",
     "San Antonio Spurs",
     "41 poäng och 13 returer när San Antonio slog New York med 93–91 på juldagen"
-   ],
-   [
-    "Jayson Tatum",
-    "Boston Celtics",
-    "30 poäng och 9 assist när Boston slog Miami med 131–85 på juldagen"
-   ],
-   [
-    "Luka Dončić",
-    "Los Angeles Lakers",
-    "39 poäng när Lakers slog Indiana med 109–108 i måndags, flest poäng per match i ligan"
-   ],
-   [
-    "Julius Randle",
-    "Brooklyn Nets",
-    "33 poäng och 9 returer när Brooklyn slog New Orleans med 113–110 i lördags"
    ]
   ],
   "basketligan": [
@@ -491,24 +491,24 @@
   ],
   "nfl": [
    [
+    "Spencer Rattler",
+    "New Orleans Saints",
+    "293 passningsyards och 3 touchdowns när New Orleans slog Arizona med 41–16 i söndags"
+   ],
+   [
     "Joe Burrow",
     "Cincinnati Bengals",
     "4 TD-passningar när Cincinnati slog Indianapolis med 41–23 i lördags, flest passningsyards i NFL"
    ],
    [
-    "Samaje Perine",
-    "Cincinnati Bengals",
-    "137 löpyards, karriärrekord, och 2 touchdowns mot Indianapolis i lördags"
+    "Garrett Wilson",
+    "New York Jets",
+    "7 mottagningar för 126 yards när Jets vann med 34–0 mot New England i söndags"
    ],
    [
-    "Josh Allen",
-    "Buffalo Bills",
-    "291 passningsyards och 3 touchdowns när Buffalo slog Denver med 24–20 på juldagen"
-   ],
-   [
-    "D'Andre Swift",
-    "Chicago Bears",
-    "Två touchdowns när Chicago slog Green Bay med 21–19 på juldagen, 14 för säsongen"
+    "Sean Tucker",
+    "Tampa Bay Buccaneers",
+    "125 löpyards och en touchdown när Tampa Bay slog Atlanta med 26–9 i söndags"
    ],
    [
     "Jaxon Smith-Njigba",
