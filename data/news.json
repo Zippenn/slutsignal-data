@@ -1,6 +1,387 @@
 {
- "updated": "2026-12-28T04:55+01:00",
+ "updated": "2026-12-28T08:50+01:00",
  "articles": [
+  {
+   "id": "cowboys-jaguars-24-30",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nfl",
+   "game": "nfl:DAL-JAC:2026-12-28",
+   "title": "Jaguars klarade sig undan – Dallas fjärde raka förlust",
+   "lead": "Jacksonville byggde en tidig ledning och höll sedan emot när Dallas jagade i slutet. 30–24 på AT&T Stadium tar Jaguars till 11–4.",
+   "fig": [
+    "11–4",
+    "Jaguars facit efter segern"
+   ],
+   "teams": [
+    "nfl:DAL",
+    "nfl:JAC"
+   ],
+   "body": [
+    "Jaguars gick upp till 14–0 tidigt genom bland annat Jakobi Meyers på pass och Bhayshul Tuten på löpning. Cam Little bidrog med tre långa field goals – från 53, 55 och 54 yards – som höll Dallas på avstånd hela kvällen.",
+    "Dak Prescott hade de större siffrorna med 26 av 41 för 287 yards och tre touchdownpass, varav två till George Pickens som noterades för tio mottagningar. Men två interceptions blev dyra: Jacksonville gjorde tio poäng direkt på dem.",
+    "Dallas fick en sista chans. Med 55 sekunder kvar stod laget på fjärde och åtta från Jaguars tioyardslinje, men Antonio Johnson bröt Prescotts passning mot Ryan Flournoy. Hemmapubliken ville ha pass interference, men flaggan uteblev. Cowboys var dessutom odisciplinerade med tolv straffar, varav fyra offside, och CeeDee Lamb lämnade sent med en skada.",
+    "Trevor Lawrence nöjde sig med 12 av 24 för 141 yards, två touchdowns och en interception – ingen glansmatch, men tillräckligt. Jaguars leder AFC South med 11–4, medan Dallas står på 5–10 efter fyra raka förluster och fem på de senaste sex."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nfl/articles/sunday-night-football-jaguars-hold-044438750.html"
+    ]
+   ]
+  },
+  {
+   "id": "ducks-avalanche-4-3",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nhl",
+   "game": "nhl:ANA-COL:2026-12-27",
+   "title": "Carlsson tog ledningen för gott när Anaheim knäckte Colorado",
+   "lead": "Leo Carlssons mål tidigt i tredje perioden blev vändpunkten när Ducks slog Avalanche med 4–3. Nathan MacKinnon gjorde två mål för gästerna.",
+   "fig": [
+    "5 av 7",
+    "Colorados förluster på de senaste matcherna"
+   ],
+   "teams": [
+    "nhl:ANA",
+    "nhl:COL"
+   ],
+   "body": [
+    "Matchen svängde fram och tillbaka i två perioder. Mikael Granlund gav Anaheim ledningen i numerärt underläge, MacKinnon kvitterade 24 sekunder in i andra, Tristan Luneau svarade nästan direkt och Brock Nelson gjorde 2–2 – även han i boxplay.",
+    "Efter 1.13 av tredje perioden sköt svenske Leo Carlsson in 3–2 och Cutter Gauthier ökade till 4–2 med ett direktskott med knappt fyra minuter kvar. MacKinnon reducerade med 25 sekunder kvar men längre kom inte Colorado. Ducks tappade målvakten Ville Husso med en skada sent i andra perioden; Lukas Dostal tog över och gjorde tio räddningar.",
+    "Anaheim inledde därmed en lång hemmasvit på tio matcher med seger. Colorado har tappat fem av sju efter en tidigare segersvit på åtta raka, även om MacKinnon har fyra mål på två matcher sedan comebacken från skada."
+   ],
+   "sources": [
+    [
+     "NHL.com (Avalanche)",
+     "https://www.nhl.com/avalanche/news/game-recap-12-27-26"
+    ],
+    [
+     "Lethbridge Herald (AP)",
+     "https://lethbridgeherald.com/sports/national-sports/2026/12/27/leo-carlsson-cutter-gauthier-power-the-ducks-to-a-4-3-win-over-the-avalanche/"
+    ]
+   ]
+  },
+  {
+   "id": "islanders-senators-2-1",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nhl",
+   "game": "nhl:NYI-OTT:2026-12-27",
+   "title": "Varlamov stängde dörren – Islanders vann knappt mot Ottawa",
+   "lead": "38-årige Semyon Varlamov gjorde 30 räddningar när New York Islanders slog Atlantic-ettan Ottawa med 2–1.",
+   "fig": [
+    "30",
+    "räddningar av Varlamov"
+   ],
+   "teams": [
+    "nhl:NYI",
+    "nhl:OTT"
+   ],
+   "body": [
+    "Ottawa tog ledningen genom svenske Andre Burakovsky efter fint förarbete av Shane Pinto i första perioden. I andra vände Islanders: Quinn Finley petade in en retur och Kyle MacLean gjorde 2–1 efter att svensken Pierre Engvall snott pucken från Artem Zub.",
+    "Varlamov, som kommit tillbaka efter två knäoperationer och nästan två missade säsonger, spelade sin första back-to-back sedan 2022 eftersom Ilya Sorokin är skadad. I andra änden gjorde Linus Ullmark 26 räddningar för Ottawa.",
+    "Det var Islanders tolfte seger med ett måls marginal den här säsongen och fjärde vinsten på fem matcher. Senators leder fortfarande Atlantic men har bara en seger på de fem senaste."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://nhl.com/news/ottawa-senators-new-york-islanders-game-recap-december-27-2026"
+    ]
+   ]
+  },
+  {
+   "id": "blue-jackets-oilers-3-4-ot",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nhl",
+   "game": "nhl:CBJ-EDM:2026-12-27",
+   "title": "McDavid igen – avgjorde i förlängningen och förlängde sviten till 16",
+   "lead": "Connor McDavid gjorde segermålet i powerplay i förlängningen när Edmonton vann med 4–3 i Columbus. Kaptenen har nu poäng i 16 raka matcher.",
+   "fig": [
+    "16",
+    "raka matcher med poäng för McDavid"
+   ],
+   "teams": [
+    "nhl:CBJ",
+    "nhl:EDM"
+   ],
+   "body": [
+    "Vasily Podkolzin gav Oilers ledningen efter bara 26 sekunder och gjorde även 2–1 tidigt i tredje perioden, båda gångerna på pass från McDavid. Matthew Knies kvitterade i powerplay i första och Cole Sillinger gjorde 2–2 med svensken Isac Lundeström som passningsläggare.",
+    "Owen Michaels såg ut att ha avgjort med sitt 3–2-mål halvvägs in i tredje, men med Cam Talbot utplockad hittade Knies nätet med 39 sekunder kvar och tvingade fram förlängning.",
+    "Där tog det 1.21. Leon Draisaitl och Evan Bouchard spelade fram McDavid som satte sitt 19:e förlängningsmål i karriären – lika många som Sebastian Aho och Jaromír Jágr. Under sviten har han 30 poäng, och han har poäng i 39 av lagets 40 matcher. Med 85 poäng toppar han ligan. Bouchards assist var hans 300:e i NHL.",
+    "Edmonton har nu vunnit fyra raka och elva av tolv, och bröt en svit på fem raka förluster i Columbus. Blue Jackets har tappat två i rad efter en tidigare segersvit på fyra matcher."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026"
+    ]
+   ]
+  },
+  {
+   "id": "blues-rangers-2-4",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nhl",
+   "game": "nhl:STL-NYR:2026-12-27",
+   "title": "Rangers stoppade Blues svit – Zibanejad gick förbi Messier",
+   "lead": "New York Rangers vann med 4–2 i St. Louis och bröt hemmalagets svit på fyra raka segrar. Mika Zibanejad gjorde två assist.",
+   "fig": [
+    "180",
+    "multipoängmatcher för Zibanejad i Rangers"
+   ],
+   "teams": [
+    "nhl:STL",
+    "nhl:NYR"
+   ],
+   "body": [
+    "Scott Morrow och Pavel Dorofeyev – det senare hans 100:e NHL-mål – gav Rangers 2–0 i första perioden. Aleksanteri Kaskimäki reducerade, Alexis Lafrenière återställde och Pius Suter gjorde 3–2 i tredje innan J.T. Miller satte 4–2 i tom bur med sekunder kvar. Vladimir Tarasenko fick ett mål bortdömt efter en lyckad offside-utmaning.",
+    "Svenske Zibanejad passerade Mark Messier och är nu femma i klubbens historia på matcher med minst två poäng. Lafrenière har poäng i åtta raka matcher, karriärbästa. Joonas Korpisalo gjorde 27 räddningar, medan St. Louis har förlorat tre raka hemmamatcher."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://nhl.com/news/new-york-rangers-st-louis-blues-game-recap-december-27-2026"
+    ]
+   ]
+  },
+  {
+   "id": "devils-bruins-1-4",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nhl",
+   "game": "nhl:NJ-BOS:2026-12-27",
+   "title": "DiPietro räddade Boston – Devils krisen fördjupas",
+   "lead": "Boston blev utskjutet med 34–16 men vann ändå med 4–1 i New Jersey. Devils har nu förlorat fyra raka för första gången i år.",
+   "fig": [
+    "33",
+    "räddningar av Michael DiPietro"
+   ],
+   "teams": [
+    "nhl:NJ",
+    "nhl:BOS"
+   ],
+   "body": [
+    "Med Jeremy Swayman sjuk fick Michael DiPietro starta igen och stod för en storstilad insats. Fraser Minten gav Bruins ledningen, Dougie Hamilton kvitterade i powerplay och bröt en måltorka på 22 matcher, men andra perioden tillhörde gästerna: Marat Khusnutdinov och Matthew Poitras gjorde 3–1. David Pastrňák satte punkt med sitt första mål sedan 21 november.",
+    "Bruins har vunnit två raka efter fyra förluster. Devils är fortfarande tvåa i Metropolitan men får klara sig utan backen Brett Pesce i minst fyra veckor efter en halsoperation."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/boston-bruins-new-jersey-devils-game-recap-december-27-2026"
+    ]
+   ]
+  },
+  {
+   "id": "canadiens-stars-3-2-ot",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nhl",
+   "game": "nhl:MTL-DAL:2026-12-27",
+   "title": "Bolduc hjälte två dagar i rad – nio sekunder från straffar",
+   "lead": "Zachary Bolduc avgjorde i förlängningen för andra dagen i följd när Montreal slog Dallas med 3–2. Canadiens poängsvit är nu uppe i åtta matcher.",
+   "fig": [
+    "0.09",
+    "kvar av förlängningen när Bolduc avgjorde"
+   ],
+   "teams": [
+    "nhl:MTL",
+    "nhl:DAL"
+   ],
+   "body": [
+    "Wyatt Johnston gjorde båda Dallas mål och har nu gjort mål i fyra raka matcher. Mike Matheson svarade i första perioden med ett skott som mättes till drygt 96 mph, och Josh Anderson kvitterade till 2–2 i tredje.",
+    "Förlängningen såg ut att gå till straffar när Oliver Kapanen och Lane Hutson spelade fram Bolduc, som skickade in segermålet med nio sekunder kvar. Han är bara den tredje Canadiens-spelaren som avgjort i förlängningen två dagar i rad, efter Alex Galchenyuk och Max Pacioretty. Det var också Montreals femte raka match som gick till förlängning.",
+    "Hutson har nu 79 poäng under kalenderåret 2026 och tangerar Guy Lapointes klubbrekord för en back från 1975, med två matcher kvar att slå det.",
+    "Jake Oettinger gjorde 28 räddningar för ett skadedrabbat Dallas utan Jason Robertson och Mikko Rantanen. Montreal har 5–0–3 under sviten men saknar Dylan Larkin och Juraj Slafkovský i fyra till sex veckor."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/dallas-stars-montreal-canadiens-game-recap-december-27-2026"
+    ]
+   ]
+  },
+  {
+   "id": "blackhawks-flyers-3-1",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "nhl",
+   "game": "nhl:CHI-PHI:2026-12-27",
+   "title": "Nazar slog till två gånger på slutet",
+   "lead": "Frank Nazar gjorde två mål de sista tre minuterna när Chicago slog Philadelphia med 3–1. Patrick Kane gjorde comeback efter skada.",
+   "fig": [
+    "36 sek",
+    "mellan Flyers kvittering och Nazars ledningsmål"
+   ],
+   "teams": [
+    "nhl:CHI",
+    "nhl:PHI"
+   ],
+   "body": [
+    "Tyler Bertuzzi gav Blackhawks ledningen i sin 600:e NHL-match, men Denver Barkey kvitterade med drygt tre minuter kvar. Bara 36 sekunder senare satte Nazar 2–1 och han fastställde sedan slutresultatet i tom bur.",
+    "Spencer Knight gjorde 20 räddningar i sin första match sedan 12 december. Flyers poängsvit på sex matcher bröts, medan Kane spelade sin första match efter elva matchers frånvaro."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-recap-december-27-2026"
+    ]
+   ]
+  },
+  {
+   "id": "kalmar-vimmerby-2-3",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:KAL-VIM:2026-12-27",
+   "title": "Historisk skräll: Vimmerby slog serieledaren för första gången",
+   "lead": "Näst sista Vimmerby vände mot Kalmar i tredje perioden och vann med 3–2 borta – lagets första seger någonsin mot Kalmar i Hockeyallsvenskan.",
+   "fig": [
+    "1 av 11",
+    "Vimmerbys segrar mot Kalmar i ligan"
+   ],
+   "teams": [
+    "hockeyallsvenskan:KAL",
+    "hockeyallsvenskan:VIM"
+   ],
+   "body": [
+    "Kalmar ledde med 2–1 efter att Jakob Ihs-Wozniak gjort sitt andra mål för kvällen bara 24 sekunder in i tredje perioden. Men Vimmerby gav sig inte: Johan Mörnsjö kvitterade i powerplay och 3 minuter och 37 sekunder senare satte Hugo Lejon segermålet.",
+    "Målvakten Tomas Rydén var stark med omkring 30 räddningar, och Kalle Carlsson låg bakom två av målen i tredje perioden. De tio tidigare mötena i ligan hade alla slutat med Kalmarseger.",
+    "Kalmar leder fortfarande serien med 62 poäng, men Oskarshamn är nu bara två poäng efter. Vimmerby är näst sist med 34 poäng, sju poäng före Visby/Roma."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-27-december-2026/"
+    ],
+    [
+     "Vimmerby Tidning",
+     "https://www.vimmerbytidning.se/sport/ishockey/artikel/betyg-historisk-seger-for-vh-de-var-bast-mot-kalmar/r354nd2j"
+    ]
+   ]
+  },
+  {
+   "id": "aik-leksand-2-4",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:AIK-LIF:2026-12-27",
+   "title": "Leksand vann toppmötet och gick förbi AIK",
+   "lead": "Leksand tog en tidig ledning och vann med 4–2 på Avicii Arena. Lagen har lika många poäng men Leksand är nu före på målskillnad.",
+   "fig": [
+    "59",
+    "poäng för båda lagen"
+   ],
+   "teams": [
+    "hockeyallsvenskan:AIK",
+    "hockeyallsvenskan:LIF"
+   ],
+   "body": [
+    "Oskar Lang gav gästerna ledningen efter 81 sekunder och Carter Berger dubblade innan halva första perioden var spelad. Oscar Nord gjorde ett av AIK:s mål i powerplay, men Leksand höll undan och Tyler Kelleher fastställde slutresultatet i tom bur.",
+    "Det var AIK:s tredje raka förlust. Leksand ligger trea med målskillnaden +26 mot AIK:s +21, med Kalmar och Oskarshamn före sig i tabellen."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-27-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "modo-ostersund-6-1",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:MODO-OIK:2026-12-27",
+   "title": "Modo körde över Östersund",
+   "lead": "Modo vann med 6–1 hemma mot Östersund efter att ha brutit loss i mitten av matchen. August Berg och Jackson Jutting gjorde två mål var.",
+   "fig": [
+    "6–1",
+    "Modos segersiffror"
+   ],
+   "teams": [
+    "hockeyallsvenskan:MODO",
+    "hockeyallsvenskan:OIK"
+   ],
+   "body": [
+    "Östersund höll jämna steg i en period och Elias Rosén kvitterade till 1–1 två sekunder före första pausen. Därefter tog Modo över, med Tuukka Tieksola inblandad i lagets tre första mål.",
+    "Segern håller Modo kvar på sjätte plats med 56 poäng, två poäng bakom Södertälje. Östersund ligger nia med 45 poäng."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-27-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "mora-karlskoga-6-2",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:MIK-BIK:2026-12-27",
+   "title": "Mosley hattrick när Mora krossade BIK Karlskoga",
+   "lead": "Ryland Mosley gjorde tre mål och Hampus Larsson fyra poäng när Mora vann med 6–2 mot BIK Karlskoga.",
+   "fig": [
+    "3",
+    "mål av Ryland Mosley"
+   ],
+   "teams": [
+    "hockeyallsvenskan:MIK",
+    "hockeyallsvenskan:BIK"
+   ],
+   "body": [
+    "Mosley stod för 2–1, 4–1 och 6–2, och Larsson noterades för ett mål och tre assist i en match som Mora kontrollerade.",
+    "Mora klättrade från nionde till sjunde plats och har nu lika många poäng som Karlskoga, 46, men är före i tabellen."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-27-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "nybro-visby-roma-4-5-ot",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:NYB-VRH:2026-12-27",
+   "title": "Sju mål i en period – Visby/Roma vann i förlängningen",
+   "lead": "Efter en vild andra period med sju mål avgjorde Ryan Gagnier i förlängningen när jumbon Visby/Roma vann med 5–4 i Nybro.",
+   "fig": [
+    "7",
+    "mål i andra perioden"
+   ],
+   "teams": [
+    "hockeyallsvenskan:NYB",
+    "hockeyallsvenskan:VRH"
+   ],
+   "body": [
+    "Första perioden var mållös men sedan lossnade det. Nybro ledde med 4–2 under andra perioden, men Visby/Roma tog sig tillbaka och Sebastian Soini kvitterade till 4–4 i tredje. I förlängningen behövde Gagnier bara 57 sekunder.",
+    "Visby/Roma har fortfarande sju poäng upp till Vimmerby på näst sista plats. Nybro fick en poäng och ligger elva."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-27-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "vasteras-oskarshamn-2-5",
+   "date": "2026-12-28T08:50+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:VIK-IKO:2026-12-27",
+   "title": "Blixtstart tog Oskarshamn upp till andraplatsen",
+   "lead": "Oskarshamn ledde med 3–0 efter knappt tolv minuter och vann med 5–2 i Västerås. Joel Svensson gjorde två mål.",
+   "fig": [
+    "3–0",
+    "Oskarshamns ledning efter tolv minuter"
+   ],
+   "teams": [
+    "hockeyallsvenskan:VIK",
+    "hockeyallsvenskan:IKO"
+   ],
+   "body": [
+    "Västerås gjorde två mål på 31 sekunder i tredje perioden och skapade lite spänning, men Joel Svensson svarade med sitt andra mål för kvällen och 4–2.",
+    "Segern lyfte Oskarshamn från fjärde till andra plats med 60 poäng, två bakom Kalmar. Västerås ligger tolva."
+   ],
+   "sources": [
+    [
+     "tvmatchen.nu",
+     "https://www.tvmatchen.nu/sport/ishockey/hockeyallsvenskan-resultat-27-december-2026/"
+    ]
+   ]
+  },
   {
    "id": "chiefs-49ers-20-9",
    "date": "2026-12-28T04:55+01:00",
