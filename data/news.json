@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-28T17:50+01:00",
+ "updated": "2026-12-28T22:55+01:00",
  "articles": [
+  {
+   "id": "rogle-farjestad-3-2-ot-1228",
+   "date": "2026-12-28T22:55+01:00",
+   "league": "shl",
+   "game": "shl:RBK-FBK:2026-12-28",
+   "title": "Rögle stoppade serieledaren i förlängningen",
+   "lead": "Rögle vann med 3–2 efter förlängning hemma mot Färjestad och tog två poäng av SHL:s klart bästa lag.",
+   "fig": [
+    "2",
+    "poäng till Rögle efter förlängningssegern"
+   ],
+   "teams": [
+    "shl:RBK",
+    "shl:FBK"
+   ],
+   "body": [
+    "Färjestad har dominerat SHL under hösten, men i Ängelholm blev det förlust. Ordinarie tid slutade 2–2 och Rögle avgjorde i förlängningen.",
+    "Färjestad tar ändå med sig en poäng och har 61 poäng i toppen, tio före tvåan Skellefteå. Rögle når 38 poäng och ligger åtta i tabellen, två poäng före Djurgården."
+   ],
+   "sources": []
+  },
+  {
+   "id": "timra-skelleftea-3-6-1228",
+   "date": "2026-12-28T22:55+01:00",
+   "league": "shl",
+   "game": "shl:TIK-SKE:2026-12-28",
+   "title": "Skellefteå målade sex gånger i Timrå",
+   "lead": "Skellefteå vann med 6–3 borta mot Timrå och håller fast vid andraplatsen i SHL.",
+   "fig": [
+    "6",
+    "mål av Skellefteå i Timrå"
+   ],
+   "teams": [
+    "shl:TIK",
+    "shl:SKE"
+   ],
+   "body": [
+    "Norrlandsmötet i Sundsvall slutade med en klar bortaseger. Skellefteå gjorde sex mål och tog alla tre poängen mot Timrå.",
+    "Skellefteå har nu 51 poäng, två före Frölunda som har spelat en match mer. Timrå ligger kvar på elfte plats med 32 poäng."
+   ],
+   "sources": []
+  },
+  {
+   "id": "vaxjo-brynas-2-3-1228",
+   "date": "2026-12-28T22:55+01:00",
+   "league": "shl",
+   "game": "shl:VLH-BIF:2026-12-28",
+   "title": "Brynäs tog tre poäng i Växjö",
+   "lead": "Brynäs vann med 3–2 borta mot Växjö Lakers efter ordinarie tid.",
+   "fig": [
+    "3–2",
+    "Brynäs seger i Växjö"
+   ],
+   "teams": [
+    "shl:VLH",
+    "shl:BIF"
+   ],
+   "body": [
+    "Det blev uddamålsseger för gästerna från Gävle när Brynäs besökte Växjö. Segern betyder tre viktiga poäng i kampen om de övre placeringarna.",
+    "Brynäs har 44 poäng och är femma, två poäng bakom Örebro. Växjö stannar på 34 poäng och ligger tia."
+   ],
+   "sources": []
+  },
+  {
+   "id": "djurgarden-hv71-6-2-1228",
+   "date": "2026-12-28T22:55+01:00",
+   "league": "shl",
+   "game": "shl:DIF-HV:2026-12-28",
+   "title": "Djurgården körde över HV71",
+   "lead": "Djurgården vann med 6–2 hemma mot HV71, som blir kvar i botten av SHL.",
+   "fig": [
+    "6–2",
+    "Djurgårdens hemmaseger mot HV71"
+   ],
+   "teams": [
+    "shl:DIF",
+    "shl:HV"
+   ],
+   "body": [
+    "Djurgården gjorde sex mål och vann säkert mot HV71 i Stockholm. Segern lyfter laget till 36 poäng och nionde plats.",
+    "För HV71 blev det ännu en tung kväll. Jönköpingslaget har 23 poäng och ligger sist, en poäng bakom Linköping."
+   ],
+   "sources": []
+  },
+  {
+   "id": "linkoping-lulea-0-3-1228",
+   "date": "2026-12-28T22:55+01:00",
+   "league": "shl",
+   "game": "shl:LHC-LHF:2026-12-28",
+   "title": "Luleå höll nollan i Linköping",
+   "lead": "Luleå vann med 3–0 borta mot Linköping, som inte lyckades göra något mål.",
+   "fig": [
+    "0",
+    "insläppta mål för Luleå"
+   ],
+   "teams": [
+    "shl:LHC",
+    "shl:LHF"
+   ],
+   "body": [
+    "Luleå stängde matchen bakåt och tog en klar bortaseger mot Linköping. Hemmalaget blev mållöst under hela kvällen.",
+    "Luleå har 40 poäng och ligger sjua. Linköping är kvar på näst sista plats med 24 poäng, bara en poäng före HV71."
+   ],
+   "sources": []
+  },
+  {
+   "id": "bjorkloven-malmo-3-5-1228",
+   "date": "2026-12-28T22:55+01:00",
+   "league": "shl",
+   "game": "shl:IFB-MIF:2026-12-28",
+   "title": "Malmö vann målrikt i Umeå",
+   "lead": "Malmö Redhawks vann med 5–3 borta mot Björklöven.",
+   "fig": [
+    "5",
+    "Malmömål i Umeå"
+   ],
+   "teams": [
+    "shl:IFB",
+    "shl:MIF"
+   ],
+   "body": [
+    "Åtta mål blev det när Björklöven tog emot Malmö. Gästerna gjorde fem av dem och tog med sig tre poäng söderut.",
+    "Malmö har 41 poäng och ligger sexa, en poäng före Luleå. Björklöven är tolva med 30 poäng."
+   ],
+   "sources": []
+  },
   {
    "id": "jamtland-sodertalje-94-64",
    "date": "2026-12-28T17:50+01:00",
