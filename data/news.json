@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-28T08:50+01:00",
+ "updated": "2026-12-28T16:50+01:00",
  "articles": [
+  {
+   "id": "ovh-ystad-30-32",
+   "date": "2026-12-28T16:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:OVH-YIF:2026-12-27",
+   "title": "Ystad tog två poäng i Helsingborg och säkrade tredjeplatsen",
+   "lead": "Ystads IF vann med 32–30 borta mot OV Helsingborg. Segern håller skåningarna kvar på tredje plats i Handbollsligan.",
+   "fig": [
+    "32–30",
+    "Ystads bortaseger i Helsingborg"
+   ],
+   "teams": [
+    "handbollsligan:OVH",
+    "handbollsligan:YIF"
+   ],
+   "body": [
+    "Ystads IF reste hem från Helsingborg med två poäng efter att ha vunnit med två mål, 32–30, i en målrik match på söndagen.",
+    "Ystad har nu 23 poäng och ligger trea, en poäng före Hammarby. OV Helsingborg stannar på 19 poäng och ligger kvar i den täta klungan i mitten av tabellen."
+   ],
+   "sources": []
+  },
+  {
+   "id": "onnered-kristianstad-30-31",
+   "date": "2026-12-28T16:50+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:ONN-KRI:2026-12-27",
+   "title": "Kristianstad klarade sig med uddamålet mot Önnered",
+   "lead": "Tvåan Kristianstad fick slita men vann till slut med 31–30 borta mot Önnered. Göteborgslaget var nära att ta poäng från ett av topplagen.",
+   "fig": [
+    "31–30",
+    "Kristianstads seger med ett mål"
+   ],
+   "teams": [
+    "handbollsligan:ONN",
+    "handbollsligan:KRI"
+   ],
+   "body": [
+    "Önnered, som ligger långt ner i tabellen, gav Kristianstad en jämn match på hemmaplan men föll med minsta möjliga marginal, 30–31.",
+    "Kristianstad har nu 26 poäng och ligger tvåa, tre poäng bakom serieledande Sävehof som dessutom har en match mindre spelad. Önnered står kvar på tio poäng på tolfte plats, en poäng bakom Lugi."
+   ],
+   "sources": []
+  },
   {
    "id": "cowboys-jaguars-24-30",
    "date": "2026-12-28T08:50+01:00",
