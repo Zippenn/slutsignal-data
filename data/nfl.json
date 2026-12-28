@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:25+01:00",
+ "updated": "2026-12-28T08:20+01:00",
  "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com, bengals.com, mymixfm.com (Reuters)",
  "cols": [
   "V",
@@ -79,7 +79,7 @@
     [
      "JAC",
      "Jacksonville Jaguars",
-     10,
+     11,
      4,
      0
     ],
@@ -160,7 +160,7 @@
      "DAL",
      "Dallas Cowboys",
      5,
-     9,
+     10,
      0
     ],
     [
@@ -317,7 +317,7 @@
   "2026-12-27 BAL CLE 23-20 OT",
   "2026-12-27 LV TEN 16-10",
   "2026-12-27 KC SF 20-9 ; Chiefs försvar tvingade fram tre bolltapp av Brock Purdy",
-  "2026-12-28T01:20Z DAL JAC",
+  "2026-12-28T01:20Z DAL JAC 24-30 ; Jacksonville vann borta i Sunday Night Football",
   "2026-12-28 DET NYG"
  ]
 }
