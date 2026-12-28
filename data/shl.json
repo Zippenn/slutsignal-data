@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T01:10+01:00",
- "source": "hockeyresultat.se, hockeytabeller.se, vmhockey.se, matchtider.se",
+ "updated": "2026-12-28T22:10+01:00",
+ "source": "hockeyresultat.se, hockeytabeller.se, vmhockey.se, matchtider.se, tvmatchen.nu",
  "cols": [
   "V",
   "ÖV",
@@ -16,8 +16,16 @@
      "Färjestad",
      17,
      4,
-     1,
+     2,
      3
+    ],
+    [
+     "SKE",
+     "Skellefteå",
+     15,
+     2,
+     2,
+     7
     ],
     [
      "FHC",
@@ -26,14 +34,6 @@
      2,
      3,
      8
-    ],
-    [
-     "SKE",
-     "Skellefteå",
-     14,
-     2,
-     2,
-     7
     ],
     [
      "ORE",
@@ -46,7 +46,7 @@
     [
      "BIF",
      "Brynäs",
-     12,
+     13,
      2,
      1,
      10
@@ -54,7 +54,7 @@
     [
      "MIF",
      "Malmö",
-     8,
+     9,
      5,
      4,
      8
@@ -62,7 +62,7 @@
     [
      "LHF",
      "Luleå",
-     10,
+     11,
      1,
      5,
      9
@@ -71,9 +71,17 @@
      "RBK",
      "Rögle",
      10,
-     2,
+     3,
      2,
      12
+    ],
+    [
+     "DIF",
+     "Djurgården",
+     9,
+     3,
+     3,
+     11
     ],
     [
      "VLH",
@@ -81,15 +89,7 @@
      9,
      3,
      1,
-     12
-    ],
-    [
-     "DIF",
-     "Djurgården",
-     8,
-     3,
-     3,
-     11
+     13
     ],
     [
      "TIK",
@@ -97,7 +97,7 @@
      8,
      3,
      2,
-     12
+     13
     ],
     [
      "IFB",
@@ -105,7 +105,7 @@
      7,
      4,
      1,
-     13
+     14
     ],
     [
      "LHC",
@@ -113,7 +113,7 @@
      6,
      1,
      4,
-     14
+     15
     ],
     [
      "HV",
@@ -121,7 +121,7 @@
      4,
      3,
      5,
-     13
+     14
     ]
    ]
   }
@@ -147,12 +147,12 @@
   "2026-12-26T17:00Z FBK IFB 2-1 OT ; Avgjord efter straffar",
   "2026-12-26T17:00Z HV RBK 2-3",
   "2026-12-26T17:00Z ORE VLH 3-0",
-  "2026-12-28T18:00Z DIF HV",
-  "2026-12-28T18:00Z IFB MIF",
-  "2026-12-28T18:00Z LHC LHF",
-  "2026-12-28T18:00Z RBK FBK",
-  "2026-12-28T18:00Z TIK SKE",
-  "2026-12-28T18:00Z VLH BIF",
+  "2026-12-28T18:00Z DIF HV 6-2",
+  "2026-12-28T18:00Z IFB MIF 3-5",
+  "2026-12-28T18:00Z LHC LHF 0-3",
+  "2026-12-28T18:00Z RBK FBK 3-2 OT",
+  "2026-12-28T18:00Z TIK SKE 3-6",
+  "2026-12-28T18:00Z VLH BIF 2-3",
   "2026-12-30T18:00Z BIF DIF",
   "2026-12-30T18:00Z FBK LHC",
   "2026-12-30T18:00Z HV ORE",
