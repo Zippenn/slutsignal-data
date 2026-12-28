@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T21:06+01:00",
- "source": "tabellen.se, basketplus.se, eurobasket.com, sportytrader.com",
+ "updated": "2026-12-28T17:35+01:00",
+ "source": "tabellen.se, sofascore.com",
  "cols": [
   "V",
   "F"
@@ -18,14 +18,14 @@
     [
      "JAM",
      "Jämtland",
-     13,
+     14,
      4
     ],
     [
      "SOD",
      "Södertälje Kings",
      13,
-     5
+     6
     ],
     [
      "LUL",
@@ -86,7 +86,7 @@
   "2026-12-19T16:04Z SLO LUL 78-83",
   "2026-12-27T17:00Z NOR KOP 110-81",
   "2026-12-27T18:04Z NAS UPP 100-88",
-  "2026-12-27T19:04Z JAM SOD",
+  "2026-12-27T19:04Z JAM SOD 94-64",
   "2026-12-29T18:04Z LUL UME",
   "2026-12-30T18:04Z BOR HOG",
   "2026-12-30T18:04Z KOP SLO",
