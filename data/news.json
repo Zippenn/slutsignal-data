@@ -1,6 +1,260 @@
 {
- "updated": "2026-12-29T04:55+01:00",
+ "updated": "2026-12-29T16:50+01:00",
  "articles": [
+  {
+   "id": "canucks-kings-2-3-doughty",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nhl",
+   "game": "nhl:VAN-LA:2026-12-29",
+   "title": "Doughty sköt Kings till seger i Vancouver",
+   "lead": "Drew Doughty avgjorde i tredje perioden när Los Angeles vann med 3–2 mot Vancouver.",
+   "fig": [
+    "3–2",
+    "Kings seger i Vancouver"
+   ],
+   "teams": [
+    "nhl:VAN",
+    "nhl:LA"
+   ],
+   "body": [
+    "Det var jämnt länge, men i tredje perioden satte backveteranen Drew Doughty det mål som skilde lagen åt. Kings tog därmed två viktiga poäng på bortaplan.",
+    "Los Angeles står nu på 17 segrar, 17 förluster och tre förluster efter full tid. Vancouver fortsätter att kämpa i botten av Pacific med bara åtta segrar på 41 matcher."
+   ],
+   "sources": []
+  },
+  {
+   "id": "lions-giants-17-10",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nfl",
+   "game": "nfl:DET-NYG:2026-12-29",
+   "title": "Lions höll undan mot Giants – fyra raka segrar",
+   "lead": "Detroit vann med 17–10 mot New York Giants på måndagskvällen och har nu fyra raka segrar.",
+   "fig": [
+    "4",
+    "raka segrar för Detroit"
+   ],
+   "teams": [
+    "nfl:DET",
+    "nfl:NYG"
+   ],
+   "body": [
+    "Lions försvar höll Giants till tio poäng och Detroit kunde knipa en sjupoängsseger i en match med få poäng. Det var lagets fjärde raka vinst.",
+    "Detroit har nu 12 segrar och tre förluster, lika med Chicago i toppen av NFC North. Giants står på 8–6–1 och leder fortfarande NFC East, en halv match före Washington."
+   ],
+   "sources": []
+  },
+  {
+   "id": "sabres-redwings-2-6-raymond",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nhl",
+   "game": "nhl:BUF-DET:2026-12-29",
+   "title": "Raymond dubbel när Detroit bröt Buffalos svit",
+   "lead": "Lucas Raymond och Marco Kasper gjorde två mål var när Detroit vann med 6–2 i Buffalo och stoppade Sabres segersvit.",
+   "fig": [
+    "7",
+    "raka segrar för Buffalo innan förlusten"
+   ],
+   "teams": [
+    "nhl:BUF",
+    "nhl:DET"
+   ],
+   "body": [
+    "Buffalo hade vunnit sju raka matcher, men mot Detroit tog det stopp. Svenske Lucas Raymond och österrikaren Marco Kasper stod för två mål var och Red Wings vann till slut klart med 6–2.",
+    "För Detroit, som har haft en tung säsong, var det en efterlängtad storseger. Laget står på 15 segrar, 19 förluster och fem förluster efter full tid.",
+    "Buffalo har 20 segrar och ligger kvar i en tät mittgrupp i Atlantic tillsammans med Montreal och Tampa Bay."
+   ],
+   "sources": []
+  },
+  {
+   "id": "capitals-oilers-4-2-ovechkin-1700",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nhl",
+   "game": "nhl:WSH-EDM:2026-12-29",
+   "title": "Ovechkin når 1 700 poäng när Washington fällde Edmonton",
+   "lead": "Alex Ovechkin passerade 1 700 poäng i NHL när Washington slog Edmonton med 4–2.",
+   "fig": [
+    "1 700",
+    "NHL-poäng för Alex Ovechkin"
+   ],
+   "teams": [
+    "nhl:WSH",
+    "nhl:EDM"
+   ],
+   "body": [
+    "Kvällens stora rubrik i Washington var Alex Ovechkin, som under matchen nådde 1 700 poäng i grundserien – ännu en milstolpe i en karriär full av rekord.",
+    "Capitals tog samtidigt en meriterande seger mot Pacific-ledande Edmonton. Washington har nu 21 segrar och 15 förluster och ligger med i kampen i Metropolitan.",
+    "Oilers står på 28 segrar, nio förluster och fyra förluster efter full tid och leder fortfarande sin division."
+   ],
+   "sources": []
+  },
+  {
+   "id": "panthers-predators-3-2-lundell",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nhl",
+   "game": "nhl:FLA-NSH:2026-12-29",
+   "title": "Lundell matchhjälte i förlängningen för Florida",
+   "lead": "Anton Lundell avgjorde i förlängningen när Florida vann med 3–2 mot Nashville.",
+   "fig": [
+    "3–2",
+    "efter förlängning"
+   ],
+   "teams": [
+    "nhl:FLA",
+    "nhl:NSH"
+   ],
+   "body": [
+    "Matchen gick till förlängning efter 2–2 i full tid, och där var det Anton Lundell som satte segermålet för Panthers.",
+    "Florida har nu 23 segrar och delar förstaplatsen i Atlantic med Ottawa. Nashville tog med sig en poäng och har 20 segrar, tio förluster och nio förluster efter full tid."
+   ],
+   "sources": []
+  },
+  {
+   "id": "jets-sharks-0-5",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nhl",
+   "game": "nhl:WPG-SJ:2026-12-29",
+   "title": "Sharks sju raka – Nedeljkovic nollade Winnipeg",
+   "lead": "San Jose vann med 5–0 i Winnipeg och tog sin sjunde raka seger. Alex Nedeljkovic höll nollan.",
+   "fig": [
+    "7",
+    "raka segrar för San Jose"
+   ],
+   "teams": [
+    "nhl:WPG",
+    "nhl:SJ"
+   ],
+   "body": [
+    "Sharks fortsätter sin starka vinter. Mot Winnipeg blev det en klar bortaseger med 5–0, och målvakten Alex Nedeljkovic höll nollan.",
+    "San Jose är nu trea i Pacific med 21 segrar, 18 förluster och tre förluster efter full tid. Winnipeg står på 20 segrar och 16 förluster."
+   ],
+   "sources": []
+  },
+  {
+   "id": "hurricanes-lightning-6-2",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nhl",
+   "game": "nhl:CAR-TB:2026-12-29",
+   "title": "Carolina rullar vidare – sex mål mot Tampa Bay",
+   "lead": "Carolina vann med 6–2 mot Tampa Bay och har flest poäng i hela NHL.",
+   "fig": [
+    "6–2",
+    "Carolinas seger"
+   ],
+   "teams": [
+    "nhl:CAR",
+    "nhl:TB"
+   ],
+   "body": [
+    "Hurricanes gjorde sex mål och vann tryggt mot Lightning. Carolina har nu 29 segrar, sex förluster och tre förluster efter full tid – ligans bästa facit sett till poäng.",
+    "Tampa Bay står på 20 segrar och 14 förluster och ligger i den täta mittgruppen i Atlantic."
+   ],
+   "sources": []
+  },
+  {
+   "id": "celtics-cavaliers-134-120",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nba",
+   "game": "nba:BOS-CLE:2026-12-28",
+   "title": "Pritchard sköt sju treor – Boston tolv raka",
+   "lead": "Boston vann med 134–120 mot Cleveland och tog sin tolfte raka seger. Payton Pritchard satte sju trepoängare.",
+   "fig": [
+    "12",
+    "raka segrar för Boston"
+   ],
+   "teams": [
+    "nba:BOS",
+    "nba:CLE"
+   ],
+   "body": [
+    "Celtics fortsätter att vinna. Mot Cleveland blev det 134–120 med Payton Pritchard som skarpskytt med sju treor.",
+    "Boston leder Östkonferensen med 24 segrar och åtta förluster, tre matcher före Philadelphia. Cleveland har 15–18 och ligger åtta i öst."
+   ],
+   "sources": []
+  },
+  {
+   "id": "raptors-pelicans-108-95",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nba",
+   "game": "nba:TOR-NOP:2026-12-28",
+   "title": "Barrett 27 poäng när Toronto slog New Orleans",
+   "lead": "RJ Barrett gjorde 27 poäng när Toronto vann med 108–95 mot New Orleans.",
+   "fig": [
+    "27",
+    "poäng av RJ Barrett"
+   ],
+   "teams": [
+    "nba:TOR",
+    "nba:NOP"
+   ],
+   "body": [
+    "RJ Barrett var Torontos bäste poänggörare med 27 poäng och Raptors vann med 13 poäng.",
+    "Toronto har 13 segrar och 19 förluster. New Orleans står på 8–26 och är trea från botten i väst."
+   ],
+   "sources": []
+  },
+  {
+   "id": "suns-warriors-110-107",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nba",
+   "game": "nba:PHX-GSW:2026-12-28",
+   "title": "Booker avgjorde jämn kamp mot Warriors",
+   "lead": "Devin Booker gjorde 32 poäng när Phoenix vann med 110–107 mot Golden State.",
+   "fig": [
+    "32",
+    "poäng av Devin Booker"
+   ],
+   "teams": [
+    "nba:PHX",
+    "nba:GSW"
+   ],
+   "body": [
+    "Det skilde bara tre poäng till slut, och Devin Booker var den som bar Phoenix med 32 poäng.",
+    "Suns har nu 16 segrar och 16 förluster, en halv match före Golden State (16–17) i jakten på play in-platserna i väst."
+   ],
+   "sources": []
+  },
+  {
+   "id": "nuggets-timberwolves-101-113",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nba",
+   "game": "nba:DEN-MIN:2026-12-28",
+   "title": "Gobert tog 20 returer när Minnesota vann i Denver",
+   "lead": "Minnesota slog Denver med 113–101. Jaden McDaniels gjorde 25 poäng och Rudy Gobert tog 20 returer.",
+   "fig": [
+    "20",
+    "returer av Rudy Gobert"
+   ],
+   "teams": [
+    "nba:DEN",
+    "nba:MIN"
+   ],
+   "body": [
+    "Jaden McDaniels ledde Timberwolves med 25 poäng och Rudy Gobert dominerade under korgarna med 20 returer.",
+    "Minnesota har 22 segrar och tolv förluster och delar fjärdeplatsen i väst med Memphis. Denver står på 18–13."
+   ],
+   "sources": []
+  },
+  {
+   "id": "wild-goldenknights-4-3-boldy",
+   "date": "2026-12-29T16:50+01:00",
+   "league": "nhl",
+   "game": "nhl:MIN-VGK:2026-12-28",
+   "title": "Boldy behövde 32 sekunder i förlängningen",
+   "lead": "Matt Boldy avgjorde efter bara 32 sekunder i förlängningen när Minnesota vann med 4–3 mot Vegas.",
+   "fig": [
+    "0.32",
+    "in i förlängningen kom avgörandet"
+   ],
+   "teams": [
+    "nhl:MIN",
+    "nhl:VGK"
+   ],
+   "body": [
+    "Efter 3–3 i full tid gick det snabbt i förlängningen. Matt Boldy satte segermålet redan efter 32 sekunder.",
+    "Minnesota leder Central med 25 segrar, nio förluster och sju förluster efter full tid. Vegas tog en poäng och har nu hela elva förluster efter full tid."
+   ],
+   "sources": []
+  },
   {
    "id": "clippers-76ers-117-119",
    "date": "2026-12-29T04:55+01:00",
