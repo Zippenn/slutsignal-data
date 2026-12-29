@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T17:40+01:00",
- "source": "basketball-reference.com, nba.com, cbssports.com, vavel.com, si.com, espn.com",
+ "updated": "2026-12-29T04:07+01:00",
+ "source": "espn.com, nba.com, basketball-reference.com, cbssports.com",
  "cols": [
   "V",
   "F"
@@ -16,52 +16,52 @@
      8
     ],
     [
+     "PHI",
+     "Philadelphia 76ers",
+     21,
+     11
+    ],
+    [
      "MIA",
      "Miami Heat",
      20,
-     11
-    ],
-    [
-     "PHI",
-     "Philadelphia 76ers",
-     20,
-     11
-    ],
-    [
-     "ATL",
-     "Atlanta Hawks",
-     18,
      12
     ],
     [
      "DET",
      "Detroit Pistons",
+     19,
+     13
+    ],
+    [
+     "ATL",
+     "Atlanta Hawks",
      18,
      13
     ],
     [
      "ORL",
      "Orlando Magic",
-     16,
+     17,
      14
     ],
     [
      "NYK",
      "New York Knicks",
-     15,
+     16,
      16
     ],
     [
      "CLE",
      "Cleveland Cavaliers",
-     14,
+     15,
      17
     ],
     [
      "IND",
      "Indiana Pacers",
      14,
-     17
+     18
     ],
     [
      "CHI",
@@ -72,7 +72,7 @@
     [
      "CHA",
      "Charlotte Hornets",
-     12,
+     13,
      18
     ],
     [
@@ -85,19 +85,19 @@
      "BKN",
      "Brooklyn Nets",
      12,
-     19
+     20
     ],
     [
      "WAS",
      "Washington Wizards",
      12,
-     20
+     21
     ],
     [
      "MIL",
      "Milwaukee Bucks",
      5,
-     27
+     28
     ]
    ]
   },
@@ -107,32 +107,32 @@
     [
      "SAS",
      "San Antonio Spurs",
-     27,
+     28,
      6
     ],
     [
      "LAL",
      "Los Angeles Lakers",
-     23,
+     24,
      8
     ],
     [
      "HOU",
      "Houston Rockets",
      22,
-     8
+     9
     ],
     [
      "MEM",
      "Memphis Grizzlies",
      22,
-     11
+     12
     ],
     [
      "MIN",
      "Minnesota Timberwolves",
      21,
-     11
+     12
     ],
     [
      "DAL",
@@ -143,20 +143,26 @@
     [
      "DEN",
      "Denver Nuggets",
-     17,
+     18,
      12
+    ],
+    [
+     "OKC",
+     "Oklahoma City Thunder",
+     18,
+     14
     ],
     [
      "POR",
      "Portland Trail Blazers",
      17,
-     14
+     15
     ],
     [
-     "OKC",
-     "Oklahoma City Thunder",
-     17,
-     14
+     "GSW",
+     "Golden State Warriors",
+     16,
+     16
     ],
     [
      "PHX",
@@ -165,15 +171,9 @@
      16
     ],
     [
-     "GSW",
-     "Golden State Warriors",
-     15,
-     16
-    ],
-    [
      "UTA",
      "Utah Jazz",
-     8,
+     9,
      24
     ],
     [
@@ -186,33 +186,18 @@
      "LAC",
      "LA Clippers",
      6,
-     24
+     25
     ],
     [
      "SAC",
      "Sacramento Kings",
      4,
-     25
+     26
     ]
    ]
   }
  ],
  "games": [
-  "2026-12-16T01:00Z CLE SAS 113-117 ; Wembanyama 39 poäng och 12 returer",
-  "2026-12-16T04:00Z POR DEN 111-120 ; Jokic 30 poäng",
-  "2026-12-17T00:00Z BOS WAS 119-114",
-  "2026-12-17T00:00Z CHA LAC 109-86",
-  "2026-12-17T00:00Z DET PHX 108-120",
-  "2026-12-17T00:00Z IND GSW 129-106",
-  "2026-12-17T00:00Z ORL CLE 112-130",
-  "2026-12-17T00:30Z BKN DAL 118-124",
-  "2026-12-17T00:30Z TOR SAS 93-106",
-  "2026-12-17T01:00Z CHI UTA 131-96",
-  "2026-12-17T01:00Z MEM MIA 113-106",
-  "2026-12-17T01:00Z NOP NYK 113-114",
-  "2026-12-17T01:00Z OKC SAC 113-102",
-  "2026-12-17T01:30Z HOU MIL 122-111",
-  "2026-12-17T02:30Z MIN LAL 118-121",
   "2026-12-18T00:00Z IND POR 100-108",
   "2026-12-18T00:00Z PHI DAL 111-108",
   "2026-12-18T02:00Z DEN ATL 115-122",
@@ -282,6 +267,14 @@
   "2026-12-27T00:00Z ORL TOR 94-84",
   "2026-12-27T01:00Z CHI DET 106-115",
   "2026-12-27T01:00Z DAL PHX 117-109",
-  "2026-12-27T03:30Z LAC MEM 100-122"
+  "2026-12-27T03:30Z LAC MEM 100-122",
+  "2026-12-27 MIA CHA 123-129",
+  "2026-12-27 HOU OKC 102-119",
+  "2026-12-27 SAS ATL 132-96",
+  "2026-12-27 DEN IND 125-102",
+  "2026-12-27 SAC UTA 117-122",
+  "2026-12-27 GSW MIN 105-104 ; Golden State vann med en poäng",
+  "2026-12-27 LAC PHI 117-119",
+  "2026-12-27 LAL MEM 110-98"
  ]
 }
