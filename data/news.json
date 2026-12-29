@@ -1,6 +1,239 @@
 {
- "updated": "2026-12-28T22:55+01:00",
+ "updated": "2026-12-29T04:55+01:00",
  "articles": [
+  {
+   "id": "clippers-76ers-117-119",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:LAC-PHI:2026-12-27",
+   "title": "Maxey säsongsbäst med 39 – passerade Iverson i Sixers historia",
+   "lead": "Tyrese Maxey sköt sju treor och gjorde 39 poäng när Philadelphia vände och vann med 119–117 borta mot Clippers, trots att LeBron James saknades.",
+   "fig": [
+    "39",
+    "poäng av Tyrese Maxey"
+   ],
+   "teams": [
+    "nba:LAC",
+    "nba:PHI"
+   ],
+   "body": [
+    "Clippers hade öppnat starkt och ledde med elva poäng i första perioden, men en 15–0-rusch vände matchen. Maxey stod för 17 poäng redan i den inledande kvarten och 22 före paus. Han slutade på 15 av 24 från fältet, sju av 14 från distans, åtta assist och tre steals.",
+    "I fjärde perioden tog Clippers en 11–0-serie och ledde 100–95. Maxey svarade med två raka treor, och med 1.50 kvar satte VJ Edgecombe en trea till 115–109 som gav Philadelphia tillräckligt med marginal.",
+    "Joel Embiid gjorde comeback efter tre missade matcher med en ankelskada och fick ihop 16 poäng och tio returer. Anfernee Simons gav 17 poäng från bänken och laget satte säsongsbästa 19 treor.",
+    "Enligt klubben var det Maxeys sjunde match med minst 35 poäng, fem returer, fem assist och fem treor – flest i franchisens historia, före Allen Iverson.",
+    "Philadelphia har nu 21 segrar och elva förluster och är tvåa i öst, en match före Miami. Clippers ligger näst sist i väst med 6–25."
+   ],
+   "sources": [
+    [
+     "NBA.com/Sixers",
+     "https://www.nba.com/sixers/news/tyrese-maxey-scores-season-high-39-points-against-clippers"
+    ]
+   ]
+  },
+  {
+   "id": "lakers-grizzlies-110-98",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:LAL-MEM:2026-12-27",
+   "title": "Febersjuke Reaves sänkte Memphis med 40 poäng",
+   "lead": "Austin Reaves hade legat sjuk i två dagar men gjorde 40 poäng när Lakers slog Memphis med 110–98 utan Luka Doncic.",
+   "fig": [
+    "40",
+    "poäng av Austin Reaves"
+   ],
+   "teams": [
+    "nba:LAL",
+    "nba:MEM"
+   ],
+   "body": [
+    "Reaves var upptagen som osäker, hoppade över morgonträningen och bestämde sig för att spela ungefär en timme före start. Han svarade med 40 poäng och nio assist, varav 17 poäng i tredje perioden, trots kramper efter paus. Quentin Grimes bidrog med 23.",
+    "Doncic missade sin andra raka match med en lårkaka. Segern bröt Lakers första förlustsvit för säsongen på två matcher och var lagets åttonde raka mot Memphis.",
+    "Hos Grizzlies gjorde Cedric Coward 16 och Cam Spencer 15 poäng. Lakers är tvåa i väst med 24–8."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies"
+    ],
+    [
+     "Manila Bulletin",
+     "https://mb.com.ph/2026/12/28/spurs-overcome-wembys-absence-as-harper-castle-lead-rout-of-hawks-for-fifth-straight-win"
+    ]
+   ]
+  },
+  {
+   "id": "kings-jazz-117-122",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:SAC-UTA:2026-12-27",
+   "title": "Jazz höll emot Kings jakt – Acuffs 37 poäng förgäves",
+   "lead": "Utah ledde med 19 poäng men fick kämpa in i slutminuten innan 122–117 var klart i Sacramento.",
+   "fig": [
+    "14",
+    "assist av Keyonte George"
+   ],
+   "teams": [
+    "nba:SAC",
+    "nba:UTA"
+   ],
+   "body": [
+    "Jazz satte sex av sina första sju treförsök och ledde med 15 i halvtid. Lauri Markkanen blev bäste poänggörare med 25, medan Keyonte George styrde spelet med 21 poäng och 14 assist.",
+    "Kings vann fjärde perioden med 43–27 och tog ledningen på en dunk av Precious Achiuwa. Ace Bailey gav Utah ledningen för gott med 1.19 kvar, och Cam Thomas satte fyra straffkast under de sista sekunderna. Rookien Darius Acuff gjorde 37 poäng för Sacramento, som har 4–26 och förlorat fyra raka."
+   ],
+   "sources": [
+    [
+     "theScore (AP)",
+     "https://www.thescore.com/nba/news/3694354/jazz-withstand-late-rally-by-the-nba-worst-kings-and-beat-sacramento-122-117"
+    ]
+   ]
+  },
+  {
+   "id": "warriors-wolves-105-104",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:GSW-MIN:2026-12-27",
+   "title": "Lendeborg avgjorde på straffkast – oro kring Curry",
+   "lead": "Yaxel Lendeborg gjorde 28 poäng och satte de avgörande straffkasten när Golden State slog Minnesota med 105–104. Stephen Curry skadade sig i slutskedet.",
+   "fig": [
+    "1",
+    "poängs marginal"
+   ],
+   "teams": [
+    "nba:GSW",
+    "nba:MIN"
+   ],
+   "body": [
+    "Warriors ledde med 20 poäng i andra perioden men Minnesota knappade in och tog ledningen sent i tredje. Med under en minut kvar låg Golden State under med 100–104.",
+    "Lendeborg reducerade med en trea, blockerade sedan LaMelo Balls avslut i andra änden och drog på sig en foul. Han satte båda straffkasten med 26 sekunder kvar, och Ayo Dosunmus försök från 35 fot vid slutsignalen gick inte i.",
+    "Curry gjorde 23 poäng men skadade sig under slutminuterna. Han ska enligt AP undersökas med magnetröntgen av knät.",
+    "För Minnesota gjorde Jaden McDaniels 22 poäng och Rudy Gobert 17 poäng och 14 returer. Jonathan Kuminga lämnade matchen tidigt i tredje perioden med en axelskada.",
+    "Golden State hade förlorat tre raka och sex av sju före matchen och har nu 16–16."
+   ],
+   "sources": [
+    [
+     "CBS News Bay Area (AP)",
+     "https://www.cbsnews.com/sanfrancisco/news/lendeborg-scores-28-points-hits-key-free-throws-to-lift-warriors-to-105-104-win-over-timberwolves/"
+    ],
+    [
+     "WRAL (AP)",
+     "https://www.wral.com/news/ap/fe727-lendeborg-scores-28-points-hits-key-free-throws-to-lift-warriors-to-105-104-win-over-timberwolves/"
+    ]
+   ]
+  },
+  {
+   "id": "nuggets-pacers-125-102",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:DEN-IND:2026-12-27",
+   "title": "Murray 38 poäng när Denver tog fjärde raka",
+   "lead": "Jamal Murray och Nikola Jokic var för mycket för ett decimerat Indiana, som föll med 125–102.",
+   "fig": [
+    "38",
+    "poäng av Jamal Murray"
+   ],
+   "teams": [
+    "nba:DEN",
+    "nba:IND"
+   ],
+   "body": [
+    "Denver låg aldrig under, ledde med 16 i halvtid och avgjorde i fjärde perioden då Murray gjorde elva poäng på sju minuter. Jokic noterades för 24 poäng och tolv assist. Tre av Nuggets fyra raka segrar har kommit med minst 22 poängs marginal.",
+    "Pacers saknade bland andra Pascal Siakam, Aaron Nesmith och Tyrese Haliburton. Jay Huff blev bäst med 21 poäng från bänken. Denver har 18–12 i väst."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nba/articles/murray-scores-38-nuggets-beat-034005728.html"
+    ]
+   ]
+  },
+  {
+   "id": "spurs-hawks-132-96",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:SAS-ATL:2026-12-27",
+   "title": "Spurs krossade Atlanta utan Wembanyama",
+   "lead": "Dylan Harper och Stephon Castle ledde San Antonio till 132–96 och femte raka segern – trots att Victor Wembanyama vilade en stukad fotled.",
+   "fig": [
+    "28–6",
+    "Spurs facit – bäst i NBA"
+   ],
+   "teams": [
+    "nba:SAS",
+    "nba:ATL"
+   ],
+   "body": [
+    "Harper gjorde 26 poäng, bland annat en trea från bortom mittlinjen när första perioden tog slut. Castle fick ihop 24 och Carter Bryant satte personbästa med 21. Spurs ledde 65–41 i halvtid och som mest med 34.",
+    "Wembanyama skadade fotleden i julmatchen mot New York, och även De'Aaron Fox och Keldon Johnson saknades. För Atlanta var det säsongens största förlust; Jalen Wilson gjorde 16 poäng.",
+    "San Antonio har vunnit elva av sina senaste tolv matcher och toppar ligan med 28 segrar och sex förluster."
+   ],
+   "sources": [
+    [
+     "Manila Bulletin (AP)",
+     "https://mb.com.ph/2026/12/28/spurs-overcome-wembys-absence-as-harper-castle-lead-rout-of-hawks-for-fifth-straight-win"
+    ]
+   ]
+  },
+  {
+   "id": "heat-hornets-123-129",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:MIA-CHA:2026-12-27",
+   "title": "Hornets vände 22 poängs underläge i Miami",
+   "lead": "Brandon Miller gjorde 33 poäng när Charlotte reste sig från ett stort underläge och slog Heat med 129–123 – lagets åttonde seger på nio matcher.",
+   "fig": [
+    "22",
+    "poäng som Hornets hämtade in"
+   ],
+   "teams": [
+    "nba:MIA",
+    "nba:CHA"
+   ],
+   "body": [
+    "Charlotte låg under med 22 poäng i andra perioden men vann sedan tredje med 38–19. Under en period på 19 minuter, från mitten av andra kvarten in i den fjärde, vann gästerna med 70–29.",
+    "Miller fick hjälp av Grayson Allen med 24 poäng, Grant Williams med 19 och Dennis Schröder med 17. Hornets spelade andra matchen på två kvällar och har bara förlorat en av de senaste nio.",
+    "Det var andra gången i december som Charlotte vänt ett underläge på över 20 poäng – mot Washington den 12 december hämtade laget in 23.",
+    "Hornets har 13–18 och är elva i öst. Miami tappade andraplatsen till Philadelphia och har 20–12."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/brandon-miller-scores-33-hornets-142007903.html"
+    ]
+   ]
+  },
+  {
+   "id": "rockets-thunder-102-119",
+   "date": "2026-12-29T04:55+01:00",
+   "league": "nba",
+   "game": "nba:HOU-OKC:2026-12-27",
+   "title": "Skrällen i Houston: Thunder-reserverna körde över Rockets",
+   "lead": "Utan Shai Gilgeous-Alexander och en rad andra ordinarie vann Oklahoma City med 119–102 i Houston. Jared McCain gjorde 29 poäng.",
+   "fig": [
+    "48–15",
+    "Thunders bänkpoäng mot Houstons"
+   ],
+   "teams": [
+    "nba:HOU",
+    "nba:OKC"
+   ],
+   "body": [
+    "Thunder saknade bland andra Gilgeous-Alexander, Isaiah Hartenstein, Alex Caruso, Jalen Williams och Chet Holmgren. Enligt ESPN var laget 17,5 poängs underdog, säsongens största skräll i ligan.",
+    "Houston ledde 60–56 i halvtid efter 25 poäng av Alperen Sengun före paus. I tredje perioden vände Thunder med två ruscher och tog ledningen för gott, och i fjärde ökade gästerna till som mest 20 poäng.",
+    "McCain gjorde 21 av sina 29 poäng efter paus och satte fem treor. Nikola Topic noterades för personbästa 20 poäng och Bennett Stirtz för 19 poäng och åtta assist.",
+    "Sengun slutade på 36 poäng och 18 returer, men Rockets träffade bara fem av 26 treförsök. Kevin Durant gjorde 18 poäng.",
+    "Oklahoma City har 18–14 och är åtta i väst, medan Houston ligger trea med 22–9."
+   ],
+   "sources": [
+    [
+     "Yahoo Sports (AP)",
+     "https://sports.yahoo.com/nba/articles/jared-mccain-scores-29-injury-231547498.html"
+    ],
+    [
+     "ESPN",
+     "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset"
+    ]
+   ]
+  },
   {
    "id": "rogle-farjestad-3-2-ot-1228",
    "date": "2026-12-28T22:55+01:00",
