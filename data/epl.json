@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:15+01:00",
+ "updated": "2026-12-29T23:59+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de, thescore.com",
  "cols": [
   "V",
@@ -28,7 +28,7 @@
      "MCI",
      "Manchester City",
      9,
-     4,
+     5,
      3
     ],
     [
@@ -95,15 +95,15 @@
      6
     ],
     [
-     "NFO",
-     "Nottingham Forest",
+     "EVE",
+     "Everton",
      4,
-     6,
+     7,
      7
     ],
     [
-     "EVE",
-     "Everton",
+     "NFO",
+     "Nottingham Forest",
      4,
      6,
      7
@@ -186,7 +186,7 @@
   "2026-12-27T19:00Z CRY ARS 1-1",
   "2026-12-29T19:30Z HUL LEE 0-5 ; Leeds krossade Hull och gick upp på fjärdeplats",
   "2026-12-29T19:30Z TOT BRI 1-1",
-  "2026-12-29T20:15Z EVE MCI",
+  "2026-12-29T20:15Z EVE MCI 0-0 ; Mållöst, Rulli höll nollan i sin Premier League-debut för City",
   "2026-12-30T19:30Z COV BRE",
   "2026-12-30T19:30Z CRY BOU",
   "2026-12-30T19:30Z FUL ARS",
