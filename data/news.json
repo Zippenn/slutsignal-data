@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-29T16:50+01:00",
+ "updated": "2026-12-29T21:45+01:00",
  "articles": [
+  {
+   "id": "lulea-umea-86-72-norrlandsderby",
+   "date": "2026-12-29T21:45+01:00",
+   "league": "basketligan",
+   "game": "basketligan:LUL-UME:2026-12-29",
+   "title": "BC Luleå vann norrlandsmötet mot Umeå",
+   "lead": "BC Luleå tog hand om Umeå på hemmaplan och vann med 86–72. Segern håller Luleå kvar tätt bakom serieledarna.",
+   "fig": [
+    "86–72",
+    "Luleås hemmaseger mot Umeå"
+   ],
+   "teams": [
+    "basketligan:LUL",
+    "basketligan:UME"
+   ],
+   "body": [
+    "BC Luleå hade kontroll på tisdagskvällens möte med Umeå och vann till slut med 14 poäng, 86–72. Det var lagets trettonde seger för säsongen.",
+    "Luleå ligger trea i Basketligan med 13 segrar och 5 förluster, bara en seger bakom Norrköping och Jämtland som båda har 14–4. För Umeå blev det den fjortonde förlusten, och laget ligger näst sist med fyra vunna matcher, en före jumbon Högsbo."
+   ],
+   "sources": []
+  },
   {
    "id": "canucks-kings-2-3-doughty",
    "date": "2026-12-29T16:50+01:00",
