@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:07+01:00",
+ "updated": "2026-12-29T16:25+01:00",
  "source": "espn.com, nba.com, basketball-reference.com, cbssports.com",
  "cols": [
   "V",
@@ -12,7 +12,7 @@
     [
      "BOS",
      "Boston Celtics",
-     23,
+     24,
      8
     ],
     [
@@ -55,7 +55,7 @@
      "CLE",
      "Cleveland Cavaliers",
      15,
-     17
+     18
     ],
     [
      "IND",
@@ -78,7 +78,7 @@
     [
      "TOR",
      "Toronto Raptors",
-     12,
+     13,
      19
     ],
     [
@@ -131,7 +131,7 @@
     [
      "MIN",
      "Minnesota Timberwolves",
-     21,
+     22,
      12
     ],
     [
@@ -144,7 +144,7 @@
      "DEN",
      "Denver Nuggets",
      18,
-     12
+     13
     ],
     [
      "OKC",
@@ -159,16 +159,16 @@
      15
     ],
     [
-     "GSW",
-     "Golden State Warriors",
+     "PHX",
+     "Phoenix Suns",
      16,
      16
     ],
     [
-     "PHX",
-     "Phoenix Suns",
-     15,
-     16
+     "GSW",
+     "Golden State Warriors",
+     16,
+     17
     ],
     [
      "UTA",
@@ -180,7 +180,7 @@
      "NOP",
      "New Orleans Pelicans",
      8,
-     25
+     26
     ],
     [
      "LAC",
@@ -198,9 +198,6 @@
   }
  ],
  "games": [
-  "2026-12-18T00:00Z IND POR 100-108",
-  "2026-12-18T00:00Z PHI DAL 111-108",
-  "2026-12-18T02:00Z DEN ATL 115-122",
   "2026-12-19T00:00Z CHA OKC 121-109",
   "2026-12-19T00:00Z MIA LAC 117-106",
   "2026-12-19T00:00Z WAS NYK 108-105",
@@ -275,6 +272,10 @@
   "2026-12-27 SAC UTA 117-122",
   "2026-12-27 GSW MIN 105-104 ; Golden State vann med en poäng",
   "2026-12-27 LAC PHI 117-119",
-  "2026-12-27 LAL MEM 110-98"
+  "2026-12-27 LAL MEM 110-98",
+  "2026-12-28 BOS CLE 134-120 ; Bostons tolfte raka seger, Payton Pritchard sju trepoängare",
+  "2026-12-28 TOR NOP 108-95 ; RJ Barrett 27 poäng",
+  "2026-12-28 PHX GSW 110-107 ; Devin Booker 32 poäng",
+  "2026-12-28 DEN MIN 101-113 ; Jaden McDaniels 25 poäng, Gobert 20 returer"
  ]
 }
