@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T21:00+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, nhl.com, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com",
+ "updated": "2026-12-29T21:00+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com, tvmatchen.nu, foxsports.com, headlinesbriefing.substack.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -221,29 +221,29 @@
   ],
   "shl": [
    [
+    "Fredrik Olofsson",
+    "Rögle",
+    "Kvitterade till 2–2 och avgjorde i förlängningen när Rögle slog Färjestad i måndags"
+   ],
+   [
+    "Joona Koppanen",
+    "Luleå",
+    "Mål när Luleå slog Linköping med 3–0 i måndags, två mål mot Skellefteå på annandagen"
+   ],
+   [
+    "Mikkel Aagaard",
+    "Skellefteå",
+    "Två mål när Skellefteå vann med 6–3 borta mot Timrå i måndags"
+   ],
+   [
     "Anton Rödin",
     "Brynäs",
     "Ett mål och två assist när Brynäs slog Timrå med 5–1 på annandagen"
    ],
    [
-    "Joona Koppanen",
-    "Luleå",
-    "Två mål när Luleå vann med 3–1 borta mot Skellefteå på annandagen"
-   ],
-   [
     "Jonathan Pudas",
     "Skellefteå",
     "Ett mål och två assist när Skellefteå vann med 4–0 mot Malmö i lördags"
-   ],
-   [
-    "Viktor Lodin",
-    "Färjestad",
-    "1+2 mot Örebro i torsdags, 29 poäng (13+16) på 24 matcher, delar ledningen i poängligan"
-   ],
-   [
-    "Lukas Elvenes",
-    "Växjö",
-    "22 poäng (4+18) på 20 matcher"
    ]
   ],
   "hockeyallsvenskan": [
@@ -302,29 +302,29 @@
   ],
   "nhl": [
    [
+    "Macklin Celebrini",
+    "San Jose Sharks",
+    "1+1 när San Jose slog Winnipeg med 5–0 i måndags, poäng i 15 raka matcher (7+19), klubbrekord"
+   ],
+   [
+    "Will Smith",
+    "San Jose Sharks",
+    "Powerplaymål mot Winnipeg i måndags, poäng i tio raka matcher"
+   ],
+   [
     "Alex Tuch",
     "Washington Capitals",
     "Hattrick när Washington slog Columbus med 6–4 i lördags, 19 mål, flest i laget"
    ],
    [
+    "Connor McDavid",
+    "Edmonton Oilers",
+    "85 poäng (27+58) på 40 matcher, leder poängligan"
+   ],
+   [
     "Tage Thompson",
     "Buffalo Sabres",
-    "Två mål och två assist när Buffalo slog New Jersey med 5–1, sjunde raka segern"
-   ],
-   [
-    "Macklin Celebrini",
-    "San Jose Sharks",
-    "Poäng i 14 raka matcher (6+18), tangerar klubbrekordet"
-   ],
-   [
-    "Adrian Kempe",
-    "Los Angeles Kings",
-    "Hattrick och två assist, 5 poäng, när Los Angeles slog Minnesota med 9–3 i tisdags"
-   ],
-   [
-    "Rasmus Dahlin",
-    "Buffalo Sabres",
-    "Poäng i åtta raka matcher, 13 poäng (2+11) under sviten"
+    "Mål mot Detroit i måndags, 44 poäng (23+21) på 38 matcher"
    ]
   ],
   "nba": [
@@ -349,9 +349,9 @@
     "41 poäng och 15 assist när Dallas slog Phoenix med 117–109 i lördags"
    ],
    [
-    "Victor Wembanyama",
-    "San Antonio Spurs",
-    "41 poäng och 13 returer när San Antonio slog New York med 93–91 på juldagen"
+    "Devin Booker",
+    "Phoenix Suns",
+    "32 poäng när Phoenix slog Golden State med 110–107 i måndags"
    ]
   ],
   "basketligan": [
@@ -498,7 +498,7 @@
    [
     "Joe Burrow",
     "Cincinnati Bengals",
-    "4 TD-passningar när Cincinnati slog Indianapolis med 41–23 i lördags, flest passningsyards i NFL"
+    "4 TD-passningar när Cincinnati slog Indianapolis med 41–23 i lördags, 36 TD, flest i NFL"
    ],
    [
     "Garrett Wilson",
@@ -506,9 +506,9 @@
     "7 mottagningar för 126 yards när Jets vann med 34–0 mot New England i söndags"
    ],
    [
-    "Sean Tucker",
-    "Tampa Bay Buccaneers",
-    "125 löpyards och en touchdown när Tampa Bay slog Atlanta med 26–9 i söndags"
+    "Jahmyr Gibbs",
+    "Detroit Lions",
+    "94 löpyards och två touchdowns när Detroit slog Giants med 17–10 i måndags"
    ],
    [
     "Jaxon Smith-Njigba",
