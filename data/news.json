@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-29T23:55+01:00",
+ "updated": "2026-12-30T00:50+01:00",
  "articles": [
+  {
+   "id": "everton-city-0-0-rulli",
+   "date": "2026-12-30T00:50+01:00",
+   "league": "epl",
+   "game": "epl:EVE-MCI:2026-12-29",
+   "title": "Everton stängde dörren – City tappade mark i guldjakten",
+   "lead": "Manchester City kom inte runt Evertons försvar på Hill Dickinson Stadium. Mållösa 0–0 gör att Arsenal kan dra ifrån i toppen.",
+   "fig": [
+    "0–0",
+    "Rulli höll nollan i sin Premier League-debut"
+   ],
+   "teams": [
+    "epl:EVE",
+    "epl:MCI"
+   ],
+   "body": [
+    "Gerónimo Rulli fick chansen i Citys mål i stället för Gianluigi Donnarumma och fick jobba tidigt, när ett skott från Tyrique George studsade ut i straffområdet. Argentinaren klarade sig igenom kvällen utan insläppt mål i sin första Premier League-match för klubben.",
+    "Everton hade flera av matchens bästa lägen. Kiernan Dewsbury-Hall sköt hårt men rakt på Rulli, och hemmalaget pressade högt – enligt Opta vann Everton bollen på sista tredjedelen tio gånger, flest av något lag mot City i ligan sedan december 2023.",
+    "I andra änden blev det en frustrerande kväll för Erling Haaland i hans 150:e Premier League-match. Ett avslut nickades bort på mållinjen av James Tarkowski och en nick gick utanför, medan Antoine Semenyo sköt högt över efter en rusning in i banan.",
+    "Poängen räckte inte för att ta City närmare än tre poäng bakom serieledande Arsenal, som kan gå sex poäng före med seger mot Fulham på onsdag. Everton ligger på trettondeplats och väntar fortfarande på sin första ligaseger sedan början av november."
+   ],
+   "sources": [
+    [
+     "Newshub",
+     "https://www.newshub.co.uk/sport/2026/12/29/everton-hold-man-city-0-0-at-hill-dickinson-stadium/"
+    ],
+    [
+     "NewsBytes",
+     "https://www.newsbytesapp.com/news/sports/everton-and-manchester-city-draw-0-0-in-premier-league/story"
+    ]
+   ]
+  },
   {
    "id": "hull-leeds-0-5-stach",
    "date": "2026-12-29T23:55+01:00",
