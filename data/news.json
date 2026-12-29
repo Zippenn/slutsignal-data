@@ -1,6 +1,329 @@
 {
- "updated": "2026-12-29T21:45+01:00",
+ "updated": "2026-12-29T23:55+01:00",
  "articles": [
+  {
+   "id": "hull-leeds-0-5-stach",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "epl",
+   "game": "epl:HUL-LEE:2026-12-29",
+   "title": "Leeds körde över Hull – fem mål och fjärdeplats",
+   "lead": "Leeds avslutade 2026 med sin största seger för säsongen. 5–0 borta mot Hull tog laget upp på fjärdeplats i Premier League.",
+   "fig": [
+    "0–5",
+    "Leeds största seger för säsongen"
+   ],
+   "teams": [
+    "epl:HUL",
+    "epl:LEE"
+   ],
+   "body": [
+    "Det tog bara fem minuter innan Dominic Calvert-Lewin satte straffen sedan Matt Crooks tagit bollen med handen. Det var anfallarens 17:e Premier League-mål under kalenderåret 2026.",
+    "Före paus var matchen i praktiken avgjord. James Justin slog in en retur i 37:e minuten och knappt tre minuter senare nickade Nico Elvedi in 3–0 på en hörna från Sean Longstaff.",
+    "Inhopparen Anton Stach stod för slutackordet med två mål på sju minuter – först ett långskott i 80:e minuten, sedan en volley på inlägg från Harry Wilson strax före slutet.",
+    "För Hull, som saknade över tio spelare, var det första förlusten på hemmaplan i ligan sedan uppflyttningen och första gången laget släppt in mer än två mål i en ligamatch. Hull ligger kvar på tiondeplats, medan Leeds nu har 30 poäng och bara Arsenal, Brighton och Manchester City framför sig."
+   ],
+   "sources": [
+    [
+     "Sky Sports",
+     "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league"
+    ]
+   ]
+  },
+  {
+   "id": "tottenham-brighton-1-1-marmoush",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "epl",
+   "game": "epl:TOT-BRI:2026-12-29",
+   "title": "Marmoush tillbaka i målprotokollet – men Brighton tog en poäng",
+   "lead": "Omar Marmoush gav Tottenham ledningen redan efter fyra minuter, men Charalampos Kostoulas kvitterade och tvåan Brighton fick nöja sig med 1–1.",
+   "fig": [
+    "1–1",
+    "Spurs sjunde raka obesegrade hemmamatch – klubbrekord"
+   ],
+   "teams": [
+    "epl:TOT",
+    "epl:BRI"
+   ],
+   "body": [
+    "Marmoush, som startade för första gången sedan 6 december, sprang sig fri på en nickskarv från Mathys Tel och placerade in 1–0 efter fyra minuter.",
+    "Brighton svarade i 33:e minuten när Pascal Gross snabbt slog en frispark till Charalampos Kostoulas, som styrde in sitt tionde mål för säsongen.",
+    "Båda lagen hade lägen att avgöra. Marmoush och Pedro Porro träffade målramen för Spurs, och Bart Verbruggen gjorde en fin räddning på Lucas Bergvall. I slutminuterna missade Luca Williams-Barnett en retur efter Porros stolpträff.",
+    "Brighton ligger kvar tvåa, fyra poäng efter Arsenal. Tottenham är elva och har nu gått obesegrade i sju raka hemmamatcher i ligan, vilket är nytt klubbrekord."
+   ],
+   "sources": [
+    [
+     "ESPN",
+     "https://www.espn.com/soccer/report/_/gameId/401879186"
+    ]
+   ]
+  },
+  {
+   "id": "oskarshamn-nybro-3-2-markman",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:IKO-NYB:2026-12-29",
+   "title": "Markman dubbel – Oskarshamn ny serieledare",
+   "lead": "Ludvig Markman gjorde två mål när IK Oskarshamn vände och slog Nybro med 3–2. Segern lyfte laget upp i serieledning.",
+   "fig": [
+    "63",
+    "poäng – IKO etta, en före Kalmar"
+   ],
+   "teams": [
+    "hockeyallsvenskan:IKO",
+    "hockeyallsvenskan:NYB"
+   ],
+   "body": [
+    "Nybro tog ledningen genom Joel Kant i första perioden, men Ludvig Markman kvitterade innan pausvilan. I andra perioden gjorde Ville Svensson och Markman varsitt mål, och IKO ledde 3–1.",
+    "Jesper Mångs reducerade i tredje perioden och Nybro var nära kvittering, men hemmalaget höll undan inför fullsatt Be-Ge Hockey Center.",
+    "Det var Oskarshamns fjärde raka seger och tredje av tre möjliga mot Nybro i år. IKO har nu 63 poäng och leder ett mycket jämnt toppskikt där Kalmar, Södertälje, AIK och Leksand ligger inom fyra poäng."
+   ],
+   "sources": [
+    [
+     "Oskarshamns-Nytt",
+     "https://www.oskarshamns-nytt.se/vinst-mot-nybro-ik-oskarshamn-serieledare-i-hockeyallsvenskan/"
+    ]
+   ]
+  },
+  {
+   "id": "visby-roma-sodertalje-2-8",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:VRH-SSK:2026-12-29",
+   "title": "Södertälje krossade Visby/Roma med åtta mål",
+   "lead": "Södertälje SK gjorde processen kort på Gotland och vann med 8–2 – kvällens största seger i Hockeyallsvenskan.",
+   "fig": [
+    "2–8",
+    "Kvällens målrikaste match"
+   ],
+   "teams": [
+    "hockeyallsvenskan:VRH",
+    "hockeyallsvenskan:SSK"
+   ],
+   "body": [
+    "Visby/Roma kom in i matchen med två raka segrar, men efter drygt 13 minuter ledde Södertälje redan med 4–0 och matchen var i praktiken över.",
+    "Segern håller Södertälje kvar i toppstriden på 61 poäng, två bakom serieledande Oskarshamn. Visby/Roma är fortsatt jumbo med 27 poäng."
+   ],
+   "sources": [
+    [
+     "Helagotland",
+     "https://www.helagotland.se/sport/ishockey/artikel/visby-roma-krossas-hemma-av-sodertalje-sk/r0evy29j"
+    ]
+   ]
+  },
+  {
+   "id": "vimmerby-aik-4-3-lejon-hattrick",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:VIM-AIK:2026-12-29",
+   "title": "Lejon fullbordade hattricket i förlängningen – Vimmerby fällde AIK",
+   "lead": "21-årige Hugo Lejon gjorde alla tre i ett hattrick som avslutades med segermålet i förlängningen när Vimmerby slog AIK med 4–3.",
+   "fig": [
+    "1.17",
+    "in i förlängningen kom Lejons avgörande"
+   ],
+   "teams": [
+    "hockeyallsvenskan:VIM",
+    "hockeyallsvenskan:AIK"
+   ],
+   "body": [
+    "Vimmerby låg under med 0–1 men vände till 2–1 efter två perioder och gjorde 3–1 tidigt i tredje. AIK tog sedan över matchen och kvitterade till 3–3 under de sista tio minuterna.",
+    "I förlängningen avgjorde Hugo Lejon efter 1.17 på passningar från Anton Carlsson och Max Karlsson, och fullbordade därmed sitt hattrick.",
+    "AIK tog en poäng och har 60, fjärde i tabellen. Vimmerby har 36 poäng och ligger näst sist."
+   ],
+   "sources": [
+    [
+     "Vimmerby Tidning",
+     "https://www.vimmerbytidning.se/sport/ishockey/artikel/lejons-hattrick-sankte-aik-sjukt-roligt-att-fa-bocka-av-det/lw6z107j"
+    ]
+   ]
+  },
+  {
+   "id": "leksand-vasteras-1-4",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:LIF-VIK:2026-12-29",
+   "title": "Västerås vände och vann i Leksand",
+   "lead": "Oliver Larsen gav Leksand ledningen tidigt, men Västerås gjorde fyra raka mål och vann med 4–1 på bortaplan.",
+   "fig": [
+    "1–4",
+    "Fyra obesvarade Västeråsmål"
+   ],
+   "teams": [
+    "hockeyallsvenskan:LIF",
+    "hockeyallsvenskan:VIK"
+   ],
+   "body": [
+    "Larsen satte 1–0 efter bara 1.28. I andra perioden vände Västerås genom Lukas Zetterberg och Fabian Hellström, vars mål var hans tionde för säsongen. I tredje perioden ökade Måns Gudmundsson och Carl Jakobsson till 4–1.",
+    "Leksand blir kvar på femteplats med 59 poäng, fyra efter serieledande Oskarshamn. Västerås klättrar till 38 poäng på elfte plats."
+   ],
+   "sources": [
+    [
+     "GP",
+     "https://www.gp.se/sport/seger-for-vasteras-mot-leksand-i-hockeyallsvenskan.62acce43-da40-5347-ac21-673fada3706c"
+    ]
+   ]
+  },
+  {
+   "id": "bik-karlskoga-kalmar-5-4",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:BIK-KAL:2026-12-29",
+   "title": "BIK Karlskoga tog målrik seger mot Kalmar",
+   "lead": "BIK Karlskoga vann med 5–4 hemma mot tvåan Kalmar efter ordinarie tid.",
+   "fig": [
+    "5–4",
+    "Nio mål i Karlskoga"
+   ],
+   "teams": [
+    "hockeyallsvenskan:BIK",
+    "hockeyallsvenskan:KAL"
+   ],
+   "body": [
+    "Förlusten kostade Kalmar dyrt i toppstriden, där Oskarshamn samtidigt vann och gick upp i serieledning. Kalmar är nu tvåa med 62 poäng, en efter IKO.",
+    "BIK Karlskoga når 49 poäng och delar sjundeplatsen med Mora."
+   ],
+   "sources": [
+    [
+     "Hurbra",
+     "https://hurbra.se/hockeyallsvenskan-resultat-29-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "almtuna-modo-5-3",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:AIS-MODO:2026-12-29",
+   "title": "Almtuna slog Modo i Gränby",
+   "lead": "Almtuna vann med 5–3 hemma mot Modo och tog tre viktiga poäng.",
+   "fig": [
+    "5–3",
+    "Almtunas hemmaseger"
+   ],
+   "teams": [
+    "hockeyallsvenskan:AIS",
+    "hockeyallsvenskan:MODO"
+   ],
+   "body": [
+    "Almtuna avgjorde mot Modo under ordinarie tid i Gränby. Segern tar Almtuna till 45 poäng, samma som Östersund.",
+    "Modo blir kvar på sjätteplats med 56 poäng, sju bakom serieledaren."
+   ],
+   "sources": [
+    [
+     "Hurbra",
+     "https://hurbra.se/hockeyallsvenskan-resultat-29-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "ostersund-mora-0-2",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "hockeyallsvenskan",
+   "game": "hockeyallsvenskan:OIK-MIK:2026-12-29",
+   "title": "Mora höll nollan i Östersund",
+   "lead": "Mora IK vann med 2–0 borta mot Östersund och var kvällens enda lag i Hockeyallsvenskan som inte släppte in något mål.",
+   "fig": [
+    "0–2",
+    "Kvällens enda nolla"
+   ],
+   "teams": [
+    "hockeyallsvenskan:OIK",
+    "hockeyallsvenskan:MIK"
+   ],
+   "body": [
+    "Mora tog en kontrollerad bortaseger i Jämtland. Laget har nu 49 poäng och ligger sjua, lika med BIK Karlskoga.",
+    "Östersund blir kvar på 45 poäng och nionde plats."
+   ],
+   "sources": [
+    [
+     "Hurbra",
+     "https://hurbra.se/hockeyallsvenskan-resultat-29-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "alingsas-hammarby-28-35-stenmalm",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:AHK-HAM:2026-12-29",
+   "title": "Stenmalm nio mål när Hammarby körde över Alingsås",
+   "lead": "Hammarby vann med 35–28 borta mot Alingsås och befäste tredjeplatsen. Elliot Stenmalm var bäst med nio mål.",
+   "fig": [
+    "35–28",
+    "Hammarbys bortaseger"
+   ],
+   "teams": [
+    "handbollsligan:AHK",
+    "handbollsligan:HAM"
+   ],
+   "body": [
+    "Hammarby ledde redan med 18–13 i halvtid och släppte aldrig greppet. Elliot Stenmalm gjorde nio mål, Marcus Lennernäs sex och Alexander Morsten fem – på lika många skott.",
+    "I målet räddade Linus Bergh 18 skott, varav två straffar. Alingsås bästa skyttar var Carl Rydén med åtta mål och Arvid Boquist med sju.",
+    "Hammarby har 24 poäng och är trea, tre poäng före femmeplacerade Alingsås."
+   ],
+   "sources": [
+    [
+     "Hurbra",
+     "https://hurbra.se/handbollsligan-resultat-29-december-2026/"
+    ],
+    [
+     "GP",
+     "https://www.gp.se/sport/seger-for-hammarby-mot-alingsas-i-handbollsligan.6ab8d21c-d618-5efa-9031-166cd836108e"
+    ]
+   ]
+  },
+  {
+   "id": "skovde-lugi-32-29-mbumba",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:SKO-LUG:2026-12-29",
+   "title": "Skövde höll undan mot Lugi – Mbumba nio mål",
+   "lead": "IFK Skövde byggde upp en stor ledning före paus och vann till slut med 32–29 mot Lugi.",
+   "fig": [
+    "19–13",
+    "Skövdes ledning i halvtid"
+   ],
+   "teams": [
+    "handbollsligan:SKO",
+    "handbollsligan:LUG"
+   ],
+   "body": [
+    "Skövde var överlägset i första halvlek och gick till pausvila med sex måls ledning. Lugi vann andra halvleken med 16–13 men kom aldrig riktigt ikapp. Fidel Mbumba gjorde nio mål för hemmalaget och Jonas Samuelsson sju.",
+    "För Lugi var Albin Sjögren bäst med sju mål. Segern lyfter Skövde från åttonde till sjätte plats, medan Lugi ligger kvar på elfte plats med elva poäng."
+   ],
+   "sources": [
+    [
+     "Hurbra",
+     "https://hurbra.se/handbollsligan-resultat-29-december-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "skanela-amo-33-31",
+   "date": "2026-12-29T23:55+01:00",
+   "league": "handbollsligan",
+   "game": "handbollsligan:SKA-AMO:2026-12-29",
+   "title": "Skånela vann jämn match mot Amo",
+   "lead": "Skånela slog Amo med 33–31 efter att ha vunnit andra halvlek med två mål.",
+   "fig": [
+    "33–31",
+    "Skånelas hemmaseger"
+   ],
+   "teams": [
+    "handbollsligan:SKA",
+    "handbollsligan:AMO"
+   ],
+   "body": [
+    "Det stod 15–15 i halvtid, men Skånela var starkare efter paus. Alexander Ritter gjorde sex mål för hemmalaget och målvakten William Psajd svarade för tolv räddningar. Amos Anders Christiansen gjorde nio mål på elva skott.",
+    "Amo drog på sig sex utvisningar mot Skånelas en och träffade målramen fyra gånger. Skånela har nu tio poäng men ligger kvar på trettonde plats, medan Amo är åtta med 19 poäng."
+   ],
+   "sources": [
+    [
+     "Hurbra",
+     "https://hurbra.se/handbollsligan-resultat-29-december-2026/"
+    ]
+   ]
+  },
   {
    "id": "lulea-umea-86-72-norrlandsderby",
    "date": "2026-12-29T21:45+01:00",
