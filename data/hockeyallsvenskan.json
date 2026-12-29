@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T08:20+01:00",
- "source": "hockeyallsvenskan.se, stats.swehockey.se, hockeytabeller.se, tvmatchen.nu, unt.se",
+ "updated": "2026-12-29T23:40+01:00",
+ "source": "hockeyallsvenskan.se, stats.swehockey.se, hockeytabeller.se, tvmatchen.nu, unt.se, hurbra.se",
  "cols": [
   "V",
   "ÖV",
@@ -12,20 +12,36 @@
    "name": "",
    "rows": [
     [
+     "IKO",
+     "Oskarshamn",
+     18,
+     3,
+     3,
+     9
+    ],
+    [
      "KAL",
      "Kalmar",
      18,
      2,
      4,
-     8
+     9
     ],
     [
-     "IKO",
-     "Oskarshamn",
-     17,
-     3,
-     3,
+     "SSK",
+     "Södertälje",
+     18,
+     1,
+     5,
      9
+    ],
+    [
+     "AIK",
+     "AIK",
+     15,
+     6,
+     3,
+     8
     ],
     [
      "LIF",
@@ -33,22 +49,6 @@
      16,
      4,
      3,
-     8
-    ],
-    [
-     "AIK",
-     "AIK",
-     15,
-     6,
-     2,
-     8
-    ],
-    [
-     "SSK",
-     "Södertälje",
-     17,
-     1,
-     5,
      9
     ],
     [
@@ -57,12 +57,12 @@
      14,
      6,
      2,
-     9
+     10
     ],
     [
      "MIK",
      "Mora",
-     12,
+     13,
      3,
      4,
      12
@@ -70,7 +70,7 @@
     [
      "BIK",
      "BIK Karlskoga",
-     12,
+     13,
      3,
      4,
      14
@@ -81,15 +81,23 @@
      10,
      5,
      5,
-     12
+     13
     ],
     [
      "AIS",
      "Almtuna",
-     10,
+     11,
      5,
      2,
      15
+    ],
+    [
+     "VIK",
+     "Västerås",
+     10,
+     2,
+     4,
+     17
     ],
     [
      "NYB",
@@ -97,21 +105,13 @@
      10,
      2,
      3,
-     17
-    ],
-    [
-     "VIK",
-     "Västerås",
-     9,
-     2,
-     4,
-     17
+     18
     ],
     [
      "VIM",
      "Vimmerby",
      7,
-     3,
+     4,
      7,
      14
     ],
@@ -121,7 +121,7 @@
      5,
      5,
      2,
-     20
+     21
     ]
    ]
   }
@@ -143,12 +143,12 @@
   "2026-12-27T17:00Z KAL VIM 2-3 ; Vimmerby skrällde mot serieledaren",
   "2026-12-27T17:00Z MODO OIK 6-1",
   "2026-12-27T17:00Z MIK BIK 6-2",
-  "2026-12-29T18:00Z OIK MIK",
-  "2026-12-29T18:00Z AIS MODO",
-  "2026-12-29T18:00Z BIK KAL",
-  "2026-12-29T18:00Z LIF VIK",
-  "2026-12-29T18:00Z IKO NYB",
-  "2026-12-29T18:00Z VIM AIK",
-  "2026-12-29T18:00Z VRH SSK"
+  "2026-12-29T18:00Z OIK MIK 0-2",
+  "2026-12-29T18:00Z AIS MODO 5-3",
+  "2026-12-29T18:00Z BIK KAL 5-4",
+  "2026-12-29T18:00Z LIF VIK 1-4",
+  "2026-12-29T18:00Z IKO NYB 3-2",
+  "2026-12-29T18:00Z VIM AIK 4-3 OT",
+  "2026-12-29T18:00Z VRH SSK 2-8"
  ]
 }
