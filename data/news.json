@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-30T16:55+01:00",
+ "updated": "2026-12-30T17:50+01:00",
  "articles": [
+  {
+   "id": "pacers-clippers-120-118-oubre",
+   "date": "2026-12-30T17:50+01:00",
+   "league": "nba",
+   "game": "nba:IND-LAC:2026-12-29",
+   "title": "Oubre sänkte Clippers – Indiana vände 23 poängs underläge",
+   "lead": "Kelly Oubre Jr. satte avgörande trepoängaren från vänsterhörnet med 7,7 sekunder kvar när Indiana vände och vann med 120–118 mot LA Clippers.",
+   "fig": [
+    "23",
+    "poäng – så mycket låg Indiana under som mest"
+   ],
+   "teams": [
+    "nba:IND",
+    "nba:LAC"
+   ],
+   "body": [
+    "Clippers styrde länge matchen och vann andra perioden med 37–18. Ännu med drygt fem minuter kvar låg gästerna 15 poäng före, men Indiana avslutade med en 23–6-forcering och gjorde hela 40 poäng i fjärde perioden.",
+    "Pascal Siakam var bäst i Indiana med 26 poäng, följd av matchvinnaren Oubre på 19 och Obi Toppin på 18. Siakam drog också på sig en teknisk varning efter ordväxlingar med Aaron Gordon, som nyligen bytts till Clippers.",
+    "Gordon svarade för 21 poäng och tio returer, Keaton Wagler gjorde också 21 och Baba Miller 19 för Los Angeles.",
+    "Indiana har nu vunnit tre av fyra och står på 15–18. För Clippers fortsätter mörkret – laget har bara en seger sedan 1 december och ligger näst sist i väst med 6–26."
+   ],
+   "sources": [
+    [
+     "AP via ABC7",
+     "https://abc7.com/post/kelly-oubre-jr-hits-game-winning-3-pacers-rally-past-clippers-120-118/20206406/"
+    ]
+   ]
+  },
+  {
+   "id": "hornets-magic-102-79-reid",
+   "date": "2026-12-30T17:50+01:00",
+   "league": "nba",
+   "game": "nba:CHA-ORL:2026-12-29",
+   "title": "Hornets kvävde Orlando – nio segrar på tio matcher",
+   "lead": "Charlotte ledde hela vägen och höll Orlando till 79 poäng. Naz Reid stod för 20 poäng och tio returer i 102–79-segern.",
+   "fig": [
+    "4/32",
+    "Orlandos trepoängsskytte"
+   ],
+   "teams": [
+    "nba:CHA",
+    "nba:ORL"
+   ],
+   "body": [
+    "Hornets försvar gjorde Magic-anfallet tandlöst. Orlando träffade bara fyra av 32 försök bakom bågen och gjorde 33 poäng efter paus, lagets lägsta halvlek för säsongen. Charlotte ledde som mest med 24.",
+    "Reid, tillbaka efter en matchs frånvaro, hade också fyra trepoängare och fem assist. Brandon Miller och inhopparen Christian Anderson gjorde 18 poäng vardera, och totalt nådde sex Hornets-spelare tvåsiffrigt. Kevin Porter Jr. var bäst i Orlando med 19 poäng från bänken.",
+    "Charlotte har nu vunnit nio av de tio senaste och står på 14–18, medan Orlandos två matcher långa segersvit bröts."
+   ],
+   "sources": [
+    [
+     "The Big 1050 (AP)",
+     "https://www.thebig1050.com/2026/12/29/hornets-stifle-magic-for-9th-win-in-10-games/"
+    ]
+   ]
+  },
+  {
+   "id": "hawks-bulls-112-111-alexander-walker",
+   "date": "2026-12-30T17:50+01:00",
+   "league": "nba",
+   "game": "nba:ATL-CHI:2026-12-29",
+   "title": "Alexander-Walker tog över i fjärde – Atlanta höll undan med en poäng",
+   "lead": "Nickeil Alexander-Walker gjorde 17 av sina 28 poäng i sista perioden när Atlanta bröt en förlustsvit med 112–111 mot Chicago.",
+   "fig": [
+    "17",
+    "poäng av Alexander-Walker i fjärde perioden"
+   ],
+   "teams": [
+    "nba:ATL",
+    "nba:CHI"
+   ],
+   "body": [
+    "Chicago ledde med 50–44 i halvtid, men Atlanta tog över med en 21–8-forcering i tredje perioden där Dyson Daniels var överallt. Han slutade på 18 poäng och 15 returer. I fjärde perioden satte Alexander-Walker fyra av sex trepoängsförsök.",
+    "Det blev ändå nervöst. Norman Powell gjorde tio poäng under de sista 23 sekunderna och slutade på 17, men Bulls kom inte ända fram. Josh Giddey (15 poäng, 11 returer) och Matas Buzelis (14 poäng, 10 returer) gjorde dubbel-dubblar för Chicago.",
+    "C.J. McCollum var tillbaka i Atlanta efter 17 missade matcher med en vadskada. Hawks står nu på 19–13, medan Chicago har 13–19."
+   ],
+   "sources": [
+    [
+     "theScore",
+     "https://www.thescore.com/nba/news/3695855/nickeil-alexander-walker-helps-hawks-to-112-111-win-over-bulls-with-17-point-fourth-quarter"
+    ]
+   ]
+  },
+  {
+   "id": "senators-stars-5-2-giroux-800",
+   "date": "2026-12-30T17:50+01:00",
+   "league": "nhl",
+   "game": "nhl:OTT-DAL:2026-12-30",
+   "title": "Fyra mål i första perioden – och 800 assist för Giroux",
+   "lead": "Ottawa avgjorde mot Dallas redan i första perioden och vann 5–2 i första hemmamatchen på 15 dagar. Claude Giroux nådde 800 assist i NHL.",
+   "fig": [
+    "800",
+    "NHL-assist för Claude Giroux"
+   ],
+   "teams": [
+    "nhl:OTT",
+    "nhl:DAL"
+   ],
+   "body": [
+    "Shane Pinto öppnade i powerplay efter 2.25, och på den målet noterades Giroux för sin 800:e assist – en nivå som bara 36 spelare i NHL-historien nått före honom. Andre Burakovsky och Tim Stützle gjorde 3–0 innan åtta minuter var spelade.",
+    "Wyatt Johnston reducerade för Dallas, men Giroux svarade själv med ett mål i boxplay till 4–1 i samma period. Johnston gjorde sitt andra för kvällen i tredje, innan Hayden Hodgson fastställde slutresultatet.",
+    "Linus Ullmark tog 25 räddningar och sin artonde seger på 25 starter, medan Jake Oettinger släppte in fem mål på 25 skott.",
+    "Ottawa hade förlorat fyra av fem matcher före mötet men är nu ensam etta i Atlantic med 53 poäng, två före Florida. Dallas står på 22–13–3 och ligger fyra i Central."
+   ],
+   "sources": [
+    [
+     "The Hockey News",
+     "https://thehockeynews.com/nhl/ottawa-senators/game-day/senators-get-back-on-track-with-5-2-victory-over-dallas-stars"
+    ],
+    [
+     "AP via ABC News",
+     "https://abcnews.com/Sports/wireStory/pinto-giroux-lead-senators-past-stars-5-2-139250937"
+    ]
+   ]
+  },
+  {
+   "id": "canadiens-bluejackets-3-4-greaves",
+   "date": "2026-12-30T17:50+01:00",
+   "league": "nhl",
+   "game": "nhl:MTL-CBJ:2026-12-30",
+   "title": "Första NHL-målet blev matchvinnare – Columbus höll emot i Montreal",
+   "lead": "Jack Williams gjorde sitt första NHL-mål och det visade sig avgörande när Columbus vann 4–3 i Montreal. Jet Greaves räddade 35 skott.",
+   "fig": [
+    "35",
+    "räddningar av Jet Greaves"
+   ],
+   "teams": [
+    "nhl:MTL",
+    "nhl:CBJ"
+   ],
+   "body": [
+    "Columbus slog till sent i första perioden. Kent Johnson gjorde sitt fjortonde för säsongen och bara 91 sekunder senare snodde Charlie Coyle pucken från Lane Hutson och ökade på backhand. Cole Caufield reducerade tidigt i andra, men Ivan Provorov återställde tvåmålsledningen.",
+    "Alexandre Carrier gjorde 3–2 med knappt sju minuter kvar, men Williams utnyttjade en miss av Mike Matheson och satte 4–2. Hutsons powerplaymål med 1.48 kvar gav en nervös avslutning, men Greaves stängde.",
+    "Det var andra gången på en vecka som Columbus vann med 4–3 mot Montreal. Blue Jackets står nu på 19–18–2, medan Montreal (20–13–8) ligger trea i Atlantic."
+   ],
+   "sources": [
+    [
+     "AP via ABC News",
+     "https://abcnews.com/Sports/wireStory/blue-jackets-fast-start-solid-finish-hold-off-139251582"
+    ]
+   ]
+  },
   {
    "id": "lakers-rockets-131-113-doncic",
    "date": "2026-12-30T16:55+01:00",
