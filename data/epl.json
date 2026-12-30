@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:59+01:00",
+ "updated": "2026-12-30T23:06+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de, thescore.com",
  "cols": [
   "V",
@@ -13,7 +13,7 @@
     [
      "ARS",
      "Arsenal",
-     11,
+     12,
      5,
      1
     ],
@@ -46,17 +46,17 @@
      3
     ],
     [
+     "BRE",
+     "Brentford",
+     7,
+     8,
+     3
+    ],
+    [
      "AVL",
      "Aston Villa",
      7,
      7,
-     3
-    ],
-    [
-     "BRE",
-     "Brentford",
-     6,
-     8,
      3
     ],
     [
@@ -70,8 +70,15 @@
      "NEW",
      "Newcastle",
      7,
-     4,
+     5,
      5
+    ],
+    [
+     "BOU",
+     "Bournemouth",
+     7,
+     5,
+     6
     ],
     [
      "HUL",
@@ -88,13 +95,6 @@
      6
     ],
     [
-     "BOU",
-     "Bournemouth",
-     6,
-     5,
-     6
-    ],
-    [
      "EVE",
      "Everton",
      4,
@@ -105,7 +105,7 @@
      "NFO",
      "Nottingham Forest",
      4,
-     6,
+     7,
      7
     ],
     [
@@ -113,28 +113,28 @@
      "Sunderland",
      4,
      5,
-     8
+     9
+    ],
+    [
+     "MUN",
+     "Manchester United",
+     4,
+     5,
+     9
     ],
     [
      "COV",
      "Coventry City",
      5,
      1,
-     11
-    ],
-    [
-     "MUN",
-     "Manchester United",
-     3,
-     5,
-     9
+     12
     ],
     [
      "FUL",
      "Fulham",
      2,
      7,
-     8
+     9
     ],
     [
      "IPS",
@@ -148,7 +148,7 @@
      "Crystal Palace",
      3,
      4,
-     10
+     11
     ]
    ]
   }
@@ -187,11 +187,11 @@
   "2026-12-29T19:30Z HUL LEE 0-5 ; Leeds krossade Hull och gick upp på fjärdeplats",
   "2026-12-29T19:30Z TOT BRI 1-1",
   "2026-12-29T20:15Z EVE MCI 0-0 ; Mållöst, Rulli höll nollan i sin Premier League-debut för City",
-  "2026-12-30T19:30Z COV BRE",
-  "2026-12-30T19:30Z CRY BOU",
-  "2026-12-30T19:30Z FUL ARS",
-  "2026-12-30T19:30Z MUN SUN",
-  "2026-12-30T19:30Z NEW NFO",
+  "2026-12-30T19:30Z COV BRE 1-3",
+  "2026-12-30T19:30Z CRY BOU 0-2",
+  "2026-12-30T19:30Z FUL ARS 1-2",
+  "2026-12-30T19:30Z MUN SUN 2-0",
+  "2026-12-30T19:30Z NEW NFO 2-2",
   "2026-12-30T20:15Z AVL LFC",
   "2026-12-30T20:15Z IPS CFC",
   "2027-01-01T20:00Z LEE EVE",
