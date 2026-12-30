@@ -1,6 +1,410 @@
 {
- "updated": "2026-12-30T00:50+01:00",
+ "updated": "2026-12-30T16:55+01:00",
  "articles": [
+  {
+   "id": "lakers-rockets-131-113-doncic",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nba",
+   "game": "nba:LAL-HOU:2026-12-29",
+   "title": "Doncic tillbaka med 40 poäng – Lakers körde över Houston",
+   "lead": "Luka Doncic gjorde comeback efter två missade matcher och svarade för 40 poäng och tio assist när Lakers vann med 131–113 mot Houston.",
+   "fig": [
+    "40",
+    "poäng av Doncic i comebacken"
+   ],
+   "teams": [
+    "nba:LAL",
+    "nba:HOU"
+   ],
+   "body": [
+    "Doncic hade missat två matcher med en lårkaka och sjukdom, men det märktes inte. Han stod för 18 poäng redan i första perioden och slutade på 40 poäng, tio assist och sex trepoängare.",
+    "Det var hans elfte match med minst 40 poäng den här säsongen – flest i ligan – och det på bara 26 matcher. Senast någon nådde så många 40-poängsmatcher så tidigt var James Harden säsongen 2019–20.",
+    "Quentin Grimes var het från distans med sju trepoängare utan miss och 21 poäng, medan Austin Reaves bidrog med 19. För Houston gjorde Alperen Sengun 30 poäng och Reed Sheppard säsongsbästa 23, medan Kevin Durant stannade på 16 poäng och missade alla fem treförsök.",
+    "Lakers har nu vunnit sju av de senaste nio och ligger tvåa i väst med 25 segrar och åtta förluster. Houston har förlorat två raka och fem av de senaste åtta, och står på 22–10."
+   ],
+   "sources": [
+    [
+     "AP via ClickOnDetroit",
+     "https://www.clickondetroit.com/sports/2026/12/30/luka-doncic-drops-40-in-his-return-from-injury-leading-lakers-past-rockets-131-113/"
+    ]
+   ]
+  },
+  {
+   "id": "kings-76ers-85-128-lebron",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nba",
+   "game": "nba:SAC-PHI:2026-12-29",
+   "title": "LeBron slog sitt eget åldersrekord i Sixers storseger",
+   "lead": "Philadelphia krossade Sacramento med 128–85. LeBron James gjorde en trippeldubbel och blev återigen den äldsta spelaren någonsin att klara det.",
+   "fig": [
+    "43",
+    "poängs seger för Philadelphia"
+   ],
+   "teams": [
+    "nba:SAC",
+    "nba:PHI"
+   ],
+   "body": [
+    "LeBron James, som spelade sin sista match som 41-åring, stod för 16 poäng, tio returer och elva assist. Därmed förbättrade han sitt eget rekord som äldst i NBA-historien med en trippeldubbel. Dominick Barlow var lagets bäste poänggörare med 22.",
+    "Matchen var avgjord tidigt – Philadelphia ledde med 62–32 i halvtid, och Kings tangerade sin lägsta poängsumma i en första halvlek på hemmaplan på elva säsonger. Darius Acuff Jr. och Malik Monk gjorde 14 poäng var för Sacramento.",
+    "Sixers har inlett sin femmatchers bortaresa med tre raka segrar och ligger tvåa i öst med 22–11, trots att Jaylen Brown saknades med en skada i baksida lår. Sacramento har förlorat fem raka, har bara vunnit två av 18 hemmamatcher och står sist i väst med 4–27."
+   ],
+   "sources": [
+    [
+     "AP via WRAL",
+     "https://www.wral.com/news/ap/71ac0-lebron-james-triple-double-leads-the-76ers-past-the-kings-128-85/"
+    ]
+   ]
+  },
+  {
+   "id": "blazers-nets-132-118-lillard",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nba",
+   "game": "nba:POR-BKN:2026-12-29",
+   "title": "Lillard tillbaka – Portland bröt förlustsviten",
+   "lead": "Damian Lillard gjorde 24 poäng i sin comeback efter 14 missade matcher när Portland slog Brooklyn med 132–118.",
+   "fig": [
+    "24",
+    "poäng av Lillard på 26 minuter"
+   ],
+   "teams": [
+    "nba:POR",
+    "nba:BKN"
+   ],
+   "body": [
+    "Deni Avdija var ändå matchens främste med 34 poäng och nio returer, medan Jrue Holiday satte fem trepoängare och slutade på 23. Donovan Clingan tog 16 returer. Portland tog ledningen för gott i andra perioden och ledde med 71–58 i paus.",
+    "Segern bröt en svit på fyra raka förluster och lyfter Portland till 18–15. Brooklyn, där Julius Randle gjorde 26 poäng, har 12–21 och ligger trea från botten i öst."
+   ],
+   "sources": [
+    [
+     "AP via Fox Sports",
+     "https://www.foxsports.com/articles/nba/daimian-lillard-scores-24-points-in-return-as-trail-blazers-beat-nets-132118"
+    ]
+   ]
+  },
+  {
+   "id": "ducks-leafs-2-5-gallant",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:ANA-TOR:2026-12-30",
+   "title": "Seger i Gallants debut – Toronto bröt sju raka förluster",
+   "lead": "Gerard Gallant fick en lyckad start som Torontos tränare. Easton Cowan gjorde två mål när Maple Leafs vann med 5–2 i Anaheim.",
+   "fig": [
+    "7",
+    "raka förluster bröts"
+   ],
+   "teams": [
+    "nhl:ANA",
+    "nhl:TOR"
+   ],
+   "body": [
+    "Gallant anställdes i söndags efter att Jim Hiller fått sparken efter 40 matcher. Under förlustsviten tog Toronto bara två poäng av 14 möjliga och hade förlorat tio av elva matcher.",
+    "Cowan öppnade efter knappt fyra minuter och gjorde senare sitt andra mål. Brandon Duhaime gjorde 3–1 i andra perioden och Nick Paul satte punkt i tom kasse. Anthony Stolarz räddade 31 skott. Jackson LaCombe och Judd Caulfield, i numerärt underläge, gjorde Anaheims mål.",
+    "Toronto ligger fortfarande sist i Atlantic med 13 segrar på 41 matcher. Anaheim står på 19–19–3 i Pacific."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026"
+    ]
+   ]
+  },
+  {
+   "id": "kraken-flyers-3-1-eberle",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:SEA-PHI:2026-12-30",
+   "title": "Eberle fortsätter leverera – Seattle stoppade raset",
+   "lead": "Jordan Eberle gjorde mål för sjätte matchen i rad när Seattle slog Philadelphia med 3–1 och bröt en svit på fyra matcher utan seger.",
+   "fig": [
+    "6",
+    "raka matcher med mål för Eberle"
+   ],
+   "teams": [
+    "nhl:SEA",
+    "nhl:PHI"
+   ],
+   "body": [
+    "Eberle gav Kraken ledningen i andra perioden och Jared McCann utökade i powerplay. Christian Dvorak reducerade sent i tredje, men Kaapo Kakko stängde matchen i tom bur. Philipp Grubauer räddade 24 skott, Dan Vladar 32 i andra änden.",
+    "Philadelphia har nu förlorat tre raka och ligger näst sist i Metropolitan med 15–19–7. Seattle står på 16–14–7."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/philadelphia-flyers-seattle-kraken-game-recap-december-29-2026"
+    ]
+   ]
+  },
+  {
+   "id": "avalanche-blues-5-3-makar",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:COL-STL:2026-12-30",
+   "title": "Makar avgjorde innan Winter Classic",
+   "lead": "Cale Makar satte 4–3 i tredje perioden när Colorado vann med 5–3 mot St. Louis i sista matchen före utomhusmötet med Utah.",
+   "fig": [
+    "5–3",
+    "Colorados seger mot St. Louis"
+   ],
+   "teams": [
+    "nhl:COL",
+    "nhl:STL"
+   ],
+   "body": [
+    "Matchen var jämn hela vägen. Blues kvitterade tre gånger, senast genom Robert Thomas i mitten av tredje perioden, men med drygt sex minuter kvar sköt Makar Colorado i ledning. Martin Necas fastställde slutresultatet i tom kasse.",
+    "Nathan MacKinnon och Nazem Kadri hörde också till målskyttarna för Avalanche. Scott Wedgewood räddade 24 skott, Joel Hofer 26.",
+    "Colorado är tvåa i Central med 23 segrar och möter Utah i Winter Classic på Rice–Eccles Stadium på nyårsafton."
+   ],
+   "sources": [
+    [
+     "NHL.com (Blues)",
+     "https://www.nhl.com/blues/news/st-louis-blues-colorado-avalanche-game-recap-december-29-2026-x9428"
+    ]
+   ]
+  },
+  {
+   "id": "mammoth-devils-5-2-vandning",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:UTA-NJ:2026-12-30",
+   "title": "Fyra mål i tredje – Utah vände mot Devils",
+   "lead": "Utah låg under efter två perioder men vände till 5–2 mot New Jersey. Det var lagets första seger på 15 försök när det legat under inför sista perioden.",
+   "fig": [
+    "4",
+    "Utah-mål i tredje perioden"
+   ],
+   "teams": [
+    "nhl:UTA",
+    "nhl:NJ"
+   ],
+   "body": [
+    "Nick Schmaltz, Yegor Borikov och Anders Lee slog till inom loppet av knappt fem minuter i tredje perioden, och Dylan Guenther lade till ett femte. Logan Cooley hade tidigare gjort ett mål i numerärt underläge. Nico Hischier och Luke Evangelista gjorde New Jerseys mål.",
+    "Utah bröt därmed en svit på tre matcher utan seger inför Winter Classic mot Colorado. Devils har förlorat fem raka men är fortfarande tvåa i Metropolitan med 27 segrar."
+   ],
+   "sources": [
+    [
+     "AP via ABC News",
+     "https://abcnews.com/Sports/wireStory/mammoth-score-4-goals-3rd-beat-devils-period-139254003"
+    ]
+   ]
+  },
+  {
+   "id": "mavericks-heat-115-99-flagg",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nba",
+   "game": "nba:DAL-MIA:2026-12-29",
+   "title": "Flagg med 39 poäng och trippeldubbel – Dallas höll undan",
+   "lead": "Cooper Flagg gjorde 39 poäng, elva returer och tio assist när Dallas vann med 115–99 mot Miami, trots att en ledning på 26 poäng nästan rann iväg.",
+   "fig": [
+    "39",
+    "poäng av Cooper Flagg"
+   ],
+   "teams": [
+    "nba:DAL",
+    "nba:MIA"
+   ],
+   "body": [
+    "Flagg hade 26 poäng redan i första halvlek – hans bästa halvlek hittills i karriären – och fick ihop sin andra trippeldubbel. Han missade inte en enda straff på åtta försök.",
+    "Miami jagade ikapp i andra halvlek och Myron Gardner reducerade till 100–97, men en trea av Naji Marshall stoppade upphämtningen. Santi Aldama gjorde 24 poäng för Dallas. Bam Adebayo och Gardner hade 17 var för Heat.",
+    "Oro i slutet: Flagg lämnade planen med en skada i höger arm. Enligt tränaren var det biceps och röntgen visade inget. Dallas har vunnit fem raka och har 20–11, medan Miami förlorat fyra i rad."
+   ],
+   "sources": [
+    [
+     "AP via ClickOnDetroit",
+     "https://www.clickondetroit.com/sports/2026/12/30/cooper-flagg-scores-39-in-2nd-triple-double-as-mavs-beat-heat-115-99-after-nearly-losing-big-lead/"
+    ]
+   ]
+  },
+  {
+   "id": "grizzlies-spurs-104-123-wembanyama",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nba",
+   "game": "nba:MEM-SAS:2026-12-29",
+   "title": "Wembanyama tillbaka – Spurs sex raka",
+   "lead": "Victor Wembanyama gjorde 25 poäng och sju blockar i comebacken efter fotledsskadan när San Antonio vann med 123–104 i Memphis.",
+   "fig": [
+    "29–6",
+    "Spurs, bäst i NBA"
+   ],
+   "teams": [
+    "nba:MEM",
+    "nba:SAS"
+   ],
+   "body": [
+    "Wembanyama, som vrickat fotleden på juldagen, fick klartecken strax före matchstart och spelade 28 minuter. Dylan Harper bidrog med 20 poäng och Stephon Castle 19.",
+    "Memphis gjorde 41 poäng i tredje perioden och knappade in på en 32-poängsledning, men Spurs svarade med en 10–0-rusch. San Antonio har nu ligans bästa facit, medan Grizzlies förlorat två raka och har 22–13."
+   ],
+   "sources": [
+    [
+     "IBTimes",
+     "https://ibtimes.com.au/wembanyama-returns-spurs-beat-grizzlies-1882337"
+    ]
+   ]
+  },
+  {
+   "id": "thunder-bucks-116-104-sga",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nba",
+   "game": "nba:OKC-MIL:2026-12-29",
+   "title": "Gilgeous-Alexander 40 poäng i returen – Bucks elva raka förluster",
+   "lead": "Shai Gilgeous-Alexander kom tillbaka från en fotledsskada med 40 poäng när Oklahoma City slog Milwaukee med 116–104.",
+   "fig": [
+    "11",
+    "raka förluster för Milwaukee"
+   ],
+   "teams": [
+    "nba:OKC",
+    "nba:MIL"
+   ],
+   "body": [
+    "Gilgeous-Alexander satte 17 av 25 skott, och alla tre trepoängsförsök. Thunder ledde med 62–47 i paus och har nu vunnit fyra raka. Brayden Burries gjorde 24 poäng för Bucks.",
+    "Milwaukee har bara fem segrar på 34 matcher och ligger sist i öst. Oklahoma City står på 19–14 i väst."
+   ],
+   "sources": [
+    [
+     "AP via ABC News",
+     "https://abcnews.com/Sports/wireStory/gilgeous-alexander-scores-40-thunder-beat-bucks-116-139252602"
+    ]
+   ]
+  },
+  {
+   "id": "flames-sharks-5-1-rekord",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:CGY-SJ:2026-12-30",
+   "title": "Calgary satte NHL-rekord och stoppade Sharks svit",
+   "lead": "Calgary vann med 5–1 och bröt San Joses sju raka segrar. Det var samtidigt Flames 66:e raka match med minst fyra mål – längst i NHL:s historia.",
+   "fig": [
+    "66",
+    "raka matcher med minst fyra mål"
+   ],
+   "teams": [
+    "nhl:CGY",
+    "nhl:SJ"
+   ],
+   "body": [
+    "Rekordsviten sträcker sig tillbaka till december 2023 och passerar New York Rangers 65 matcher från 2011–2014. Straffläggningsmål räknas inte.",
+    "Matt Coronato gjorde två mål, det andra i powerplay, och Simon Nemec, Jonathan Castagna och Matvei Gridin målade också. Will Smith reducerade för Sharks, framspelad av svenske Ivar Stenberg. Dustin Wolf räddade 20 skott.",
+    "San Jose har 21 segrar och ligger trea i Pacific. Calgary har 16 segrar."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026"
+    ]
+   ]
+  },
+  {
+   "id": "blackhawks-vegas-2-5-rondbjerg",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:CHI-VGK:2026-12-30",
+   "title": "Rondbjerg dubbel när Vegas räddade bortaresan",
+   "lead": "Vegas vann med 5–2 i Chicago efter två sena mål av Jonas Rondbjerg och tog sin enda seger på fyramatchersresan.",
+   "fig": [
+    "5–2",
+    "Vegas seger i Chicago"
+   ],
+   "teams": [
+    "nhl:CHI",
+    "nhl:VGK"
+   ],
+   "body": [
+    "Frank Nazar kvitterade till 2–2 i tredje perioden, men Vegas svarade med två mål i numerärt underläge – Mark Stones matchvinnare och Rondbjergs första – innan Rondbjerg satte 5–2 i tom kasse. Svenske William Karlsson gjorde sitt 15:e mål för säsongen och Brayden McNabb målade också.",
+    "Adin Hill räddade 28 skott. Vegas är tvåa i Pacific, medan Chicago ligger sist i Central med 14 segrar."
+   ],
+   "sources": [
+    [
+     "AP via ABC News",
+     "https://abcnews.com/Sports/wireStory/golden-knights-beat-blackhawks-5-2-salvage-final-139252317"
+    ]
+   ]
+  },
+  {
+   "id": "penguins-canes-4-7-hall",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:PIT-CAR:2026-12-30",
+   "title": "Carolina når 30 segrar – i historiskt tempo",
+   "lead": "Carolina vann med 7–4 i Pittsburgh trots två mål av Sidney Crosby. Hurricanes blev det sjunde laget i NHL:s historia att nå 30 segrar på färre än 40 matcher.",
+   "fig": [
+    "30",
+    "segrar på 39 matcher"
+   ],
+   "teams": [
+    "nhl:PIT",
+    "nhl:CAR"
+   ],
+   "body": [
+    "Matchen svängde fram och tillbaka. Crosby gjorde två mål för Pittsburgh, men i tredje perioden avgjorde Taylor Hall med 5–4 när hans skott smet in via Sergei Murashovs handske. Andrei Svechnikov ökade och Seth Jarvis satte sitt andra mål i tom kasse.",
+    "Jarvis har gjort fem mål under en fyramatchers målsvit, och Carolina har gjort minst sex mål i var och en av de tre senaste segrarna.",
+    "Hurricanes leder Metropolitan med 30–6–3. Pittsburgh har förlorat tre raka och ligger sist i divisionen."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/carolina-hurricanes-pittsburgh-penguins-game-recap-december-29-2026"
+    ]
+   ]
+  },
+  {
+   "id": "rangers-wings-5-4-tarasenko",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:NYR-DET:2026-12-30",
+   "title": "Tarasenko två mål – Rangers tre raka",
+   "lead": "Vladimir Tarasenko gjorde två mål när New York Rangers höll undan med 5–4 mot Detroit och tog sin tredje raka seger.",
+   "fig": [
+    "5–4",
+    "Rangers seger mot Detroit"
+   ],
+   "teams": [
+    "nhl:NYR",
+    "nhl:DET"
+   ],
+   "body": [
+    "Även Vladislav Gavrikov, Pavel Dorofeyev och Alexis Lafreniere gjorde mål för Rangers, de två senare i powerplay. Lafreniere har nu poäng i nio raka matcher. Justin Faulk reducerade sent med tom kasse, men närmare kom inte Detroit.",
+    "Rangers har vunnit elva av de tolv senaste mötena med Red Wings och står på 21–16–3. Detroit, som förlorade sista matchen på bortaresan, har 15–20–5."
+   ],
+   "sources": [
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/detroit-red-wings-new-york-rangers-game-recap-december-29-2026"
+    ]
+   ]
+  },
+  {
+   "id": "lightning-preds-4-5-forsberg",
+   "date": "2026-12-30T16:55+01:00",
+   "league": "nhl",
+   "game": "nhl:TB-NSH:2026-12-30",
+   "title": "Forsberg kvitterade med två sekunder kvar – och avgjorde på straffar",
+   "lead": "Filip Forsberg var Nashvilles stora hjälte i Tampa. Svensken kvitterade till 4–4 två sekunder före slutsignalen och satte sedan det avgörande straffmålet.",
+   "fig": [
+    "2",
+    "sekunder kvar när Forsberg kvitterade"
+   ],
+   "teams": [
+    "nhl:TB",
+    "nhl:NSH"
+   ],
+   "body": [
+    "Nashville låg under när klockan tickade mot noll, men Forsberg fick in pucken med bara två sekunder kvar av ordinarie tid. I straffläggningen var det återigen han som avgjorde.",
+    "Tidigare i matchen hade Steven Stamkos gjort sitt 20:e mål för säsongen mot sin gamla klubb, och Jayden Struble och Alexander Kerfoot målade också för Predators. Juuse Saros räddade 25 skott.",
+    "För Tampa Bay gjorde Lucas Mercuri två mål och Brayden Point ett. I Lightnings mål stod svenske Dennis Hildeby som räddade 32 skott.",
+    "Nashville tar en extrapoäng och ligger trea i Central med 21–10–9. Tampa Bay står på 20–14–6 i Atlantic."
+   ],
+   "sources": [
+    [
+     "AP via ABC News",
+     "https://abcnews.com/Sports/wireStory/forsberg-scores-late-regulation-adds-shootout-winner-predators-139251559"
+    ],
+    [
+     "NHL.com",
+     "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026"
+    ]
+   ]
+  },
   {
    "id": "everton-city-0-0-rulli",
    "date": "2026-12-30T00:50+01:00",
