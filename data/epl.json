@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:06+01:00",
+ "updated": "2026-12-30T23:35+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de, thescore.com",
  "cols": [
   "V",
@@ -25,6 +25,13 @@
      4
     ],
     [
+     "LFC",
+     "Liverpool",
+     9,
+     6,
+     3
+    ],
+    [
      "MCI",
      "Manchester City",
      9,
@@ -39,13 +46,6 @@
      4
     ],
     [
-     "LFC",
-     "Liverpool",
-     8,
-     6,
-     3
-    ],
-    [
      "BRE",
      "Brentford",
      7,
@@ -57,7 +57,7 @@
      "Aston Villa",
      7,
      7,
-     3
+     4
     ],
     [
      "CFC",
@@ -192,7 +192,7 @@
   "2026-12-30T19:30Z FUL ARS 1-2",
   "2026-12-30T19:30Z MUN SUN 2-0",
   "2026-12-30T19:30Z NEW NFO 2-2",
-  "2026-12-30T20:15Z AVL LFC",
+  "2026-12-30T20:15Z AVL LFC 2-5 ; Liverpool vände 0-2 till 5-2, Wirtz ett mål och två assist",
   "2026-12-30T20:15Z IPS CFC",
   "2027-01-01T20:00Z LEE EVE",
   "2027-01-02T12:30Z BRI MUN",
