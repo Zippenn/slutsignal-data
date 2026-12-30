@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T21:00+01:00",
- "source": "Ligornas statistik på sidan, NHL.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com, tvmatchen.nu, foxsports.com, headlinesbriefing.substack.com",
+ "updated": "2026-12-30T21:00+01:00",
+ "source": "Ligornas statistik på sidan, NHL.com, CBS Sports, The Hockey Writers, insidetherink.com, Field Level Media, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com, tvmatchen.nu, foxsports.com, headlinesbriefing.substack.com",
  "note": "Fem spelare per liga som är i form just nu, efter senaste veckans prestationer och ligans statistik.",
  "leagues": {
   "epl": [
@@ -302,14 +302,19 @@
   ],
   "nhl": [
    [
-    "Macklin Celebrini",
-    "San Jose Sharks",
-    "1+1 när San Jose slog Winnipeg med 5–0 i måndags, poäng i 15 raka matcher (7+19), klubbrekord"
+    "Vladimir Tarasenko",
+    "New York Rangers",
+    "Två mål och en assist när Rangers slog Detroit i tisdags"
    ],
    [
-    "Will Smith",
+    "Seth Jarvis",
+    "Carolina Hurricanes",
+    "Två mål när Carolina slog Pittsburgh med 7–4 i tisdags"
+   ],
+   [
+    "Macklin Celebrini",
     "San Jose Sharks",
-    "Powerplaymål mot Winnipeg i måndags, poäng i tio raka matcher"
+    "1+1 när San Jose slog Winnipeg med 5–0 i måndags, poäng i 15 raka matcher, klubbrekord"
    ],
    [
     "Alex Tuch",
@@ -320,38 +325,33 @@
     "Connor McDavid",
     "Edmonton Oilers",
     "85 poäng (27+58) på 40 matcher, leder poängligan"
-   ],
-   [
-    "Tage Thompson",
-    "Buffalo Sabres",
-    "Mål mot Detroit i måndags, 44 poäng (23+21) på 38 matcher"
    ]
   ],
   "nba": [
    [
-    "Austin Reaves",
+    "Luka Doncic",
     "Los Angeles Lakers",
-    "40 poäng och 9 assist när Lakers slog Memphis med 110–98 i söndags"
-   ],
-   [
-    "Tyrese Maxey",
-    "Philadelphia 76ers",
-    "39 poäng, säsongsbästa, med sju treor när Philadelphia slog Clippers med 119–117 i söndags"
-   ],
-   [
-    "Jamal Murray",
-    "Denver Nuggets",
-    "38 poäng när Denver slog Indiana med 125–102 i söndags, 26,1 poäng per match"
+    "40 poäng och 10 assist när Lakers slog Houston med 131–113 i tisdags, leder poängligan"
    ],
    [
     "Cooper Flagg",
     "Dallas Mavericks",
-    "41 poäng och 15 assist när Dallas slog Phoenix med 117–109 i lördags"
+    "39 poäng, 11 returer och 10 assist mot Miami i tisdags, Dallas femte raka seger"
    ],
    [
-    "Devin Booker",
-    "Phoenix Suns",
-    "32 poäng när Phoenix slog Golden State med 110–107 i måndags"
+    "Shai Gilgeous-Alexander",
+    "Oklahoma City Thunder",
+    "40 poäng och 9 assist när Oklahoma City slog Milwaukee med 116–104 i tisdags"
+   ],
+   [
+    "Deni Avdija",
+    "Portland Trail Blazers",
+    "34 poäng, 9 returer och 7 assist när Portland slog Brooklyn med 132–118 i tisdags"
+   ],
+   [
+    "Austin Reaves",
+    "Los Angeles Lakers",
+    "40 poäng och 9 assist när Lakers slog Memphis med 110–98 i söndags"
    ]
   ],
   "basketligan": [
