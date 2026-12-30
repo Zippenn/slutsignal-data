@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T16:25+01:00",
- "source": "espn.com, nba.com, basketball-reference.com, cbssports.com",
+ "updated": "2026-12-30T16:10+01:00",
+ "source": "espn.com, nba.com, basketball-reference.com, cbssports.com, legz.com.au, wikihoops.com",
  "cols": [
   "V",
   "F"
@@ -18,14 +18,14 @@
     [
      "PHI",
      "Philadelphia 76ers",
-     21,
+     22,
      11
     ],
     [
      "MIA",
      "Miami Heat",
      20,
-     12
+     13
     ],
     [
      "DET",
@@ -36,14 +36,14 @@
     [
      "ATL",
      "Atlanta Hawks",
-     18,
+     19,
      13
     ],
     [
      "ORL",
      "Orlando Magic",
      17,
-     14
+     15
     ],
     [
      "NYK",
@@ -60,6 +60,12 @@
     [
      "IND",
      "Indiana Pacers",
+     15,
+     18
+    ],
+    [
+     "CHA",
+     "Charlotte Hornets",
      14,
      18
     ],
@@ -67,13 +73,7 @@
      "CHI",
      "Chicago Bulls",
      13,
-     18
-    ],
-    [
-     "CHA",
-     "Charlotte Hornets",
-     13,
-     18
+     19
     ],
     [
      "TOR",
@@ -85,7 +85,7 @@
      "BKN",
      "Brooklyn Nets",
      12,
-     20
+     21
     ],
     [
      "WAS",
@@ -97,7 +97,7 @@
      "MIL",
      "Milwaukee Bucks",
      5,
-     28
+     29
     ]
    ]
   },
@@ -107,26 +107,20 @@
     [
      "SAS",
      "San Antonio Spurs",
-     28,
+     29,
      6
     ],
     [
      "LAL",
      "Los Angeles Lakers",
-     24,
+     25,
      8
     ],
     [
      "HOU",
      "Houston Rockets",
      22,
-     9
-    ],
-    [
-     "MEM",
-     "Memphis Grizzlies",
-     22,
-     12
+     10
     ],
     [
      "MIN",
@@ -137,8 +131,14 @@
     [
      "DAL",
      "Dallas Mavericks",
-     19,
+     20,
      11
+    ],
+    [
+     "MEM",
+     "Memphis Grizzlies",
+     22,
+     13
     ],
     [
      "DEN",
@@ -149,13 +149,13 @@
     [
      "OKC",
      "Oklahoma City Thunder",
-     18,
+     19,
      14
     ],
     [
      "POR",
      "Portland Trail Blazers",
-     17,
+     18,
      15
     ],
     [
@@ -186,31 +186,18 @@
      "LAC",
      "LA Clippers",
      6,
-     25
+     26
     ],
     [
      "SAC",
      "Sacramento Kings",
      4,
-     26
+     27
     ]
    ]
   }
  ],
  "games": [
-  "2026-12-19T00:00Z CHA OKC 121-109",
-  "2026-12-19T00:00Z MIA LAC 117-106",
-  "2026-12-19T00:00Z WAS NYK 108-105",
-  "2026-12-19T00:30Z BOS UTA 144-129",
-  "2026-12-19T00:30Z BKN ORL 97-101",
-  "2026-12-19T00:30Z DET CLE 118-109",
-  "2026-12-19T00:30Z TOR GSW 115-112",
-  "2026-12-19T01:00Z MEM HOU 104-131",
-  "2026-12-19T01:00Z MIL PHX 113-119",
-  "2026-12-19T01:00Z MIN LAL 116-131",
-  "2026-12-19T01:00Z NOP SAC 112-123",
-  "2026-12-19T01:00Z SAS CHI 107-111",
-  "2026-12-19T23:00Z CHA POR 108-119 OT",
   "2026-12-20T00:00Z ATL ORL 99-91",
   "2026-12-20T01:00Z DAL CHI 128-107",
   "2026-12-20T02:00Z DEN LAL 106-114",
@@ -240,8 +227,8 @@
   "2026-12-24T00:00Z ATL DET 129-102",
   "2026-12-24T00:00Z ORL CHA 114-129",
   "2026-12-24T00:00Z WAS CLE 112-125",
-  "2026-12-24T00:30Z BOS POR 107-104 OT",
   "2026-12-24T00:30Z BKN SAS 90-94",
+  "2026-12-24T00:30Z BOS POR 107-104 OT",
   "2026-12-24T00:30Z MIA CHI 110-143",
   "2026-12-24T00:30Z NYK UTA 114-127",
   "2026-12-24T00:30Z PHI HOU 97-124",
@@ -261,21 +248,36 @@
   "2026-12-26T20:30Z ATL CHA 107-111",
   "2026-12-26T22:00Z UTA IND 114-118",
   "2026-12-26T23:00Z BKN NOP 113-110 ; Mikel Brown Jr. avgjorde sent för Brooklyn",
+  "2026-12-27 DEN IND 125-102",
+  "2026-12-27 GSW MIN 105-104 ; Golden State vann med en poäng",
+  "2026-12-27 HOU OKC 102-119",
+  "2026-12-27 LAC PHI 117-119",
+  "2026-12-27 LAL MEM 110-98",
+  "2026-12-27 MIA CHA 123-129",
+  "2026-12-27 SAC UTA 117-122",
+  "2026-12-27 SAS ATL 132-96",
   "2026-12-27T00:00Z ORL TOR 94-84",
   "2026-12-27T01:00Z CHI DET 106-115",
   "2026-12-27T01:00Z DAL PHX 117-109",
   "2026-12-27T03:30Z LAC MEM 100-122",
-  "2026-12-27 MIA CHA 123-129",
-  "2026-12-27 HOU OKC 102-119",
-  "2026-12-27 SAS ATL 132-96",
-  "2026-12-27 DEN IND 125-102",
-  "2026-12-27 SAC UTA 117-122",
-  "2026-12-27 GSW MIN 105-104 ; Golden State vann med en poäng",
-  "2026-12-27 LAC PHI 117-119",
-  "2026-12-27 LAL MEM 110-98",
   "2026-12-28 BOS CLE 134-120 ; Bostons tolfte raka seger, Payton Pritchard sju trepoängare",
-  "2026-12-28 TOR NOP 108-95 ; RJ Barrett 27 poäng",
+  "2026-12-28 DEN MIN 101-113 ; Jaden McDaniels 25 poäng, Gobert 20 returer",
   "2026-12-28 PHX GSW 110-107 ; Devin Booker 32 poäng",
-  "2026-12-28 DEN MIN 101-113 ; Jaden McDaniels 25 poäng, Gobert 20 returer"
+  "2026-12-28 TOR NOP 108-95 ; RJ Barrett 27 poäng",
+  "2026-12-29 ATL CHI 112-111",
+  "2026-12-29 CHA ORL 102-79",
+  "2026-12-29 DAL MIA 115-99",
+  "2026-12-29 IND LAC 120-118",
+  "2026-12-29 LAL HOU 131-113",
+  "2026-12-29 MEM SAS 104-123",
+  "2026-12-29 OKC MIL 116-104",
+  "2026-12-29 POR BKN 132-118",
+  "2026-12-29 SAC PHI 85-128",
+  "2026-12-31T00:00Z DET NOP",
+  "2026-12-31T00:30Z TOR WAS",
+  "2026-12-31T01:00Z CHI BOS",
+  "2026-12-31T02:00Z PHX PHI",
+  "2026-12-31T02:00Z UTA NYK",
+  "2026-12-31T03:00Z GSW HOU"
  ]
 }
