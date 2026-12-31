@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:10+01:00",
+ "updated": "2026-12-31T08:25+01:00",
  "source": "espn.com, nba.com, basketball-reference.com, cbssports.com, legz.com.au, wikihoops.com",
  "cols": [
   "V",
@@ -12,14 +12,14 @@
     [
      "BOS",
      "Boston Celtics",
-     24,
+     25,
      8
     ],
     [
      "PHI",
      "Philadelphia 76ers",
      22,
-     11
+     12
     ],
     [
      "MIA",
@@ -30,7 +30,7 @@
     [
      "DET",
      "Detroit Pistons",
-     19,
+     20,
      13
     ],
     [
@@ -48,7 +48,7 @@
     [
      "NYK",
      "New York Knicks",
-     16,
+     17,
      16
     ],
     [
@@ -70,16 +70,16 @@
      18
     ],
     [
-     "CHI",
-     "Chicago Bulls",
-     13,
+     "TOR",
+     "Toronto Raptors",
+     14,
      19
     ],
     [
-     "TOR",
-     "Toronto Raptors",
+     "CHI",
+     "Chicago Bulls",
      13,
-     19
+     20
     ],
     [
      "BKN",
@@ -91,7 +91,7 @@
      "WAS",
      "Washington Wizards",
      12,
-     21
+     22
     ],
     [
      "MIL",
@@ -120,7 +120,7 @@
      "HOU",
      "Houston Rockets",
      22,
-     10
+     11
     ],
     [
      "MIN",
@@ -161,26 +161,26 @@
     [
      "PHX",
      "Phoenix Suns",
-     16,
+     17,
      16
     ],
     [
      "GSW",
      "Golden State Warriors",
-     16,
+     17,
      17
     ],
     [
      "UTA",
      "Utah Jazz",
      9,
-     24
+     25
     ],
     [
      "NOP",
      "New Orleans Pelicans",
      8,
-     26
+     27
     ],
     [
      "LAC",
@@ -273,11 +273,11 @@
   "2026-12-29 OKC MIL 116-104",
   "2026-12-29 POR BKN 132-118",
   "2026-12-29 SAC PHI 85-128",
-  "2026-12-31T00:00Z DET NOP",
-  "2026-12-31T00:30Z TOR WAS",
-  "2026-12-31T01:00Z CHI BOS",
-  "2026-12-31T02:00Z PHX PHI",
-  "2026-12-31T02:00Z UTA NYK",
-  "2026-12-31T03:00Z GSW HOU"
+  "2026-12-31T00:00Z DET NOP 115-97",
+  "2026-12-31T00:30Z TOR WAS 113-100",
+  "2026-12-31T01:00Z CHI BOS 100-115",
+  "2026-12-31T02:00Z PHX PHI 123-117",
+  "2026-12-31T02:00Z UTA NYK 111-115",
+  "2026-12-31T03:00Z GSW HOU 106-105"
  ]
 }
