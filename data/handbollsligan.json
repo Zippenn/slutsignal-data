@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:40+01:00",
+ "updated": "2026-12-31T16:10+01:00",
  "source": "profixio.com, tabellen.se, SVT Text, handbollsligan.se, gp.se, sofascore.com",
  "cols": [
   "V",
@@ -20,22 +20,22 @@
     [
      "KRI",
      "Kristianstad",
-     12,
+     13,
      2,
      4
+    ],
+    [
+     "YIF",
+     "Ystads IF",
+     12,
+     1,
+     6
     ],
     [
      "HAM",
      "Hammarby",
      11,
      2,
-     6
-    ],
-    [
-     "YIF",
-     "Ystads IF",
-     11,
-     1,
      6
     ],
     [
@@ -71,12 +71,12 @@
      "OV Helsingborg",
      7,
      5,
-     6
+     7
     ],
     [
      "KAR",
      "Karlskrona",
-     7,
+     8,
      1,
      9
     ],
@@ -92,7 +92,7 @@
      "Önnered",
      3,
      4,
-     11
+     12
     ],
     [
      "SKA",
@@ -106,13 +106,12 @@
      "Hallby",
      2,
      2,
-     13
+     14
     ]
    ]
   }
  ],
  "games": [
-  "2026-12-17 OVH MAL 32-34",
   "2026-12-20 KAR SAV 27-30",
   "2026-12-20 SKO ONN 36-31",
   "2026-12-20 MAL HAL 29-29",
@@ -130,9 +129,9 @@
   "2026-12-29T18:00Z AHK HAM 28-35",
   "2026-12-29T18:00Z SKO LUG 32-29",
   "2026-12-29T18:00Z SKA AMO 33-31",
-  "2026-12-30T18:00Z KAR OVH",
+  "2026-12-30T18:00Z KAR OVH 31-29",
   "2026-12-30T18:00Z MAL SAV 29-44",
   "2026-12-30T18:00Z KRI HAL",
-  "2026-12-30T18:00Z YIF ONN"
+  "2026-12-30T18:00Z YIF ONN 34-23"
  ]
 }
