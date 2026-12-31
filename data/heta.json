@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T21:00+01:00",
- "source": "NHL.com, CBS Sports, The Hockey Writers, insidetherink.com, Field Level Media, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com, tvmatchen.nu, foxsports.com, headlinesbriefing.substack.com",
+ "updated": "2026-12-31T21:00+01:00",
+ "source": "NHL.com, CBS Sports, The Hockey Writers, insidetherink.com, Field Level Media, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com, tvmatchen.nu, foxsports.com, headlinesbriefing.substack.com, hurbra.se, chelsea.news, flashscoreusa.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -8,6 +8,11 @@
     "João Pedro",
     "Chelsea",
     "Hattrick när Chelsea slog Coventry med 3–1 i söndags"
+   ],
+   [
+    "Moisés Caicedo",
+    "Chelsea",
+    "Två mål när Chelsea vann med 4–0 borta mot Ipswich i onsdags"
    ],
    [
     "Kylian Mbappé",
@@ -23,33 +28,28 @@
     "Erling Haaland",
     "Manchester City",
     "Mål när City slog Newcastle i söndags, flest mål i Premier League"
-   ],
-   [
-    "Christopher Nkunku",
-    "RB Leipzig",
-    "Båda målen när Leipzig slog Dortmund med 2–0 i lördags, 8 mål på 12 matcher"
    ]
   ],
   "Ishockey": [
    [
-    "Vladimir Tarasenko",
-    "New York Rangers",
-    "Två mål och en assist när Rangers slog Detroit i tisdags"
+    "Pierre-Luc Dubois",
+    "Washington Capitals",
+    "Två mål och en assist när Washington vände mot Islanders och vann med 4–2 i onsdags"
    ],
    [
-    "Seth Jarvis",
-    "Carolina Hurricanes",
-    "Två mål när Carolina slog Pittsburgh med 7–4 i tisdags"
+    "Janne Kuokkanen",
+    "Malmö",
+    "Hattrick på drygt fem minuter i tredje perioden när Malmö slog Växjö med 6–2 i onsdags"
    ],
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "85 poäng (27+58) på 40 matcher, leder poängligan"
+    "Två assist när Edmonton slog Boston med 4–1 i onsdags, poäng i 18 raka matcher"
    ],
    [
-    "Fredrik Olofsson",
-    "Rögle",
-    "Kvitterade till 2–2 och avgjorde i förlängningen när Rögle slog Färjestad i måndags"
+    "Vladimir Tarasenko",
+    "New York Rangers",
+    "Två mål och en assist när Rangers slog Detroit i tisdags"
    ],
    [
     "Macklin Celebrini",
