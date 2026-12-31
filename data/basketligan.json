@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:05+01:00",
+ "updated": "2026-12-31T18:02+01:00",
  "source": "tabellen.se, sofascore.com",
  "cols": [
   "V",
@@ -12,7 +12,7 @@
     [
      "NOR",
      "Norrköping Dolphins",
-     14,
+     15,
      4
     ],
     [
@@ -30,38 +30,38 @@
     [
      "SOD",
      "Södertälje Kings",
-     13,
+     14,
      6
     ],
     [
      "BOR",
      "Borås",
-     10,
+     11,
      8
     ],
     [
      "NAS",
      "Nässjö",
      9,
-     9
+     10
     ],
     [
      "UPP",
      "Uppsala",
      8,
-     10
+     11
+    ],
+    [
+     "SLO",
+     "Sloga Uppsala",
+     6,
+     12
     ],
     [
      "KOP",
      "Köping Stars",
      5,
-     12
-    ],
-    [
-     "SLO",
-     "Sloga Uppsala",
-     5,
-     12
+     13
     ],
     [
      "UME",
@@ -73,7 +73,7 @@
      "HOG",
      "Högsbo",
      3,
-     14
+     15
     ]
    ]
   }
@@ -88,10 +88,10 @@
   "2026-12-27T18:04Z NAS UPP 100-88",
   "2026-12-27T19:04Z JAM SOD 94-64",
   "2026-12-29T18:04Z LUL UME 86-72",
-  "2026-12-30T18:04Z BOR HOG",
-  "2026-12-30T18:04Z KOP SLO",
-  "2026-12-30T18:04Z SOD NAS",
-  "2026-12-30T18:04Z UPP NOR",
+  "2026-12-30T18:04Z BOR HOG 86-68",
+  "2026-12-30T18:04Z KOP SLO 75-80",
+  "2026-12-30T18:04Z SOD NAS 73-56",
+  "2026-12-30T18:04Z UPP NOR 80-94",
   "2027-01-05T18:04Z LUL NOR",
   "2027-01-05T18:04Z BOR JAM"
  ]
