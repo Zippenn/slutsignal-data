@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T04:20+01:00",
- "source": "espn.com, nba.com, basketball-reference.com, cbssports.com, legz.com.au, wikihoops.com",
+ "updated": "2027-01-01T08:10+01:00",
+ "source": "espn.com, nba.com, basketball-reference.com, cbssports.com, legz.com.au, wikihoops.com, gmanetwork.com (AP)",
  "cols": [
   "V",
   "F"
@@ -22,12 +22,6 @@
      12
     ],
     [
-     "MIA",
-     "Miami Heat",
-     20,
-     13
-    ],
-    [
      "DET",
      "Detroit Pistons",
      20,
@@ -36,32 +30,38 @@
     [
      "ATL",
      "Atlanta Hawks",
-     19,
+     20,
      13
+    ],
+    [
+     "MIA",
+     "Miami Heat",
+     20,
+     14
     ],
     [
      "ORL",
      "Orlando Magic",
-     17,
+     18,
      15
     ],
     [
      "NYK",
      "New York Knicks",
      17,
-     16
+     17
     ],
     [
      "CLE",
      "Cleveland Cavaliers",
-     15,
+     16,
      18
     ],
     [
      "IND",
      "Indiana Pacers",
      15,
-     18
+     19
     ],
     [
      "CHA",
@@ -84,7 +84,7 @@
     [
      "BKN",
      "Brooklyn Nets",
-     12,
+     13,
      21
     ],
     [
@@ -97,7 +97,7 @@
      "MIL",
      "Milwaukee Bucks",
      5,
-     29
+     30
     ]
    ]
   },
@@ -113,7 +113,7 @@
     [
      "LAL",
      "Los Angeles Lakers",
-     25,
+     26,
      8
     ],
     [
@@ -149,7 +149,7 @@
     [
      "OKC",
      "Oklahoma City Thunder",
-     19,
+     20,
      14
     ],
     [
@@ -161,7 +161,7 @@
     [
      "PHX",
      "Phoenix Suns",
-     17,
+     18,
      16
     ],
     [
@@ -180,19 +180,19 @@
      "NOP",
      "New Orleans Pelicans",
      8,
-     27
+     28
     ],
     [
      "LAC",
      "LA Clippers",
      6,
-     26
+     27
     ],
     [
      "SAC",
      "Sacramento Kings",
      4,
-     27
+     28
     ]
    ]
   }
@@ -272,13 +272,13 @@
   "2026-12-31T02:00Z UTA NYK 111-115",
   "2026-12-31T03:00Z GSW HOU 106-105",
   "2026-12-31T18:00Z CHA SAS 93-115",
-  "2026-12-31T20:00Z ATL MIL",
-  "2026-12-31T20:00Z CLE LAC",
-  "2026-12-31T20:00Z IND ORL",
+  "2026-12-31T20:00Z ATL MIL 128-111",
+  "2026-12-31T20:00Z CLE LAC 135-123",
+  "2026-12-31T20:00Z IND ORL 110-135",
   "2026-12-31T21:00Z MIN DEN 114-123",
-  "2026-12-31T23:00Z SAC BKN",
-  "2027-01-01T01:00Z NOP LAL",
-  "2027-01-01T01:00Z OKC MIA",
-  "2027-01-01T02:00Z PHX NYK"
+  "2026-12-31T23:00Z SAC BKN 105-129",
+  "2027-01-01T01:00Z NOP LAL 111-116",
+  "2027-01-01T01:00Z OKC MIA 114-109",
+  "2027-01-01T02:00Z PHX NYK 121-102"
  ]
 }

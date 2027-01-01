@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:20+01:00",
+ "updated": "2027-01-01T08:10+01:00",
  "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com, flashscoreusa.com, insidetherink.com, dailyfaceoff.com, legz.com.au",
  "cols": [
   "V",
@@ -86,6 +86,13 @@
      0
     ],
     [
+     "NYR",
+     "New York Rangers",
+     22,
+     16,
+     3
+    ],
+    [
      "WSH",
      "Washington Capitals",
      23,
@@ -98,13 +105,6 @@
      19,
      14,
      7
-    ],
-    [
-     "NYR",
-     "New York Rangers",
-     21,
-     16,
-     3
     ],
     [
      "CBJ",
@@ -143,7 +143,7 @@
      "COL",
      "Colorado Avalanche",
      23,
-     10,
+     11,
      5
     ],
     [
@@ -152,6 +152,13 @@
      21,
      10,
      9
+    ],
+    [
+     "UTA",
+     "Utah Mammoth",
+     22,
+     15,
+     5
     ],
     [
      "STL",
@@ -164,21 +171,14 @@
      "DAL",
      "Dallas Stars",
      22,
-     13,
+     14,
      3
-    ],
-    [
-     "UTA",
-     "Utah Mammoth",
-     21,
-     15,
-     5
     ],
     [
      "WPG",
      "Winnipeg Jets",
      20,
-     16,
+     17,
      5
     ],
     [
@@ -238,7 +238,7 @@
     [
      "CGY",
      "Calgary Flames",
-     16,
+     17,
      20,
      4
     ],
@@ -319,8 +319,8 @@
   "2026-12-31 TB MTL 1-4",
   "2026-12-31 CBJ WSH 3-8",
   "2026-12-31 VGK STL 2-4",
-  "2026-12-31 UTA COL",
-  "2026-12-31 CGY WPG",
-  "2027-01-01T02:00Z DAL NYR"
+  "2026-12-31 UTA COL 2-1 ; Winter Classic, Utah avgjorde med två mål de sista sex minuterna",
+  "2026-12-31 CGY WPG 5-2",
+  "2027-01-01T02:00Z DAL NYR 4-5 ; Alexis Lafrenière avgjorde i tredje perioden"
  ]
 }

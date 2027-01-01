@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T16:25+01:00",
- "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com, bengals.com, mymixfm.com (Reuters)",
+ "updated": "2027-01-01T08:10+01:00",
+ "source": "Sportradar, cbssports.com, espn.com, flashscoreusa.com, bengals.com, mymixfm.com (Reuters), espn.com (schema vecka 17)",
  "cols": [
   "V",
   "F",
@@ -46,7 +46,7 @@
     [
      "CIN",
      "Cincinnati Bengals",
-     10,
+     11,
      5,
      0
     ],
@@ -68,7 +68,7 @@
      "BAL",
      "Baltimore Ravens",
      5,
-     9,
+     10,
      1
     ]
    ]
@@ -303,6 +303,22 @@
   "2026-12-27 LV TEN 16-10",
   "2026-12-27 KC SF 20-9 ; Chiefs försvar tvingade fram tre bolltapp av Brock Purdy",
   "2026-12-28T01:20Z DAL JAC 24-30 ; Jacksonville vann borta i Sunday Night Football",
-  "2026-12-29T01:15Z DET NYG 17-10 ; Lions fjärde raka seger"
+  "2026-12-29T01:15Z DET NYG 17-10 ; Lions fjärde raka seger",
+  "2027-01-01T01:15Z CIN BAL 37-30 OT ; Cincinnati vann AFC North efter förlängning",
+  "2027-01-02T21:30Z JAC WAS",
+  "2027-01-03T01:00Z LAC KC",
+  "2027-01-03T18:00Z ATL NO",
+  "2027-01-03T18:00Z CLE IND",
+  "2027-01-03T18:00Z DAL NYG",
+  "2027-01-03T18:00Z TEN PIT",
+  "2027-01-03T18:00Z MIA BUF",
+  "2027-01-03T18:00Z NYJ MIN",
+  "2027-01-03T18:00Z TB LA",
+  "2027-01-03T18:00Z CAR SEA",
+  "2027-01-03T21:05Z ARI LV",
+  "2027-01-03T21:25Z CHI DET",
+  "2027-01-03T21:25Z SF PHI",
+  "2027-01-04T01:20Z NE DEN",
+  "2027-01-05T01:15Z GB HOU"
  ]
 }
