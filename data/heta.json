@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T21:00+01:00",
- "source": "NHL.com, CBS Sports, The Hockey Writers, insidetherink.com, Field Level Media, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, ESPN, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, NBA.com, chicagobears.com, Mozzart Sport, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, infonews.ca, alejandrowheeler.substack.com, tvmatchen.nu, foxsports.com, headlinesbriefing.substack.com, hurbra.se, chelsea.news, flashscoreusa.com",
+ "updated": "2027-01-01T21:00+01:00",
+ "source": "NHL.com, Yahoo Sports, ESPN, KMJ/Field Level Media, CBS Baltimore, NBA.com, sportfan.se, alejandrowheeler.substack.com, CBS Sports, The Hockey Writers, insidetherink.com, NFL.com, basketbols.com, Fox Sports, AP, basketunderreview.com, quanthockey.com, allsvenskanhockey.se, RealGM, orebrokings.com, sportstatistik.nu, handbolls-em.se, hurbra.se, etusuora.com, Sportradar, patriots.com, kmjnow.com, flashscoreusa.com, chicagobears.com, Mozzart Sport, srnnews.com, beIN Sports, Irish Times, yardbarker.com, respectmyregion.com, infonews.ca, tvmatchen.nu, foxsports.com, headlinesbriefing.substack.com, hurbra.se, chelsea.news, flashscoreusa.com",
  "note": "Fem spelare per sport som är i form just nu, efter senaste veckans prestationer och ledarna i ligornas statistik.",
  "sports": {
   "Fotboll": [
@@ -32,9 +32,19 @@
   ],
   "Ishockey": [
    [
-    "Pierre-Luc Dubois",
+    "Alexis Lafrenière",
+    "New York Rangers",
+    "Två mål när Rangers vände och slog Dallas med 5–4 på nyårsafton, poäng i 10 raka matcher"
+   ],
+   [
+    "Aliaksei Protas",
     "Washington Capitals",
-    "Två mål och en assist när Washington vände mot Islanders och vann med 4–2 i onsdags"
+    "Två mål och en assist när Washington vann med 8–3 i Columbus på nyårsafton"
+   ],
+   [
+    "Mikael Backlund",
+    "Calgary Flames",
+    "Två mål och en assist när Calgary slog Winnipeg med 5–2 på nyårsafton"
    ],
    [
     "Janne Kuokkanen",
@@ -44,71 +54,61 @@
    [
     "Connor McDavid",
     "Edmonton Oilers",
-    "Två assist när Edmonton slog Boston med 4–1 i onsdags, poäng i 18 raka matcher"
-   ],
-   [
-    "Vladimir Tarasenko",
-    "New York Rangers",
-    "Två mål och en assist när Rangers slog Detroit i tisdags"
-   ],
-   [
-    "Macklin Celebrini",
-    "San Jose Sharks",
-    "1+1 när San Jose slog Winnipeg med 5–0 i måndags, poäng i 15 raka matcher, klubbrekord"
+    "89 poäng (28+61) på 42 matcher, leder poängligan"
    ]
   ],
   "Basket": [
    [
-    "Luka Doncic",
-    "Los Angeles Lakers",
-    "40 poäng och 10 assist när Lakers slog Houston med 131–113 i tisdags, leder poängligan"
+    "Donovan Mitchell",
+    "Cleveland Cavaliers",
+    "Säsongsbästa 42 poäng och 9 assist när Cleveland slog Clippers med 135–123 på nyårsafton"
    ],
    [
-    "Cooper Flagg",
-    "Dallas Mavericks",
-    "39 poäng, 11 returer och 10 assist mot Miami i tisdags, Dallas femte raka seger"
+    "Devin Booker",
+    "Phoenix Suns",
+    "37 poäng och 9 assist mot Knicks på nyårsafton, 36 poäng mot Philadelphia dagen innan"
    ],
    [
     "Shai Gilgeous-Alexander",
     "Oklahoma City Thunder",
-    "40 poäng och 9 assist när Oklahoma City slog Milwaukee med 116–104 i tisdags"
+    "40 poäng när Oklahoma City slog Miami med 114–109 på nyårsafton"
    ],
    [
-    "Deni Avdija",
-    "Portland Trail Blazers",
-    "34 poäng, 9 returer och 7 assist när Portland slog Brooklyn med 132–118 i tisdags"
-   ],
-   [
-    "Austin Reaves",
+    "Luka Doncic",
     "Los Angeles Lakers",
-    "40 poäng och 9 assist när Lakers slog Memphis med 110–98 i söndags"
+    "36 poäng och 11 assist mot New Orleans på nyårsafton, 36,2 poäng per match, flest i ligan"
+   ],
+   [
+    "Victor Wembanyama",
+    "San Antonio Spurs",
+    "31 poäng och 13 returer när San Antonio slog Charlotte med 115–93 på nyårsafton"
    ]
   ],
   "Amerikansk fotboll": [
    [
-    "Spencer Rattler",
-    "New Orleans Saints",
-    "293 passningsyards och 3 touchdowns när New Orleans slog Arizona med 41–16 i söndags"
+    "Ja'Marr Chase",
+    "Cincinnati Bengals",
+    "12 mottagningar för 185 yards och 3 touchdowns när Cincinnati vann AFC North mot Baltimore"
    ],
    [
     "Joe Burrow",
     "Cincinnati Bengals",
-    "4 TD-passningar när Cincinnati slog Indianapolis med 41–23 i lördags, 36 TD, flest i NFL"
-   ],
-   [
-    "Garrett Wilson",
-    "New York Jets",
-    "7 mottagningar för 126 yards när Jets vann med 34–0 mot New England i söndags"
-   ],
-   [
-    "Jahmyr Gibbs",
-    "Detroit Lions",
-    "94 löpyards och två touchdowns när Detroit slog Giants med 17–10 i måndags"
+    "410 passningsyards och 4 touchdowns när Cincinnati slog Baltimore med 37–30 efter förlängning"
    ],
    [
     "Jaxon Smith-Njigba",
     "Seattle Seahawks",
-    "121 yards och en touchdown mot Rams på juldagen, 1 734 mottagningsyards, flest i NFL"
+    "1 734 mottagningsyards och 16 touchdowns, flest mottagningsyards i NFL"
+   ],
+   [
+    "Jahmyr Gibbs",
+    "Detroit Lions",
+    "1 564 löpyards och 20 touchdowns, flest i NFL"
+   ],
+   [
+    "Spencer Rattler",
+    "New Orleans Saints",
+    "293 passningsyards och 3 touchdowns när New Orleans slog Arizona med 41–16 i söndags"
    ]
   ],
   "Handboll": [
@@ -167,29 +167,29 @@
   ],
   "Längdskidor": [
    [
-    "Linn Svahn",
+    "Maja Dahlqvist",
     "Sverige",
-    "Vann sprinten i Davos 12 december och var tvåa i masstarten dagen efter, leder världscupen"
-   ],
-   [
-    "Lars Heggen",
-    "Norge",
-    "Vann sprinten i Davos 12 december, tvåa i herrarnas världscup"
+    "Vann sprinten i Tour de Skis första etapp i Prémanon 1 januari"
    ],
    [
     "Johannes Høsflot Klæbo",
     "Norge",
-    "Tvåa i sprinten i Davos 12 december, leder herrarnas världscup"
+    "Vann sprinten i Tour de Skis första etapp i Prémanon 1 januari, leder världscupen"
    ],
    [
-    "Victoria Carl",
-    "Tyskland",
-    "Vann 5 km masstart i fri stil i Davos 13 december"
+    "Linn Svahn",
+    "Sverige",
+    "Tvåa i sprinten i Tour de Skis första etapp 1 januari, leder världscupen"
    ],
    [
-    "Antoine Cyr",
-    "Kanada",
-    "Vann 5 km masstart i fri stil i Davos 13 december"
+    "Erik Valnes",
+    "Norge",
+    "Tvåa i sprinten i Tour de Skis första etapp i Prémanon 1 januari"
+   ],
+   [
+    "Kristin Austgulen Fosnæs",
+    "Norge",
+    "Trea i sprinten i Tour de Skis första etapp i Prémanon 1 januari"
    ]
   ]
  }
