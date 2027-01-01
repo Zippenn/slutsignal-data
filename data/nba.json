@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:25+01:00",
+ "updated": "2027-01-01T04:20+01:00",
  "source": "espn.com, nba.com, basketball-reference.com, cbssports.com, legz.com.au, wikihoops.com",
  "cols": [
   "V",
@@ -67,7 +67,7 @@
      "CHA",
      "Charlotte Hornets",
      14,
-     18
+     19
     ],
     [
      "TOR",
@@ -107,7 +107,7 @@
     [
      "SAS",
      "San Antonio Spurs",
-     29,
+     30,
      6
     ],
     [
@@ -123,16 +123,16 @@
      11
     ],
     [
-     "MIN",
-     "Minnesota Timberwolves",
-     22,
-     12
-    ],
-    [
      "DAL",
      "Dallas Mavericks",
      20,
      11
+    ],
+    [
+     "MIN",
+     "Minnesota Timberwolves",
+     22,
+     13
     ],
     [
      "MEM",
@@ -143,7 +143,7 @@
     [
      "DEN",
      "Denver Nuggets",
-     18,
+     19,
      13
     ],
     [
@@ -198,14 +198,6 @@
   }
  ],
  "games": [
-  "2026-12-20T00:00Z ATL ORL 99-91",
-  "2026-12-20T01:00Z DAL CHI 128-107",
-  "2026-12-20T02:00Z DEN LAL 106-114",
-  "2026-12-20T20:00Z BKN WAS 105-102",
-  "2026-12-20T20:30Z TOR HOU 108-106",
-  "2026-12-20T21:00Z MEM PHX 96-105",
-  "2026-12-20T23:00Z CLE UTA 119-115",
-  "2026-12-20T23:00Z MIA SAC 119-107",
   "2026-12-21T00:00Z ATL OKC 110-120",
   "2026-12-21T00:00Z NOP SAS 96-109",
   "2026-12-21T01:00Z BOS DET 118-115",
@@ -278,6 +270,15 @@
   "2026-12-31T01:00Z CHI BOS 100-115",
   "2026-12-31T02:00Z PHX PHI 123-117",
   "2026-12-31T02:00Z UTA NYK 111-115",
-  "2026-12-31T03:00Z GSW HOU 106-105"
+  "2026-12-31T03:00Z GSW HOU 106-105",
+  "2026-12-31T18:00Z CHA SAS 93-115",
+  "2026-12-31T20:00Z ATL MIL",
+  "2026-12-31T20:00Z CLE LAC",
+  "2026-12-31T20:00Z IND ORL",
+  "2026-12-31T21:00Z MIN DEN 114-123",
+  "2026-12-31T23:00Z SAC BKN",
+  "2027-01-01T01:00Z NOP LAL",
+  "2027-01-01T01:00Z OKC MIA",
+  "2027-01-01T02:00Z PHX NYK"
  ]
 }
