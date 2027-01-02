@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:10+01:00",
+ "updated": "2027-01-02T04:20+01:00",
  "source": "cbssports.com, hockey-reference.com, AP, nhl.com, jkn.co.kr, puckfeed.com, thescore.com, espn.com, flashscoreusa.com, insidetherink.com, dailyfaceoff.com, legz.com.au",
  "cols": [
   "V",
@@ -22,7 +22,7 @@
      "Florida Panthers",
      24,
      11,
-     5
+     6
     ],
     [
      "MTL",
@@ -49,7 +49,7 @@
      "BOS",
      "Boston Bruins",
      21,
-     18,
+     19,
      1
     ],
     [
@@ -82,7 +82,7 @@
      "NJ",
      "New Jersey Devils",
      27,
-     14,
+     15,
      0
     ],
     [
@@ -116,7 +116,7 @@
     [
      "PHI",
      "Philadelphia Flyers",
-     15,
+     16,
      19,
      7
     ],
@@ -124,7 +124,7 @@
      "PIT",
      "Pittsburgh Penguins",
      15,
-     22,
+     23,
      3
     ]
    ]
@@ -135,9 +135,16 @@
     [
      "MIN",
      "Minnesota Wild",
-     25,
+     26,
      9,
      7
+    ],
+    [
+     "NSH",
+     "Nashville Predators",
+     22,
+     10,
+     9
     ],
     [
      "COL",
@@ -145,13 +152,6 @@
      23,
      11,
      5
-    ],
-    [
-     "NSH",
-     "Nashville Predators",
-     21,
-     10,
-     9
     ],
     [
      "UTA",
@@ -184,7 +184,7 @@
     [
      "CHI",
      "Chicago Blackhawks",
-     14,
+     15,
      22,
      2
     ]
@@ -211,13 +211,13 @@
      "SJ",
      "San Jose Sharks",
      21,
-     19,
+     20,
      3
     ],
     [
      "ANA",
      "Anaheim Ducks",
-     19,
+     20,
      19,
      3
     ],
@@ -253,15 +253,6 @@
   }
  ],
  "games": [
-  "2026-12-21T00:00Z EDM ANA 3-2",
-  "2026-12-21T00:00Z NJ NSH 2-3",
-  "2026-12-21T00:00Z NYI NYR 4-3 OT ; Matthew Schaefer avgjorde i förlängningen",
-  "2026-12-21T01:00Z COL SEA 5-4 OT ; Nazem Kadri avgjorde i förlängningen, MacKinnon två mål i comebacken",
-  "2026-12-21T19:00Z TOR WSH 0-3 ; Logan Thompson hållde nollan med 24 räddningar",
-  "2026-12-22T00:00Z FLA STL 5-7",
-  "2026-12-22T00:00Z PHI CBJ 3-4 OT",
-  "2026-12-22T02:00Z VAN UTA 5-1",
-  "2026-12-22T03:00Z VGK CAR 4-1",
   "2026-12-23T00:00Z CBJ MTL 4-3 OT",
   "2026-12-23T00:00Z DET TOR 6-3",
   "2026-12-23T00:00Z NYI BOS 5-2",
@@ -321,6 +312,11 @@
   "2026-12-31 VGK STL 2-4",
   "2026-12-31 UTA COL 2-1 ; Winter Classic, Utah avgjorde med två mål de sista sex minuterna",
   "2026-12-31 CGY WPG 5-2",
-  "2027-01-01T02:00Z DAL NYR 4-5 ; Alexis Lafrenière avgjorde i tredje perioden"
+  "2027-01-01T02:00Z DAL NYR 4-5 ; Alexis Lafrenière avgjorde i tredje perioden",
+  "2027-01-01T19:00Z NSH FLA 4-3 OT ; Avgjordes på straffar, Juuse Annunen stod för Nashville",
+  "2027-01-01T20:00Z CHI BOS 3-2 ; Moore två mål för Chicago",
+  "2027-01-01T21:00Z ANA NJ 3-1",
+  "2027-01-01T21:00Z SJ PHI 1-2",
+  "2027-01-01T23:00Z PIT MIN 2-5"
  ]
 }
