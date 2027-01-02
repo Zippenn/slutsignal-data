@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:35+01:00",
+ "updated": "2027-01-02T19:35+01:00",
  "source": "Sportradar, fixturedownload.com, skysports.com, si.com, t-online.de, thescore.com",
  "cols": [
   "V",
@@ -27,7 +27,7 @@
     [
      "LFC",
      "Liverpool",
-     9,
+     10,
      6,
      3
     ],
@@ -49,7 +49,7 @@
      "BRE",
      "Brentford",
      7,
-     8,
+     9,
      3
     ],
     [
@@ -67,6 +67,13 @@
      4
     ],
     [
+     "HUL",
+     "Hull City",
+     7,
+     7,
+     5
+    ],
+    [
      "NEW",
      "Newcastle",
      7,
@@ -81,18 +88,18 @@
      6
     ],
     [
-     "HUL",
-     "Hull City",
-     6,
-     7,
-     5
-    ],
-    [
      "TOT",
      "Tottenham",
      6,
      6,
      6
+    ],
+    [
+     "NFO",
+     "Nottingham Forest",
+     5,
+     7,
+     7
     ],
     [
      "EVE",
@@ -102,18 +109,11 @@
      8
     ],
     [
-     "NFO",
-     "Nottingham Forest",
-     4,
-     7,
-     7
-    ],
-    [
      "SUN",
      "Sunderland",
      4,
      5,
-     9
+     10
     ],
     [
      "MUN",
@@ -127,21 +127,21 @@
      "Coventry City",
      5,
      1,
-     12
+     13
+    ],
+    [
+     "CRY",
+     "Crystal Palace",
+     3,
+     5,
+     11
     ],
     [
      "FUL",
      "Fulham",
      2,
      7,
-     9
-    ],
-    [
-     "CRY",
-     "Crystal Palace",
-     3,
-     4,
-     11
+     10
     ],
     [
      "IPS",
@@ -197,10 +197,10 @@
   "2027-01-01T20:00Z LEE EVE 3-1 ; Calvert-Lewin gjorde mål mot sin gamla klubb, Leeds upp på fjärdeplats",
   "2027-01-02T12:30Z BRI MUN 4-2 ; De Cuyper lysade när Brighton säkrade andraplatsen",
   "2027-01-02T15:00Z ARS IPS 2-0 ; Ødegaard gjorde båda målen",
-  "2027-01-02T15:00Z BRE CRY",
-  "2027-01-02T15:00Z LFC COV",
-  "2027-01-02T15:00Z NFO FUL",
-  "2027-01-02T15:00Z SUN HUL",
+  "2027-01-02T15:00Z BRE CRY 4-4",
+  "2027-01-02T15:00Z LFC COV 2-1",
+  "2027-01-02T15:00Z NFO FUL 1-0",
+  "2027-01-02T15:00Z SUN HUL 0-1",
   "2027-01-02T17:30Z BOU AVL",
   "2027-01-03T14:00Z CFC NEW",
   "2027-01-03T16:30Z MCI TOT"
