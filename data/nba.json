@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T08:10+01:00",
- "source": "espn.com, nba.com, basketball-reference.com, cbssports.com, legz.com.au, wikihoops.com, gmanetwork.com (AP)",
+ "updated": "2027-01-02T08:25+01:00",
+ "source": "espn.com, nba.com, basketball-reference.com, cbssports.com, legz.com.au, wikihoops.com, gmanetwork.com (AP), si.com",
  "cols": [
   "V",
   "F"
@@ -12,19 +12,19 @@
     [
      "BOS",
      "Boston Celtics",
-     25,
+     26,
      8
     ],
     [
      "PHI",
      "Philadelphia 76ers",
-     22,
+     23,
      12
     ],
     [
      "DET",
      "Detroit Pistons",
-     20,
+     21,
      13
     ],
     [
@@ -43,7 +43,7 @@
      "ORL",
      "Orlando Magic",
      18,
-     15
+     16
     ],
     [
      "NYK",
@@ -64,14 +64,14 @@
      19
     ],
     [
-     "CHA",
-     "Charlotte Hornets",
-     14,
+     "TOR",
+     "Toronto Raptors",
+     15,
      19
     ],
     [
-     "TOR",
-     "Toronto Raptors",
+     "CHA",
+     "Charlotte Hornets",
      14,
      19
     ],
@@ -91,13 +91,13 @@
      "WAS",
      "Washington Wizards",
      12,
-     22
+     23
     ],
     [
      "MIL",
      "Milwaukee Bucks",
      5,
-     30
+     31
     ]
    ]
   },
@@ -107,7 +107,7 @@
     [
      "SAS",
      "San Antonio Spurs",
-     30,
+     31,
      6
     ],
     [
@@ -117,16 +117,16 @@
      8
     ],
     [
-     "HOU",
-     "Houston Rockets",
-     22,
+     "DAL",
+     "Dallas Mavericks",
+     21,
      11
     ],
     [
-     "DAL",
-     "Dallas Mavericks",
-     20,
-     11
+     "HOU",
+     "Houston Rockets",
+     22,
+     12
     ],
     [
      "MIN",
@@ -174,7 +174,7 @@
      "UTA",
      "Utah Jazz",
      9,
-     25
+     26
     ],
     [
      "NOP",
@@ -186,7 +186,7 @@
      "LAC",
      "LA Clippers",
      6,
-     27
+     28
     ],
     [
      "SAC",
@@ -198,21 +198,6 @@
   }
  ],
  "games": [
-  "2026-12-21T00:00Z ATL OKC 110-120",
-  "2026-12-21T00:00Z NOP SAS 96-109",
-  "2026-12-21T01:00Z BOS DET 118-115",
-  "2026-12-21T01:00Z MIL GSW 101-116",
-  "2026-12-21T03:00Z LAC IND 124-132",
-  "2026-12-22T00:00Z CHA PHI 107-96",
-  "2026-12-22T00:00Z CLE NYK 107-100",
-  "2026-12-22T00:00Z ORL SAC 136-103",
-  "2026-12-22T00:30Z BKN POR 112-95",
-  "2026-12-22T00:30Z MIA CHI 128-122",
-  "2026-12-22T01:00Z MIN PHX 113-119",
-  "2026-12-22T01:00Z NOP MEM 90-102",
-  "2026-12-22T01:00Z SAS MIL 118-103",
-  "2026-12-22T03:00Z LAL IND 109-108",
-  "2026-12-22T03:30Z LAC DEN 88-126",
   "2026-12-23T00:00Z WAS TOR 109-102",
   "2026-12-23T01:00Z OKC DET 117-127",
   "2026-12-23T03:30Z GSW DAL 118-128",
@@ -279,6 +264,12 @@
   "2026-12-31T23:00Z SAC BKN 105-129",
   "2027-01-01T01:00Z NOP LAL 111-116",
   "2027-01-01T01:00Z OKC MIA 114-109",
-  "2027-01-01T02:00Z PHX NYK 121-102"
+  "2027-01-01T02:00Z PHX NYK 121-102",
+  "2027-01-01 WAS SAS 101-120",
+  "2027-01-01 DET ORL 119-104",
+  "2027-01-01 TOR LAC 130-95",
+  "2027-01-01 MIL PHI 101-113",
+  "2027-01-01 HOU DAL 104-114 ; Dallas vann utan Cooper Flagg",
+  "2027-01-01 UTA BOS 107-121 ; Paul George 33 poäng"
  ]
 }
